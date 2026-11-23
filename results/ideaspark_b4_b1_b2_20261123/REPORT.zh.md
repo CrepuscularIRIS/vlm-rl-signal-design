@@ -44,23 +44,52 @@
 
 ### 1.2 从 PBRS 到 B4 / B1 / B2 的数学推导演进
 
-1. **为什么不用严格零终势 PBRS**：
-   当 $\gamma=1$ 且终止态势能强制归零 $\Phi(h_{\text{end}})=0$ 时，整轨塑形和恒为 $-\Phi(h_0)$，同题组内中心化后恒抵消为 `0`；即便改为逐轮 Return-to-Go，在单裁作答轨迹上作答步的 $-\Phi(h_1)$ 也会把首裁赚到的 $+\Phi(h_1)$ 全额扣回（$G'_{i,1} = Y_i - \Phi_0$），无法区分“看清答对”与“瞎裁蒙对”。
+#### 1. 为什么不用严格零终势 PBRS
+当 $\gamma = 1$ 且终止态势能强制归零 $\Phi(h_{\text{end}}) = 0$ 时，整轨塑形和恒为 $-\Phi(h_0)$，同题组内中心化后恒抵消为 `0`。即便改为逐轮 Return-to-Go，在单裁作答轨迹上，作答步的 $-\Phi(h_1)$ 也会把首裁赚到的 $+\Phi(h_1)$ 全额扣回：
 
-2. **Group 2 已实测方案（`GRPO + B4 v5`：连续空间势能 + 逐轮边际增量保号调制）**：
-   设离线卡表含 $M$ 组互补必要事实 $\{F_1,\dots,F_M\}$（`ZwZ2-B` 取彩框 $B$，其余取 `4×4` 网格单元 $G$，启用率 `10,789 / 13,000 = 83.0%`；缺卡或原图直答可解记 `m_B4=0` 保留原终答优势）。对第 $k$ 张已交付裁图 $v_{i,k}$（相对已呈现原图的实际显示倍率为 $\text{zoom}_{i,k}$）：
-   $$\phi(v_{i,k}, T) = \frac{|v_{i,k} \cap T|}{|T|} \cdot \left(1 - \frac{1}{\text{zoom}_{i,k}}\right)_+ \in [0, 1), \qquad C^{\text{B4}}(h_{i,t}) = \frac{1}{M}\sum_{m=1}^{M} \max_{1 \le k \le t,\ T \in F_m} \phi(v_{i,k}, T)$$
-   记单步边际增益 $g_{i,t} = C^{\text{B4}}(h_{i,t}) - C^{\text{B4}}(h_{i,t-1}) \in [0, 1)$，第 $t$ 步 `<grounding>` 有效 token 区间 $I_{i,t}$ 占响应总长 $L_i$ 的比例为 $q_{i,t} = |I_{i,t}|/L_i$。在混合组的同终奖可比层 $H_{g,y}$（$y \in \{0,1\}, |H_{g,y}| \ge 2$）内按 $q_{i,t}$ 加权中心化并做 $\lambda=1$ 保号乘性注入：
-   $$\bar{g}_{H_{g,y}} = \frac{\sum_{j \in H_{g,y}}\sum_{k=1}^{K_j} q_{j,k}\, g_{j,k}}{\sum_{j \in H_{g,y}}\sum_{k=1}^{K_j} q_{j,k}}, \qquad \delta_{i,t} = g_{i,t} - \bar{g}_{H_{g,y}} \in (-1, 1)$$
-   $$A_{i,u} = A_i^Y \cdot \left(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i,t}] \, \operatorname{sgn}(A_i^Y) \, \delta_{i,t}\right)$$
-   *(注：此前跑到第 24 步的 `B4 v4` 使用整轨终态分偏差 $d_i = C^{\text{B4}}(h_{i,K_i}) - \bar{C}_{H,q}$ 等幅赋给同轨全部 `<grounding>`；`v5` 改为逐步 $\delta_{i,t}$ 旨在抑制搭便车与饱和后重裁。)*
+```math
+G'_{i,1} = \bigl(\Phi(h_{i,1}) - \Phi(h_0)\bigr) + \bigl(Y_i - \Phi(h_{i,1})\bigr) = Y_i - \Phi(h_0)
+```
 
-3. **Group 3 原定候选（`B1`：离线信息差门控 1-token 二选一探针）**：
-   离线对每题构造一条局部二选一对比 `(u, e+, e-)`，仅在冻结 4B 满足「无图 $\le 0.65$、原图 $\le 0.60$、原图+参考窗 $\ge 0.80$、加窗增量 $\ge 0.15$」时置 `m_B1=1`，原计划用末态双向换序概率 $B^{\text{B1}}(h_{i,K_i})$ 对几何增益做可读性与归属折现。
+因此无论首裁是精准命中目标还是瞎裁背景蒙对，第 1 步收到的总回报完全相等，无法在同终奖轨迹间提供排序区分度。
 
-4. **诊断与零标注回退候选（`B2` 控制视图分解与整栈金标读出 `T`）**：
-   去除轨迹 `<think>` 文本，令冻结 4B 在中性固定答案槽下分别读取原图 $O$、原图+同坐标同尺寸低清控制裁图栈 $L$（由已呈现缩略原图插值重放，token 数严格一致）、原图+真实原像素高清裁图栈 $H$ 下原题金标答案的长度归一双写法对数似然 $\ell(\cdot)$：
-   $$T = \ell(H) - \ell(O) = \underbrace{[\ell(L) - \ell(O)]}_{\text{选区、放大与重现合计影响}} + \underbrace{[\ell(H) - \ell(L)]}_{\text{原始高清细节额外增益 } B_2}$$
+#### 2. Group 2 已实测方案：`GRPO + B4 v5`（连续空间势能 + 逐轮边际增量保号调制）
+设离线卡表含 $M$ 组互补必要事实 $\{F_1, \dots, F_M\}$（`ZwZ2-B` 取彩框 $B$，其余取 `4×4` 网格单元 $G$，启用率 `10,789 / 13,000 = 83.0%`；缺卡或原图直答可解记 `m_B4 = 0`，保留原终答优势）。对第 $k$ 张已交付裁图 $v_{i,k}$（相对已呈现原图的实际显示倍率为 $\mathrm{zoom}_{i,k}$），定义单图得分与累计覆盖状态：
+
+```math
+\phi(v_{i,k}, T) = \frac{\lvert v_{i,k} \cap T \rvert}{\lvert T \rvert} \cdot \left(1 - \frac{1}{\mathrm{zoom}_{i,k}}\right)_+ \in [0, 1)
+```
+
+```math
+C^{\mathrm{B4}}(h_{i,t}) = \frac{1}{M} \sum_{m=1}^{M} \max_{1 \le k \le t,\; T \in F_m} \phi(v_{i,k}, T)
+```
+
+记单步边际增益 $g_{i,t} = C^{\mathrm{B4}}(h_{i,t}) - C^{\mathrm{B4}}(h_{i,t-1}) \in [0, 1)$，第 $t$ 步 `<grounding>` 有效 token 区间 $I_{i,t}$ 占响应总长 $L_i$ 的比例为 $q_{i,t} = \lvert I_{i,t} \rvert / L_i$。在混合组的同终奖可比层 $H_{g,y}$（$y \in \{0, 1\}$，$\lvert H_{g,y} \rvert \ge 2$）内按 $q_{i,t}$ 加权中心化，并做 $\lambda = 1$ 保号乘性注入：
+
+```math
+\bar{g}_{H_{g,y}} = \frac{\sum_{j \in H_{g,y}} \sum_{k=1}^{K_j} q_{j,k}\, g_{j,k}}{\sum_{j \in H_{g,y}} \sum_{k=1}^{K_j} q_{j,k}}, \qquad
+\delta_{i,t} = g_{i,t} - \bar{g}_{H_{g,y}} \in (-1, 1)
+```
+
+```math
+A_{i,u} = A_i^{Y} \cdot \left(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i,t}] \cdot \operatorname{sgn}(A_i^{Y}) \cdot \delta_{i,t}\right)
+```
+
+> **说明**：此前跑到第 24 步的 `B4 v4` 使用整轨终态分偏差 $d_i = C^{\mathrm{B4}}(h_{i,K_i}) - \bar{C}_{H,q}$，等幅赋给同轨全部 `<grounding>`；`v5` 改为逐步 $\delta_{i,t}$ 旨在抑制搭便车与饱和后重裁。
+
+#### 3. Group 3 原定候选：`B1`（离线信息差门控 1-token 二选一探针）
+离线对每题构造一条局部二选一对比 $(u, e_+, e_-)$，仅在冻结 4B 满足「无图 $\le 0.65$、原图 $\le 0.60$、原图 + 参考窗 $\ge 0.80$、加窗增量 $\ge 0.15$」时置 `m_B1 = 1`，原计划用末态双向换序概率 $B^{\mathrm{B1}}(h_{i,K_i})$ 对几何增益做可读性与归属折现：
+
+```math
+B^{\mathrm{B1}}(h_{i,K_i}) = \frac{1}{2}\Bigl[\sigma(z_+ - z_-) + \sigma(z'_+ - z'_-)\Bigr]
+```
+
+#### 4. 诊断与零标注回退候选：`B2` 控制视图分解与整栈金标读出 `T`
+去除轨迹 `<think>` 文本，令冻结 4B 在中性固定答案槽下分别读取原图 $O$、原图 + 同坐标同尺寸低清控制裁图栈 $L$（由已呈现缩略原图插值重放，token 数严格一致）、原图 + 真实原像素高清裁图栈 $H$ 下原题金标答案的长度归一双写法对数似然 $\ell(\cdot)$：
+
+```math
+T = \ell(H) - \ell(O) = \underbrace{\bigl[\ell(L) - \ell(O)\bigr]}_{\text{选区、放大与重现合计影响}} + \underbrace{\bigl[\ell(H) - \ell(L)\bigr]}_{\text{原始高清细节额外增益 } B_2}
+```
 
 ---
 
