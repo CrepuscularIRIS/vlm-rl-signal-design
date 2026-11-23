@@ -6,6 +6,11 @@ Qwen3-VL-4B 在 caption v5.1 协议下多轮裁图后回答选择题。本仓库
 - **完整阶段报告**（各方法公式、分源与配对表、案例、训练曲线、审计）：[docs/README_stage_20261106.md](docs/README_stage_20261106.md)
 - **代码**：[code/README.md](code/README.md)　**协议**：[protocol/CAPTION_V51.md](protocol/CAPTION_V51.md)　**实验流程**：[protocol/EXPERIMENT_LIFECYCLE.zh.md](protocol/EXPERIMENT_LIFECYCLE.zh.md)
 
+> **最新阶段进展与路线请示（2026-11-23 · 冻结视觉塔 + 4K 行为 SFT 底座）**：
+> - 完成同起点 51 步全量九项 Benchmark（8,296 题，Tools B5）对照：`4K SFT` **`49.05%`** $\to$ `标准 GRPO` **`54.12%`** $\to$ `GRPO + B4 v5`（逐步边际空间势能）**`53.53%`**（`MMMU-Pro +1.62 pp`、`O3-Bench +1.16 pp`，`VisualProbe-Hard −13.21 pp`）；
+> - 完成 `B1` 90 题答案槽校准冻结 4B 信息差审计（`7/90` 过门，`65/90` 原图已高置信）与 `B2` 控制视图 / 整栈金标读出 `T` 真实轨迹复放（88 轨，`VP-Hard` 翻转题整栈 `T` 排对 `22/28` vs `B2` `17/28`）；
+> - **导师汇报主稿（含三段式数据、图表与四大请示问题）**：[results/ideaspark_b4_b1_b2_20261123/REPORT.zh.md](results/ideaspark_b4_b1_b2_20261123/REPORT.zh.md) · **IdeaSpark 全系列推导与回退路线图**：[design/IDEASPARK_DERIVATION_AND_FALLBACK_ROADMAP_20261123.zh.md](design/IDEASPARK_DERIVATION_AND_FALLBACK_ROADMAP_20261123.zh.md)。
+
 > **正式训练线 formal_v1（2026-11-10）**：
 > - 新的视图呈现规则：环境呈现、模型实际所见、回执像素说明三者一致，像素上限 2M；
 > - 重做 SFT（Qwen3-VL-4B / 8B、InternVL3.5-4B / 8B）；

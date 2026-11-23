@@ -1,0 +1,6 @@
+panel,unit,total,whole_stack_T_win,lowres_select_win,signed_B2_win,pos_clipped_B2_win,pos_clipped_B2_tie
+VP_Hard_28_flips,pair,28,22,21,17,16,2
+VP_Hard_7_visually_directed,pair,7,7,7,5,5,0
+Natural_8fam_cross_outcome,pair,32,22,17,18,13,12
+Natural_8fam_cross_outcome,family_mean,8,5,4,6,4,1
+Natural_same_outcome_directed,pair,4,2,2,3,3,0

@@ -1,0 +1,11 @@
+setting,stratum,scored,passed,orig_high_gt_060,ref_low_lt_080,text_high_gt_065,option_mass_median,order_gap_median
+legacy_assistant_prefix,All_90,90,6,64,27,25,2.93e-06,0.0671
+legacy_assistant_prefix,MME-G,24,0,21,7,6,2.45e-06,0.0587
+legacy_assistant_prefix,VP-G,19,4,9,6,5,5.62e-06,0.1215
+legacy_assistant_prefix,ZwZ2-B,26,2,20,6,7,2.61e-06,0.0706
+legacy_assistant_prefix,ZwZ2-G,21,0,14,8,7,1.93e-06,0.0467
+calibrated_answer_slot,All_90,90,7,65,27,25,0.251,0.0766
+calibrated_answer_slot,MME-G,24,1,20,6,8,0.3292,0.1522
+calibrated_answer_slot,VP-G,19,4,10,6,4,0.1975,0.1057
+calibrated_answer_slot,ZwZ2-B,26,2,21,6,7,0.2184,0.0561
+calibrated_answer_slot,ZwZ2-G,21,0,14,9,6,0.2702,0.0389
