@@ -53,3 +53,26 @@ for r in reg['tree_geometry']:
  assert r['local_correct']+r['local_wrong']==r['local_proxy_n'] and r['nonlocal_correct']+r['nonlocal_wrong']==r['nonlocal_proxy_n']
 assert sum(x['total'] for x in reg['crossbench_by_benchmark'])==140 and sum(x['control'] for x in reg['crossbench_by_benchmark'])==40
 print('PASS: B4/B1 registry denominators, correct/wrong controls, conditional geometry counts')
+# Quick mixed B11 is a separate source snapshot, not formal B11.
+q=json.loads((p/'quick_mixed_b11.json').read_text())
+assert q['evaluation']=='quick_mixed_B11' and len(q['endpoints'])==4 and len(q['by_benchmark'])==36
+assert [r['correct'] for r in q['endpoints']]==[4483,4424,4518,4376]
+for x in q['endpoints']:
+ assert x['n']==8296 and x['B5_reused']+x['B11_used']==8296 and x['B11_used']==x['B11_inherited']+x['B11_new']
+ a=[r for r in q['by_benchmark'] if r['model']==x['model']]
+ assert len(a)==9 and sum(r['n'] for r in a)==8296 and sum(r['correct'] for r in a)==x['correct']
+ assert abs(100*x['correct']/8296-float(x['micro_pct']))<=.00500001
+ assert abs(100*sum(r['correct']/r['n'] for r in a)/9-float(x['macro_pct']))<=.00500001
+ assert abs(x['hybrid_mean_crops']-float(x['mean_crops_reported']))<=.00500001
+from collections import defaultdict
+qd=defaultdict(list)
+for r in csv.DictReader((p/'quick_mixed_b11_crop_distribution.csv').open()):
+ qd[r['display_model'],r['benchmark'],r['measure']].append(r)
+assert len(qd)==120
+for (model,bench,measure),a in qd.items():
+ assert sum(int(r['count']) for r in a)==int(a[0]['n'])
+ assert abs(sum(float(r['share']) for r in a)-1)<1e-9
+ if bench=='micro' and measure=='hybrid':
+  row=next(x for x in q['endpoints'] if x['model']==model)
+  assert abs(sum(int(r['crops'])*int(r['count']) for r in a)/8296-row['hybrid_mean_crops'])<1e-10
+print('PASS: quick mixed B11 source, accuracy and crop counts; formal result separate')
