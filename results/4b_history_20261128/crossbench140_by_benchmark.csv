@@ -1,0 +1,10 @@
+benchmark,hard,control,mixed,all5_correct,total,SFT_correct,GRPO_correct,B4_v5_correct,CoordFull_correct,TreeOPO_correct
+hrbench_4k,6,2,0,2,8,2,2,2,2,2
+hrbench_8k,4,2,1,1,6,1,2,2,2,2
+mme_lite,13,4,2,2,17,2,4,4,3,4
+mmmu_pro,4,3,2,1,7,1,2,2,2,3
+o3bench,21,16,13,3,37,5,8,13,8,9
+treebench,26,3,2,1,29,2,3,2,3,2
+visualprobe_hard,1,2,2,0,3,0,1,1,1,2
+vstar,1,3,1,2,4,3,3,2,2,2
+worldbench,24,5,2,3,29,3,5,4,4,4

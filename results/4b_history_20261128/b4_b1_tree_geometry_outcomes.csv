@@ -1,0 +1,61 @@
+category,model,n,local_proxy_n,local_correct,local_wrong,nonlocal_proxy_n,nonlocal_correct,nonlocal_wrong
+Perception/Attributes,SFT,29,17,11,6,12,6,6
+Perception/Attributes,GRPO,29,24,17,7,5,2,3
+Perception/Attributes,B4_v5,29,22,16,6,7,4,3
+Perception/Attributes,CoordFull,29,20,13,7,9,3,6
+Perception/Attributes,TreeOPO,29,19,13,6,10,5,5
+Perception/Material,SFT,13,9,6,3,4,2,2
+Perception/Material,GRPO,13,10,6,4,3,2,1
+Perception/Material,B4_v5,13,11,7,4,2,1,1
+Perception/Material,CoordFull,13,11,7,4,2,1,1
+Perception/Material,TreeOPO,13,10,5,5,3,1,2
+Perception/OCR,SFT,68,0,0,0,68,43,25
+Perception/OCR,GRPO,68,3,2,1,65,48,17
+Perception/OCR,B4_v5,68,1,1,0,67,49,18
+Perception/OCR,CoordFull,68,0,0,0,68,52,16
+Perception/OCR,TreeOPO,68,7,6,1,61,41,20
+Perception/Object Retrieval,SFT,16,9,8,1,7,3,4
+Perception/Object Retrieval,GRPO,16,12,11,1,4,1,3
+Perception/Object Retrieval,B4_v5,16,13,10,3,3,2,1
+Perception/Object Retrieval,CoordFull,16,13,11,2,3,1,2
+Perception/Object Retrieval,TreeOPO,16,14,13,1,2,0,2
+Perception/Physical State,SFT,23,16,10,6,7,4,3
+Perception/Physical State,GRPO,23,17,13,4,6,4,2
+Perception/Physical State,B4_v5,23,18,12,6,5,3,2
+Perception/Physical State,CoordFull,23,18,14,4,5,2,3
+Perception/Physical State,TreeOPO,23,18,12,6,5,4,1
+Reasoning/Comparison,SFT,44,5,2,3,39,19,20
+Reasoning/Comparison,GRPO,44,5,2,3,39,20,19
+Reasoning/Comparison,B4_v5,44,8,3,5,36,17,19
+Reasoning/Comparison,CoordFull,44,8,2,6,36,14,22
+Reasoning/Comparison,TreeOPO,44,5,1,4,39,16,23
+Reasoning/Contact and Occlusion,SFT,41,14,8,6,27,13,14
+Reasoning/Contact and Occlusion,GRPO,41,21,11,10,20,8,12
+Reasoning/Contact and Occlusion,B4_v5,41,21,9,12,20,9,11
+Reasoning/Contact and Occlusion,CoordFull,41,20,9,11,21,10,11
+Reasoning/Contact and Occlusion,TreeOPO,41,19,11,8,22,8,14
+Reasoning/Ordering,SFT,57,39,11,28,18,6,12
+Reasoning/Ordering,GRPO,57,41,15,26,16,1,15
+Reasoning/Ordering,B4_v5,57,44,17,27,13,2,11
+Reasoning/Ordering,CoordFull,57,43,14,29,14,5,9
+Reasoning/Ordering,TreeOPO,57,46,21,25,11,1,10
+Reasoning/Perspective Transform,SFT,85,38,3,35,47,9,38
+Reasoning/Perspective Transform,GRPO,85,52,9,43,33,7,26
+Reasoning/Perspective Transform,B4_v5,85,57,6,51,28,10,18
+Reasoning/Perspective Transform,CoordFull,85,56,5,51,29,3,26
+Reasoning/Perspective Transform,TreeOPO,85,49,5,44,36,5,31
+Reasoning/Spatial Containment,SFT,29,4,3,1,25,15,10
+Reasoning/Spatial Containment,GRPO,29,6,4,2,23,16,7
+Reasoning/Spatial Containment,B4_v5,29,11,7,4,18,12,6
+Reasoning/Spatial Containment,CoordFull,29,11,6,5,18,12,6
+Reasoning/Spatial Containment,TreeOPO,29,12,8,4,17,8,9
+all,SFT,405,151,62,89,254,120,134
+all,GRPO,405,191,90,101,214,109,105
+all,B4_v5,405,206,88,118,199,109,90
+all,CoordFull,405,200,81,119,205,103,102
+all,TreeOPO,405,199,95,104,206,89,117
+perception_attribute_material_state,SFT,65,42,27,15,23,12,11
+perception_attribute_material_state,GRPO,65,51,36,15,14,8,6
+perception_attribute_material_state,B4_v5,65,51,35,16,14,8,6
+perception_attribute_material_state,CoordFull,65,49,34,15,16,6,10
+perception_attribute_material_state,TreeOPO,65,47,30,17,18,10,8

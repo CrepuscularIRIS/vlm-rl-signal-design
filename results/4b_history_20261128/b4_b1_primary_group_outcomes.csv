@@ -1,0 +1,13 @@
+group,n,all5_wrong,mixed,all5_correct,SFT_correct,GRPO_correct,B4_v5_correct,CoordFull_correct,TreeOPO_correct
+crossbench_hard100,100,100,0,0,0,0,0,0,0
+crossbench_contrast40,40,0,25,15,19,30,32,27,30
+world_insufficient_gold,24,22,2,0,1,0,0,1,1
+world_insufficient_distractor,122,20,79,23,57,65,64,63,74
+tree_perspective,75,45,27,3,12,16,16,8,10
+tree_attribute_material_state,65,13,26,26,39,44,43,40,40
+world_digital_if_would,41,21,18,2,8,12,10,11,10
+world_cursor,12,3,9,0,4,2,2,5,2
+mme_future_state,97,24,49,24,50,52,55,45,48
+mme_motion,100,31,39,30,46,51,50,50,47
+mme_color,173,28,81,64,101,108,113,115,105
+mme_absent_gold,38,7,9,22,27,26,27,27,27

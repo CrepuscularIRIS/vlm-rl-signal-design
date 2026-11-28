@@ -37,3 +37,19 @@ for r in g['behavior']:
  assert r['end_answer']+r['end_non_answer']==100
  assert abs(r['full_b5_mean_crops']-m[r['model']]['crop_total']/m[r['model']]['n'])<1e-12
 print('PASS: CrossBench selected counts, five strict-zero groups, crop and ending distributions')
+# 2026-11-28: positive and negative behavior registry; outcome counts and actual B4 geometry proxy.
+reg=json.loads((p/'b4_b1_registry.json').read_text());assert reg['single_image_n']==8158 and reg['crossbench']['n']==140 and reg['crossbench']['unique_image_sha256']==140
+assert reg['crossbench']['hard']==100 and reg['crossbench']['contrast']==40 and reg['tree_original_sha_verified']==405
+assert reg['task_registry']['unique_uid']==887
+assert sum(reg['task_registry'][k] for k in ('all5_wrong','mixed','all5_correct'))==887
+for x in reg['group_outcomes']:
+ assert sum(x['correct_models_'+str(i)] for i in range(6))==x['n']
+ assert sum(x[k] for k in ('all5_wrong','mixed','all5_correct'))==x['n']
+for r in reg['model_behavior']:
+ assert r['correct']+r['wrong']==r['n'] and r['cap_correct']+r['cap_wrong']==r['crop_cap']
+ assert all(0<=r[k]<=r['n'] for k in ('re_examine','fallback','abstain','final_commit','near_repeat','exact_repeat','protocol_clean','nonanswer_end'))
+for r in reg['tree_geometry']:
+ assert r['local_proxy_n']+r['nonlocal_proxy_n']==r['n']
+ assert r['local_correct']+r['local_wrong']==r['local_proxy_n'] and r['nonlocal_correct']+r['nonlocal_wrong']==r['nonlocal_proxy_n']
+assert sum(x['total'] for x in reg['crossbench_by_benchmark'])==140 and sum(x['control'] for x in reg['crossbench_by_benchmark'])==40
+print('PASS: B4/B1 registry denominators, correct/wrong controls, conditional geometry counts')

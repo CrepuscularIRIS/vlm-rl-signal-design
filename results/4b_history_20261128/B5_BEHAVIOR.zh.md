@@ -1,5 +1,7 @@
 # 4B B5 关键词与实际工具行为全量对照
 
+**追加行为诊断与正例对照：** [B4/B1 取证与用证汇总、CrossBench-140、全题型切片](B4_B1_BEHAVIOR_REGISTRY.zh.md)。本文件原历史统计不变。
+
 **新增跨基准诊断：** [CrossBench-100：分散视觉证据搜集与整合的可能 Gap](CROSSBENCH_GAP.zh.md)（既有 B5 同题五模型全错样本筛选，不是新评测）。
 
 **2026-11-28，五模型 × 8,296 个同键题目，九项 Benchmark，一次采样，预算 B5。** 当前 TreeOPO 的九项评测已完成。标准对照为冻结视觉塔的 SFT→GRPO step51，而不是早期 54.68% 的 GRPO。五个任务的 385 份轨迹文件全部逐行读取，UID+sample_idx、benchmark、GT、answer_kind 一一核对；本页只发布聚合数值，无题面、答案或标识。记录源及 SHA 见 [b5_sources.csv](b5_sources.csv)。
