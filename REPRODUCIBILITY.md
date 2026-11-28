@@ -1,5 +1,8 @@
 # 可复算范围
 
+**2026-11-28 · 4B 历史训练日志与曲线总入口：** [4B / SFT / 13K ZwZ2 / 标准 GRPO / B4 / TreeOPO 汇总](results/4b_history_20261128/REPORT.zh.md)。冻结视觉标准 GRPO 与各 B4/TreeOPO 训练分段、分源 rollout 曲线、既有九项 B5 固定结果以及历史逐文件曲线。
+
+
 ## 11-05 max2新增范围
 
 [最新报告](results/sgv2_max2_20261105/REPORT.zh.md)。`python results/sgv2_max2_20261105/verify_delivery.py` 复核六条件各2208条匿名正确性、552题各4次、总体/分源四格、按题10000次bootstrap和文件SHA；该复用验证器保留strat256行专检，并对全部family行检查键唯一与数值有限。max2 355行及dev 0/25/32点另经私有原始日志回归测试（1 passed）；不将其写成公开原始日志复评分。`python results/sgv2_max2_20261105/plot_results.py --data results/sgv2_max2_20261105` 重画训练与E1全部图（需现有numpy/matplotlib）。

@@ -1,5 +1,8 @@
 # VLM 多轮裁图 RL：学习信号设计
 
+**2026-11-28 · 4B 历史训练日志与曲线总入口：** [4B / SFT / 13K ZwZ2 / 标准 GRPO / B4 / TreeOPO 汇总](results/4b_history_20261128/REPORT.zh.md)。冻结视觉标准 GRPO 与各 B4/TreeOPO 训练分段、分源 rollout 曲线、既有九项 B5 固定结果以及历史逐文件曲线。
+
+
 Qwen3-VL-4B 在 caption v5.1 协议下多轮裁图后回答选择题。本仓库记录 RL 阶段的全部实验：同一 SFT 起点（A-SFT）、同一题池（rl4k）、同一评测（E1），比较不同的优化器、奖励、advantage 与信用分配。每个实验按“设定 / 定性 + 定量 / 训练 Log”三部分报告。
 
 - **结果总表与图**：本页 §2；逐个结果目录：[results/RESULTS.md](results/RESULTS.md)
