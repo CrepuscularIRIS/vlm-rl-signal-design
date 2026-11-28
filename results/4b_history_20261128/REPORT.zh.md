@@ -2,7 +2,9 @@
 
 本次仅归档既有服务器训练、评测和审计结果；没有重训、补测或修改评测器。公开包仅发布去标识的数值日志、来源相对别名及 SHA-256，完整 stdout、逐题轨迹、图片、权重仍留在原服务器。4B 之外的 8B、InternVL 及其他项目不纳入。旧实验别名并非全部自带模型指纹，历史条目仍须对照旧报告确认，不当作现行 13K 实验。
 
-**逐个设计标识：** [设计、公式、状态及运行对应表](DESIGNS.zh.md) · [逐来源设计索引 CSV](design_index.csv)。
+**主线阅读入口：** [设计谱系、协议词义与 Recover](METHODS_AND_RECOVERY.zh.md) · [五模型 B5 关键词、裁图次数与配对表](B5_BEHAVIOR.zh.md)。
+
+**逐个设计标识：** [设计、状态及运行对应表](DESIGNS.zh.md) · [逐来源设计索引 CSV](design_index.csv)。
 
 ## 1. SFT 与 RL 设置
 
@@ -24,9 +26,9 @@
 | 冻结视觉标准 GRPO | 54.12% | 3.316 | 8,296 |
 | B4 v5 | 53.53% | 3.394 | 8,296 |
 | CoordFull | 54.01% | 3.648 | 8,296 |
-| TreeOPO | 未在本次找到九项终点评测 | — | — |
+| TreeOPO | 52.48% | 3.657 | 8,296 |
 
-以上由服务器 summary.csv 中的正确数、分母和平均裁图复算；[分源与固定评测汇总](dataset_and_eval_aggregates.json)、[终点表](full9_b5_endpoints.csv)。TreeOPO 的已完成训练不能当作九项终点已评；其 51 步训练审计独立展示。旧 E1 552×4 和旧实验的固定成绩保留在既有报告，不能直接并入九项对比。案例复用 [B4 v5 既有审查](../ideaspark_b4_b1_b2_20261123/REPORT.zh.md)，本次未新做逐图人审。
+初稿时 TreeOPO B5 尚未定位；2026-11-28 本次复访已经核对评测完成，并逐行回读五个模型 41,480 条 trajectory（385 份分片、同键/benchmark/标答和判分类型一致）。[完整 B5 行为与分源表](B5_BEHAVIOR.zh.md)、[终点表](full9_b5_endpoints.csv)、[B5 源文件 SHA](b5_sources.csv)。原早期汇总 JSON 作为旧快照保留；现行五模型数值以 [b5_behavior.json](b5_behavior.json) 为准。TreeOPO 的训练审计与九项终点评测分别展示。B11 尚未纳入。旧 E1 552×4 和旧实验的固定成绩保留在既有报告，不能直接并入九项对比。案例复用 [B4 v5 既有审查](../ideaspark_b4_b1_b2_20261123/REPORT.zh.md)，本次未新做逐图人审。
 
 ![已有固定评测](full9_b5_endpoints.png)
 
@@ -63,7 +65,7 @@
 
 - [来源清单](source_inventory.csv)：447 个选择范围内的日志来源，其中 361 个有数值记录；86 个未提取数值（例如空、启动失败或记录格式不匹配）；每文件列路径别名、字节数、SHA-256、时间、解析失败数。该数是日志文件数，不是独立实验数。
 - [数值 JSONL](numeric_logs.jsonl) 与 [长表 CSV](metrics_long.csv)：299,304 条字段值；已读取原文件 SHA，保存原始横轴、record 序号，不填补缺失、不消除重启记录、不公开全文。
-- [数据和评测汇总](dataset_and_eval_aggregates.json)、[原始汇总提取记录](extra.jsonl)、[文件 SHA](FILES.sha256)；复算脚本 [build.py](build.py) 和 [supplement.py](supplement.py)。在独立输出目录运行：`python build.py <output> numeric_logs.jsonl extra.jsonl`，复制 `by_source.jsonl` 至输出目录，再 `python supplement.py <output>`。Python 3.10+、matplotlib；不需要训练或访问模型。
+- [数据和评测汇总](dataset_and_eval_aggregates.json)、[原始汇总提取记录](extra.jsonl)、[文件 SHA](FILES.sha256)；复算脚本 [build.py](build.py) 和 [supplement.py](supplement.py)。在独立输出目录运行：`python build.py <output> numeric_logs.jsonl extra.jsonl`，复制 `by_source.jsonl` 至输出目录，再 `python supplement.py <output>`。重画五模型 B5 终点、关键词与裁图统计需另复制 `b5_behavior.json` 至输出目录，再执行 `python b5_tables.py <output>`。Python 3.10+、matplotlib；不需要训练或访问模型。
 - 初次从受控服务器提取使用 [extract.py](extract.py)、[extra.py](extra.py)、[by_source.py](by_source.py)、[by_source_resume.py](by_source_resume.py)，分别提供项目根或其上级目录作为参数；源文件仍由服务器保管。
 
 **缺口**：不是所有历史训练都仍在指定目录留有完整 stdout、显式结束回执和熵/diff 等字段；早期与 formal_v1 的分辨率、工具协议、起点和数据池不同，不能跨组直接排名；各 rank 的记录不是额外独立训练种子；当前日志归档不补齐未测评测、不重新执行视觉审查、不新作科研结论。

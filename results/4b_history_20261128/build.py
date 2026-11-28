@@ -81,12 +81,4 @@ for kind,(x,metrics) in plot_specs.items():
 # dataset and benchmark aggregate visual
 pool=ex[0]['data'];build=ex[1]['data'];fig,ax=plt.subplots(1,2,figsize=(12,4),layout='constrained');ax[0].barh(list(pool['by_source']),list(pool['by_source'].values()));ax[0].set_title('13K RL pool (13,000 questions)'); vals={k:build['stats'][k]['trajectories'] for k in ('A','A_obs','B','C','mme') if k in build['stats']};ax[1].barh(list(vals),list(vals.values()));ax[1].set_title('4K SFT composition');save(fig,'dataset_composition')
 print('selected',len(data),'nonempty',sum(bool(d['rows']) for d in data),'metrics',len(rows),'kind',collections.Counter(d['kind'] for d in data))
-# Endpoint comparison: only existing strict B5 results, never synthesize missing TreeOPO evaluation.
-coord=[r for r in ex[5]['data'] if r['benchmark']!='micro']; v5=ex[4]['data']; n=sum(int(r['n']) for r in coord)
-methods=['SFT','Standard GRPO','B4 v5','CoordFull']; accuracy=[100*sum(int(r[k+'_correct']) for r in coord)/n for k in ('sft','grpo')]+[float(v5[0]['strict_accuracy_pct']),100*sum(int(r['coord_correct']) for r in coord)/n]; crops=[sum(int(r['n'])*float(r[k+'_mean_crops']) for r in coord)/n for k in ('sft','grpo')]+[float(v5[0]['mean_crops']),sum(int(r['n'])*float(r['coord_mean_crops']) for r in coord)/n]
-fig,axes=plt.subplots(1,2,figsize=(11,4),layout='constrained')
-for a,vals,label in zip(axes,[accuracy,crops],['Strict accuracy (%)','Mean crops']):
- bars=a.bar(methods,vals,color=['#8597b0','#3374ad','#d08b43','#5b9b7e']);a.bar_label(bars,fmt='%.3f');a.tick_params(axis='x',rotation=15);a.set_ylabel(label);a.set_ylim(0,max(vals)*1.2)
-fig.suptitle(f'Existing full-nine B5 evaluation | n={n}; TreeOPO endpoint not included (no full-nine result located)');save(fig,'full9_b5_endpoints')
-with (root/'full9_b5_endpoints.csv').open('w') as f:
- w=csv.writer(f);w.writerow(['method','n','strict_accuracy_pct','mean_crops']);w.writerows(zip(methods,[n]*len(methods),accuracy,crops))
+# Current five-model B5 endpoints and protocol tables are generated independently by b5_tables.py from b5_behavior.json.

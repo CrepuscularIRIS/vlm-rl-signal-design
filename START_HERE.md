@@ -1,5 +1,8 @@
 # 从这里开始
 
+**2026-11-28 · 主线设计及 B5 行为补充：** [设计谱系、协议关键词与 Recover](results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [五模型 B5 关键词、裁图分布与同题配对](results/4b_history_20261128/B5_BEHAVIOR.zh.md)；TreeOPO 全九项 B5 52.48%，3.657 裁/题，B11 待评。
+
+
 **2026-11-28 · 4B 历史训练日志与曲线总入口：** [4B / SFT / 13K ZwZ2 / 标准 GRPO / B4 / TreeOPO 汇总](results/4b_history_20261128/REPORT.zh.md)。冻结视觉标准 GRPO 与各 B4/TreeOPO 训练分段、分源 rollout 曲线、既有九项 B5 固定结果以及历史逐文件曲线。
 
 

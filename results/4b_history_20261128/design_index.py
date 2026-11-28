@@ -54,7 +54,7 @@ for r in rows:
  hit=next(((id,name,axis) for id,name,axis,pat in RULES if re.search(pat,r['source'],re.I)),('UNMAPPED','Not independently identified','source alias only'))
  r['design_id'],r['design_label'],r['changed_component']=hit
  q=pathlib.PurePosixPath(r['source']);r['variant_alias']=q.parent.name if q.name in ('train.log','rollouts.jsonl','updates.jsonl','updates_rank0.jsonl','updates_rank1.jsonl','trainer_log.jsonl','trainer_state.json') else q.stem
- r['status_boundary']={'R13-TREE':'step51 complete; nine-bench not located','R13-B4-CFULL':'step51 / full9 B5','R13-B4-V5':'step51 across attempts / full9 B5','R13-B4-V4':'step24 hard subset; not full51','R13-B4-C24':'stopped before first complete step','R13-B4-C9':'stopped after two complete steps (rollout may include next incomplete step)','R13-GF':'step51 / full9 B5','SFT-4K':'620 step SFT'}.get(hit[0],'see original source/receipt; logged steps alone are not proof of completion')
+ r['status_boundary']={'R13-TREE':'step51 complete; full9 B5 52.48%','R13-B4-CFULL':'step51 / full9 B5','R13-B4-V5':'step51 across attempts / full9 B5','R13-B4-V4':'step24 hard subset; not full51','R13-B4-C24':'stopped before first complete step','R13-B4-C9':'stopped after two complete steps (rollout may include next incomplete step)','R13-GF':'step51 / full9 B5','SFT-4K':'620 step SFT'}.get(hit[0],'see original source/receipt; logged steps alone are not proof of completion')
 with (p/'design_index.csv').open('w') as f:
  w=csv.DictWriter(f,fieldnames=['design_id','design_label','changed_component','variant_alias','status_boundary']+list(rows[0].keys())[:-5]);w.writeheader();w.writerows(rows)
 print(collections.Counter(r['design_id'] for r in rows))

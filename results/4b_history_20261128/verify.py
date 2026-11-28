@@ -10,3 +10,15 @@ ex=json.loads((p/'dataset_and_eval_aggregates.json').read_text());assert sum(ex[
 coord=[r for r in ex[5]['data'] if r['benchmark']!='micro'];n=sum(int(r['n']) for r in coord);assert n==8296
 expected=[100*sum(int(r[k+'_correct']) for r in coord)/n for k in ('sft','grpo')]+[float(ex[4]['data'][0]['strict_accuracy_pct']),100*sum(int(r['coord_correct']) for r in coord)/n]
 result=list(csv.DictReader((p/'full9_b5_endpoints.csv').open()));assert all(int(x['n'])==n and abs(float(x['strict_accuracy_pct'])-v)<1e-10 for x,v in zip(result,expected));print('PASS: file hashes, counts, finite numeric fields, 13K/SFT composition, Tree audit steps, B5 accuracy')
+# 2026-11-28 B5 update: five matched model cells, explicit denominators and keyword totals.
+b=json.loads((p/'b5_behavior.json').read_text());m={r['model']:r for r in b['metrics'] if r['benchmark']=='micro'};assert list(m)==['SFT','Standard GRPO','B4 v5','CoordFull','TreeOPO'];assert len(b['source_files'])==385;assert sum(q['rows'] for q in b['source_files'])==41480;assert [m[k]['correct'] for k in m]==[4069,4490,4441,4481,4354]
+assert len(result)==5
+for x in result:
+ r=m[x['method']];n=r['n'];assert n==8296;assert abs(float(x['strict_accuracy_pct'])-100*r['correct']/n)<1e-10;assert abs(float(x['mean_crops'])-r['crop_total']/n)<1e-12
+ assert sum(r.get('crop_'+str(i),0) for i in range(6))==n;assert sum(i*r.get('crop_'+str(i),0) for i in range(6))==r['crop_total'];assert sum(q['turns'] for q in b['keywords'] if q['model']==x['method'] and q['benchmark']=='micro')==r['turns']
+ for word in ('locate','re_examine','fallback','commit','abstain','unparsed'):assert sum(q['turns'] for q in b['keywords'] if q['model']==x['method'] and q['benchmark']=='micro' and q['word']==word)==sum(q.get(word,0) for q in b['steps'] if q['model']==x['method'] and q['benchmark']=='micro')
+for q in b['paired']:
+ assert sum(q.get('outcome_'+x,0) for x in ('00','01','10','11'))==q['n'];assert sum(q.get('crop_'+x,0) for x in ('fewer','equal','more'))==q['n']
+rec=json.loads((p/'recover_evidence.json').read_text());assert rec['legacy']['natural/all']['draws']==416;assert rec['legacy']['natural/all']['strict_delta']==.09375;assert rec['interventions']['sft']['miss']['support']['changed']==1;assert rec['interventions']['grpo']['miss']['support']['changed']==0
+idx=list(csv.DictReader((p/'design_index.csv').open()));assert len(idx)==447;assert all(x['design_id'] and x['variant_alias'] for x in idx);assert {x['source'] for x in idx}=={x['source'] for x in I}
+print('PASS: five B5 groups, exact denominators / paired totals / key-word totals, recovery readout, design labels')

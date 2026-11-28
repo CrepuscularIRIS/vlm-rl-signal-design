@@ -1,0 +1,301 @@
+model,benchmark,word,turns,trajectories,correct_trajectories,strict_correct_trajectory_turns,executed_crop,answer_action,illegal_turn,original_source_crop,observation_source_crop,crop_with_predecessor,original_switch_ge50
+SFT,hrbench_4k,locate,921,758,583,650,921,0,0,915,6,163,141
+SFT,hrbench_4k,re_examine,381,286,180,228,381,0,0,298,83,381,107
+SFT,hrbench_4k,fallback,80,77,46,47,80,0,0,55,25,80,39
+SFT,hrbench_4k,commit,800,800,614,614,0,796,4,0,0,0,0
+SFT,hrbench_4k,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,hrbench_4k,unparsed,0,0,0,0,0,0,0,0,0,0,0
+SFT,micro,locate,11355,7499,3610,4844,11307,4,48,11242,65,3823,3238
+SFT,micro,re_examine,7117,4837,1943,2809,7098,1,19,6265,833,7098,2918
+SFT,micro,fallback,1387,1324,503,527,1386,0,1,1206,180,1386,802
+SFT,micro,commit,8235,8233,4066,4066,0,8188,51,0,0,0,0
+SFT,micro,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,micro,unparsed,5,5,0,0,0,1,5,0,0,0,0
+SFT,hrbench_8k,locate,936,768,586,657,936,0,0,923,13,168,139
+SFT,hrbench_8k,re_examine,442,327,208,271,439,0,3,295,144,439,134
+SFT,hrbench_8k,fallback,128,122,72,75,128,0,0,88,40,128,61
+SFT,hrbench_8k,commit,799,799,604,604,0,794,5,0,0,0,0
+SFT,hrbench_8k,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,hrbench_8k,unparsed,0,0,0,0,0,0,0,0,0,0,0
+SFT,mme_lite,locate,2362,1655,863,1105,2360,1,2,2348,12,706,608
+SFT,mme_lite,re_examine,2011,1228,534,856,2010,0,1,1839,171,2010,886
+SFT,mme_lite,fallback,327,312,121,126,327,0,0,284,43,327,233
+SFT,mme_lite,commit,1917,1916,1082,1082,0,1910,7,0,0,0,0
+SFT,mme_lite,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,mme_lite,unparsed,2,2,0,0,0,1,2,0,0,0,0
+SFT,mmmu_pro,locate,2426,1453,454,730,2381,3,45,2373,8,942,759
+SFT,mmmu_pro,re_examine,1331,1007,288,371,1322,1,9,1235,87,1322,570
+SFT,mmmu_pro,fallback,327,308,95,104,326,0,1,319,7,326,159
+SFT,mmmu_pro,commit,1676,1676,589,589,0,1667,12,0,0,0,0
+SFT,mmmu_pro,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,mmmu_pro,unparsed,2,2,0,0,0,0,2,0,0,0,0
+SFT,o3bench,locate,578,296,79,139,578,0,0,577,1,282,200
+SFT,o3bench,re_examine,301,206,57,83,300,0,1,285,15,300,153
+SFT,o3bench,fallback,102,98,20,20,102,0,0,101,1,102,51
+SFT,o3bench,commit,344,343,94,94,0,335,10,0,0,0,0
+SFT,o3bench,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,o3bench,unparsed,1,1,0,0,0,0,1,0,0,0,0
+SFT,treebench,locate,585,402,182,259,585,0,0,582,3,183,164
+SFT,treebench,re_examine,344,261,106,141,344,0,0,299,45,344,119
+SFT,treebench,fallback,46,45,23,23,46,0,0,38,8,46,24
+SFT,treebench,commit,405,405,182,182,0,405,0,0,0,0,0
+SFT,treebench,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,treebench,unparsed,0,0,0,0,0,0,0,0,0,0,0
+SFT,visualprobe_hard,locate,162,106,17,20,162,0,0,158,4,56,41
+SFT,visualprobe_hard,re_examine,151,88,15,25,151,0,0,112,39,151,60
+SFT,visualprobe_hard,fallback,58,50,7,8,58,0,0,46,12,58,40
+SFT,visualprobe_hard,commit,106,106,17,17,0,104,2,0,0,0,0
+SFT,visualprobe_hard,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,visualprobe_hard,unparsed,0,0,0,0,0,0,0,0,0,0,0
+SFT,vstar,locate,232,191,165,187,232,0,0,230,2,41,33
+SFT,vstar,re_examine,137,101,78,103,137,0,0,114,23,137,45
+SFT,vstar,fallback,28,27,19,20,28,0,0,22,6,28,17
+SFT,vstar,commit,191,191,165,165,0,191,0,0,0,0,0
+SFT,vstar,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,vstar,unparsed,0,0,0,0,0,0,0,0,0,0,0
+SFT,worldbench,locate,3153,1870,681,1097,3152,0,1,3136,16,1282,1153
+SFT,worldbench,re_examine,2019,1333,477,731,2014,0,5,1788,226,2014,844
+SFT,worldbench,fallback,291,285,100,104,291,0,0,253,38,291,178
+SFT,worldbench,commit,1997,1997,719,719,0,1986,11,0,0,0,0
+SFT,worldbench,abstain,0,0,0,0,0,0,0,0,0,0,0
+SFT,worldbench,unparsed,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,hrbench_4k,locate,1017,798,651,741,1016,0,1,1008,8,218,201
+Standard GRPO,hrbench_4k,re_examine,566,468,362,421,565,0,1,249,316,565,93
+Standard GRPO,hrbench_4k,fallback,242,189,110,134,240,0,2,155,85,240,120
+Standard GRPO,hrbench_4k,commit,798,797,653,653,0,790,8,0,0,0,0
+Standard GRPO,hrbench_4k,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,hrbench_4k,unparsed,3,3,0,0,0,0,3,0,0,0,0
+Standard GRPO,micro,locate,13868,8210,4417,6542,13748,0,120,13549,199,5545,4668
+Standard GRPO,micro,re_examine,8950,6219,3117,4337,8865,1,85,5734,3131,8865,2536
+Standard GRPO,micro,fallback,4980,3829,1675,2130,4898,8,82,4139,759,4898,3035
+Standard GRPO,micro,commit,8137,8126,4488,4489,0,8097,40,0,0,0,0
+Standard GRPO,micro,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,micro,unparsed,43,43,0,0,0,0,43,0,0,0,0
+Standard GRPO,hrbench_8k,locate,1028,796,650,761,1025,0,3,1012,13,229,198
+Standard GRPO,hrbench_8k,re_examine,603,495,375,440,599,0,4,206,393,599,84
+Standard GRPO,hrbench_8k,fallback,271,220,133,150,267,0,4,155,112,267,104
+Standard GRPO,hrbench_8k,commit,796,795,654,654,0,793,3,0,0,0,0
+Standard GRPO,hrbench_8k,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,hrbench_8k,unparsed,3,3,0,0,0,0,3,0,0,0,0
+Standard GRPO,mme_lite,locate,2708,1870,1164,1546,2695,0,13,2650,45,825,682
+Standard GRPO,mme_lite,re_examine,2414,1481,833,1309,2387,1,27,1708,679,2387,709
+Standard GRPO,mme_lite,fallback,1145,883,470,596,1117,1,28,894,223,1117,769
+Standard GRPO,mme_lite,commit,1901,1900,1209,1209,0,1898,3,0,0,0,0
+Standard GRPO,mme_lite,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,mme_lite,unparsed,1,1,0,0,0,0,1,0,0,0,0
+Standard GRPO,mmmu_pro,locate,3379,1705,605,1145,3295,0,84,3276,19,1597,1314
+Standard GRPO,mmmu_pro,re_examine,1613,1213,428,545,1600,0,13,1221,379,1600,584
+Standard GRPO,mmmu_pro,fallback,1402,1043,355,491,1391,1,11,1359,32,1391,850
+Standard GRPO,mmmu_pro,commit,1621,1619,625,625,0,1615,6,0,0,0,0
+Standard GRPO,mmmu_pro,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,mmmu_pro,unparsed,21,21,0,0,0,0,21,0,0,0,0
+Standard GRPO,o3bench,locate,784,345,125,265,776,0,8,751,25,431,327
+Standard GRPO,o3bench,re_examine,360,255,97,139,353,0,7,268,85,353,146
+Standard GRPO,o3bench,fallback,345,240,76,102,341,0,4,319,22,341,213
+Standard GRPO,o3bench,commit,336,333,125,126,0,329,7,0,0,0,0
+Standard GRPO,o3bench,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,o3bench,unparsed,11,11,0,0,0,0,11,0,0,0,0
+Standard GRPO,treebench,locate,679,405,199,314,678,0,1,662,16,273,235
+Standard GRPO,treebench,re_examine,481,351,162,224,479,0,2,272,207,479,88
+Standard GRPO,treebench,fallback,213,177,86,105,211,0,2,142,69,211,125
+Standard GRPO,treebench,commit,405,405,199,199,0,404,1,0,0,0,0
+Standard GRPO,treebench,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,treebench,unparsed,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,visualprobe_hard,locate,162,106,42,51,161,0,1,157,4,55,42
+Standard GRPO,visualprobe_hard,re_examine,148,94,39,56,140,0,8,43,97,140,22
+Standard GRPO,visualprobe_hard,fallback,127,73,24,36,114,2,13,85,29,114,78
+Standard GRPO,visualprobe_hard,commit,99,99,42,42,0,99,0,0,0,0,0
+Standard GRPO,visualprobe_hard,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,visualprobe_hard,unparsed,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,vstar,locate,235,191,177,211,235,0,0,226,9,44,32
+Standard GRPO,vstar,re_examine,170,139,125,153,168,0,2,56,112,168,15
+Standard GRPO,vstar,fallback,72,53,45,57,71,0,1,47,24,71,44
+Standard GRPO,vstar,commit,191,191,177,177,0,191,0,0,0,0,0
+Standard GRPO,vstar,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,vstar,unparsed,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,worldbench,locate,3876,1994,804,1508,3867,0,9,3807,60,1873,1637
+Standard GRPO,worldbench,re_examine,2595,1723,696,1050,2574,0,21,1711,863,2574,795
+Standard GRPO,worldbench,fallback,1163,951,376,459,1146,4,17,983,163,1146,732
+Standard GRPO,worldbench,commit,1990,1987,804,804,0,1978,12,0,0,0,0
+Standard GRPO,worldbench,abstain,0,0,0,0,0,0,0,0,0,0,0
+Standard GRPO,worldbench,unparsed,4,4,0,0,0,0,4,0,0,0,0
+B4 v5,hrbench_4k,locate,1066,799,644,788,1065,0,1,1058,7,266,235
+B4 v5,hrbench_4k,re_examine,752,548,410,548,748,0,4,523,225,748,157
+B4 v5,hrbench_4k,fallback,81,81,55,55,80,0,1,60,20,80,49
+B4 v5,hrbench_4k,commit,797,796,645,646,0,789,8,0,0,0,0
+B4 v5,hrbench_4k,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,hrbench_4k,unparsed,3,3,0,0,0,0,3,0,0,0,0
+B4 v5,micro,locate,15310,8267,4414,7207,15201,0,109,15076,125,6952,5874
+B4 v5,micro,re_examine,11488,7055,3501,5436,11392,0,96,9283,2109,11392,4000
+B4 v5,micro,fallback,1585,1539,680,691,1560,5,25,1438,122,1560,1130
+B4 v5,micro,commit,8156,8152,4438,4439,0,8120,38,0,0,0,0
+B4 v5,micro,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,micro,unparsed,16,16,0,0,0,0,16,0,0,0,0
+B4 v5,hrbench_8k,locate,1082,798,642,779,1081,0,1,1072,9,283,245
+B4 v5,hrbench_8k,re_examine,781,591,453,567,774,0,7,435,339,774,151
+B4 v5,hrbench_8k,fallback,102,99,62,63,98,1,4,76,22,98,58
+B4 v5,hrbench_8k,commit,797,797,644,644,0,791,6,0,0,0,0
+B4 v5,hrbench_8k,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,hrbench_8k,unparsed,1,1,0,0,0,0,1,0,0,0,0
+B4 v5,mme_lite,locate,3058,1901,1174,1712,3054,0,4,3035,19,1153,992
+B4 v5,mme_lite,re_examine,3033,1614,906,1621,3001,0,32,2603,398,3001,1122
+B4 v5,mme_lite,fallback,346,332,180,184,337,2,9,303,34,337,273
+B4 v5,mme_lite,commit,1910,1910,1191,1191,0,1906,4,0,0,0,0
+B4 v5,mme_lite,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,mme_lite,unparsed,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,mmmu_pro,locate,3864,1723,648,1406,3767,0,97,3741,26,2062,1668
+B4 v5,mmmu_pro,re_examine,2250,1499,557,817,2235,0,15,1979,256,2235,916
+B4 v5,mmmu_pro,fallback,459,450,159,162,456,2,3,450,6,456,312
+B4 v5,mmmu_pro,commit,1621,1618,651,651,0,1616,6,0,0,0,0
+B4 v5,mmmu_pro,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,mmmu_pro,unparsed,7,7,0,0,0,0,7,0,0,0,0
+B4 v5,o3bench,locate,869,345,129,316,865,0,4,858,7,520,414
+B4 v5,o3bench,re_examine,490,306,116,184,480,0,10,397,83,480,220
+B4 v5,o3bench,fallback,108,104,40,41,108,0,0,105,3,108,71
+B4 v5,o3bench,commit,341,341,129,129,0,336,6,0,0,0,0
+B4 v5,o3bench,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,o3bench,unparsed,3,3,0,0,0,0,3,0,0,0,0
+B4 v5,treebench,locate,769,405,197,348,769,0,0,762,7,364,326
+B4 v5,treebench,re_examine,576,371,174,267,573,0,3,446,127,573,141
+B4 v5,treebench,fallback,52,52,27,27,51,0,1,45,6,51,41
+B4 v5,treebench,commit,404,404,197,197,0,404,0,0,0,0,0
+B4 v5,treebench,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,treebench,unparsed,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,visualprobe_hard,locate,188,106,28,39,187,0,1,183,4,81,68
+B4 v5,visualprobe_hard,re_examine,197,101,26,43,187,0,10,106,81,187,58
+B4 v5,visualprobe_hard,fallback,57,51,9,9,51,0,6,47,4,51,41
+B4 v5,visualprobe_hard,commit,100,100,28,28,0,100,0,0,0,0,0
+B4 v5,visualprobe_hard,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,visualprobe_hard,unparsed,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,vstar,locate,257,191,174,218,257,0,0,251,6,66,58
+B4 v5,vstar,re_examine,217,158,141,186,215,0,2,135,80,215,43
+B4 v5,vstar,fallback,24,23,15,16,24,0,0,17,7,24,15
+B4 v5,vstar,commit,191,191,174,174,0,191,0,0,0,0,0
+B4 v5,vstar,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,vstar,unparsed,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,worldbench,locate,4157,1999,778,1601,4156,0,1,4116,40,2157,1868
+B4 v5,worldbench,re_examine,3192,1867,718,1203,3179,0,13,2659,520,3179,1192
+B4 v5,worldbench,fallback,356,347,133,134,355,0,1,335,20,355,270
+B4 v5,worldbench,commit,1995,1995,779,779,0,1987,8,0,0,0,0
+B4 v5,worldbench,abstain,0,0,0,0,0,0,0,0,0,0,0
+B4 v5,worldbench,unparsed,2,2,0,0,0,0,2,0,0,0,0
+CoordFull,hrbench_4k,locate,1037,793,644,760,1036,0,1,1032,4,243,212
+CoordFull,hrbench_4k,re_examine,962,570,432,688,954,0,8,779,175,954,274
+CoordFull,hrbench_4k,fallback,54,54,33,33,54,0,0,42,12,54,27
+CoordFull,hrbench_4k,commit,797,796,650,650,0,788,9,0,0,0,0
+CoordFull,hrbench_4k,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,hrbench_4k,unparsed,2,2,0,0,0,0,2,0,0,0,0
+CoordFull,micro,locate,13916,8137,4343,6622,13817,0,99,13761,56,5688,4658
+CoordFull,micro,re_examine,15614,7134,3568,7353,15368,1,246,13924,1444,15365,6155
+CoordFull,micro,fallback,1088,1058,439,454,1082,0,6,952,130,1082,584
+CoordFull,micro,commit,8112,8105,4480,4482,0,8079,33,0,0,0,0
+CoordFull,micro,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,micro,unparsed,36,36,0,0,0,0,36,0,0,0,0
+CoordFull,hrbench_8k,locate,1051,794,633,756,1048,0,3,1036,12,254,206
+CoordFull,hrbench_8k,re_examine,1041,596,446,728,1020,0,21,731,289,1020,271
+CoordFull,hrbench_8k,fallback,76,73,36,37,76,0,0,48,28,76,26
+CoordFull,hrbench_8k,commit,788,787,639,639,0,782,6,0,0,0,0
+CoordFull,hrbench_8k,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,hrbench_8k,unparsed,3,3,0,0,0,0,3,0,0,0,0
+CoordFull,mme_lite,locate,2763,1828,1116,1535,2753,0,10,2742,11,925,763
+CoordFull,mme_lite,re_examine,3898,1581,892,2086,3821,1,77,3532,289,3820,1507
+CoordFull,mme_lite,fallback,197,187,96,100,195,0,2,153,42,195,124
+CoordFull,mme_lite,commit,1891,1889,1205,1207,0,1888,3,0,0,0,0
+CoordFull,mme_lite,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,mme_lite,unparsed,3,3,0,0,0,0,3,0,0,0,0
+CoordFull,mmmu_pro,locate,3499,1687,609,1251,3419,0,80,3417,2,1740,1375
+CoordFull,mmmu_pro,re_examine,3218,1529,558,1110,3179,0,39,3072,107,3178,1484
+CoordFull,mmmu_pro,fallback,380,370,134,141,378,0,2,375,3,378,182
+CoordFull,mmmu_pro,commit,1621,1620,640,640,0,1618,3,0,0,0,0
+CoordFull,mmmu_pro,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,mmmu_pro,unparsed,15,15,0,0,0,0,15,0,0,0,0
+CoordFull,o3bench,locate,802,342,110,240,800,0,2,799,1,458,343
+CoordFull,o3bench,re_examine,656,306,94,204,628,0,28,596,32,628,313
+CoordFull,o3bench,fallback,88,87,27,28,88,0,0,88,0,88,43
+CoordFull,o3bench,commit,332,332,111,111,0,326,6,0,0,0,0
+CoordFull,o3bench,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,o3bench,unparsed,9,9,0,0,0,0,9,0,0,0,0
+CoordFull,treebench,locate,663,405,184,287,663,0,0,661,2,258,215
+CoordFull,treebench,re_examine,828,386,171,344,825,0,3,747,78,825,267
+CoordFull,treebench,fallback,29,29,16,16,28,0,1,19,9,28,15
+CoordFull,treebench,commit,404,404,184,184,0,404,0,0,0,0,0
+CoordFull,treebench,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,treebench,unparsed,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,visualprobe_hard,locate,170,106,37,51,170,0,0,166,4,64,51
+CoordFull,visualprobe_hard,re_examine,298,105,36,101,273,0,25,194,79,273,102
+CoordFull,visualprobe_hard,fallback,35,34,11,11,35,0,0,27,8,35,22
+CoordFull,visualprobe_hard,commit,98,98,37,37,0,98,0,0,0,0,0
+CoordFull,visualprobe_hard,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,visualprobe_hard,unparsed,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,vstar,locate,234,191,174,203,234,0,0,234,0,43,38
+CoordFull,vstar,re_examine,272,159,142,226,268,0,4,215,53,268,60
+CoordFull,vstar,fallback,19,19,15,15,19,0,0,15,4,19,13
+CoordFull,vstar,commit,190,190,174,174,0,190,0,0,0,0,0
+CoordFull,vstar,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,vstar,unparsed,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,worldbench,locate,3697,1991,836,1539,3694,0,3,3674,20,1703,1455
+CoordFull,worldbench,re_examine,4441,1902,797,1866,4400,0,41,4058,342,4399,1877
+CoordFull,worldbench,fallback,210,205,71,73,209,0,1,185,24,209,132
+CoordFull,worldbench,commit,1991,1989,840,840,0,1985,6,0,0,0,0
+CoordFull,worldbench,abstain,0,0,0,0,0,0,0,0,0,0,0
+CoordFull,worldbench,unparsed,4,4,0,0,0,0,4,0,0,0,0
+TreeOPO,hrbench_4k,locate,1032,768,616,744,1032,0,0,1027,5,264,234
+TreeOPO,hrbench_4k,re_examine,1230,646,497,915,1224,0,6,882,342,1224,301
+TreeOPO,hrbench_4k,fallback,87,83,57,60,86,0,1,37,49,86,23
+TreeOPO,hrbench_4k,commit,797,797,644,644,0,793,4,0,0,0,0
+TreeOPO,hrbench_4k,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,hrbench_4k,unparsed,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,micro,locate,12510,7624,3919,5816,12416,0,94,12351,65,4805,4212
+TreeOPO,micro,re_examine,16960,7193,3549,7956,16798,2,162,14291,2507,16776,6421
+TreeOPO,micro,fallback,1134,1101,502,518,1125,0,9,796,329,1125,536
+TreeOPO,micro,commit,8153,8151,4354,4354,0,8122,32,0,0,0,0
+TreeOPO,micro,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,micro,unparsed,12,12,0,0,0,0,12,0,0,0,0
+TreeOPO,hrbench_8k,locate,1065,775,609,748,1063,0,2,1057,6,288,253
+TreeOPO,hrbench_8k,re_examine,1307,668,504,937,1286,1,21,829,457,1286,324
+TreeOPO,hrbench_8k,fallback,98,93,64,66,97,0,1,49,48,97,31
+TreeOPO,hrbench_8k,commit,792,792,629,629,0,783,9,0,0,0,0
+TreeOPO,hrbench_8k,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,hrbench_8k,unparsed,1,1,0,0,0,0,1,0,0,0,0
+TreeOPO,mme_lite,locate,2378,1676,936,1232,2374,0,4,2366,8,698,617
+TreeOPO,mme_lite,re_examine,4216,1574,837,2143,4158,0,58,3701,457,4156,1707
+TreeOPO,mme_lite,fallback,246,240,122,126,242,0,4,167,75,242,128
+TreeOPO,mme_lite,commit,1899,1898,1148,1148,0,1896,3,0,0,0,0
+TreeOPO,mme_lite,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,mme_lite,unparsed,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,mmmu_pro,locate,2779,1493,501,891,2697,0,82,2695,2,1213,1058
+TreeOPO,mmmu_pro,re_examine,3316,1447,485,1125,3304,0,12,3036,268,3295,1467
+TreeOPO,mmmu_pro,fallback,235,229,75,78,235,0,0,203,32,235,119
+TreeOPO,mmmu_pro,commit,1638,1637,633,633,0,1635,4,0,0,0,0
+TreeOPO,mmmu_pro,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,mmmu_pro,unparsed,7,7,0,0,0,0,7,0,0,0,0
+TreeOPO,o3bench,locate,648,314,109,232,645,0,3,640,5,332,265
+TreeOPO,o3bench,re_examine,723,311,108,238,704,1,19,634,70,703,344
+TreeOPO,o3bench,fallback,104,100,35,35,104,0,0,97,7,104,62
+TreeOPO,o3bench,commit,338,338,123,123,0,330,8,0,0,0,0
+TreeOPO,o3bench,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,o3bench,unparsed,3,3,0,0,0,0,3,0,0,0,0
+TreeOPO,treebench,locate,705,401,184,311,705,0,0,700,5,304,268
+TreeOPO,treebench,re_examine,881,391,177,385,879,0,2,744,135,879,280
+TreeOPO,treebench,fallback,44,43,21,22,44,0,0,19,25,44,13
+TreeOPO,treebench,commit,404,404,184,184,0,404,0,0,0,0,0
+TreeOPO,treebench,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,treebench,unparsed,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,visualprobe_hard,locate,160,106,39,49,158,0,2,155,3,52,41
+TreeOPO,visualprobe_hard,re_examine,297,105,39,109,284,0,13,189,95,284,97
+TreeOPO,visualprobe_hard,fallback,33,31,9,9,30,0,3,22,8,30,20
+TreeOPO,visualprobe_hard,commit,101,101,39,39,0,101,0,0,0,0,0
+TreeOPO,visualprobe_hard,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,visualprobe_hard,unparsed,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,vstar,locate,248,191,173,218,248,0,0,246,2,57,54
+TreeOPO,vstar,re_examine,339,175,157,293,337,0,2,258,79,337,81
+TreeOPO,vstar,fallback,24,22,18,19,24,0,0,11,13,24,9
+TreeOPO,vstar,commit,191,191,173,173,0,191,0,0,0,0,0
+TreeOPO,vstar,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,vstar,unparsed,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,worldbench,locate,3495,1900,752,1391,3494,0,1,3465,29,1597,1422
+TreeOPO,worldbench,re_examine,4651,1876,745,1811,4622,0,29,4018,604,4612,1820
+TreeOPO,worldbench,fallback,263,260,101,103,263,0,0,191,72,263,131
+TreeOPO,worldbench,commit,1993,1993,781,781,0,1989,4,0,0,0,0
+TreeOPO,worldbench,abstain,0,0,0,0,0,0,0,0,0,0,0
+TreeOPO,worldbench,unparsed,1,1,0,0,0,0,1,0,0,0,0

@@ -1,5 +1,7 @@
 # 设计标识和运行对应表（4B）
 
+完整的机制解释、重叠关系、协议和 Recover 见 [设计谱系与 Recover](METHODS_AND_RECOVERY.zh.md)；固定评测行为读数见 [B5 表](B5_BEHAVIOR.zh.md)。本页只作为设计标签与实际 run 账本。
+
 每一个来源在 [设计索引 CSV](design_index.csv) 有独立 `design_id`、设计名、改动位置、实际运行别名 `variant_alias`、状态边界和 SHA；同一家族下的失败、冒烟、恢复和不同超参不拼成一个 run。标识是本次归档导航，不是新方法名称。`L-` 是旧呈现口径；`R13-` 是 13K 正式线相关阶段；没有完整回执的旧条目仅按已保存日志登记。
 
 ## 现行主线：SFT → 13K → R=Y → 优势/采样设计
@@ -15,7 +17,7 @@
 | R13-B4-C9 | Coord-Only 原池冻结题流短训，将信用限定坐标 token，不扩散 grounding 其他内容。 | 曾计划 9 步，实际停止在 2 个完整 Runner steps；下一步 rollout 记录不代表更新完成。 |
 | R13-B4-C24 | Coord-Only 24px 双框准入版本；R=Y、保号优势，严格/自动证据卡。 | 因准入密度不足在第一个完整步前停止。不是已完成的 51 步。 |
 | R13-B4-CFULL | CoordFull，完整本地双框几何卡；按事实 context/detail 双框与 typed 32/48px 可读性尺度，坐标 token 局部信用，不使用 matched-dose offset；保留 Y、冻结视觉、零优势跳过。 | 13K 中 11,153 几何候选、6,195 潜在组；51 steps；全九项 54.01%。 |
-| R13-TREE | TreeOPO，两个独立四叶树组成名义 G8。同树先自然首轮、固定第二轮 LOOK 行为头，从同一精确 token 前缀采两个执行，各续写两次；终止吸收用代表行质量 1/2/4；名义叶均值和样本 std 分别计算 `(Vtree−Vgroup)/std`、`(Vexec−Vtree)/std`、`(Y−Vexec)/std` 三段信用，仅写对应生成 token，回执零信用；仍是严格终答 Y。 | trainer exit 0, step51，12,992 题组实际参与更新；树有效名义叶与物理轨迹数不同，不是独立 G8 无偏等价。训练审计可用，未在本次找到全九项终点评测。[名义训练对照](tree_nominal_matched.png)。 |
+| R13-TREE | TreeOPO，两个独立四叶树组成名义 G8。同树先自然首轮、固定第二轮 LOOK 行为头，从同一精确 token 前缀采两个执行，各续写两次；终止吸收用代表行质量 1/2/4；名义叶均值和样本 std 分别计算 `(Vtree−Vgroup)/std`、`(Vexec−Vtree)/std`、`(Y−Vexec)/std` 三段信用，仅写对应生成 token，回执零信用；仍是严格终答 Y。 | trainer exit 0, step51，12,992 题组实际参与更新；树有效名义叶与物理轨迹数不同，不是独立 G8 无偏等价。训练审计可用；本次重新核对 B5 终点评测完整，52.48% / 3.657 裁。[名义训练对照](tree_nominal_matched.png)。 |
 | R13-P / R13-BASE / R13-BF | fv2prim SFT 起点标准 GRPO、Base/native 起点标准 GRPO、以及 Base 冻结视觉对照；区别为初始化、工具协议与冻结设置。 | 各自源日志与 [正式线对照报告](../formal_v1_grpo_diagnosis_20261114/REPORT.zh.md)。 |
 | R13-PBRS-Q | 固定 forced-answer Q_S 势函数，按回合势差分信用。 | smoke 记录，不当正式终点。 |
 | R13-PBRS-D | V7：PBRS Q_S turn credit + beta=0.25 中心化 delta，固定 sigma_tool=0.2436。 | 原正式尝试 OOM 停于第9步附近；保留 smoke。 |

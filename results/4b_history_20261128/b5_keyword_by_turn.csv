@@ -1,0 +1,347 @@
+model,benchmark,generated_turn,all_turns,commit,locate,re_examine,fallback,unparsed
+SFT,hrbench_4k,1,800,42,758,,,
+SFT,micro,1,8296,797,7499,,,
+SFT,hrbench_4k,2,758,448,24,258,28,
+SFT,micro,2,7484,2256,533,4185,506,4
+SFT,hrbench_4k,3,310,143,61,63,43,
+SFT,micro,3,5210,1496,1694,1384,636,
+SFT,hrbench_4k,4,167,65,53,40,9,
+SFT,micro,4,3696,1256,1235,1019,185,1
+SFT,hrbench_4k,5,102,57,25,20,,
+SFT,micro,5,2431,1460,391,520,60,
+SFT,hrbench_4k,6,45,45,,,,
+SFT,micro,6,970,963,2,5,,
+SFT,hrbench_8k,1,800,32,768,,,
+SFT,hrbench_8k,2,768,416,26,292,34,
+SFT,hrbench_8k,3,352,148,62,74,68,
+SFT,hrbench_8k,4,204,78,60,48,18,
+SFT,hrbench_8k,5,126,73,20,25,8,
+SFT,hrbench_8k,6,53,51,,2,,
+SFT,hrbench_8k,7,2,1,,1,,
+SFT,micro,7,12,7,1,4,,
+SFT,mme_lite,1,1919,264,1655,,,
+SFT,mme_lite,2,1654,389,154,1048,61,2
+SFT,mme_lite,3,1263,337,299,454,173,
+SFT,mme_lite,4,926,331,194,330,71,
+SFT,mme_lite,5,595,336,59,178,22,
+SFT,mme_lite,6,259,258,1,,,
+SFT,mme_lite,7,3,2,,1,,
+SFT,mmmu_pro,1,1730,277,1453,,,
+SFT,mmmu_pro,2,1439,288,99,861,190,1
+SFT,mmmu_pro,3,1138,348,437,243,110,
+SFT,mmmu_pro,4,772,260,331,158,22,1
+SFT,mmmu_pro,5,504,327,105,67,5,
+SFT,mmmu_pro,6,176,175,1,,,
+SFT,mmmu_pro,7,3,1,,2,,
+SFT,o3bench,1,345,49,296,,,
+SFT,o3bench,2,296,43,40,156,56,1
+SFT,o3bench,3,251,39,112,72,28,
+SFT,o3bench,4,212,55,100,45,12,
+SFT,o3bench,5,157,93,30,28,6,
+SFT,o3bench,6,64,64,,,,
+SFT,o3bench,7,1,1,,,,
+SFT,treebench,1,405,3,402,,,
+SFT,treebench,2,402,128,28,235,11,
+SFT,treebench,3,274,102,89,54,29,
+SFT,treebench,4,172,77,51,41,3,
+SFT,treebench,5,95,63,15,14,3,
+SFT,treebench,6,32,32,,,,
+SFT,visualprobe_hard,1,106,,106,,,
+SFT,visualprobe_hard,2,106,13,11,67,15,
+SFT,visualprobe_hard,3,93,14,22,33,24,
+SFT,visualprobe_hard,4,79,19,16,30,14,
+SFT,visualprobe_hard,5,60,27,7,21,5,
+SFT,visualprobe_hard,6,33,33,,,,
+SFT,vstar,1,191,,191,,,
+SFT,vstar,2,191,86,15,87,3,
+SFT,vstar,3,105,46,12,27,20,
+SFT,vstar,4,59,27,12,17,3,
+SFT,vstar,5,32,22,2,6,2,
+SFT,vstar,6,10,10,,,,
+SFT,worldbench,1,2000,130,1870,,,
+SFT,worldbench,2,1870,445,136,1181,108,
+SFT,worldbench,3,1424,319,600,364,141,
+SFT,worldbench,4,1105,344,418,310,33,
+SFT,worldbench,5,760,462,128,161,9,
+SFT,worldbench,6,298,295,,3,,
+SFT,worldbench,7,3,2,1,,,
+Standard GRPO,hrbench_4k,1,800,2,798,,,
+Standard GRPO,micro,1,8296,85,8210,,1,
+Standard GRPO,hrbench_4k,2,798,275,34,429,59,1
+Standard GRPO,micro,2,8203,1159,522,5184,1334,4
+Standard GRPO,hrbench_4k,3,522,260,76,68,117,1
+Standard GRPO,micro,3,7025,1315,2192,1339,2176,3
+Standard GRPO,hrbench_4k,4,261,117,62,42,40,
+Standard GRPO,micro,4,5668,1464,1996,1390,815,3
+Standard GRPO,hrbench_4k,5,144,47,46,26,24,1
+Standard GRPO,hrbench_4k,6,96,92,1,1,2,
+Standard GRPO,micro,5,4184,1738,904,957,579,6
+Standard GRPO,micro,6,2431,2245,34,61,68,23
+Standard GRPO,hrbench_4k,7,5,5,,,,
+Standard GRPO,micro,7,171,131,10,19,7,4
+Standard GRPO,hrbench_8k,1,800,4,796,,,
+Standard GRPO,hrbench_8k,2,796,251,31,450,64,
+Standard GRPO,hrbench_8k,3,545,253,81,74,137,
+Standard GRPO,hrbench_8k,4,292,133,75,50,34,
+Standard GRPO,hrbench_8k,5,159,60,42,25,32,
+Standard GRPO,hrbench_8k,6,99,87,2,3,4,3
+Standard GRPO,hrbench_8k,7,10,8,1,1,,
+Standard GRPO,mme_lite,1,1919,49,1870,,,
+Standard GRPO,mme_lite,2,1870,326,137,1263,144,
+Standard GRPO,mme_lite,3,1544,268,305,391,579,1
+Standard GRPO,mme_lite,4,1275,345,273,432,225,
+Standard GRPO,mme_lite,5,930,350,110,301,169,
+Standard GRPO,mme_lite,6,580,528,6,23,23,
+Standard GRPO,mme_lite,7,51,35,7,4,5,
+Standard GRPO,mmmu_pro,1,1730,25,1705,,,
+Standard GRPO,mmmu_pro,2,1698,123,96,886,590,3
+Standard GRPO,mmmu_pro,3,1557,145,685,250,476,1
+Standard GRPO,mmmu_pro,4,1372,278,617,280,195,2
+Standard GRPO,mmmu_pro,5,1076,480,268,189,135,4
+Standard GRPO,mmmu_pro,6,583,554,7,6,5,11
+Standard GRPO,mmmu_pro,7,20,16,1,2,1,
+Standard GRPO,o3bench,1,345,,345,,,
+Standard GRPO,o3bench,2,345,8,35,184,118,
+Standard GRPO,o3bench,3,337,25,159,65,88,
+Standard GRPO,o3bench,4,312,38,147,49,78,
+Standard GRPO,o3bench,5,274,72,90,55,57,
+Standard GRPO,o3bench,6,202,178,8,4,4,8
+Standard GRPO,o3bench,7,21,15,,3,,3
+Standard GRPO,treebench,1,405,,405,,,
+Standard GRPO,treebench,2,405,26,43,308,28,
+Standard GRPO,treebench,3,379,82,101,73,123,
+Standard GRPO,treebench,4,297,97,91,69,40,
+Standard GRPO,treebench,5,200,113,38,29,20,
+Standard GRPO,treebench,6,87,82,1,2,2,
+Standard GRPO,treebench,7,5,5,,,,
+Standard GRPO,visualprobe_hard,1,106,,106,,,
+Standard GRPO,visualprobe_hard,2,106,2,9,68,27,
+Standard GRPO,visualprobe_hard,3,104,22,20,27,35,
+Standard GRPO,visualprobe_hard,4,82,12,15,25,30,
+Standard GRPO,visualprobe_hard,5,70,17,11,20,22,
+Standard GRPO,visualprobe_hard,6,53,36,,5,12,
+Standard GRPO,visualprobe_hard,7,15,10,1,3,1,
+Standard GRPO,vstar,1,191,,191,,,
+Standard GRPO,vstar,2,191,43,12,127,9,
+Standard GRPO,vstar,3,148,61,24,26,37,
+Standard GRPO,vstar,4,87,59,6,7,15,
+Standard GRPO,vstar,5,28,8,2,8,10,
+Standard GRPO,vstar,6,20,17,,2,1,
+Standard GRPO,vstar,7,3,3,,,,
+Standard GRPO,worldbench,1,2000,5,1994,,1,
+Standard GRPO,worldbench,2,1994,105,125,1469,295,
+Standard GRPO,worldbench,3,1889,199,741,365,584,
+Standard GRPO,worldbench,4,1690,385,710,436,158,1
+Standard GRPO,worldbench,5,1303,591,297,304,110,1
+Standard GRPO,worldbench,6,711,671,9,15,15,1
+Standard GRPO,worldbench,7,41,34,,6,,1
+B4 v5,hrbench_4k,1,800,1,799,,,
+B4 v5,hrbench_4k,2,799,226,50,509,14,
+B4 v5,micro,1,8296,29,8267,,,
+B4 v5,micro,2,8249,883,981,5962,421,2
+B4 v5,hrbench_4k,3,572,273,126,120,52,1
+B4 v5,micro,3,7334,1410,3078,2095,749,2
+B4 v5,hrbench_4k,4,298,137,64,85,12,
+B4 v5,micro,4,5878,1348,2262,1974,293,1
+B4 v5,hrbench_4k,5,161,96,26,35,2,2
+B4 v5,micro,5,4516,2331,709,1369,100,7
+B4 v5,hrbench_4k,6,63,59,1,2,1,
+B4 v5,micro,6,2176,2074,10,70,19,3
+B4 v5,hrbench_4k,7,6,5,,1,,
+B4 v5,micro,7,106,81,3,18,3,1
+B4 v5,hrbench_8k,1,800,2,798,,,
+B4 v5,hrbench_8k,2,798,191,46,545,16,
+B4 v5,hrbench_8k,3,607,301,129,125,52,
+B4 v5,hrbench_8k,4,306,136,78,73,19,
+B4 v5,hrbench_8k,5,170,98,30,31,11,
+B4 v5,hrbench_8k,6,72,61,1,6,3,1
+B4 v5,hrbench_8k,7,10,8,,1,1,
+B4 v5,mme_lite,1,1919,18,1901,,,
+B4 v5,mme_lite,2,1901,275,228,1359,39,
+B4 v5,mme_lite,3,1626,299,502,649,176,
+B4 v5,mme_lite,4,1327,322,345,576,84,
+B4 v5,mme_lite,5,1005,472,78,417,38,
+B4 v5,mme_lite,6,533,497,2,26,8,
+B4 v5,mme_lite,7,36,27,2,6,1,
+B4 v5,mmmu_pro,1,1730,7,1723,,,
+B4 v5,mmmu_pro,2,1705,72,235,1197,200,1
+B4 v5,mmmu_pro,3,1603,134,942,356,171,
+B4 v5,mmmu_pro,4,1426,239,723,389,75,
+B4 v5,mmmu_pro,5,1174,617,240,299,13,5
+B4 v5,mmmu_pro,6,550,539,1,9,,1
+B4 v5,mmmu_pro,7,13,13,,,,
+B4 v5,o3bench,1,345,,345,,,
+B4 v5,o3bench,2,345,5,85,203,51,1
+B4 v5,o3bench,3,339,22,196,89,32,
+B4 v5,o3bench,4,317,38,173,88,18,
+B4 v5,o3bench,5,279,106,66,100,7,
+B4 v5,o3bench,6,173,160,3,9,,1
+B4 v5,o3bench,7,13,10,1,1,,1
+B4 v5,treebench,1,405,,405,,,
+B4 v5,treebench,2,405,20,67,314,4,
+B4 v5,treebench,3,385,69,155,125,36,
+B4 v5,treebench,4,316,101,110,96,9,
+B4 v5,treebench,5,215,143,32,38,2,
+B4 v5,treebench,6,72,69,,2,1,
+B4 v5,treebench,7,3,2,,1,,
+B4 v5,visualprobe_hard,1,106,,106,,,
+B4 v5,visualprobe_hard,2,106,4,15,76,11,
+B4 v5,visualprobe_hard,3,102,14,33,36,19,
+B4 v5,visualprobe_hard,4,88,15,18,41,14,
+B4 v5,visualprobe_hard,5,73,17,15,34,7,
+B4 v5,visualprobe_hard,6,56,45,1,5,5,
+B4 v5,visualprobe_hard,7,11,5,,5,1,
+B4 v5,vstar,1,191,,191,,,
+B4 v5,vstar,2,191,27,17,144,3,
+B4 v5,vstar,3,164,84,29,36,15,
+B4 v5,vstar,4,80,39,17,20,4,
+B4 v5,vstar,5,41,21,3,15,2,
+B4 v5,vstar,6,20,18,,2,,
+B4 v5,vstar,7,2,2,,,,
+B4 v5,worldbench,1,2000,1,1999,,,
+B4 v5,worldbench,2,1999,63,238,1615,83,
+B4 v5,worldbench,3,1936,214,966,559,196,1
+B4 v5,worldbench,4,1720,321,734,606,58,1
+B4 v5,worldbench,5,1398,761,219,400,18,
+B4 v5,worldbench,6,637,626,1,9,1,
+B4 v5,worldbench,7,12,9,,3,,
+CoordFull,hrbench_4k,1,800,7,793,,,
+CoordFull,micro,1,8296,156,8137,3,,
+CoordFull,hrbench_4k,2,793,213,25,536,19,
+CoordFull,micro,2,8132,798,702,6198,432,2
+CoordFull,hrbench_4k,3,580,247,103,200,30,
+CoordFull,micro,3,7312,1122,2434,3343,412,1
+CoordFull,hrbench_4k,4,333,114,73,143,3,
+CoordFull,micro,4,6153,911,1879,3194,168,1
+CoordFull,hrbench_4k,5,219,100,42,75,2,
+CoordFull,micro,5,5224,1768,740,2638,72,6
+CoordFull,hrbench_4k,6,119,111,,7,,1
+CoordFull,micro,6,3446,3229,18,172,3,24
+CoordFull,hrbench_4k,7,8,5,1,1,,1
+CoordFull,micro,7,203,128,6,66,1,2
+CoordFull,hrbench_8k,1,800,6,794,,,
+CoordFull,hrbench_8k,2,794,187,33,554,20,
+CoordFull,hrbench_8k,3,607,247,114,213,33,
+CoordFull,hrbench_8k,4,360,103,77,163,17,
+CoordFull,hrbench_8k,5,257,130,30,90,6,1
+CoordFull,hrbench_8k,6,126,110,3,11,,2
+CoordFull,hrbench_8k,7,15,5,,10,,
+CoordFull,mme_lite,1,1919,90,1828,1,,
+CoordFull,mme_lite,2,1829,241,157,1399,32,
+CoordFull,mme_lite,3,1588,209,376,926,77,
+CoordFull,mme_lite,4,1379,209,295,819,56,
+CoordFull,mme_lite,5,1170,366,97,676,30,1
+CoordFull,mme_lite,6,803,739,6,55,1,2
+CoordFull,mme_lite,7,64,37,4,22,1,
+CoordFull,mmmu_pro,1,1730,42,1687,1,,
+CoordFull,mmmu_pro,2,1680,47,175,1229,228,1
+CoordFull,mmmu_pro,3,1612,108,771,629,104,
+CoordFull,mmmu_pro,4,1468,130,600,699,38,1
+CoordFull,mmmu_pro,5,1320,417,261,629,10,3
+CoordFull,mmmu_pro,6,896,860,4,22,,10
+CoordFull,mmmu_pro,7,27,17,1,9,,
+CoordFull,o3bench,1,345,3,342,,,
+CoordFull,o3bench,2,342,10,66,209,57,
+CoordFull,o3bench,3,332,16,160,139,17,
+CoordFull,o3bench,4,316,23,160,125,8,
+CoordFull,o3bench,5,293,59,72,155,6,1
+CoordFull,o3bench,6,233,202,2,22,,7
+CoordFull,o3bench,7,26,19,,6,,1
+CoordFull,treebench,1,405,,405,,,
+CoordFull,treebench,2,405,15,29,357,4,
+CoordFull,treebench,3,390,63,113,191,23,
+CoordFull,treebench,4,327,63,85,178,1,
+CoordFull,treebench,5,264,134,31,99,,
+CoordFull,treebench,6,130,127,,2,1,
+CoordFull,treebench,7,3,2,,1,,
+CoordFull,visualprobe_hard,1,106,,106,,,
+CoordFull,visualprobe_hard,2,106,1,14,85,6,
+CoordFull,visualprobe_hard,3,105,9,23,59,14,
+CoordFull,visualprobe_hard,4,96,5,17,65,9,
+CoordFull,visualprobe_hard,5,91,11,10,64,6,
+CoordFull,visualprobe_hard,6,80,63,,17,,
+CoordFull,visualprobe_hard,7,17,9,,8,,
+CoordFull,vstar,1,191,,191,,,
+CoordFull,vstar,2,191,29,13,148,1,
+CoordFull,vstar,3,162,79,11,60,12,
+CoordFull,vstar,4,83,29,18,32,4,
+CoordFull,vstar,5,54,23,1,28,2,
+CoordFull,vstar,6,31,28,,3,,
+CoordFull,vstar,7,3,2,,1,,
+CoordFull,worldbench,1,2000,8,1991,1,,
+CoordFull,worldbench,2,1992,55,190,1681,65,1
+CoordFull,worldbench,3,1936,144,763,926,102,1
+CoordFull,worldbench,4,1791,235,554,970,32,
+CoordFull,worldbench,5,1556,528,196,822,10,
+CoordFull,worldbench,6,1028,989,3,33,1,2
+CoordFull,worldbench,7,40,32,,8,,
+TreeOPO,hrbench_4k,1,800,32,768,,,
+TreeOPO,micro,1,8296,654,7618,22,,2
+TreeOPO,hrbench_4k,2,768,117,27,616,8,
+TreeOPO,micro,2,7633,380,390,6656,207,
+TreeOPO,hrbench_4k,3,651,204,120,273,54,
+TreeOPO,micro,3,7240,824,2267,3562,587,
+TreeOPO,hrbench_4k,4,446,129,82,221,14,
+TreeOPO,micro,4,6365,849,1695,3569,252,
+TreeOPO,hrbench_4k,5,315,153,35,117,10,
+TreeOPO,micro,5,5497,1888,530,2999,79,1
+TreeOPO,hrbench_4k,6,162,158,,3,1,
+TreeOPO,micro,6,3604,3469,4,114,8,9
+TreeOPO,hrbench_4k,7,4,4,,,,
+TreeOPO,micro,7,134,89,6,38,1,
+TreeOPO,hrbench_8k,1,800,25,775,,,
+TreeOPO,hrbench_8k,2,775,103,30,635,7,
+TreeOPO,hrbench_8k,3,672,210,129,284,49,
+TreeOPO,hrbench_8k,4,461,114,93,226,28,
+TreeOPO,hrbench_8k,5,346,154,36,143,13,
+TreeOPO,hrbench_8k,6,192,175,1,14,1,1
+TreeOPO,hrbench_8k,7,17,11,1,5,,
+TreeOPO,mme_lite,1,1919,241,1676,2,,
+TreeOPO,mme_lite,2,1678,103,76,1479,20,
+TreeOPO,mme_lite,3,1574,162,334,952,126,
+TreeOPO,mme_lite,4,1412,185,234,917,76,
+TreeOPO,mme_lite,5,1227,343,54,810,20,
+TreeOPO,mme_lite,6,883,839,1,40,3,
+TreeOPO,mme_lite,7,46,26,3,16,1,
+TreeOPO,mmmu_pro,1,1730,229,1491,9,,1
+TreeOPO,mmmu_pro,2,1493,20,71,1323,79,
+TreeOPO,mmmu_pro,3,1461,70,612,664,115,
+TreeOPO,mmmu_pro,4,1343,131,458,722,32,
+TreeOPO,mmmu_pro,5,1198,453,147,588,9,1
+TreeOPO,mmmu_pro,6,741,728,,8,,5
+TreeOPO,mmmu_pro,7,9,7,,2,,
+TreeOPO,o3bench,1,345,30,313,1,,1
+TreeOPO,o3bench,2,314,,37,236,41,
+TreeOPO,o3bench,3,314,10,130,134,40,
+TreeOPO,o3bench,4,303,12,124,148,19,
+TreeOPO,o3bench,5,289,56,43,186,4,
+TreeOPO,o3bench,6,233,215,1,15,,2
+TreeOPO,o3bench,7,18,15,,3,,
+TreeOPO,treebench,1,405,4,401,,,
+TreeOPO,treebench,2,401,8,36,356,1,
+TreeOPO,treebench,3,393,27,146,193,27,
+TreeOPO,treebench,4,366,61,94,199,12,
+TreeOPO,treebench,5,305,142,28,131,4,
+TreeOPO,treebench,6,163,162,,1,,
+TreeOPO,treebench,7,1,,,1,,
+TreeOPO,visualprobe_hard,1,106,,106,,,
+TreeOPO,visualprobe_hard,2,106,,7,93,6,
+TreeOPO,visualprobe_hard,3,106,10,25,61,10,
+TreeOPO,visualprobe_hard,4,96,9,14,63,10,
+TreeOPO,visualprobe_hard,5,87,10,6,67,4,
+TreeOPO,visualprobe_hard,6,77,64,,10,3,
+TreeOPO,visualprobe_hard,7,13,8,2,3,,
+TreeOPO,vstar,1,191,,191,,,
+TreeOPO,vstar,2,191,13,15,163,,
+TreeOPO,vstar,3,178,57,26,83,12,
+TreeOPO,vstar,4,121,41,12,58,10,
+TreeOPO,vstar,5,80,41,4,33,2,
+TreeOPO,vstar,6,39,37,,2,,
+TreeOPO,vstar,7,2,2,,,,
+TreeOPO,worldbench,1,2000,93,1897,10,,
+TreeOPO,worldbench,2,1907,16,91,1755,45,
+TreeOPO,worldbench,3,1891,74,745,918,154,
+TreeOPO,worldbench,4,1817,167,584,1015,51,
+TreeOPO,worldbench,5,1650,536,177,924,13,
+TreeOPO,worldbench,6,1114,1091,1,21,,1
+TreeOPO,worldbench,7,24,16,,8,,
