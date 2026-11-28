@@ -22,3 +22,18 @@ for q in b['paired']:
 rec=json.loads((p/'recover_evidence.json').read_text());assert rec['legacy']['natural/all']['draws']==416;assert rec['legacy']['natural/all']['strict_delta']==.09375;assert rec['interventions']['sft']['miss']['support']['changed']==1;assert rec['interventions']['grpo']['miss']['support']['changed']==0
 idx=list(csv.DictReader((p/'design_index.csv').open()));assert len(idx)==447;assert all(x['design_id'] and x['variant_alias'] for x in idx);assert {x['source'] for x in idx}=={x['source'] for x in I}
 print('PASS: five B5 groups, exact denominators / paired totals / key-word totals, recovery readout, design labels')
+# Outcome-selected CrossBench diagnostic, never an estimate of overall accuracy.
+g=json.loads((p/'crossbench_gap.json').read_text())
+assert g['full_b5_n']==8296 and g['single_image_n']==8158 and g['single_image_all5_wrong_n']==1937
+assert sum(x['single_image_n'] for x in g['benchmarks'])==8158
+assert sum(x['all5_wrong_n'] for x in g['benchmarks'])==1937
+assert sum(x['selected_n'] for x in g['benchmarks'])==g['selected_n']==g['unique_original_image_sha256_n']==100
+assert sum(g['operators'].values())==sum(g['tiers'].values())==100 and sum(g['answer_kind'].values())==100
+assert g['primary_subset_n']==94 and g['count_arithmetic_subset_n']==59
+for r in g['behavior']:
+ assert r['n']==100 and r['strict_correct']==0
+ assert sum(r['crop_'+str(i)] for i in range(6))==100
+ assert abs(sum(i*r['crop_'+str(i)] for i in range(6))/100-r['mean_crops'])<1e-12
+ assert r['end_answer']+r['end_non_answer']==100
+ assert abs(r['full_b5_mean_crops']-m[r['model']]['crop_total']/m[r['model']]['n'])<1e-12
+print('PASS: CrossBench selected counts, five strict-zero groups, crop and ending distributions')

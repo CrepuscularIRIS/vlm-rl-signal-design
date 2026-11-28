@@ -1,5 +1,7 @@
 # 4B B5 关键词与实际工具行为全量对照
 
+**新增跨基准诊断：** [CrossBench-100：分散视觉证据搜集与整合的可能 Gap](CROSSBENCH_GAP.zh.md)（既有 B5 同题五模型全错样本筛选，不是新评测）。
+
 **2026-11-28，五模型 × 8,296 个同键题目，九项 Benchmark，一次采样，预算 B5。** 当前 TreeOPO 的九项评测已完成。标准对照为冻结视觉塔的 SFT→GRPO step51，而不是早期 54.68% 的 GRPO。五个任务的 385 份轨迹文件全部逐行读取，UID+sample_idx、benchmark、GT、answer_kind 一一核对；本页只发布聚合数值，无题面、答案或标识。记录源及 SHA 见 [b5_sources.csv](b5_sources.csv)。
 
 关键词是 evaluator 的 `turn.parsed.behavior` 字段，不是任意正文字符串；所有记录的生成轮（包含不合法轮）进入分母，缺失或不在五词表写 `unparsed`。实际裁图以 `box_abs` 与 `boxes_abs` 对齐确认；关键词是模型所声明的行动意图，并非恢复成功或真实有效取证的标签。`HOLD / REVISE` 是可选事实维护行，不是五类行为词。`RULE / CALC` 是规则和计算行。源中的严格 scorer 原样复用。

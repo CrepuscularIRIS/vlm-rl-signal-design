@@ -1,0 +1,6 @@
+model,n,strict_correct,mean_crops,full_b5_mean_crops,crop_0,crop_1,crop_2,crop_3,crop_4,crop_5,end_answer,end_non_answer,strict_answer_empty
+SFT,100,0,3.33,2.3856075216972035,4,10,17,13,30,26,96,4,9
+Standard GRPO,100,0,4.31,3.3161764705882355,0,2,6,10,23,59,90,10,10
+B4 v5,100,0,4.35,3.393563162970106,0,1,2,11,33,53,97,3,3
+CoordFull,100,0,4.47,3.648384763741562,1,0,4,5,26,64,91,9,10
+TreeOPO,100,0,4.38,3.657063645130183,4,0,3,7,19,67,95,5,7

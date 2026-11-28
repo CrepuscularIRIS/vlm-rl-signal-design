@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL：学习信号设计
 
+**2026-11-28 · 新发现的待验证 Gap：** [CrossBench-100：分散视觉证据搜集与整合](results/4b_history_20261128/CROSSBENCH_GAP.zh.md)。九项基准中筛得100道同题五模型严格全错的多区诊断题（94题主集，59题计数/算术）；已有B5显示多数RL困难轨迹用满五裁预算，机制仍待区分。
+
 **2026-11-28 · 主线设计及 B5 行为补充：** [设计谱系、协议关键词与 Recover](results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [五模型 B5 关键词、裁图分布与同题配对](results/4b_history_20261128/B5_BEHAVIOR.zh.md)；TreeOPO 全九项 B5 52.48%，3.657 裁/题，B11 待评。
 
 

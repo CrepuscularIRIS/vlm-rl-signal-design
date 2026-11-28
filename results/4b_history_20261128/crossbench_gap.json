@@ -1,0 +1,181 @@
+{
+  "scope": "Historical B5 single-image subset; selected on all-five strict failures; not an unbiased evaluation",
+  "source_b5_case_ledger_sha256": "dcfca1b4906b122c891ccf9844bd0747cc40047978909b1c52340b38703d0340",
+  "full_b5_n": 8296,
+  "single_image_n": 8158,
+  "single_image_all5_wrong_n": 1937,
+  "selected_n": 100,
+  "unique_original_image_sha256_n": 100,
+  "selected_exact_sft_image_overlap_flag_true_n": 0,
+  "benchmarks": [
+    {
+      "benchmark": "vstar",
+      "single_image_n": 191,
+      "all5_wrong_n": 1,
+      "all5_wrong_pct": 0.5235602094240838,
+      "selected_n": 1
+    },
+    {
+      "benchmark": "mmmu_pro",
+      "single_image_n": 1592,
+      "all5_wrong_n": 605,
+      "all5_wrong_pct": 38.00251256281407,
+      "selected_n": 4
+    },
+    {
+      "benchmark": "visualprobe_hard",
+      "single_image_n": 106,
+      "all5_wrong_n": 41,
+      "all5_wrong_pct": 38.679245283018865,
+      "selected_n": 1
+    },
+    {
+      "benchmark": "hrbench_4k",
+      "single_image_n": 800,
+      "all5_wrong_n": 62,
+      "all5_wrong_pct": 7.75,
+      "selected_n": 6
+    },
+    {
+      "benchmark": "hrbench_8k",
+      "single_image_n": 800,
+      "all5_wrong_n": 61,
+      "all5_wrong_pct": 7.625,
+      "selected_n": 4
+    },
+    {
+      "benchmark": "o3bench",
+      "single_image_n": 345,
+      "all5_wrong_n": 109,
+      "all5_wrong_pct": 31.594202898550726,
+      "selected_n": 21
+    },
+    {
+      "benchmark": "treebench",
+      "single_image_n": 405,
+      "all5_wrong_n": 128,
+      "all5_wrong_pct": 31.604938271604937,
+      "selected_n": 26
+    },
+    {
+      "benchmark": "worldbench",
+      "single_image_n": 2000,
+      "all5_wrong_n": 576,
+      "all5_wrong_pct": 28.8,
+      "selected_n": 24
+    },
+    {
+      "benchmark": "mme_lite",
+      "single_image_n": 1919,
+      "all5_wrong_n": 354,
+      "all5_wrong_pct": 18.447107868681606,
+      "selected_n": 13
+    }
+  ],
+  "operators": {
+    "distributed_count": 35,
+    "cross_region_arithmetic": 25,
+    "viewpoint_relation": 10,
+    "ordered_search": 8,
+    "cross_object_comparison": 14,
+    "cross_region_relation": 8
+  },
+  "tiers": {
+    "core": 75,
+    "two_region_extension": 19,
+    "boundary": 2,
+    "academic_extension": 4
+  },
+  "answer_kind": {
+    "mcq": 99,
+    "short": 1
+  },
+  "primary_subset_n": 94,
+  "count_arithmetic_subset_n": 59,
+  "new_image_candidates_screened_n": 132,
+  "previously_screened_o3_selected_n": 21,
+  "independently_checked_value_examples_n": 2,
+  "behavior": [
+    {
+      "model": "SFT",
+      "n": 100,
+      "strict_correct": 0,
+      "mean_crops": 3.33,
+      "full_b5_mean_crops": 2.3856075216972035,
+      "crop_0": 4,
+      "crop_1": 10,
+      "crop_2": 17,
+      "crop_3": 13,
+      "crop_4": 30,
+      "crop_5": 26,
+      "end_answer": 96,
+      "end_non_answer": 4,
+      "strict_answer_empty": 9
+    },
+    {
+      "model": "Standard GRPO",
+      "n": 100,
+      "strict_correct": 0,
+      "mean_crops": 4.31,
+      "full_b5_mean_crops": 3.3161764705882355,
+      "crop_0": 0,
+      "crop_1": 2,
+      "crop_2": 6,
+      "crop_3": 10,
+      "crop_4": 23,
+      "crop_5": 59,
+      "end_answer": 90,
+      "end_non_answer": 10,
+      "strict_answer_empty": 10
+    },
+    {
+      "model": "B4 v5",
+      "n": 100,
+      "strict_correct": 0,
+      "mean_crops": 4.35,
+      "full_b5_mean_crops": 3.393563162970106,
+      "crop_0": 0,
+      "crop_1": 1,
+      "crop_2": 2,
+      "crop_3": 11,
+      "crop_4": 33,
+      "crop_5": 53,
+      "end_answer": 97,
+      "end_non_answer": 3,
+      "strict_answer_empty": 3
+    },
+    {
+      "model": "CoordFull",
+      "n": 100,
+      "strict_correct": 0,
+      "mean_crops": 4.47,
+      "full_b5_mean_crops": 3.648384763741562,
+      "crop_0": 1,
+      "crop_1": 0,
+      "crop_2": 4,
+      "crop_3": 5,
+      "crop_4": 26,
+      "crop_5": 64,
+      "end_answer": 91,
+      "end_non_answer": 9,
+      "strict_answer_empty": 10
+    },
+    {
+      "model": "TreeOPO",
+      "n": 100,
+      "strict_correct": 0,
+      "mean_crops": 4.38,
+      "full_b5_mean_crops": 3.657063645130183,
+      "crop_0": 4,
+      "crop_1": 0,
+      "crop_2": 3,
+      "crop_3": 7,
+      "crop_4": 19,
+      "crop_5": 67,
+      "end_answer": 95,
+      "end_non_answer": 5,
+      "strict_answer_empty": 7
+    }
+  ],
+  "b11_status": "not evaluated in this report"
+}
