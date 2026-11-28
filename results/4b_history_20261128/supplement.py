@@ -52,3 +52,8 @@ fig,axes=plt.subplots(2,2,figsize=(10,7),layout='constrained')
 for a,(num,den,title) in zip(axes.flat,[('weighted_correct','valid_mass','Tree nominal-mass weighted correctness'),('actual_correct','valid_actual','Tree physical valid correctness'),('exec_diff_abs_sum','both_exec_valid','Execution contrast: mean absolute diff'),('mixed_cont_pairs','full_cont_pairs','Mixed continuation-pair share')]):
  v=[(r['step'],r['counts'][num]/r['counts'][den]) for r in audit if r['counts'].get(den,0)>0];a.plot(*zip(*v),color='#476b91');a.set(title=title,xlabel='Runner step')
 fig.suptitle('TreeOPO: existing step-51 audit metrics (source-defined denominators)');save(fig,'tree_credit_diagnostics')
+# Direct same-question Tree audit contrast: nominal leaf-mass and question mean, not physical rows.
+fig,axes=plt.subplots(1,2,figsize=(12,4),layout='constrained')
+for a,num,den,bnum,bden,title in [(axes[0],'weighted_correct','nominal','Y_sum','groups','Training correctness (nominal)'),(axes[1],'mass_crops','nominal','crops_sum','groups','Crops per nominal route')]:
+ x=[r['step'] for r in audit];a.plot(x,[r['counts'][num]/r['counts'][den] for r in audit],label='TreeOPO');a.plot(x,[r['baseline'][bnum]/r['baseline'][bden] for r in audit],label='Matched frozen GRPO');a.set(title=title,xlabel='Runner step');a.legend()
+fig.suptitle('TreeOPO same-question train-pool audit | matched steps 1-51, not bench scores');save(fig,'tree_nominal_matched')

@@ -2,6 +2,8 @@
 
 本次仅归档既有服务器训练、评测和审计结果；没有重训、补测或修改评测器。公开包仅发布去标识的数值日志、来源相对别名及 SHA-256，完整 stdout、逐题轨迹、图片、权重仍留在原服务器。4B 之外的 8B、InternVL 及其他项目不纳入。旧实验别名并非全部自带模型指纹，历史条目仍须对照旧报告确认，不当作现行 13K 实验。
 
+**逐个设计标识：** [设计、公式、状态及运行对应表](DESIGNS.zh.md) · [逐来源设计索引 CSV](design_index.csv)。
+
 ## 1. SFT 与 RL 设置
 
 - 早期 SFT v2.2、BSFT、旧版坐标实验及 11 月 fv1、fv1c5、fv2prim、fv2beh5k、fv2beh4kch 按各自日志保存；原始步数/epoch 不作人为换算。
@@ -41,6 +43,10 @@
 分源曲线用原始 rollout 中 `P2:zwz2/mme/vp` 前缀聚合，包含每步真实记录条数、正确性和裁图等；TreeOPO 是实际 rollout 数值，不是其名义 8 路权重后的准确率。恢复片段使用原始局部 step，不能据此推断同一全局步的公平配对。见 [数值表](by_source.csv) 与 [各来源 SHA](by_source.jsonl)。
 
 ![TreeOPO 审计](tree_credit_diagnostics.png)
+
+![TreeOPO 名义叶同题数据对照](tree_nominal_matched.png)
+
+名义叶图以审计 `weighted_correct / nominal` 与基线 `Y_sum / groups` 为分母（裁图同理），与 Runner 原字段和物理 rollout 曲线是不同统计口径。
 
 ### 历史全量可读曲线（逐文件而非混合排名）
 
