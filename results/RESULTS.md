@@ -1,5 +1,7 @@
 # 结果索引
 
+**2026-11-28 · [Oracle 1–8 零训练诊断](4b_history_20261128/ORACLE_1_8.zh.md)**：360 个不同题目、3,301 个完整请求；固定图栈历史文本、首裁行为切换、自然八抽、8B 读栈、官方参考窗、Best-Prefix、视图剪枝及空间 overlay。附配对、分层和验收回执；与 B5/B11 正式成绩分开。
+
 **2026-11-28 · [Formal B11 严格全量九榜](4b_history_20261128/FORMAL_B11.zh.md)**：10 个模型各8,296题，共82,960个真实 B11 唯一 model×UID；含完整精度聚合表、同题 B5 配对、真实裁图分布及来源核验。
 
 **2026-11-28 B5 补充：** [主线设计与 Recover](4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [关键词和 0–5 裁行为全量表](4b_history_20261128/B5_BEHAVIOR.zh.md)。TreeOPO 完成 8,296 题；[Formal B11 已完成](4b_history_20261128/FORMAL_B11.zh.md)。
