@@ -1,6 +1,8 @@
 # 结果索引
 
-**2026-11-28 B5 补充：** [主线设计与 Recover](4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [关键词和 0–5 裁行为全量表](4b_history_20261128/B5_BEHAVIOR.zh.md)。TreeOPO 完成 8,296 题；B11 待评。
+**2026-11-28 · [Formal B11 严格全量九榜](4b_history_20261128/FORMAL_B11.zh.md)**：10 个模型各8,296题，共82,960个真实 B11 唯一 model×UID；含完整精度聚合表、同题 B5 配对、真实裁图分布及来源核验。
+
+**2026-11-28 B5 补充：** [主线设计与 Recover](4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [关键词和 0–5 裁行为全量表](4b_history_20261128/B5_BEHAVIOR.zh.md)。TreeOPO 完成 8,296 题；[Formal B11 已完成](4b_history_20261128/FORMAL_B11.zh.md)。
 
 
 **2026-11-28 · [4B 历史训练曲线与 13K ZwZ2 总入口](4b_history_20261128/REPORT.zh.md)**：逐文件数值日志与当前冻结视觉主线，旧协议单独归档。

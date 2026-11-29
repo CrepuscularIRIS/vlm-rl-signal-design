@@ -1,12 +1,14 @@
 # VLM 多轮裁图 RL：学习信号设计
 
-**2026-11-28 · 四组 4B 快速混合 B11 补评（非 Formal B11）：** [九项成绩、复用/新补组成及裁图分布](results/4b_history_20261128/QUICK_MIXED_B11.zh.md)。GRPO 54.04%、B4 v5 53.33%、CoordFull 54.46%、TreeOPO 52.75%；各8,296题。CoordFull +0.42pp 但多裁约26%，正式全量结果仍待核验。
+**2026-11-28 · Formal B11 严格全量九榜（10 模型全部完成）：** [分榜成绩、B5 同题变化、实际裁图成本与来源核验](results/4b_history_20261128/FORMAL_B11.zh.md)。每个模型 8,296 题，共82,960条真实 B11；4B 标准 GRPO 53.87%、B4 v5 52.53%、CoordFull 54.28%、TreeOPO 52.60%、SFT 49.52%，Qwen8B GRPO51 56.23%。原 B5 与快速混合 B11 保留为独立记录。
+
+**2026-11-28 · 四组 4B 快速混合 B11 补评（非 Formal B11）：** [九项成绩、复用/新补组成及裁图分布](results/4b_history_20261128/QUICK_MIXED_B11.zh.md)。GRPO 54.04%、B4 v5 53.33%、CoordFull 54.46%、TreeOPO 52.75%；各8,296题。CoordFull +0.42pp 但多裁约26%，严格正式结果已另行完成并单列。
 
 **2026-11-28 · B4/B1 取证×用证联合诊断：** [行为样本库与正确/错误对照](results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)。CrossBench-140（100全错+40对照），完整题型切片并集887个去重UID，并保留全部8,158题的行为切片统计；优先区分实际取证覆盖和后续证据使用。
 
 **2026-11-28 · 新发现的待验证 Gap：** [CrossBench-100：分散视觉证据搜集与整合](results/4b_history_20261128/CROSSBENCH_GAP.zh.md)。九项基准中筛得100道同题五模型严格全错的多区诊断题（94题主集，59题计数/算术）；已有B5显示多数RL困难轨迹用满五裁预算，机制仍待区分。
 
-**2026-11-28 · 主线设计及 B5 行为补充：** [设计谱系、协议关键词与 Recover](results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [五模型 B5 关键词、裁图分布与同题配对](results/4b_history_20261128/B5_BEHAVIOR.zh.md)；TreeOPO 全九项 B5 52.48%，3.657 裁/题，快速混合 B11 已单列；Formal B11 待核验。
+**2026-11-28 · 主线设计及 B5 行为补充：** [设计谱系、协议关键词与 Recover](results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [五模型 B5 关键词、裁图分布与同题配对](results/4b_history_20261128/B5_BEHAVIOR.zh.md)；TreeOPO 全九项 B5 52.48%，3.657 裁/题，快速混合 B11 已单列；[Formal B11 已完成](results/4b_history_20261128/FORMAL_B11.zh.md)。
 
 
 **2026-11-28 · 4B 历史训练日志与曲线总入口：** [4B / SFT / 13K ZwZ2 / 标准 GRPO / B4 / TreeOPO 汇总](results/4b_history_20261128/REPORT.zh.md)。冻结视觉标准 GRPO 与各 B4/TreeOPO 训练分段、分源 rollout 曲线、既有九项 B5 固定结果以及历史逐文件曲线。

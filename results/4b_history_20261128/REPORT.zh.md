@@ -32,7 +32,7 @@
 | CoordFull | 54.01% | 3.648 | 8,296 |
 | TreeOPO | 52.48% | 3.657 | 8,296 |
 
-初稿时 TreeOPO B5 尚未定位；2026-11-28 本次复访已经核对评测完成，并逐行回读五个模型 41,480 条 trajectory（385 份分片、同键/benchmark/标答和判分类型一致）。[完整 B5 行为与分源表](B5_BEHAVIOR.zh.md)、[终点表](full9_b5_endpoints.csv)、[B5 源文件 SHA](b5_sources.csv)。原早期汇总 JSON 作为旧快照保留；现行五模型数值以 [b5_behavior.json](b5_behavior.json) 为准。TreeOPO 的训练审计与九项终点评测分别展示。追加 [四组快速混合 B11 独立报告](QUICK_MIXED_B11.zh.md)，不覆盖 B5；Formal B11 待核验。旧 E1 552×4 和旧实验的固定成绩保留在既有报告，不能直接并入九项对比。案例复用 [B4 v5 既有审查](../ideaspark_b4_b1_b2_20261123/REPORT.zh.md)，本次未新做逐图人审。
+初稿时 TreeOPO B5 尚未定位；2026-11-28 本次复访已经核对评测完成，并逐行回读五个模型 41,480 条 trajectory（385 份分片、同键/benchmark/标答和判分类型一致）。[完整 B5 行为与分源表](B5_BEHAVIOR.zh.md)、[终点表](full9_b5_endpoints.csv)、[B5 源文件 SHA](b5_sources.csv)。原早期汇总 JSON 作为旧快照保留；现行五模型数值以 [b5_behavior.json](b5_behavior.json) 为准。TreeOPO 的训练审计与九项终点评测分别展示。追加 [四组快速混合 B11 独立报告](QUICK_MIXED_B11.zh.md)，不覆盖 B5；现已追加 [Formal B11 严格全量十模型报告](FORMAL_B11.zh.md)。旧 E1 552×4 和旧实验的固定成绩保留在既有报告，不能直接并入九项对比。案例复用 [B4 v5 既有审查](../ideaspark_b4_b1_b2_20261123/REPORT.zh.md)，本次未新做逐图人审。
 
 ![已有固定评测](full9_b5_endpoints.png)
 
