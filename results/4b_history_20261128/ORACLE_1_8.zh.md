@@ -37,3 +37,5 @@
 - [冻结样本、权重 SHA、运行配置与请求分片验收](oracle_1_8_verification.json)
 
 复核：3,301 个唯一 oracle×UID×arm×draw 请求与冻结清单一一匹配，四卡结果和合并结果逐条一致；历史正误/裁数全对齐，Oracle 1 实际区域完全一致，Oracle 2 首裁区域一致，旧 B5 scorer 预检 1,656/1,656。只发布聚合数字，不发布逐题题号、图片、模型原文、答案或机器路径。
+
+**后续研究方向（根据本次实测）：** [When to Stop vs Continue：Oracle 2、6、3 的三层证据链](LOOK_STOP_RESEARCH_FOCUS.zh.md)。该报告新增已有轨迹的配对复核，未改动本页八项实测结果。

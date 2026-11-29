@@ -1,0 +1,370 @@
+{
+  "source_sha256": "1e1d82fd429e8cb8829c0f346e5ad35ec5761a4e99776936da18e4039dad0dd7",
+  "total_rows": 3301,
+  "oracle2": [
+    {
+      "benchmark": "all",
+      "n": 96,
+      "answer_kind_counts": {
+        "mcq": 72,
+        "short": 24
+      },
+      "commit_correct": 51,
+      "reexam_correct": 44,
+      "commit_only": 13,
+      "reexam_only": 6,
+      "both_correct": 38,
+      "both_wrong": 39,
+      "delta_pp": -7.291666666666667,
+      "bootstrap_95_pp": [
+        -15.625,
+        1.0416666666666667
+      ],
+      "mcnemar_exact_p": 0.1670684814453125,
+      "oracle_either_correct": 57,
+      "oracle_either_minus_always_commit_pp": 6.25,
+      "commit_mean_extra_crops": 0,
+      "reexam_mean_extra_crops": 2.6145833333333335,
+      "commit_first_action_answer": 94,
+      "reexam_first_action_crop": 96,
+      "commit_nonanswer": 2,
+      "reexam_nonanswer": 2,
+      "commit_protocol_clean": 94,
+      "reexam_protocol_clean": 86
+    },
+    {
+      "benchmark": "hrbench_8k",
+      "n": 24,
+      "answer_kind_counts": {
+        "mcq": 24
+      },
+      "commit_correct": 18,
+      "reexam_correct": 16,
+      "commit_only": 2,
+      "reexam_only": 0,
+      "both_correct": 16,
+      "both_wrong": 6,
+      "delta_pp": -8.333333333333334,
+      "bootstrap_95_pp": [
+        -20.833333333333332,
+        0.0
+      ],
+      "mcnemar_exact_p": 0.5,
+      "oracle_either_correct": 18,
+      "oracle_either_minus_always_commit_pp": 0.0,
+      "commit_mean_extra_crops": 0,
+      "reexam_mean_extra_crops": 1.7916666666666667,
+      "commit_first_action_answer": 24,
+      "reexam_first_action_crop": 24,
+      "commit_nonanswer": 0,
+      "reexam_nonanswer": 0,
+      "commit_protocol_clean": 24,
+      "reexam_protocol_clean": 23
+    },
+    {
+      "benchmark": "o3bench",
+      "n": 24,
+      "answer_kind_counts": {
+        "mcq": 24
+      },
+      "commit_correct": 7,
+      "reexam_correct": 9,
+      "commit_only": 2,
+      "reexam_only": 4,
+      "both_correct": 5,
+      "both_wrong": 13,
+      "delta_pp": 8.333333333333334,
+      "bootstrap_95_pp": [
+        -12.5,
+        29.166666666666668
+      ],
+      "mcnemar_exact_p": 0.6875,
+      "oracle_either_correct": 11,
+      "oracle_either_minus_always_commit_pp": 16.666666666666668,
+      "commit_mean_extra_crops": 0,
+      "reexam_mean_extra_crops": 3,
+      "commit_first_action_answer": 23,
+      "reexam_first_action_crop": 24,
+      "commit_nonanswer": 1,
+      "reexam_nonanswer": 1,
+      "commit_protocol_clean": 23,
+      "reexam_protocol_clean": 22
+    },
+    {
+      "benchmark": "treebench",
+      "n": 24,
+      "answer_kind_counts": {
+        "mcq": 24
+      },
+      "commit_correct": 13,
+      "reexam_correct": 11,
+      "commit_only": 4,
+      "reexam_only": 2,
+      "both_correct": 9,
+      "both_wrong": 9,
+      "delta_pp": -8.333333333333334,
+      "bootstrap_95_pp": [
+        -29.166666666666668,
+        12.5
+      ],
+      "mcnemar_exact_p": 0.6875,
+      "oracle_either_correct": 15,
+      "oracle_either_minus_always_commit_pp": 8.333333333333334,
+      "commit_mean_extra_crops": 0,
+      "reexam_mean_extra_crops": 2.4583333333333335,
+      "commit_first_action_answer": 24,
+      "reexam_first_action_crop": 24,
+      "commit_nonanswer": 0,
+      "reexam_nonanswer": 0,
+      "commit_protocol_clean": 24,
+      "reexam_protocol_clean": 24
+    },
+    {
+      "benchmark": "visualprobe_hard",
+      "n": 24,
+      "answer_kind_counts": {
+        "short": 24
+      },
+      "commit_correct": 13,
+      "reexam_correct": 8,
+      "commit_only": 5,
+      "reexam_only": 0,
+      "both_correct": 8,
+      "both_wrong": 11,
+      "delta_pp": -20.833333333333332,
+      "bootstrap_95_pp": [
+        -37.5,
+        -4.166666666666667
+      ],
+      "mcnemar_exact_p": 0.0625,
+      "oracle_either_correct": 13,
+      "oracle_either_minus_always_commit_pp": 0.0,
+      "commit_mean_extra_crops": 0,
+      "reexam_mean_extra_crops": 3.2083333333333335,
+      "commit_first_action_answer": 23,
+      "reexam_first_action_crop": 24,
+      "commit_nonanswer": 1,
+      "reexam_nonanswer": 1,
+      "commit_protocol_clean": 23,
+      "reexam_protocol_clean": 17
+    }
+  ],
+  "oracle6_answer_kind": [
+    {
+      "answer_kind": "all",
+      "n": 144,
+      "t0_correct": 50,
+      "final_forced_correct": 58,
+      "any_prefix_correct": 90,
+      "earlier_correct_final_wrong": 32,
+      "earliest_correct_mean_crops": 0.8,
+      "eligible_saved_crops": 250,
+      "eligible_original_crops": 322,
+      "eligible_save_pct": 77.63975155279503
+    },
+    {
+      "answer_kind": "short",
+      "n": 36,
+      "t0_correct": 8,
+      "final_forced_correct": 15,
+      "any_prefix_correct": 19,
+      "earlier_correct_final_wrong": 4,
+      "earliest_correct_mean_crops": 1.263157894736842,
+      "eligible_saved_crops": 47,
+      "eligible_original_crops": 71,
+      "eligible_save_pct": 66.19718309859155
+    },
+    {
+      "answer_kind": "mcq",
+      "n": 108,
+      "t0_correct": 42,
+      "final_forced_correct": 43,
+      "any_prefix_correct": 71,
+      "earlier_correct_final_wrong": 28,
+      "earliest_correct_mean_crops": 0.676056338028169,
+      "eligible_saved_crops": 203,
+      "eligible_original_crops": 251,
+      "eligible_save_pct": 80.87649402390439
+    }
+  ],
+  "overlap": [
+    {
+      "oracles": [
+        2,
+        3
+      ],
+      "n": 72,
+      "benchmark_counts": {
+        "visualprobe_hard": 24,
+        "treebench": 24,
+        "o3bench": 24
+      }
+    },
+    {
+      "oracles": [
+        2,
+        6
+      ],
+      "n": 89,
+      "benchmark_counts": {
+        "visualprobe_hard": 24,
+        "o3bench": 23,
+        "hrbench_8k": 20,
+        "treebench": 22
+      }
+    },
+    {
+      "oracles": [
+        3,
+        6
+      ],
+      "n": 99,
+      "benchmark_counts": {
+        "visualprobe_hard": 32,
+        "o3bench": 35,
+        "treebench": 32
+      }
+    },
+    {
+      "oracles": [
+        2,
+        3,
+        6
+      ],
+      "n": 69,
+      "benchmark_counts": {
+        "visualprobe_hard": 24,
+        "treebench": 22,
+        "o3bench": 23
+      }
+    }
+  ],
+  "oracle2_6_joint_descriptive": [
+    {
+      "benchmark": "all",
+      "oracle2_pattern": "both_correct",
+      "n": 34,
+      "oracle6_any_prefix_correct": 34,
+      "oracle6_earlier_correct_final_wrong": 5
+    },
+    {
+      "benchmark": "all",
+      "oracle2_pattern": "commit_only",
+      "n": 12,
+      "oracle6_any_prefix_correct": 11,
+      "oracle6_earlier_correct_final_wrong": 6
+    },
+    {
+      "benchmark": "all",
+      "oracle2_pattern": "reexam_only",
+      "n": 4,
+      "oracle6_any_prefix_correct": 4,
+      "oracle6_earlier_correct_final_wrong": 2
+    },
+    {
+      "benchmark": "all",
+      "oracle2_pattern": "both_wrong",
+      "n": 39,
+      "oracle6_any_prefix_correct": 12,
+      "oracle6_earlier_correct_final_wrong": 4
+    },
+    {
+      "benchmark": "hrbench_8k",
+      "oracle2_pattern": "both_correct",
+      "n": 13,
+      "oracle6_any_prefix_correct": 13,
+      "oracle6_earlier_correct_final_wrong": 1
+    },
+    {
+      "benchmark": "hrbench_8k",
+      "oracle2_pattern": "commit_only",
+      "n": 1,
+      "oracle6_any_prefix_correct": 1,
+      "oracle6_earlier_correct_final_wrong": 1
+    },
+    {
+      "benchmark": "hrbench_8k",
+      "oracle2_pattern": "both_wrong",
+      "n": 6,
+      "oracle6_any_prefix_correct": 3,
+      "oracle6_earlier_correct_final_wrong": 2
+    },
+    {
+      "benchmark": "o3bench",
+      "oracle2_pattern": "both_correct",
+      "n": 5,
+      "oracle6_any_prefix_correct": 5,
+      "oracle6_earlier_correct_final_wrong": 2
+    },
+    {
+      "benchmark": "o3bench",
+      "oracle2_pattern": "commit_only",
+      "n": 2,
+      "oracle6_any_prefix_correct": 2,
+      "oracle6_earlier_correct_final_wrong": 0
+    },
+    {
+      "benchmark": "o3bench",
+      "oracle2_pattern": "reexam_only",
+      "n": 3,
+      "oracle6_any_prefix_correct": 3,
+      "oracle6_earlier_correct_final_wrong": 2
+    },
+    {
+      "benchmark": "o3bench",
+      "oracle2_pattern": "both_wrong",
+      "n": 13,
+      "oracle6_any_prefix_correct": 4,
+      "oracle6_earlier_correct_final_wrong": 2
+    },
+    {
+      "benchmark": "treebench",
+      "oracle2_pattern": "both_correct",
+      "n": 8,
+      "oracle6_any_prefix_correct": 8,
+      "oracle6_earlier_correct_final_wrong": 2
+    },
+    {
+      "benchmark": "treebench",
+      "oracle2_pattern": "commit_only",
+      "n": 4,
+      "oracle6_any_prefix_correct": 4,
+      "oracle6_earlier_correct_final_wrong": 4
+    },
+    {
+      "benchmark": "treebench",
+      "oracle2_pattern": "reexam_only",
+      "n": 1,
+      "oracle6_any_prefix_correct": 1,
+      "oracle6_earlier_correct_final_wrong": 0
+    },
+    {
+      "benchmark": "treebench",
+      "oracle2_pattern": "both_wrong",
+      "n": 9,
+      "oracle6_any_prefix_correct": 2,
+      "oracle6_earlier_correct_final_wrong": 0
+    },
+    {
+      "benchmark": "visualprobe_hard",
+      "oracle2_pattern": "both_correct",
+      "n": 8,
+      "oracle6_any_prefix_correct": 8,
+      "oracle6_earlier_correct_final_wrong": 0
+    },
+    {
+      "benchmark": "visualprobe_hard",
+      "oracle2_pattern": "commit_only",
+      "n": 5,
+      "oracle6_any_prefix_correct": 4,
+      "oracle6_earlier_correct_final_wrong": 1
+    },
+    {
+      "benchmark": "visualprobe_hard",
+      "oracle2_pattern": "both_wrong",
+      "n": 11,
+      "oracle6_any_prefix_correct": 3,
+      "oracle6_earlier_correct_final_wrong": 0
+    }
+  ]
+}
