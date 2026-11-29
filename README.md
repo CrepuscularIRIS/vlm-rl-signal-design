@@ -1,6 +1,6 @@
 # VLM 多轮裁图 RL：学习信号设计
 
-**2026-11-28 · 下一阶段研究主线：When to Stop vs Continue。** [Oracle 2、6、3 的证据链与下一阶段最小检验](results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)。同首裁的96个前缀中，13题仅 Commit 对、6题仅 Re-examine 对；最佳固定 Commit 51/96，事后两臂选择57/96。结合最佳前缀与八抽覆盖，优先验证状态条件化的看停决策；暂不宣称新训练收益。
+**2026-11-28 · 下一阶段研究主线：When to Stop vs Continue。** [Oracle 2、6、3 的具体行为与实测结果](results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)。同首裁的96个前缀中，13题仅 Commit 对、6题仅 Re-examine 对；最佳固定 Commit 51/96，事后两臂选择57/96。结合最佳前缀与八抽覆盖，优先验证状态条件化的看停决策；暂不宣称新训练收益。
 
 **2026-11-28 · Oracle 1–8 零训练机制诊断（全部完成）：** [八项设计、实测结果、反例与复现回执](results/4b_history_20261128/ORACLE_1_8.zh.md)。360 个不同题目、3,301 个冻结生成请求；文本去污染 +4.17pp，re_examine 相对 commit −7.29pp，Pass@1 46.67%→Pass@8 73.33%，事后任一前缀正确 90/144（末端强制 58/144）；参考窗、剪枝与空间 overlay 的完整对照单列。该诊断不是新训练成绩或正式 B11 榜单。
 

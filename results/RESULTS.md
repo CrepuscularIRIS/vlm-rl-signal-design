@@ -1,6 +1,6 @@
 # 结果索引
 
-**2026-11-28 · [LOOK/STOP 研究主线汇报](4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)**：Oracle 2 同首裁干预为主证据，Oracle 6 最优前缀及 Oracle 3 路线覆盖作为补充；新增四格转移、题型、遵从率与交叉样本复核，不新增训练或推理。
+**2026-11-28 · [LOOK/STOP 研究主线汇报](4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)**：仅介绍 Oracle 2 同首裁 Commit/Re-examine、Oracle 6 历史前缀强制 Commit、Oracle 3 自然八抽的具体行为及实测结果；不新增训练或推理。
 
 **2026-11-28 · [Oracle 1–8 零训练诊断](4b_history_20261128/ORACLE_1_8.zh.md)**：360 个不同题目、3,301 个完整请求；固定图栈历史文本、首裁行为切换、自然八抽、8B 读栈、官方参考窗、Best-Prefix、视图剪枝及空间 overlay。附配对、分层和验收回执；与 B5/B11 正式成绩分开。
 
