@@ -8,14 +8,14 @@
 
 ## 经典理论如何落到一个检验
 
-以 POMDP 的信念状态为主线。静态图像的真实事实保持固定，改变的是策略看到的观测与对事实的判断。把一个候选状态写成 $z=(\text{对象身份},\text{属性值})$，数据关联先确定局部证据属于哪个对象，再用它更新该对象的值。对两个可能状态 $z_1,z_2$，规范的赔率更新是
+以 POMDP 的信念状态为主线。静态图像的真实事实保持固定，改变的是策略看到的观测与对事实的判断。把一个候选状态写成 $`z=(\text{对象身份},\text{属性值})`$，数据关联先确定局部证据属于哪个对象，再用它更新该对象的值。对两个可能状态 $`z_1,z_2`$，规范的赔率更新是
 
-$$
+```math
 \frac{b_{t+1}(z_1)}{b_{t+1}(z_2)}
 =
 \frac{b_t(z_1)}{b_t(z_2)}
 \frac{p(o_{t+1}\mid z_1,h_t,a_t)}{p(o_{t+1}\mid z_2,h_t,a_t)}.
-$$
+```
 
 该式用作实验的期望方向。可辨认的目标视图应提高正确绑定或改判的概率；邻人细节只应帮助判断邻人；相同事实换视图后仍须键值正确。历史条件容纳观测相关性，避免把同一张图上的重复裁图当成独立支持。没有真实后验时，可以只用程序核对的输出，不必训练显式滤波器。经典数据关联提供“同一、不同、暂不能判”的比对思路。信念修正借 de Kleer 的支持依赖理解改判：撤销被反证的旧判断，并保留其他仍获支持的事实。现行 Caption v5.1 已有 HOLD 和 REVISE，首轮可保留原协议，从闭集题读取诊断输出。[POMDP](https://people.smp.uq.edu.au/YoniNazarathy/Control4406_2014/resources/KaelblingLittmanCassandra1998.pdf) · [Fellegi–Sunter](https://nhis.ipums.org/nhis/resources/Fellegi69.pdf) · [de Kleer](https://www.dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf) · [项目旧推导](distilled/2026-11-08_reliable-belief-updates-evidence-dependence.md) · 协议 [private/local source not published]
 

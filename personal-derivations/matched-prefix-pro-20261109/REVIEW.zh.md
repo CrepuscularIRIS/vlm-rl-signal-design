@@ -53,11 +53,11 @@ H2 = -[S(Y'-μ)+S'(Y-μ)]/2
 
 独立簇下投影正交，精确计数给出
 
-$$
+```math
 \operatorname{trCov}(C)
 =\frac{E[\|S\|^2(Y-\mu)^2]-\|g_c\|^2}{G}
 +\frac{E\|S\|^2\operatorname{Var}(Y)+\|g_c\|^2}{G(G-1)}.
-$$
+```
 
 再对Y=q(c)+噪声做条件方差分解，与报告式C一致。有限G项不能仅靠一个score加权的标量K*消掉。
 

@@ -201,9 +201,9 @@ RLEF 和 WebAgent-R1 分别展示执行与页面规则的用途，但没有把�
 
 Ng、Harada、Russell 的 [*Policy invariance under reward transformations: Theory and application to reward shaping*（1999）](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf)给出势差形式：
 
-\[
+```math
 F(s_t,s_{t+1})=\gamma\Phi(s_{t+1})-\Phi(s_t).
-\]
+```
 
 折扣求和后，中间势值消去；在相应有界性、折扣和终止边界条件下，得到策略保持结果。**任意“进展奖励”、belief 一致率、优势重权或保留终局 reward，都不自动具有这个性质。** 阅读为 **M：定理、证明及实验部分**。[people.eecs.berkeley.edu](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf?utm_source=chatgpt.com)
 

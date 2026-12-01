@@ -32,9 +32,9 @@ Shapley 的官方原始报告与出版章节也作了书目核对：[Lloyd S. Sh
 
 **重构与最少对象。** 对独立同分布的 Z₁,…,Z_G，以及对称可积核 h，定义：
 
-\[
+```math
 U_G={\binom G2}^{-1}\sum_{i<j}h(Z_i,Z_j).
-\]
+```
 
 **原理论性质。** 核平均无偏估计 E[h(Z,Z′)]；有限二阶矩使方差分析可行。关键不是有多少 pair，而是 pair 共享哪些随机样本。
 
@@ -50,11 +50,11 @@ U_G={\binom G2}^{-1}\sum_{i<j}h(Z_i,Z_j).
 
 **重构。** 用递增信息集合表示已经知道什么。对平方可积终值 R：
 
-\[
+```math
 \mathcal F_0\subseteq\cdots\subseteq\mathcal F_K,\qquad
 M_k=\mathbb E[R\mid\mathcal F_k],\qquad
 D_k=M_k-M_{k-1}.
-\]
+```
 
 **关键性质。** 塔式法则给出 E[Dₖ|Fₖ₋₁]=0。有限离散时间下，增量两两正交；条件期望是平方损失的最优可测预测。本文使用的离散版本将在模型二自证，不冒称原文已经证明视觉 Agent 的信用公式。
 
@@ -70,17 +70,17 @@ D_k=M_k-M_{k-1}.
 
 **重构。** 未知状态为 Y，实验产生 Z，决策规则把 Z 变为答案，损失为 ℓ。若较弱信号 W 可由 Z 经一个不依赖 Y 的随机核 K 模拟：
 
-\[
+```math
 P_W(w\mid y)=\sum_zP_Z(z\mid y)K(w\mid z),
-\]
+```
 
 则使用 Z 的决策者可以模拟 W 再采用其决策规则。因此，对允许随机化的决策规则：
 
-\[
+```math
 \inf_\delta\mathbb E[\ell(Y,\delta(Z))]
 \leq
 \inf_\eta\mathbb E[\ell(Y,\eta(W))].
-\]
+```
 
 **映射。** 观察是信号，最终答案是决策，正确性是损失的补。它提供“信息价值必须相对于决策问题定义”的比较标准。
 
@@ -96,19 +96,19 @@ P_W(w\mid y)=\sum_zP_Z(z\mid y)K(w\mid z),
 
 **重构。**
 
-\[
+```math
 V_j=f_j(\mathrm{Pa}_j,U_j).
-\]
+```
 
 干预 do(X=x′) 替换 X 的结构方程。实际因果要求实际事实成立、在规定 contingency 下存在依赖且满足恢复稳定性，以及候选原因的最小性。无环模型在给定外生背景下有唯一解。
 
 **映射。**
 
-\[
+```math
 A_t=f_\theta(H_t,U_t),\quad O_t=g(x,A_t,\xi_t),\quad
 H_{t+1}=\operatorname{Append}(H_t,A_t,O_t),\quad
 R=\mathbf1\{D=y\}.
-\]
+```
 
 至少保留四种关系：
 
@@ -131,12 +131,12 @@ R=\mathbf1\{D=y\}.
 
 **重构。** option 包含启动集合 I、内部策略 π 和终止规则 β。若持续 K 步：
 
-\[
+```math
 Q^\mu(s,o)=\mathbb E\!\left[
 \sum_{j=0}^{K-1}\gamma^jr_{t+j+1}
 +\gamma^KV^\mu(S_{t+K})\mid s,o
 \right].
-\]
+```
 
 **原性质。** 在底层 MDP 上，按给定 options 执行至终止再决策，形成 SMDP；状态、累计奖励及持续时间的联合分布须定义良好。
 
@@ -148,16 +148,16 @@ Q^\mu(s,o)=\mathbb E\!\left[
 
 令 x 表示固定图像和问题，θ 表示采样时固定的共享参数。一条轨迹含所有 policy 生成的 token、工具参数、观察以及最终答案，记为 τ。默认环境和正确性判定不显式依赖 θ，轨迹有有限上界长度，允许交换微分和期望。
 
-\[
+```math
 \tau_i\mid x,\theta\overset{\mathrm{iid}}{\sim}p_\theta(\cdot\mid x),\qquad
 J_x(\theta)=\mathbb E_\theta[R\mid x],
-\]
+```
 
-\[
+```math
 s_{it}=\nabla_\theta\log\pi_\theta(A_{it}\mid H_{it}),\qquad
 S_i=\sum_ts_{it},\qquad
 \nabla_\theta J_x=\mathbb E[R_iS_i\mid x].
-\]
+```
 
 这里 Hᵢₜ 是动作前历史。工具输出不是 policy 采样动作，不自动拥有一个 actor score。工具输出的学习作用要经发起工具的动作和后续决策体现。
 
@@ -171,35 +171,35 @@ S_i=\sum_ts_{it},\qquad
 
 样本为 Zᵢ=(τᵢ,Rᵢ,Sᵢ)。关系是同题独立样本之间的对称比较，没有对手策略和战略效用。定义：
 
-\[
+```math
 h(Z_i,Z_j)=\tfrac12(R_i-R_j)(S_i-S_j),
-\]
+```
 
-\[
+```math
 \widehat g_U=
 \frac1{G(G-1)}\sum_{i<j}(R_i-R_j)(S_i-S_j).
-\]
+```
 
 **本场景推导。** 展开并使用 E[Sᵢ|x]=0、独立性：
 
-\[
+```math
 \mathbb E[\widehat g_U\mid x]=\nabla_\theta J_x.
-\]
+```
 
 这个核恰好等于 leave-one-out baseline：
 
-\[
+```math
 \widehat g_U=\frac1G\sum_i(R_i-\bar R_{-i})S_i,\qquad
 \bar R_{-i}=\frac1{G-1}\sum_{j\ne i}R_j.
-\]
+```
 
 因此普通自含组均值给出：
 
-\[
+```math
 \widehat g_{\rm center}
 =\frac1G\sum_i(R_i-\bar R)S_i
 =\frac{G-1}{G}\widehat g_U.
-\]
+```
 
 固定 G 时是已知常数缩放，可以修正，但未经修正不能称原梯度无偏。这个代数改写本身没有创造新信用。
 
@@ -207,29 +207,29 @@ h(Z_i,Z_j)=\tfrac12(R_i-R_j)(S_i-S_j),
 
 省略固定 x，记 μ=E[R]、g=E[RS]。定义：
 
-\[
+```math
 h_1(Z)=\tfrac12[(R-\mu)S-g],
-\]
+```
 
-\[
+```math
 h_2(Z,Z')=-\tfrac12[(R-\mu)S'+(R'-\mu)S].
-\]
+```
 
 直接展开可得 h=g+h₁(Z)+h₁(Z′)+h₂(Z,Z′)，且 E[h₂|Z]=0。有限二阶矩下，对任一梯度坐标：
 
-\[
+```math
 \operatorname{Var}(\widehat g_U)
 =\frac4G\operatorname{Var}(h_1)
 +\frac2{G(G-1)}\operatorname{Var}(h_2).
-\]
+```
 
 这是本场景的投影推导：相交 pair 的退化部分因条件均值零而不贡献交叉协方差。因此 G(G−1)/2 个 pair 不能当同数独立样本；主波动通常仍为 1/G 量级。LOO 也不保证优于所有其他 baseline。
 
 若只有交换性，存在跨样本项 c=E[RⱼSᵢ]，i≠j，则相同代数给出：
 
-\[
+```math
 \mathbb E[\widehat g_U]=g-c.
-\]
+```
 
 它展示相关性会在哪里进入。若实际联合分布改变，须先写正确联合 score；这个 c 公式不能修补错误的目标定义。
 
@@ -239,25 +239,25 @@ h_2(Z,Z')=-\tfrac12[(R-\mu)S'+(R'-\mu)S].
 
 本次组采到 R=(1,0,0)，故 S=(1/2,−1/2,−1/2)，LOO 权重为 (1,−1/2,−1/2)。
 
-\[
+```math
 \widehat g_U=\tfrac13(\tfrac12+\tfrac14+\tfrac14)=\tfrac13.
-\]
+```
 
 普通组中心权重为 (2/3,−1/3,−1/3)，故：
 
-\[
+```math
 \widehat g_{\rm center}
 =\tfrac13(\tfrac13+\tfrac16+\tfrac16)=\tfrac29.
-\]
+```
 
 所有六个混合序列的总概率是 3/4，均给出上述两个值；全对或全错总概率 1/4，均给出 0。因此：
 
-\[
+```math
 \mathbb E[\widehat g_U]=\tfrac34\cdot\tfrac13=\tfrac14
 =\frac{\partial p}{\partial\theta},
 \qquad
 \mathbb E[\widehat g_{\rm center}]=\tfrac16.
-\]
+```
 
 全同分组无比较信号，与总体估计无偏并不矛盾。
 
@@ -265,43 +265,43 @@ h_2(Z,Z')=-\tfrac12[(R-\mu)S'+(R'-\mu)S].
 
 令 D₋ᵢ 为其他独立轨迹。可以用动作前历史匹配同行前缀，构成：
 
-\[
+```math
 b_{it}=f(H_{it},D_{-i}),\qquad
 A_{it}^{\rm cond}=R_i-b_{it}.
-\]
+```
 
 例如用固定表征中的前缀相似度确定非负权重：
 
-\[
+```math
 b_{it}=\sum_{j\ne i}w_{ijt}R_j,\qquad
 \sum_{j\ne i}w_{ijt}=1.
-\]
+```
 
 匹配应比较目标动作前的阶段与信息状态，不能用目标本次 crop 的结果、后续解释或终奖来选择参照。其他轨迹的信息可被使用，因为在条件独立下它们不改变目标当前动作的条件分布。
 
 **本场景无偏条件。**
 
-\[
+```math
 \mathbb E[s_{it}\mid H_{it},D_{-i}]=0
 \quad\Longrightarrow\quad
 \mathbb E[s_{it}b_{it}]=0.
-\]
+```
 
 因此可把 Acond 作为每步 log-probability 的权重进入原 actor 更新。baseline 不需要准确才无偏；准确程度和自身噪声影响方差。若拟合小头，最简单的是使用此前数据训练并在当前批次冻结；严格交叉拟合必须排除整条目标轨迹，而不是只遮住一个标签。
 
 **不能承诺必降方差。** 对单步 score，最小化二阶矩的 baseline 为：
 
-\[
+```math
 b^*(H)=\frac{\mathbb E[R\|s\|^2\mid H]}
 {\mathbb E[\|s\|^2\mid H]}.
-\]
+```
 
 记 m(H)=E[||s||²|H]。配方得到：
 
-\[
+```math
 \mathbb E\|s(R-b)\|^2-\mathbb E\|s(R-b^*)\|^2
 =\mathbb E[m(H)(b-b^*)^2].
-\]
+```
 
 这不是整个轨迹梯度总和的方差最优结论，跨时协方差仍在。随机 peer baseline 在相应条件独立下还多一项 baseline 自身的条件方差。
 
@@ -315,22 +315,22 @@ b^*(H)=\frac{\mathbb E[R\|s\|^2\mid H]}
 
 固定当前 policy 分布。把每个工具步骤拆为动作前、动作后、观察后：
 
-\[
+```math
 \mathcal F_t^-\subseteq\mathcal F_t^a\subseteq\mathcal F_t^+,
-\]
+```
 
-\[
+```math
 V_t=\mathbb E[R\mid\mathcal F_t^-],\qquad
 Q_t=\mathbb E[R\mid\mathcal F_t^a],\qquad
 V_t^+=\mathbb E[R\mid\mathcal F_t^+].
-\]
+```
 
 定义两种不同增量：
 
-\[
+```math
 D_t^a=Q_t-V_t,\qquad
 D_t^o=V_t^+-Q_t.
-\]
+```
 
 Dᵃ 是当前动作相对于动作前混合策略的选择价值；Dᵒ 是动作已经选定后，实际观察带来的预测修正。生成的解释文本是 policy 动作；工具返回图像是环境观察；终奖反馈另列事件。
 
@@ -340,17 +340,17 @@ Dᵃ 是当前动作相对于动作前混合策略的选择价值；Dᵒ 是动�
 
 对微事件信息流 F₀⊆…⊆F_K，终奖在末端可测，令 Mₖ=E[R|Fₖ]。塔式法则给出：
 
-\[
+```math
 \mathbb E[D_k\mid\mathcal F_{k-1}]=0,\qquad
 R-M_0=\sum_{k=1}^KD_k.
-\]
+```
 
 若 j<k，则 Dⱼ 已在 Fₖ₋₁ 可测，故 E[DⱼDₖ]=0。此外，对任意 Fₖ 可测的平方可积函数 f：
 
-\[
+```math
 \mathbb E[(R-f)^2]
 =\mathbb E[(R-M_k)^2]+\mathbb E[(M_k-f)^2].
-\]
+```
 
 因此条件投影提供唯一的平方损失最优预测，以及正交增量，不只是“若干项恰好加成终奖”。
 
@@ -358,19 +358,19 @@ R-M_0=\sum_{k=1}^KD_k.
 
 动作 score sₜ 在 Fₜᵃ 可测，而且 E[sₜ|Fₜ⁻]=0。因此：
 
-\[
+```math
 \mathbb E[s_tR]
 =\mathbb E[s_tQ_t]
 =\mathbb E[s_t(Q_t-V_t)]
 =\mathbb E[s_tD_t^a].
-\]
+```
 
 但是：
 
-\[
+```math
 \mathbb E[s_tD_t^o]
 =\mathbb E\!\left[s_t\mathbb E[D_t^o\mid\mathcal F_t^a]\right]=0.
-\]
+```
 
 **关键结论：精确的观察创新，不能单独替代发起该工具动作的价值信号。** 动作的预期作用已进入 Q−V；实现出来的观察创新是事后修正。使用 V⁺−V 作为当前动作权重仍可得到正确期望，但多带入观察实现的随机波动。
 
@@ -380,9 +380,9 @@ R-M_0=\sum_{k=1}^KD_k.
 
 若完整图像 x 已在初始信息中，且 crop 输出为确定性 Oₜ=f(x,Aₜ)，则：
 
-\[
+```math
 \sigma(\mathcal F_t^a,O_t)=\mathcal F_t^a,\qquad D_t^o=0.
-\]
+```
 
 这不代表 crop 无用。crop 可以改变模型看到的表示、上下文或后续计算，从而使 Q(crop) 与 Q(skip) 不同。
 
@@ -409,25 +409,25 @@ R-M_0=\sum_{k=1}^KD_k.
 
 总增量为 0.5=R−M₀。考虑只改变 crop 选择 logit 的一个参数方向，其他条件概率保持不变。s_C=C−1/2：
 
-\[
+```math
 \nabla_{\theta_C}J
 =\tfrac14(0.8-0.2)=0.15,
-\]
+```
 
-\[
+```math
 \mathbb E[s_CD_C^a]
 =\tfrac12\cdot\tfrac12\cdot0.3
 +\tfrac12\cdot(-\tfrac12)\cdot(-0.3)=0.15.
-\]
+```
 
 观察没有新随机信息，仍有正的 crop 选择梯度。真正无作用的复述，精确动作优势为零，但单条终奖加权轨迹仍可能给它随机正更新。
 
 现在把预测头设为：有效 crop 后预测 0.9，无效 crop 后预测 0.1，初始仍为 0.5，终点使用真实 R。对上述成功路径，增量变为 (0.4,0,0.1)，总和仍是 0.5。然而 crop 的局部梯度成为：
 
-\[
+```math
 \tfrac12\cdot\tfrac12\cdot0.4
 +\tfrac12\cdot(-\tfrac12)\cdot(-0.4)=0.20.
-\]
+```
 
 偏差是 0.05。**完整信用总和守恒，并不保证分别乘各步 score 后梯度无偏。**
 
@@ -435,13 +435,13 @@ R-M_0=\sum_{k=1}^KD_k.
 
 给一个纯数学反例：U、V 为独立公平比特，R=U⊕V，揭示顺序为 U、V、再重复 U。则：
 
-\[
+```math
 (M_0,M_1,M_2,M_3)=(1/2,1/2,R,R),
-\]
+```
 
-\[
+```math
 (D_1,D_2,D_3)=(0,R-1/2,0).
-\]
+```
 
 U 是决定异或结果的必要输入，但先揭示 U 的预测增量为零；后揭示的 V 获得全部本次创新。交换顺序，归属也交换。重复揭示为零。
 
@@ -453,60 +453,60 @@ U 是决定异或结果的必要输入，但先揭示 U 的预测增量为零；
 
 若只用局部预测差：
 
-\[
+```math
 \widehat A_t^{\rm local}=\widehat V_t^+-\widehat V_t,
-\]
+```
 
 则本场景推导为：
 
-\[
+```math
 \mathbb E\!\left[\sum_ts_t\widehat A_t^{\rm local}\right]
 -\nabla J
 =\sum_t\mathbb E[s_te_t^+].
-\]
+```
 
 动作前误差项因可测性而消失，动作后误差不能自动消失。因此：
 
-\[
+```math
 \|\operatorname{Bias}\|
 \leq\sum_t
 \sqrt{\mathbb E\|s_t\|^2}\sqrt{\mathbb E(e_t^+)^2}.
-\]
+```
 
 整体预测准确不意味着每种工具的信用都准确；偏差取决于误差与 score 的相关方向。
 
 可把两个入口写成一个透明的插值：
 
-\[
+```math
 A_t^\lambda=(1-\lambda)(R-\widehat V_t)
 +\lambda(\widehat V_t^+-\widehat V_t),\qquad0\leq\lambda\leq1.
-\]
+```
 
 其偏差是 λΣₜE[sₜeₜ⁺]。λ=0 是条件 baseline；λ=1 是局部预测差。λ 在这里是理论分析参数，不构成实验方案。
 
 若动作后值精确，对单个 score 坐标，令 X=s(R−b)、Y=s(V⁺−b)=E[X|F⁺]，则：
 
-\[
+```math
 \operatorname{Var}((1-\lambda)X+\lambda Y)
 =\operatorname{Var}(Y)+(1-\lambda)^2\mathbb E[\operatorname{Var}(X\mid\mathcal F^+)].
-\]
+```
 
 这是单步、精确投影的方差性质；总轨迹梯度有跨时协方差，近似预测有额外误差，不能把它推广成整体必然降方差。
 
 另一种入口是保留终端残差。令 η=R−Mhat_K：
 
-\[
+```math
 \sum_{k=t}^K(\widehat M_k-\widehat M_{k-1})+\eta
 =R-\widehat M_{t-1}.
-\]
+```
 
 使用完整剩余量进入 actor，合法 baseline 下无需精确价值函数也可无偏；代价是它确实退回条件 baseline，没有额外局部信用魔法。
 
 第三种入口是用既有终奖训练预测头：
 
-\[
+```math
 L_{\rm pred}(\phi)=\sum_{i,k}(f_\phi(z_{ik})-R_i)^2.
-\]
+```
 
 它是终奖监督的预测学习，不是给自报信心加奖励。若只训练独立小头，actor 仍由合法 baseline 驱动；若辅助梯度进入共享主干，总更新就含额外目标，不能再称纯原奖励梯度。
 
@@ -514,19 +514,19 @@ L_{\rm pred}(\phi)=\sum_{i,k}(f_\phi(z_{ik})-R_i)^2.
 
 第一，似然分解不变量。保留原生成机制和终止概率，一个块 B 的 score 为：
 
-\[
+```math
 S_B=\nabla\log p_\theta(A_B\mid H_{\rm start})
 =\sum_{t\in B}s_t.
-\]
+```
 
 用同一个权重 w 时，wS_B=Σₜ∈B wsₜ，样本级完全相同。把块信用除以 token 数再分给每个 token，反而会额外缩放梯度。工具宏动作必须包含参数 token，不能只保留“crop”类别的概率。
 
 第二，条件投影的期望不变量。固定边界或满足有界停止时刻条件的块，定义 D_B=M_end−M_start，则：
 
-\[
+```math
 \mathbb E[S_BD_B]
 =\mathbb E\!\left[\sum_{t\in B}s_tD_t^a\right].
-\]
+```
 
 展开后非对角交叉项由条件均值零消失。因此粗细两种估计的期望一致，但单次结果和方差可以不同；不能普遍断言谁方差更小。按最终奖励或事后“最精彩段落”来确定边界，未必满足停止时刻条件。
 
@@ -550,27 +550,27 @@ S_B=\nabla\log p_\theta(A_B\mid H_{\rm start})
 
 若梯度权重是 w(R−b)，则：
 
-\[
+```math
 \mathbb E[w(R-b)S]-\mathbb E[RS]
 =\mathbb E[(w-1)RS]-\mathbb E[wbS].
-\]
+```
 
 本组标准差同时依赖当前样本，不能直接使右边为零。即便尺度仅用其他独立轨迹估计，也可能重标不同图像或状态的梯度；共享参数下这种重标可能改变折中最优点。特例中可以得到常数缩放，但须单独证明。ε 只防止除零，不创造差异信息。
 
 ## 3 哪些信号会抵消
 
-\[
+```math
 \sum_iA_i=0\ \not\Rightarrow\ \sum_iA_iS_i=0.
-\]
+```
 
 因为各样本 score 不同，组中心本身不会让梯度必然归零。
 
 但若中间分解满足 Σₜcᵢₜ=Rᵢ−c(x)，再完整求和并组中心：
 
-\[
+```math
 \left(\sum_tc_{it}\right)-\frac1G\sum_j\left(\sum_tc_{jt}\right)
 =R_i-\bar R.
-\]
+```
 
 分解信息确实消失。若把这个完整和再次加给 R，则只得到重复奖励及尺度变化。若逐步乘不同 score，数值上不必抵消，但必须另证梯度正确，三步反例已说明总和守恒不够。
 
@@ -578,9 +578,9 @@ S_B=\nabla\log p_\theta(A_B\mid H_{\rm start})
 
 作为经典校验，Andrew Y. Ng、Daishi Harada、Stuart Russell，1999，Policy Invariance under Reward Transformations: Theory and Application to Reward Shaping，[作者原文](https://ai.stanford.edu/~ang/papers/shaping-icml99.pdf)，本轮核读 Theorem 1、Corollary 2 及其正则条件。势函数形式为 F=γΦ(s′)−Φ(s)，在相应折扣或 proper episodic 条件下保留最优策略。本任务 γ=1，固定有界 Φ，终态 Φ=0，则：
 
-\[
+```math
 \sum_t(r_t+F_t)=R-\Phi(H_0).
-\]
+```
 
 同题组中心后仍是 Rᵢ−R̄。Φ 不需要是精确价值函数，但要固定并满足边界条件；保留最优策略的定理不能替代实际梯度估计的审查。
 

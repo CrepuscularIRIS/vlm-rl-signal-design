@@ -2,6 +2,8 @@
 
 日期：2026-11-30 EST。用户提出的复盘主张：POMDP 是合适的问题定义；Exp1 的真实风险是把停/看或路线间的信用用于了路线内执行，Exp2 已接近同前缀路线辨识但物理分叉与信用覆盖不足。本文保留该主张及其可验证的设计后果，同时分开数学恒等式、实际观察、候选解释和未执行设计。**不把模型意见、负结果或理论恒等式写成已证实的失败原因。**
 
+全套公式、成立条件、前因后果与候选设计的统一阅读正文：[个人推导综合正文](CORE_DERIVATIONS.zh.md)。
+
 ## 1. 11月8–14日原推导中的直接对应
 
 | 经典对象 / 原始文件 | 核心结构 | 在本任务中的作用与边界 |
@@ -22,33 +24,33 @@
 
 固定完整历史 h，门政策决定 LOOK 的概率 pθ(h)，STOP 概率为 1−pθ(h)。Q_L、Q_S 是各臂条件执行策略的真实终答期望。V=pQ_L+(1−p)Q_S，按乘积法则：
 
-$$
+```math
 \nabla_\theta V(h)
 =
 \underbrace{\nabla_\theta p\,(Q_L-Q_S)}_{\text{门：选择看或停}}
 +
 \underbrace{p\nabla_\theta Q_L+(1-p)\nabla_\theta Q_S}_{\text{分支执行：选框、推理、回答}} .
-$$
+```
 
 这是固定 h 下的策略梯度分解，不是“共享参数下仅修改门损失对其他输出必然无影响”的隔离定理。若有自然 LOOK/STOP 后缀，分支内部的原终答信用可保留；两臂差用于门评分的学习对象不同。GRPO 的组标准化、裁剪、序列归一和选择性过滤是另外的 surrogate，不能从上述恒等式推出其无偏性。
 
 对任意有限路线集合 M（例如提交、局部精查、回宽视图重新定位），相应分解：
 
-$$
+```math
 V_\theta(h)=\sum_{m\in M}p_\theta(m|h)Q_\theta(h,m),
 \quad
 \nabla V=\sum_m\nabla p_m(Q_m-b(h))+\sum_m p_m\nabla Q_m.
-$$
+```
 
 b 必须是动作前且对当前动作独立的基线。路线门/源选择概率与分支内 source、bbox、文字、answer 是不同的因子；source 只有在它实际决定路线时才归入门，否则它属于执行。模型仍自然调用相同工具，无需部署额外行为头。
 
 G07的精确动作相关控制变量形式（原文条件性推导）：
 
-$$
+```math
 \hat g(h,A,R)=s_\theta(A|h)[R-b(h)-q(h,A)]
   +\sum_{a\in\mathcal A}\pi_\theta(a|h)s_\theta(a|h)q(h,a),
 \qquad s_\theta(a|h)=\nabla_\theta\log\pi_\theta(a|h).
-$$
+```
 
 在给定历史、q与b冻结且不依赖本次采样后噪声、补偿覆盖全部支持、真正on-policy且未用会改变期望的组标准化/裁剪时，动作相关项精确抵消。只在门token上实施局部GRPO加项不自动等价于G07。二元门logit在真实Q可得时为 p(1−p)(Q_L−Q_S)；任意q的方差下降并非保证。完整G07原文见 [FABLE_PICK §2–3](game-potential-credit-20261114/FABLE_PICK.zh.md)。
 
@@ -76,9 +78,9 @@ $$
 
 [实际两实验设计](../results/condition_continue_two_experiments_20261130/EXPERIMENTS.zh.md) 中 Exp2 独立从4K SFT起点，以同一首裁结束后完整历史进行一条相反行为头辅助续写。其公式为
 
-$$
+```math
 A^{(2)}_{i,t}=A_i^Y+\mathbf{1}_{t=2}I_i\frac{Y_i^{nat}-Y_i^{alt}}{2d_g}.
-$$
+```
 
 只修改合法目标轨迹的自然第二轮、保留原GRPO底数、仅强化原符号；首轮与末轮答案未被直接替换。方向确实对应**已经继续时如何选择路线**，不等于完整三路Continue/Stop策略；附加项仍投给整个第二轮（包括框），尚非门-only版本。
 
@@ -111,11 +113,11 @@ $$
 
 先不把G07完整补偿、新的物理source干预、提高覆盖率三件事一起改。若 gate8 显示局部信号作用不足，先允许单变量对照之一：
 
-$$
+```math
 A^{gate}_{i,k}=A_i^Y+
 \mathbf1[k\in G_i]\,I_i\frac{Y_i^{nat}-Y_i^{alt}}{2d_g},
 \qquad A^{gate}_{i,k}=A_i^Y\quad(k\notin G_i).
-$$
+```
 
 G_i 是已经验证的自然门/必要source决策token span。坐标数值、描述、分支推理以及终末答案始终采用原A^Y系数；环境、辅助分支、工具回执无actor loss。这个式子是带门mask的pairwise GRPO surrogate，而非G07精确补偿；只改变信用投放范围时，锁定原自然与辅助轨迹、回退/分母、系数和mask外loss。若改成直接约束物理路线，需单列控制，仅在同历史下确保合法source与实际尺度，不用gold挑分支。反事实两臂胜负差只能估计给定强制路线、固定续写策略下的对比，单次随机续写有噪声。
 

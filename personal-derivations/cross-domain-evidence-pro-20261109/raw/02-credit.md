@@ -49,7 +49,7 @@
 | GRPO | 72.8±3.6 | 56.8±3.8 |
 | GiGPO，不用步骤 std 归一化 | **86.1±4.7** | **67.4±4.5** |
 
-这是相对简单组 baseline 的直接训练正例。附录表 5 同时显示，WebShop 步骤权重从较优的 \(\omega=0.8\) 增至 \(1.4\)，成功率从 **68.3% 降至 56.3%**；关闭步骤项为 56.6%。[arxiv.org](https://arxiv.org/html/2505.10978v3?utm_source=chatgpt.com)
+这是相对简单组 baseline 的直接训练正例。附录表 5 同时显示，WebShop 步骤权重从较优的 $`\omega=0.8`$ 增至 $`1.4`$，成功率从 **68.3% 降至 56.3%**；关闭步骤项为 56.6%。[arxiv.org](https://arxiv.org/html/2505.10978v3?utm_source=chatgpt.com)
 
 **预算与 seed。** 主表为 **3 个训练随机种子**，名义 rollout 和训练设置匹配。§5.6 的分组及 advantage 额外计时合计约 **0.54 秒/迭代**，相对列出的 362.83 秒核心计算约为 **0.15%**，这是按原始计时计算的局部开销。[arxiv.org](https://arxiv.org/html/2505.10978v3?utm_source=chatgpt.com)
 
@@ -64,7 +64,7 @@
 **判定：** 混合；训练正例与明确消融反例并存。  
 **阅读：** 全文；重点 §3–6、表 3–4、附录 B。
 
-**领域、模型与信号。** Qwen3-Coder-30B-A3B-Instruct，SWE-agent/ROCK，R2E-Gym 训练，SWE-bench Verified 评估。用工程化历史、动作签名合并 rollout，估计 \(\hat Q(s,a)-\hat V(s)\)，广播到动作片段 token，并采用 PPO clip。奖励还含合法动作与验证步骤奖励；稀疏节点用组成功率作先验平滑。
+**领域、模型与信号。** Qwen3-Coder-30B-A3B-Instruct，SWE-agent/ROCK，R2E-Gym 训练，SWE-bench Verified 评估。用工程化历史、动作签名合并 rollout，估计 $`\hat Q(s,a)-\hat V(s)`$，广播到动作片段 token，并采用 PPO clip。奖励还含合法动作与验证步骤奖励；稀疏节点用组成功率作先验平滑。
 
 **主对照与结果。**
 
@@ -100,9 +100,9 @@
 | ShellOps Hybrid，普通 harness | 21.9 | GSPO 11.3 |
 | AgentBench-OS，普通 harness | 58.6 | GSPO **61.4** |
 | ShellOps-Pro，H=10，普通 harness | 25.3 | GiGPO **25.7** |
-| ShellOps-Pro，H=10，双方使用 \(\sigma\)-Reveal | 31.1 | GiGPO **33.9** |
+| ShellOps-Pro，H=10，双方使用 $`\sigma`$-Reveal | 31.1 | GiGPO **33.9** |
 
-\(\sigma\)-Reveal 是**推理时观察上下文改变**。最后一行是必要的同 harness 对照，不能把 A³+\(\sigma\)-Reveal 对普通 baseline 的差额全部归因于训练信用。表 4 中，去掉树项后 Hybrid 也没有下降：22.0 对完整方法 21.9。[arxiv.org](https://arxiv.org/html/2605.08013v1?utm_source=chatgpt.com)
+$`\sigma`$-Reveal 是**推理时观察上下文改变**。最后一行是必要的同 harness 对照，不能把 A³+$`\sigma`$-Reveal 对普通 baseline 的差额全部归因于训练信用。表 4 中，去掉树项后 Hybrid 也没有下降：22.0 对完整方法 21.9。[arxiv.org](https://arxiv.org/html/2605.08013v1?utm_source=chatgpt.com)
 
 **预算与 seed。** 名义数据、rollout 设置匹配；存在 KL 早停，实际总训练量不完全相同。未报告多训练 seed。局部 advantage 计算很轻，但不构成端到端成本匹配。
 
@@ -126,7 +126,7 @@
 
 受控比较保持 backbone、训练数据、浏览接口、终局奖励和评估协议一致。这里报告的提高是实际终局评估成绩；**用于训练的中间分数却不是当前策略继续执行后成功的 Monte Carlo 概率**。[arxiv.org](https://arxiv.org/pdf/2607.13988?utm_source=chatgpt.com)
 
-**反例与预算。** 图 5 某个较强传播设置降到 **28.9**，低于 GRPO 的 30.0；但图中 \(K\) 与权重标签存在互换问题，作者代码也注明了这一点，因此不把该数强行对应到某个具体超参。受控消融为单训练 run，未提供完整 GPU 小时成本。[arxiv.org](https://arxiv.org/pdf/2607.13988?utm_source=chatgpt.com)
+**反例与预算。** 图 5 某个较强传播设置降到 **28.9**，低于 GRPO 的 30.0；但图中 $`K`$ 与权重标签存在互换问题，作者代码也注明了这一点，因此不把该数强行对应到某个具体超参。受控消融为单训练 run，未提供完整 GPU 小时成本。[arxiv.org](https://arxiv.org/pdf/2607.13988?utm_source=chatgpt.com)
 
 **不成立的外推。** 更早按训练步数收敛不等于更便宜；似然增量不等于去除了续写噪声。作者公开版本还明确说明 seed、步数和部分运行配置属于重建默认值，不能当作原始运行记录。长补丁、多个等价答案及开放式输出的迁移也未得到该论文验证。
 
@@ -177,7 +177,7 @@
 
 **预算与 seed。** 主对照使用相同名义 batch、组大小及长度设置；未报告多训练 seed。图 10 报告从较大组改用小组后，TIR 总生成 token 可降低 **68.32%** 并维持相近成绩；这项结果不等于已经对所有强 baseline 完成等墙钟比较。[arxiv.org](https://arxiv.org/html/2602.07078v2?utm_source=chatgpt.com)
 
-**不成立的外推。** “最优”推导依赖近似假设；实际组内加权 baseline 包含当前样本，论文承认有限组大小下的 \(O(1/N)\) 偏差。其方差诊断也使用代理量。不能由此认证早期工具动作的语义贡献，或宣称整个实现严格无偏。[arxiv.org](https://arxiv.org/html/2602.07078v2?utm_source=chatgpt.com)
+**不成立的外推。** “最优”推导依赖近似假设；实际组内加权 baseline 包含当前样本，论文承认有限组大小下的 $`O(1/N)`$ 偏差。其方差诊断也使用代理量。不能由此认证早期工具动作的语义贡献，或宣称整个实现严格无偏。[arxiv.org](https://arxiv.org/html/2602.07078v2?utm_source=chatgpt.com)
 
 ---
 
@@ -188,7 +188,7 @@
 **判定：** 训练正例，伴随可靠性和域范围边界。  
 **阅读：** 方法/附录；重点 §2–6、附录 A、B.2/B.5/B.7/B.8。
 
-**领域、模型与信号。** Qwen3-4B-Instruct-2507，数学 agent 团队。固定前缀，采样替代消息并真实续写到终局，以其他替代动作的平均终奖作 LOO baseline。主训练把 8 个终局 rollout 组织为 \(2\times4\) 树，无步骤 judge 或 critic。
+**领域、模型与信号。** Qwen3-4B-Instruct-2507，数学 agent 团队。固定前缀，采样替代消息并真实续写到终局，以其他替代动作的平均终奖作 LOO baseline。主训练把 8 个终局 rollout 组织为 $`2\times4`$ 树，无步骤 judge 或 critic。
 
 | MATH500，512-token 设置 | 准确率%，5 个训练 seed |
 |---|---:|
@@ -289,19 +289,19 @@
 
 ### 4.1 条件平均为什么可能改善信用——即使没有步骤标签
 
-令 \(h\) 为动作前历史，\(a\) 为当前动作，\(G\) 为后续实际终奖，\(z=\nabla_\theta\log\pi_\theta(a\mid h)\)。在策略固定、续写分布正确、baseline 满足条件独立要求时：
+令 $`h`$ 为动作前历史，$`a`$ 为当前动作，$`G`$ 为后续实际终奖，$`z=\nabla_\theta\log\pi_\theta(a\mid h)`$。在策略固定、续写分布正确、baseline 满足条件独立要求时：
 
-\[
+```math
 \mathbb E\!\left[z\bigl(G-b(h)\bigr)\mid h,a\right]
 =
 z\bigl(Q^\pi(h,a)-b(h)\bigr).
-\]
+```
 
-这说明：**对真实续写取条件期望，可以去除这个单步梯度项中条件于 \(h,a\) 后的结局噪声。** 不需要人工步骤标签。
+这说明：**对真实续写取条件期望，可以去除这个单步梯度项中条件于 $`h,a`$ 后的结局噪声。** 不需要人工步骤标签。
 
 但有四个边界：
 
-- \(Q^\pi(h,a)\) 是在指定下游策略下的成功价值，不是步骤的普遍语义因果贡献。
+- $`Q^\pi(h,a)`$ 是在指定下游策略下的成功价值，不是步骤的普遍语义因果贡献。
 - 有限次 Monte Carlo 只能近似该期望，计算预算有限时仍可能排序不可靠。
 - 对不同步骤分别使用不同条件信息，单项方差下降**不能自动推出整条轨迹梯度和的方差下降**，因为跨步骤协方差也会改变。
 - 共享树会改变采样相关性及成本；加入 PPO clip 后，还需要分析实际训练目标。
@@ -310,20 +310,20 @@ C3 对“可恢复条件状态”和独立续写的要求，正体现了这里�
 
 ### 4.2 history baseline 与动作相关控制变量不是同一个对象
 
-动作前 baseline 的关键性质是：给定 \(h\)，不能通过当前样本拟合或输入路径暗中依赖当前动作。它能消除历史难度差异，但不会直接把一次失败续写替换成该动作的平均结局。
+动作前 baseline 的关键性质是：给定 $`h`$，不能通过当前样本拟合或输入路径暗中依赖当前动作。它能消除历史难度差异，但不会直接把一次失败续写替换成该动作的平均结局。
 
-若采用动作相关控制变量 \(c(h,a)\)，保持原始策略梯度期望需要补偿：
+若采用动作相关控制变量 $`c(h,a)`$，保持原始策略梯度期望需要补偿：
 
-\[
+```math
 \widehat g
 =
 z(h,a)\,[G-c(h,a)]
 +
 \mathbb E_{a'\sim\pi(\cdot\mid h)}
 \!\left[z(h,a')c(h,a')\right].
-\]
+```
 
-这里将 \(c\) 的参数视为固定；补偿项不能漏掉，也不能只对第一项做不一致的缩放。精确求和、解析积分或额外无偏采样的计算代价又各不相同。Mirage 的负面结果说明，**公式有补偿项不代表具体实现就完成了相同补偿，更不代表计算最划算**。[proceedings.mlr.press](https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf?utm_source=chatgpt.com)
+这里将 $`c`$ 的参数视为固定；补偿项不能漏掉，也不能只对第一项做不一致的缩放。精确求和、解析积分或额外无偏采样的计算代价又各不相同。Mirage 的负面结果说明，**公式有补偿项不代表具体实现就完成了相同补偿，更不代表计算最划算**。[proceedings.mlr.press](https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf?utm_source=chatgpt.com)
 
 经典 [COMA](https://www.cs.ox.ac.uk/people/shimon.whiteson/pubs/foersteraaai18.pdf) 确有训练证据：集中 critic 对某个 agent 的动作边缘化，形成反事实 baseline。但原 StarCraft 实验含每步伤害和击杀奖励，且动作可枚举；它不是仅终奖长文本工具动作的直接迁移证据。此处阅读层级为方法/实验。[cs.ox.ac.uk](https://www.cs.ox.ac.uk/people/shimon.whiteson/pubs/foersteraaai18.pdf?utm_source=chatgpt.com)
 
@@ -344,13 +344,13 @@ z(h,a)\,[G-c(h,a)]
 
 可以直接检查的势函数恒等式是：
 
-\[
+```math
 F_t=\gamma\Phi(h_{t+1})-\Phi(h_t)
 \quad\Longrightarrow\quad
 \sum_{t=0}^{T-1}\gamma^tF_t
 =
 -\Phi(h_0)+\gamma^T\Phi(h_T).
-\]
+```
 
 因此，需要先规定要保持什么，以及初末边界如何处理。**总回报保持、最优策略保持、梯度期望保持、降低方差，是不同性质。** 有限窗口传播、按 turn 重加权、随机标准化和额外终局填充，不会仅因局部出现“差分”就自动继承完整保持性质。
 
@@ -421,7 +421,7 @@ F_t=\gamma\Phi(h_{t+1})-\Phi(h_t)
 | OTB 式轻量梯度加权 | 前向信息构造 baseline 的实现思路 | 组大小偏差、长度归约、clip 与实现成本 | token 方差代理等于工具步骤语义信用 |
 | TRACE 式答案似然差 | 已知短答案下的可计算进展代理 | 多个等价答案、长补丁、参考模型依赖 | forced-answer likelihood 等于实际 terminal success 条件概率 |
 | RUDDER／动作相关控制变量／difference rewards | 重分配、补偿和反事实参照的形式化要求 | 辅助模型、默认动作含义、续写与反向成本 | 在目标领域以轻量方式稳定优于简单 baseline |
-| Group→Game→势函数 | 先规定保持性质；检查望远镜项和终点边界 | 信用构件到 \(\Phi\) 的映射及实际损失一致性 | 整条组合已被验证有效，或已有结果足以作 PASS/KILL 判断 |
+| Group→Game→势函数 | 先规定保持性质；检查望远镜项和终点边界 | 信用构件到 $`\Phi`$ 的映射及实际损失一致性 | 整条组合已被验证有效，或已有结果足以作 PASS/KILL 判断 |
 
 **剩余证据缺口只有三项：**
 

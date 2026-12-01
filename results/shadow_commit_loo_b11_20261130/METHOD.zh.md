@@ -6,10 +6,10 @@
 
 Caption v5.1 仍由同一模型自然决定 locate、re_examine、fallback、commit 等行为并生成实际裁图坐标；不改推理接口，不新增行为头，不强制自然轨迹的词。每题独立 G=8 完整采样，严格规则终答分数 Y∈{0,1}。标准 GRPO 在有效根组上计算：
 
-$$
+```math
 A_i^{\rm GRPO}=\frac{Y_i-\bar Y_g}{\sigma_g+\epsilon},\quad
 \sigma_g=\mathrm{std}_{\rm sample}(\{Y_j:j\in g_{\rm valid}\}),\quad\epsilon=10^{-6}.
-$$
+```
 
 这会让一次真正有用的观察因后面答错而受到整轨负信号，也可能强化已经足够可答之后的冗余观察。Shadow Commit 的参照不是“框对不对”，而是**在自然下一轮动作之前，同一个已经获得的观察历史上，若此时要求提交答案，能否答对**。
 
@@ -17,13 +17,13 @@ $$
 
 对有效自然混合根组中实际到达的第 t 轮，在动作生成前的真实历史 h_{i,t} 上，用同一 rollout policy、同一已给图像和文本，补入协议前缀 `<think>\nStep t | commit\n`，进行一次 K=1、temperature=0、top-p=1 的 greedy 立即作答。探针有独立严格评分器：
 
-$$
+```math
 S_{i,t}=\begin{cases}
 1 & \text{合法且答对},\\
 0 & \text{合法但答错},\\
 \bot & \text{非法、截断、解析失败或无可用上下文}.
 \end{cases}
-$$
+```
 
 首轮 S_{i,1}=0 为实现约定，无首轮探针，不表示首轮真的一定不可答。深轮探针复用自然历史的已有图像，每次没有新裁图；输入仍交给 vLLM，多模态预填充、缓存和实际 ViT 重算量不能仅由逻辑 token 数推断。生成预算 cap=min(640−header tokens, 剩余上下文−header tokens)，无有效预算记缺测。GT 仅进入规则评分器，不送入生成。探针及环境 token 不贡献 actor loss。记录的 `shadow_probe.py` 是实际运行代码快照。
 
@@ -31,9 +31,9 @@ $$
 
 定义净收益：
 
-$$
+```math
 \Delta_{i,t}=Y_i-S_{i,t}.
-$$
+```
 
 | S | Y | Δ | 观测含义（非因果标签） |
 |---:|---:|---:|---|
@@ -48,11 +48,11 @@ $$
 
 令 R_{g,t} 为同一根题组、同一自然轮内实际到达且有有效策略 token 的成员，m=|R|。所有该组轮 S 都合法且 m≥2 时，用完整 Δ 的其它成员均值替代原优势：
 
-$$
+```math
 \bar\Delta_{-i,t}=\frac{\sum_{j\in R,j\ne i}\Delta_{j,t}}{m-1},\qquad
 \widetilde A_{i,t}=\frac{\Delta_{i,t}-\bar\Delta_{-i,t}}{\sigma_g+10^{-6}}
 =\frac{m\Delta_{i,t}-\sum_{j\in R}\Delta_{j,t}}{(m-1)(\sigma_g+10^{-6})}.
-$$
+```
 
 - 分母沿用**根组严格 Y 的样本标准差**，而非活跃深轮 Δ 的 std。
 - 不先按 S 分层中心化，也不使用全部八个根成员填补未到达的深轮。

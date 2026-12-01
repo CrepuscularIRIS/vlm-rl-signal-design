@@ -22,18 +22,18 @@
 
 **Condition Continue（CCD / CAS）：** 同一原图、同问题、相同工具与预算，预设两个受控可见状态 h⁻（证据缺失、固定参考有效错且可救回）及 h⁺（足够清晰、固定参考对）。C 表示成功新裁图，T 表示请求（含非法），Y 表示严格正确。固定家族分母 N。
 
-$$
+```math
 CCD=\frac1N\sum_i(C_i^- - C_i^+),\qquad
 CAS=\frac1N\sum_i\mathbb1[Y_i^-=1,Y_i^+=1,C_i^-=1,T_i^+=0].
-$$
+```
 
 严格 CAS_geo 附加预定几何覆盖/采样改善条件。几何不等于真正读懂；亦报两态 direct/active 准确率、执行率与完成率。若强模型在低清已经能直接答对，CAS不等于总体能力上限。
 
 **Selective Evidence Update（SEU）：** 同图两个可核字段 A、B；早期历史已确立A、新交付B视图。Clean/C 无旧B，W 给出错误B，K 给出正确B；omit-A / W-low 用于核验缺旧、新证据。J_i^u=1{该臂两个字段均正确}：
 
-$$
+```math
 SEU=\frac1N\sum_i J_i^C J_i^W J_i^K.
-$$
+```
 
 同时报 W 保持A、修正B，K保持两事实。采用规则评分，不用外部 Judge；受控历史不等价于模型自然隐思路或长程记忆。
 

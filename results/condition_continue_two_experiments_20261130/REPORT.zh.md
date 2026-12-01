@@ -84,3 +84,5 @@ Exp1 B11：4408/8296 vs GRPO 4469/8296，同题 825 改对、886 改错，净 �
 [Behavior Testbeds 设计、现有实测、最新候选与冻结状态](../behavior_testbeds_20261130/REPORT.zh.md)。
 
 [历史个人推导全集与门控/执行设计复盘](../../personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。
+
+统一阅读正文：[个人推导发现、定理、公式与设计](../../personal-derivations/CORE_DERIVATIONS.zh.md)。

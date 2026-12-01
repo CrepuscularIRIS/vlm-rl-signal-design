@@ -6,16 +6,16 @@
 
 同题 G>1 条轨迹，Ri 只依赖 τi。把每条轨迹的选择作为一个分析博弈的坐标，令
 
-\[
+```math
 u_i=R_i-\frac1G\sum_jR_j,
 \qquad \Psi=\frac{G-1}{G}\sum_jR_j.
-\]
+```
 
 固定其他轨迹，只改变第 i 条，则
 
-\[
+```math
 \Delta_i u_i=\frac{G-1}{G}\Delta_iR_i=\Delta_i\Psi.
-\]
+```
 
 这满足 [Monderer–Shapley 的 exact potential 定义](https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf)。它是一个明确数学对象，超出了“看起来有竞争”的比喻。
 
@@ -27,10 +27,10 @@ u_i=R_i-\frac1G\sum_jR_j,
 
 [Ng–Harada–Russell 1999](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf)所给势差，在匹配折扣及边界条件下满足
 
-\[
+```math
 F_t=\gamma\Phi(h_{t+1})-\Phi(h_t),\qquad
 \sum_t\gamma^tF_t=-\Phi(h_0)+\gamma^T\Phi(h_T).
-\]
+```
 
 这里的价值首先是约束辅助信号的构造空间：不能因为一个中间评分看似合理，就直接让策略追逐它。保持原最优策略、保持梯度均值、降低估计方差、有限训练更好，是不同的后续命题。
 

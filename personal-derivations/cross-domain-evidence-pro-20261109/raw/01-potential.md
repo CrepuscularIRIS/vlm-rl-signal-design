@@ -32,7 +32,7 @@
 **原论文：** [arXiv:2611.02404v1](https://arxiv.org/html/2611.02404v1)
 
 - **领域、模型与机制：** 非工具 LLM；Qwen3.5-9B、LoRA。共享 policy 采样一组回答，以删除自身样本后重算的群组效用构造 difference baseline，补回其他样本奖励受自身影响产生的外部性。特定目标使用文中的等价独立基线。
-- **主对照与结果：** 同 rollout 预算下，GlobalOpinionQA、\(K=2\) 的分布平方误差：GRPO **0.491**，Team-GRPO **0.081**。NoveltyBench 的群组 utility **3.44→4.61**，但首样本质量 **9.04→8.51**：群组收益与单样本收益并不相同。[arxiv.org](https://arxiv.org/html/2611.02404v1?utm_source=chatgpt.com)
+- **主对照与结果：** 同 rollout 预算下，GlobalOpinionQA、$`K=2`$ 的分布平方误差：GRPO **0.491**，Team-GRPO **0.081**。NoveltyBench 的群组 utility **3.44→4.61**，但首样本质量 **9.04→8.51**：群组收益与单样本收益并不相同。[arxiv.org](https://arxiv.org/html/2611.02404v1?utm_source=chatgpt.com)
 - **预算／seed：** 配对奖励的校正只增算术，不增评分调用；原开放生成奖励仍使用 8B reward model 和嵌入。整组 judge 型奖励需要额外调用。NoveltyBench **3 个训练 seed**，GlobalOpinionQA 另有多 seed 附表。
 - **判定与阅读：** **混合；真实非工具 LLM 训练。全文**，重点 §2–4、附录 A/B/E/I。
 - **不成立的外推：** 无偏结论针对线性、on-policy 估计器；主 LLM 实验采用单次更新、固定归一化等受控设置。不能推广为通常多 epoch、标准差归一化和 clipping 后的完整 GRPO 保持定理，也不能把共享神经 policy 的任意驻点称作 Nash 均衡。[arxiv.org](https://arxiv.org/html/2611.02404v1?utm_source=chatgpt.com)
@@ -133,9 +133,9 @@
 **原论文：** [AAMAS 官方 PDF](https://www.ifaamas.org/Proceedings/aamas2012/papers/2C_3.pdf)
 
 - **领域、模型与机制：** 表格 Q-learning、迷宫及双智能体协调 toy；使用
-  \[
+  ```math
   F(s,t,s',t')=\gamma\Phi(s',t')-\Phi(s,t).
-  \]
+  ```
   势可以随时间变化，关键是被抵消的中间项使用一致的取值。
 - **主对照与结果：** 迷宫中随机或反向势最终仍达到 **41 步**最优，但比不 shaping 学得更慢。多智能体部分保持 Nash 均衡集合，但最终学到哪个均衡可以变化。[ifaamas.org](https://www.ifaamas.org/Proceedings/aamas2012/papers/2C_3.pdf?utm_source=chatgpt.com)
 - **预算／seed：** 迷宫同 **1000 episodes×100 独立运行**；协调任务同 **500 episodes×100 运行**。计算便宜，但没有现代 LLM 成本证据。
@@ -161,25 +161,25 @@
 
 **博弈势**作用于玩家或轨迹的联合配置：
 
-\[
+```math
 u_i(a_i',a_{-i})-u_i(a_i,a_{-i})
 =
 \Psi(a_i',a_{-i})-\Psi(a_i,a_{-i}).
-\]
+```
 
-它要求单方效用变化与联合势变化一致。共同利益效用 \(u_i=\Psi\)，或减去与自身动作无关的基线，可以满足这一结构；但**选择哪个 \(\Psi\)** 本身仍可能改变研究目标。经典出处是 Monderer–Shapley 的 *Potential Games*，本次核查其定义与理论部分。[people.csail.mit.edu](https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf?utm_source=chatgpt.com)
+它要求单方效用变化与联合势变化一致。共同利益效用 $`u_i=\Psi`$，或减去与自身动作无关的基线，可以满足这一结构；但**选择哪个 $`\Psi`$** 本身仍可能改变研究目标。经典出处是 Monderer–Shapley 的 *Potential Games*，本次核查其定义与理论部分。[people.csail.mit.edu](https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf?utm_source=chatgpt.com)
 
 **时间状态势**作用于单条轨迹的状态或历史：
 
-\[
+```math
 F_t=\gamma\Phi(h_{t+1})-\Phi(h_t),\qquad
 \sum_{t=0}^{T-1}\gamma^tF_t
 =\gamma^T\Phi(h_T)-\Phi(h_0).
-\]
+```
 
-有限截断时必须处理末项。尤其在终止时间可变、\(\gamma<1\) 时，所有终态取同一个**非零**势，也不自动消除策略依赖。[people.eecs.berkeley.edu](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf?utm_source=chatgpt.com)
+有限截断时必须处理末项。尤其在终止时间可变、$`\gamma<1`$ 时，所有终态取同一个**非零**势，也不自动消除策略依赖。[people.eecs.berkeley.edu](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf?utm_source=chatgpt.com)
 
-**用群组估计的状态势**则形如 \(\widehat{\Phi}(h;\mathcal G)\)：数据来源是多轨迹，函数评价对象仍是状态或历史。它不会因为用了 group 就自动成为联合博弈势。若估计又使用本样本的未来回报，需要另查统计依赖；**停止自动微分不等于消除这种依赖**。这是把群组统计接入保持性论证时必须单独处理的连接。
+**用群组估计的状态势**则形如 $`\widehat{\Phi}(h;\mathcal G)`$：数据来源是多轨迹，函数评价对象仍是状态或历史。它不会因为用了 group 就自动成为联合博弈势。若估计又使用本样本的未来回报，需要另查统计依赖；**停止自动微分不等于消除这种依赖**。这是把群组统计接入保持性论证时必须单独处理的连接。
 
 共享 policy 的多个 rollout 也不是实际独立学习的玩家。可以引入虚拟玩家来分析联合采样梯度，再令参数相同；这不赋予每条 rollout 独立策略参数。DAC 恰好属于另一种情况：两个角色有独立 LoRA、顺序交互，因此不能直接套用 i.i.d. 群组样本的删除基线论证。[arxiv.org](https://arxiv.org/html/2611.02404v1?utm_source=chatgpt.com)
 

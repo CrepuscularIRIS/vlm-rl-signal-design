@@ -41,40 +41,40 @@
 
 令任务为 x，动作前完整历史为 h_t，实际输入或压缩表示为 z_t=f(h_t)。一条轨迹为
 
-\[
+```math
 \tau=(h_0,a_0,o_1,h_1,\ldots,a_{T-1},o_T,\text{answer}),
 \qquad h_{t+1}=(h_t,a_t,o_{t+1}).
-\]
+```
 
-策略为 \(\pi_\theta\)，原任务终奖为 R，基本目标为
+策略为 $`\pi_\theta`$，原任务终奖为 R，基本目标为
 
-\[
+```math
 J(\theta)=\mathbb E_{\tau\sim\pi_\theta}[R(\tau)].
-\]
+```
 
 在环境与奖励没有额外参数依赖、所有策略随机选择均计入、求导与积分可交换等条件下，
 
-\[
+```math
 \nabla J
 =\mathbb E\!\left[R\sum_t s_t\right],
 \qquad s_t=\nabla_\theta\log\pi_\theta(a_t\mid h_t).
-\]
+```
 
 回答采样和停止选择如可学习，也须包含在这个 score 中。若实际策略只看 z_t，不能假设 z_t 充分或 Markov。
 
 同题 G 条轨迹原始回报为 R_i。常见轨迹组信号形如
 
-\[
+```math
 A_i=\frac{R_i-\bar R}{\sigma_R+\varepsilon},
 \qquad \bar R=\frac1G\sum_jR_j.
-\]
+```
 
 实际更新还包括：哪些组进入更新、token mask、长度归约、重要性比、clip 与 KL。我们讨论的简单 score 恒等式不自动覆盖整个 trainer。
 
 请明确区分：
 
-- 动作在固定下游策略下的价值 \(Q^\pi(h,a)\)；
-- 证据集合的结果价值 \(v(S)\)；
+- 动作在固定下游策略下的价值 $`Q^\pi(h,a)`$；
+- 证据集合的结果价值 $`v(S)`$；
 - 删除某观察后的输入必要性或干预效应；
 - 对标准答案做 teacher-forcing 的似然；
 - 语义事实正确性；
@@ -90,76 +90,76 @@ A_i=\frac{R_i-\bar R}{\sigma_R+\varepsilon},
 
 在 G>1、每条原始回报只依赖自身轨迹、固定其他轨迹的简化分析博弈中，定义
 
-\[
+```math
 u_i=R_i-\frac1G\sum_jR_j,
 \qquad
 \Psi=\frac{G-1}{G}\sum_jR_j.
-\]
+```
 
 单方改变第 i 条轨迹时：
 
-\[
+```math
 \Delta_i u_i
 =\frac{G-1}{G}\Delta_iR_i
 =\Delta_i\Psi.
-\]
+```
 
 例如 G=3，回报从 (0,1,0) 变成 (1,1,0)：第一条相对效用从 -1/3 变为 1/3，增量为 2/3，组势增量也为 2/3。所有 u_i 加起来为0，不妨碍存在非恒定势；势比较的是单方偏离。
 
 关键疑问：
 
 1. 这是否主要是奖励可分离模型的重写？除帮助理解外，提供什么新约束、局部信息或算法？
-2. 共享同一个 \(\theta\) 的多个 rollout 并非独立更新的玩家。单方势差怎样接到共享参数的联合 score？
+2. 共享同一个 $`\theta`$ 的多个 rollout 并非独立更新的玩家。单方势差怎样接到共享参数的联合 score？
 3. 若奖励依赖整个 group，例如覆盖、多样性、组预算或相互依赖证据，必须重新算外部性。
 
-若 \(r_j=r_j(\tau_{1:G})\)，所选群组目标为
+若 $`r_j=r_j(\tau_{1:G})`$，所选群组目标为
 
-\[
+```math
 J_G(\theta)=\mathbb E\!\left[\frac1G\sum_jr_j(\tau_{1:G})\right],
-\]
+```
 
 其梯度包含
 
-\[
+```math
 \nabla J_G
 =\mathbb E\!\left[
 \left(\frac1G\sum_jr_j\right)
 \left(\sum_i\nabla_\theta\log p_\theta(\tau_i)\right)
 \right].
-\]
+```
 
-这里其他样本的 reward 也可能依赖 \(\tau_i\)，于是“扣其他样本均值是动作无关 baseline”的论证失效。请结合 Team-GRPO 等近邻独立核查，区分**校正所选群组目标梯度**与**保持原终奖目标**。不能为了获得合作结构就悄悄把目标换成群组多样性。
+这里其他样本的 reward 也可能依赖 $`\tau_i`$，于是“扣其他样本均值是动作无关 baseline”的论证失效。请结合 Team-GRPO 等近邻独立核查，区分**校正所选群组目标梯度**与**保持原终奖目标**。不能为了获得合作结构就悄悄把目标换成群组多样性。
 
 ### B. PBRS：我们真正喜欢的是构造范式
 
 经典时间势差为
 
-\[
+```math
 F_t=\gamma\Phi(h_{t+1})-\Phi(h_t).
-\]
+```
 
 匹配时钟与折扣后：
 
-\[
+```math
 \sum_{t=0}^{T-1}\gamma^tF_t
 =-\Phi(h_0)+\gamma^T\Phi(h_T).
-\]
+```
 
 同起点、终端势为0时，完整回报仅共同平移。若只将它加到每条轨迹完整回报，再做 group 中心化，新增量会消失。
 
 但局部 return-to-go 在相同条件下可写为
 
-\[
+```math
 G'_t=G_t-\Phi(h_t),
-\]
+```
 
-首先表现为动作前 baseline。它可以改变估计与学习过程，但不自动提供新语义信息或新的信用定义。若 \(\Phi\) 来自本样本未来回报、随机group统计或在线拟合，合法性需另查。
+首先表现为动作前 baseline。它可以改变估计与学习过程，但不自动提供新语义信息或新的信用定义。若 $`\Phi`$ 来自本样本未来回报、随机group统计或在线拟合，合法性需另查。
 
 请分别定义三种势：
 
-- 联合轨迹／博弈配置上的 \(\Psi\)；
-- 单条历史上的时间势 \(\Phi\)；
-- 用group数据估计的状态势 \(\widehat\Phi(h;\mathcal G)\)。
+- 联合轨迹／博弈配置上的 $`\Psi`$；
+- 单条历史上的时间势 $`\Phi`$；
+- 用group数据估计的状态势 $`\widehat\Phi(h;\mathcal G)`$。
 
 它们不能因同名就合并。可变终止、非零终端势、截断、跨步骤不一致的势值、随机std、有限窗口回传和clip，也不能只凭望远镜式就获得完整保持保证。
 
@@ -169,26 +169,26 @@ G'_t=G_t-\Phi(h_t),
 
 对动作前历史 h 与动作 a，定义
 
-\[
+```math
 Q^\pi(h,a)=\mathbb E[R\mid h,a],
 \qquad
 V^\pi(h)=\mathbb E[R\mid h].
-\]
+```
 
 真实条件平均可以去掉单个 score 项中，固定 h,a 后的续写随机性。它不要求人工步骤标签；但多个步骤的协方差改变后，不能仅凭单项改善就声称整条梯度和方差降低。
 
-将一次动作及其响应合为一个信息步骤，取过滤 \(\mathcal F_t\) 和
+将一次动作及其响应合为一个信息步骤，取过滤 $`\mathcal F_t`$ 和
 
-\[
+```math
 M_t=\mathbb E[R\mid\mathcal F_t],
 \qquad \Delta M_t=M_t-M_{t-1}.
-\]
+```
 
 在适当可测性、可积性及采样条件下，score 的条件零均值消去过去项，真实创新的条件零均值消去未来项，得到
 
-\[
+```math
 \mathbb E[s_tR]=\mathbb E[s_t\Delta M_t].
-\]
+```
 
 这里固定采样策略进行估计量分析，M、Q作为数值系数处理，不额外反传它们对参数的导数；若把预测器辅助损失也传回actor，属于另一条优化路径。
 
@@ -208,18 +208,18 @@ M_t=\mathbb E[R\mid\mathcal F_t],
 
 反例：若把所有 M1 错写为0，仍固定 M0=1/4、M2=R，增量仍逐路径相加为 R-1/4，但第一步增量恒为 -1/4，score乘它的均值变为0，丢掉真实梯度。
 
-若 \(\widehat M_t=M_t+e_t\)，只用局部差分的误差项含
+若 $`\widehat M_t=M_t+e_t`$，只用局部差分的误差项含
 
-\[
+```math
 \mathbb E[s_t(e_t-e_{t-1})],
-\]
+```
 
 冻结预测器不自动使它为0。把残差加回同一score前：
 
-\[
+```math
 (\widehat M_t-\widehat M_{t-1})+(R-\widehat M_t)
 =R-\widehat M_{t-1},
-\]
+```
 
 又退回动作前baseline。
 
@@ -227,48 +227,48 @@ M_t=\mathbb E[R\mid\mathcal F_t],
 
 ### D. 精确补偿的动作相关控制变量
 
-固定历史 h，令 \(s(a)=\nabla_\theta\log\pi_\theta(a\mid h)\)，合法且对目标采样满足所需独立条件的代理为 q(h,a)。构造
+固定历史 h，令 $`s(a)=\nabla_\theta\log\pi_\theta(a\mid h)`$，合法且对目标采样满足所需独立条件的代理为 q(h,a)。构造
 
-\[
+```math
 \widehat g_q=s(A)[R-q(h,A)]
 +\sum_a\pi_\theta(a\mid h)s(a)q(h,a).
-\]
+```
 
 于是
 
-\[
+```math
 \mathbb E[\widehat g_q\mid h]=\mathbb E[s(A)R\mid h].
-\]
+```
 
-补回的是向量 \(\mathbb E[sq]\)，不是标量 \(\mathbb E[q]\)。
+补回的是向量 $`\mathbb E[sq]`$，不是标量 $`\mathbb E[q]`$。
 
 三动作完整小例子：等概率动作的回报为 (1,0,0)，用三个softmax logits。score分别为
 
-\[
+```math
 s_1=(2,-1,-1)/3,\quad
 s_2=(-1,2,-1)/3,\quad
 s_3=(-1,-1,2)/3.
-\]
+```
 
-原均值 \(\mu=(2,-1,-1)/9\)。若 q=R，采样残差为0，每次加回同一个 \(\mu\)；若 q=R/2，均值仍保持；若 q=-R，均值仍保持但方差增大。以 \(\mathbb E\|g-\mathbb Eg\|^2\) 度量，教学值分别为：原更新4/27、q=R时0、q=R/2时1/27、q=-R时16/27。该特定例子最佳标量baseline的方差为2/27。
+原均值 $`\mu=(2,-1,-1)/9`$。若 q=R，采样残差为0，每次加回同一个 $`\mu`$；若 q=R/2，均值仍保持；若 q=-R，均值仍保持但方差增大。以 $`\mathbb E\|g-\mathbb Eg\|^2`$ 度量，教学值分别为：原更新4/27、q=R时0、q=R/2时1/27、q=-R时16/27。该特定例子最佳标量baseline的方差为2/27。
 
 单一Bernoulli下，动作相关代理加精确补偿可逐样本等价为普通baseline，故两动作图不能证明新增结构。
 
 与合法参考 b 组合的局部式是
 
-\[
+```math
 g_{it}=s_{it}[R_i-b_{-i}(h_{it})-q(h_{it},a_{it})]
 +\sum_a\pi(a\mid h_{it})s(a)q(h_{it},a).
-\]
+```
 
 一个梯度上升surrogate为
 
-\[
+```math
 L=\operatorname{sg}[R-b-q(A)]\log\pi_\theta(A\mid h)
 +\sum_a\pi_\theta(a\mid h)\operatorname{sg}[q(h,a)].
-\]
+```
 
-要保留第二项对 \(\pi\) 的导数。代理可以不准，但补偿必须正确；不能用当前轨迹未来R拟合自己，detach不等于统计独立。
+要保留第二项对 $`\pi`$ 的导数。代理可以不准，但补偿必须正确；不能用当前轨迹未来R拟合自己，detach不等于统计独立。
 
 最低成本设想是已有真实小菜单或穷尽互斥token类别。自由文本工具调用的支持不能被几个手写命令冒充；top-k重归一化会漏尾部。类别代理也不等于整个宏动作的Q。
 
@@ -284,56 +284,56 @@ L=\operatorname{sg}[R-b-q(A)]\log\pi_\theta(A\mid h)
 
 ### F. 探索：完整合法计划、互补性与STOP
 
-先定义在相同预算与回答器下可执行的计划族 \(\mathcal P(h)\)，包括STOP、定位→读取、条件第二次观察与失败fallback。依赖定位返回变量的读取，单独执行可能未定义，不能把缺失分支当0。
+先定义在相同预算与回答器下可执行的计划族 $`\mathcal P(h)`$，包括STOP、定位→读取、条件第二次观察与失败fallback。依赖定位返回变量的读取，单独执行可能未定义，不能把缺失分支当0。
 
 固定执行器时，
 
-\[
+```math
 Q_p(h)=\mathbb E[R\mid h,\text{执行完整计划 }p].
-\]
+```
 
 小例子：STOP成功率0.5；定位单独不改善作答，但定位→读取可达0.9。在两次调用硬预算内应比较完整计划；若另定义每次成本0.05的软目标，则计划净值0.8。软成本是目标设计，不能默认原任务就有该惩罚。
 
 直接router方案：
 
-\[
+```math
 J(\psi\mid h)=\sum_{p\in\mathcal P(h)}\rho_\psi(p\mid h)Q_p(h),
-\]
+```
 
-\[
+```math
 \nabla_\psi J
 =\mathbb E[(R-b(h))\nabla_\psi\log\rho_\psi(p\mid h)].
-\]
+```
 
 无需先训练value head；但新学到的是router，菜单与执行器能力仍限定上界。
 
-若用估值选择计划，族内一致误差为 \(\epsilon\)，贪心选择的族内损失不超过 \(2\epsilon\)。压缩输入为z，菜单缺口和特征损失还须另算：
+若用估值选择计划，族内一致误差为 $`\epsilon`$，贪心选择的族内损失不超过 $`2\epsilon`$。压缩输入为z，菜单缺口和特征损失还须另算：
 
-\[
+```math
 \delta_{\rm cover}
 =\mathbb E_h[V^*(h)-\max_pQ_p(h)],
-\]
+```
 
-\[
+```math
 \delta_{\rm feature}
 =\mathbb E_h\max_pQ_p(h)
 -\mathbb E_z\max_p\mathbb E[Q_p(h)\mid z].
-\]
+```
 
 在比较预算、合法菜单与可行性相容的条件下，
 
-\[
+```math
 \mathbb E[V^*(h)-Q_{\widehat p(z)}(h)]
 \le\delta_{\rm cover}+\delta_{\rm feature}+2\epsilon.
-\]
+```
 
 小MSE不等于一致界；不知菜单外价值时，不能把“所有试过的计划都失败”写成停止已最优。
 
 Möbius／合作博弈交互可在合法程序偏序上作分析：
 
-\[
+```math
 V(x)=\sum_{y\preceq x}m(y).
-\]
+```
 
 没有必要的累计分支值就不能反演出真实贡献。纯重分块也未必产生新监督。
 
@@ -347,30 +347,30 @@ V(x)=\sum_{y\preceq x}m(y).
 
 ATMS式最小形式化：
 
-设假设全集为A，规则为J，\(\mathrm{Cl}_J(E)\)为前向闭包，
+设假设全集为A，规则为J，$`\mathrm{Cl}_J(E)`$为前向闭包，
 
-\[
+```math
 NG=\min_{\subseteq}\{E\subseteq A:\bot\in\mathrm{Cl}_J(E)\},
-\]
+```
 
-\[
+```math
 L(x)=\min_{\subseteq}
 \{E\subseteq A:x\in\mathrm{Cl}_J(E),\ \bot\notin\mathrm{Cl}_J(E)\}.
-\]
+```
 
-当前采用假设为X时，只有 \(E\subseteq X\) 的支持可用；若X包含某个nogood，则当前context冲突。
+当前采用假设为X时，只有 $`E\subseteq X`$ 的支持可用；若X包含某个nogood，则当前context冲突。
 
 小例子：a且b推出q，c也推出q，q推出r，d推出非q，q且非q推出冲突。于是
 
-\[
+```math
 L(q)=L(r)=\{\{a,b\},\{c\}\},
 \quad L(\neg q)=\{\{d\}\},
 \quad NG=\{\{a,b,d\},\{c,d\}\}.
-\]
+```
 
 从X={a,b,c}撤回a后，q和r仍由c支持；再激活d得到冲突，但系统不知道c、d谁真。撤回c、d后没有q的支持，不等于q已被证伪。
 
-\(L(q)=\varnothing\)与 \(L(q)=\{\varnothing\}\) 也不同：后者表示无需假设即可支持。
+$`L(q)=\varnothing`$与 $`L(q)=\{\varnothing\}`$ 也不同：后者表示无需假设即可支持。
 
 最轻候选是tiny typed ledger：确定来源、已知变换与极少支持规则先记录，未知语义边保持未知。完整支持维护可能指数增长；截断会损失完备性。账本已撤回不等于actor上下文/KV自动忘掉旧错误。
 
@@ -379,7 +379,7 @@ L(q)=L(r)=\{\{a,b\},\{c\}\},
 ### H. 状态接口与其他备用构件
 
 1. **PSR／value equivalence：** 有限后续计划结果向量可定义任务相对可比状态；不能凭一个标量V相同就合并。两个状态的动作价值分别(1,0)、(0,1)，均匀策略下V均为0.5，但最优动作相反。测试族之外的充分性仍未知。
-2. **有限结果surrogate／信息瓶颈：** 固定分布与下游策略下，若 \(Q(h)=\mathbb E[R\mid h]\)、z=f(h)，可讨论Brier风险中的条件随机性、压缩与拟合误差；不能把其预测质量直接当动作因果价值。数据覆盖、漂移和actor实际采用另算。
+2. **有限结果surrogate／信息瓶颈：** 固定分布与下游策略下，若 $`Q(h)=\mathbb E[R\mid h]`$、z=f(h)，可讨论Brier风险中的条件随机性、压缩与拟合误差；不能把其预测质量直接当动作因果价值。数据覆盖、漂移和actor实际采用另算。
 3. **结局差分表示辅助：** 用真实结局对照构造表示目标，可能不加语义judge；但配对是否同条件、梯度是否到达可训练视觉参数，以及额外辅助反传怎样改变整体优化，都尚需具体化。
 4. **Fisher／噪声度量：** 共同固定PSD矩阵与按当前样本自适应的矩阵不同；正定性本身不能证明压的是噪声而非信号。只在有原任务噪声或KL/Fisher依据、导数成本可接受时保留。
 5. **Blackwell实验比较、主动实验、序贯检验、选择性预测：** 可帮助定义信息与决策价值，但未知条件似然和校准、相关观察、任务是否允许弃答都必须说明。

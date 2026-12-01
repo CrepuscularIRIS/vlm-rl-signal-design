@@ -1,6 +1,6 @@
 # VLM 多轮裁图 RL：学习信号设计
 
-**2026-11-30 · Personal Derivations 全集：** [公开完整推导索引（11月8–19日、31个经典对象）](personal-derivations/INDEX.zh.md) · [Condition Continue 设计复盘与门/执行公式](personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。保留历史相反方案及所有原31项登记；结合真实Exp1/2数据，区分理论恒等式、实际观测、待证伪解释和备选设计。
+**2026-11-30 · Personal Derivations 全集：** [统一阅读正文：发现、定理、公式及训练设计（11月8–19日、31项对象）](personal-derivations/CORE_DERIVATIONS.zh.md) · [原始材料索引](personal-derivations/INDEX.zh.md) · [Condition Continue 设计复盘与门/执行公式](personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。保留历史相反方案及所有原31项登记；结合真实Exp1/2数据，区分理论恒等式、实际观测、待证伪解释和备选设计。
 
 
 **2026-11-30 · Behavior Testbeds：** [v1–v5 设计、实测与冻结状态](results/behavior_testbeds_20261130/REPORT.zh.md)。v5 148候选（SEU43、Dual50、Fallback55），Dual/Fallback固定参考151次读数已结算，分别18/50、4/55符合本轮数值资格；SEU待核、正式面板未冻结。

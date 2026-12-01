@@ -41,40 +41,40 @@ Decompose "who decides the credit?" into three choices: **segmentation** of the 
 
 Let x denote the task, h_t the complete pre-action history, and z_t=f(h_t) the actual input or compressed representation. A trajectory is
 
-\[
+```math
 \tau=(h_0,a_0,o_1,h_1,\ldots,a_{T-1},o_T,\text{answer}),
 \qquad h_{t+1}=(h_t,a_t,o_{t+1}).
-\]
+```
 
-The policy is \(\pi_\theta\), the original terminal task reward is R, and the basic objective is
+The policy is $`\pi_\theta`$, the original terminal task reward is R, and the basic objective is
 
-\[
+```math
 J(\theta)=\mathbb E_{\tau\sim\pi_\theta}[R(\tau)].
-\]
+```
 
 Assuming no additional parameter dependence in the environment or reward, inclusion of all policy-randomized choices, and valid interchange of differentiation and integration,
 
-\[
+```math
 \nabla J
 =\mathbb E\!\left[R\sum_t s_t\right],
 \qquad s_t=\nabla_\theta\log\pi_\theta(a_t\mid h_t).
-\]
+```
 
 Answer sampling and stopping decisions must also be included in the score if they are learned. If the actual policy only sees z_t, do not assume that z_t is sufficient or Markov.
 
 For G trajectories of the same task, let their raw returns be R_i. A common trajectory-group signal has the form
 
-\[
+```math
 A_i=\frac{R_i-\bar R}{\sigma_R+\varepsilon},
 \qquad \bar R=\frac1G\sum_jR_j.
-\]
+```
 
 The actual update also depends on group admission, token masks, length reduction, importance ratios, clipping, and KL terms. The simple score-function identities discussed here do not automatically characterize the entire trainer.
 
 Distinguish explicitly:
 
-- The value of an action under a fixed downstream policy, \(Q^\pi(h,a)\).
-- The outcome value of an evidence set, \(v(S)\).
+- The value of an action under a fixed downstream policy, $`Q^\pi(h,a)`$.
+- The outcome value of an evidence set, $`v(S)`$.
 - Input necessity or an intervention effect after removing an observation.
 - The teacher-forced likelihood of a reference answer.
 - Semantic factual correctness.
@@ -90,76 +90,76 @@ Check the following derivations individually. Where something is wrong, provide 
 
 Consider a simplified analytical game with G>1, each raw return depending only on its own trajectory, and the other trajectories held fixed. Define
 
-\[
+```math
 u_i=R_i-\frac1G\sum_jR_j,
 \qquad
 \Psi=\frac{G-1}{G}\sum_jR_j.
-\]
+```
 
 For a unilateral change to trajectory i,
 
-\[
+```math
 \Delta_i u_i
 =\frac{G-1}{G}\Delta_iR_i
 =\Delta_i\Psi.
-\]
+```
 
 For example, with G=3, changing returns from (0,1,0) to (1,1,0) changes the first trajectory's relative utility from -1/3 to 1/3. Its increment is 2/3, as is the increment in the group potential. The fact that all u_i sum to zero does not rule out a nonconstant potential: the potential compares unilateral deviations.
 
 Key questions:
 
 1. Is this mainly a rewriting of a separable-reward model? Beyond interpretation, what new constraint, local information, or algorithm does it provide?
-2. Rollouts sharing the same \(\theta\) are not independently updated players. How does a unilateral potential difference connect to the joint score under shared parameters?
+2. Rollouts sharing the same $`\theta`$ are not independently updated players. How does a unilateral potential difference connect to the joint score under shared parameters?
 3. If rewards depend on the whole group—for example, through coverage, diversity, a shared budget, or interdependent evidence—the externalities must be recomputed.
 
-If \(r_j=r_j(\tau_{1:G})\), and the selected group objective is
+If $`r_j=r_j(\tau_{1:G})`$, and the selected group objective is
 
-\[
+```math
 J_G(\theta)=\mathbb E\!\left[\frac1G\sum_jr_j(\tau_{1:G})\right],
-\]
+```
 
 its gradient contains
 
-\[
+```math
 \nabla J_G
 =\mathbb E\!\left[
 \left(\frac1G\sum_jr_j\right)
 \left(\sum_i\nabla_\theta\log p_\theta(\tau_i)\right)
 \right].
-\]
+```
 
-Other samples' rewards may now depend on \(\tau_i\), invalidating the argument that subtracting the other samples' mean is an action-independent baseline. Independently examine nearby work such as Team-GRPO, and distinguish **correcting the gradient of a selected group objective** from **preserving the original terminal-reward objective**. Do not quietly replace the task objective with group diversity merely to obtain a cooperative structure.
+Other samples' rewards may now depend on $`\tau_i`$, invalidating the argument that subtracting the other samples' mean is an action-independent baseline. Independently examine nearby work such as Team-GRPO, and distinguish **correcting the gradient of a selected group objective** from **preserving the original terminal-reward objective**. Do not quietly replace the task objective with group diversity merely to obtain a cooperative structure.
 
 ### B. PBRS: What We Value Is the Construction Method
 
 The classical temporal potential difference is
 
-\[
+```math
 F_t=\gamma\Phi(h_{t+1})-\Phi(h_t).
-\]
+```
 
 With matching time and discount conventions,
 
-\[
+```math
 \sum_{t=0}^{T-1}\gamma^tF_t
 =-\Phi(h_0)+\gamma^T\Phi(h_T).
-\]
+```
 
 With a common initial history and zero terminal potential, the complete return receives only a common shift. If this is added only to each trajectory's complete return before group centering, the added signal disappears.
 
 Under the same conditions, the local return-to-go can instead be written as
 
-\[
+```math
 G'_t=G_t-\Phi(h_t),
-\]
+```
 
-which initially acts as a pre-action baseline. It may change estimation and learning, but it does not automatically supply new semantic information or a new definition of credit. If \(\Phi\) is estimated using the target sample's future return, random group statistics, or online fitting, its validity needs separate examination.
+which initially acts as a pre-action baseline. It may change estimation and learning, but it does not automatically supply new semantic information or a new definition of credit. If $`\Phi`$ is estimated using the target sample's future return, random group statistics, or online fitting, its validity needs separate examination.
 
 Define three potentials separately:
 
-- \(\Psi\) on joint trajectories or game configurations.
-- A temporal potential \(\Phi\) on a single history.
-- A state potential \(\widehat\Phi(h;\mathcal G)\) estimated from group data.
+- $`\Psi`$ on joint trajectories or game configurations.
+- A temporal potential $`\Phi`$ on a single history.
+- A state potential $`\widehat\Phi(h;\mathcal G)`$ estimated from group data.
 
 Their shared name does not unify them. Variable termination, nonzero terminal potentials, truncation, inconsistent potential values across steps, random standard-deviation normalization, finite-window propagation, and clipping do not acquire a complete preservation guarantee merely from a telescoping expression.
 
@@ -169,26 +169,26 @@ The central question is now: **If potential differences, state potentials, group
 
 For pre-action history h and action a, define
 
-\[
+```math
 Q^\pi(h,a)=\mathbb E[R\mid h,a],
 \qquad
 V^\pi(h)=\mathbb E[R\mid h].
-\]
+```
 
 True conditional averaging can remove continuation randomness from an individual score term once h,a are fixed. It does not require human step labels. However, changes in cross-step covariance mean that improvement of individual terms alone does not establish lower variance of the entire gradient sum.
 
-Treat an action and its response as one information step, with filtration \(\mathcal F_t\), and define
+Treat an action and its response as one information step, with filtration $`\mathcal F_t`$, and define
 
-\[
+```math
 M_t=\mathbb E[R\mid\mathcal F_t],
 \qquad \Delta M_t=M_t-M_{t-1}.
-\]
+```
 
 Under appropriate measurability, integrability, and sampling conditions, the conditional zero mean of the score eliminates past terms, while the conditional zero mean of true innovations eliminates future terms, yielding
 
-\[
+```math
 \mathbb E[s_tR]=\mathbb E[s_t\Delta M_t].
-\]
+```
 
 Here the sampling policy is fixed for estimator analysis. M and Q are treated as numerical coefficients without additional backpropagation through their parameter dependence. Backpropagating a predictor's auxiliary loss into the actor introduces a different optimization path.
 
@@ -208,18 +208,18 @@ Using logit parameters, the first score is A-p and the second is A(B-q). Both tr
 
 Counterexample: incorrectly set every M1 to zero while retaining M0=1/4 and M2=R. The increments still sum pathwise to R-1/4, but the first increment becomes the constant -1/4. Its score-weighted expectation is zero, losing the true gradient.
 
-If \(\widehat M_t=M_t+e_t\), the error from using only local differences includes
+If $`\widehat M_t=M_t+e_t`$, the error from using only local differences includes
 
-\[
+```math
 \mathbb E[s_t(e_t-e_{t-1})],
-\]
+```
 
 which does not automatically vanish when the predictor is frozen. Adding the residual back in front of the same score gives
 
-\[
+```math
 (\widehat M_t-\widehat M_{t-1})+(R-\widehat M_t)
 =R-\widehat M_{t-1},
-\]
+```
 
 returning to a pre-action baseline.
 
@@ -227,48 +227,48 @@ Question: When true conditional values are unknown and computation is limited, w
 
 ### D. Action-Dependent Control Variates with Exact Compensation
 
-Fix history h, let \(s(a)=\nabla_\theta\log\pi_\theta(a\mid h)\), and let q(h,a) be a valid proxy satisfying the necessary independence conditions for the target sampling procedure. Construct
+Fix history h, let $`s(a)=\nabla_\theta\log\pi_\theta(a\mid h)`$, and let q(h,a) be a valid proxy satisfying the necessary independence conditions for the target sampling procedure. Construct
 
-\[
+```math
 \widehat g_q=s(A)[R-q(h,A)]
 +\sum_a\pi_\theta(a\mid h)s(a)q(h,a).
-\]
+```
 
 Then
 
-\[
+```math
 \mathbb E[\widehat g_q\mid h]=\mathbb E[s(A)R\mid h].
-\]
+```
 
-The compensation is the vector \(\mathbb E[sq]\), not the scalar \(\mathbb E[q]\).
+The compensation is the vector $`\mathbb E[sq]`$, not the scalar $`\mathbb E[q]`$.
 
 A complete three-action example: actions are equally probable, returns are (1,0,0), and the policy uses three softmax logits. Their scores are
 
-\[
+```math
 s_1=(2,-1,-1)/3,\quad
 s_2=(-1,2,-1)/3,\quad
 s_3=(-1,-1,2)/3.
-\]
+```
 
-The original mean is \(\mu=(2,-1,-1)/9\). If q=R, the sampled residual is zero and the same \(\mu\) is added each time. If q=R/2, the mean is still preserved. If q=-R, the mean is preserved but variance increases. Measured by \(\mathbb E\|g-\mathbb Eg\|^2\), the teaching values are: 4/27 for the original update, 0 for q=R, 1/27 for q=R/2, and 16/27 for q=-R. The optimal scalar baseline in this particular example has variance 2/27.
+The original mean is $`\mu=(2,-1,-1)/9`$. If q=R, the sampled residual is zero and the same $`\mu`$ is added each time. If q=R/2, the mean is still preserved. If q=-R, the mean is preserved but variance increases. Measured by $`\mathbb E\|g-\mathbb Eg\|^2`$, the teaching values are: 4/27 for the original update, 0 for q=R, 1/27 for q=R/2, and 16/27 for q=-R. The optimal scalar baseline in this particular example has variance 2/27.
 
 For a single Bernoulli decision, an action-dependent proxy with exact compensation can be samplewise equivalent to an ordinary baseline. A two-action picture therefore cannot establish additional structure.
 
 Combining it with a valid reference b gives the local expression
 
-\[
+```math
 g_{it}=s_{it}[R_i-b_{-i}(h_{it})-q(h_{it},a_{it})]
 +\sum_a\pi(a\mid h_{it})s(a)q(h_{it},a).
-\]
+```
 
 A gradient-ascent surrogate is
 
-\[
+```math
 L=\operatorname{sg}[R-b-q(A)]\log\pi_\theta(A\mid h)
 +\sum_a\pi_\theta(a\mid h)\operatorname{sg}[q(h,a)].
-\]
+```
 
-Retain the derivative of the second term through \(\pi\). The proxy may be inaccurate, but the compensation must be correct. Fitting the proxy to the current trajectory's own future R and then detaching it does not establish statistical independence.
+Retain the derivative of the second term through $`\pi`$. The proxy may be inaccurate, but the compensation must be correct. Fitting the proxy to the current trajectory's own future R and then detaching it does not establish statistical independence.
 
 The lowest-cost proposal uses an existing, genuinely small action menu or exhaustive, mutually exclusive token categories. A few handwritten commands cannot stand in for the support of free-form tool calls. Renormalizing top-k probabilities drops the tail. A category-level proxy is not the Q-value of an entire macro-action.
 
@@ -284,56 +284,56 @@ Evaluate the following separately: holding the complete prefix fixed and executi
 
 ### F. Exploration: Complete Feasible Plans, Complementarity, and STOP
 
-First define a plan family \(\mathcal P(h)\) executable under the same budget and answerer. Include STOP, localization→reading, conditional second observations, and failure fallbacks. Reading that requires a variable returned by localization may be undefined in isolation. Do not assign zero to such missing branches.
+First define a plan family $`\mathcal P(h)`$ executable under the same budget and answerer. Include STOP, localization→reading, conditional second observations, and failure fallbacks. Reading that requires a variable returned by localization may be undefined in isolation. Do not assign zero to such missing branches.
 
 With a fixed executor,
 
-\[
+```math
 Q_p(h)=\mathbb E[R\mid h,\text{execute complete plan }p].
-\]
+```
 
 Example: STOP succeeds with probability 0.5. Localization alone does not improve the immediate answer, but localization→reading reaches 0.9. Under a hard budget of two calls, compare complete plans. If a separate soft objective charges 0.05 per call, the plan's net value is 0.8. This soft cost is an objective-design choice, not a penalty automatically present in the original task.
 
 A direct router gives
 
-\[
+```math
 J(\psi\mid h)=\sum_{p\in\mathcal P(h)}\rho_\psi(p\mid h)Q_p(h),
-\]
+```
 
-\[
+```math
 \nabla_\psi J
 =\mathbb E[(R-b(h))\nabla_\psi\log\rho_\psi(p\mid h)].
-\]
+```
 
 A value head need not be trained first. However, the learned component is the router, and the menu and executor still constrain achievable performance.
 
-If estimated values select the plan and the uniform within-family error is \(\epsilon\), greedy selection incurs at most \(2\epsilon\) within-family loss. With compressed input z, menu and feature gaps must also be accounted for:
+If estimated values select the plan and the uniform within-family error is $`\epsilon`$, greedy selection incurs at most $`2\epsilon`$ within-family loss. With compressed input z, menu and feature gaps must also be accounted for:
 
-\[
+```math
 \delta_{\rm cover}
 =\mathbb E_h[V^*(h)-\max_pQ_p(h)],
-\]
+```
 
-\[
+```math
 \delta_{\rm feature}
 =\mathbb E_h\max_pQ_p(h)
 -\mathbb E_z\max_p\mathbb E[Q_p(h)\mid z].
-\]
+```
 
 Under compatible comparison budgets, feasible menus, and feasibility information,
 
-\[
+```math
 \mathbb E[V^*(h)-Q_{\widehat p(z)}(h)]
 \le\delta_{\rm cover}+\delta_{\rm feature}+2\epsilon.
-\]
+```
 
 Small MSE does not establish a uniform bound. When the value outside the menu is unknown, "all tried plans failed" does not establish that stopping is optimal.
 
 Möbius/cooperative-game interactions can be analyzed on a partial order of feasible programs:
 
-\[
+```math
 V(x)=\sum_{y\preceq x}m(y).
-\]
+```
 
 Without the necessary cumulative branch values, inversion cannot recover actual contributions. Repartitioning steps alone may not create new supervision.
 
@@ -347,30 +347,30 @@ If E2 summarizes E1 and E3 quotes it, the three reports are not automatically th
 
 A minimal ATMS-style formalization:
 
-Let A be the assumption universe, J the rules, and \(\mathrm{Cl}_J(E)\) the forward closure:
+Let A be the assumption universe, J the rules, and $`\mathrm{Cl}_J(E)`$ the forward closure:
 
-\[
+```math
 NG=\min_{\subseteq}\{E\subseteq A:\bot\in\mathrm{Cl}_J(E)\},
-\]
+```
 
-\[
+```math
 L(x)=\min_{\subseteq}
 \{E\subseteq A:x\in\mathrm{Cl}_J(E),\ \bot\notin\mathrm{Cl}_J(E)\}.
-\]
+```
 
-For the currently adopted assumptions X, only supports with \(E\subseteq X\) are available. If X contains a nogood, the current context is inconsistent.
+For the currently adopted assumptions X, only supports with $`E\subseteq X`$ are available. If X contains a nogood, the current context is inconsistent.
 
 Example: a and b imply q; c also implies q; q implies r; d implies not-q; and q together with not-q implies contradiction. Then
 
-\[
+```math
 L(q)=L(r)=\{\{a,b\},\{c\}\},
 \quad L(\neg q)=\{\{d\}\},
 \quad NG=\{\{a,b,d\},\{c,d\}\}.
-\]
+```
 
 Retracting a from X={a,b,c} leaves q and r supported by c. Activating d then produces a conflict, but the system does not know whether c or d is true. Retracting c and d removes support for q without establishing that q is false.
 
-\(L(q)=\varnothing\) also differs from \(L(q)=\{\varnothing\}\): the latter means that support requires no assumptions.
+$`L(q)=\varnothing`$ also differs from $`L(q)=\{\varnothing\}`$: the latter means that support requires no assumptions.
 
 The minimal candidate is a tiny typed ledger: record definite provenance, known transformations, and a few support rules, while leaving unknown semantic edges unknown. Complete support maintenance may grow exponentially; truncation loses completeness. A retracted ledger entry does not automatically remove the old error's influence from actor context or KV cache.
 
@@ -379,7 +379,7 @@ Should this be a harness, an auxiliary-data generator, a trainable state-update 
 ### H. State Interfaces and Other Reserve Components
 
 1. **PSR/value equivalence:** A vector of outcomes for finite continuation plans can define task-relative comparable states. Matching a scalar V alone does not justify merging them. States with action values (1,0) and (0,1) both have V=0.5 under a uniform policy, yet their optimal actions differ. Sufficiency outside the test family remains unknown.
-2. **Finite-outcome surrogates/information bottleneck:** Under a fixed distribution and downstream policy, with \(Q(h)=\mathbb E[R\mid h]\) and z=f(h), Brier risk can be examined through conditional randomness, compression, and fitting error. Predictive quality is not an action's causal value. Coverage, drift, and actual actor use require separate accounting.
+2. **Finite-outcome surrogates/information bottleneck:** Under a fixed distribution and downstream policy, with $`Q(h)=\mathbb E[R\mid h]`$ and z=f(h), Brier risk can be examined through conditional randomness, compression, and fitting error. Predictive quality is not an action's causal value. Coverage, drift, and actual actor use require separate accounting.
 3. **Outcome-difference representation supervision:** Real outcome contrasts might define a representation objective without a semantic judge. But matched conditions, gradient access to trainable visual parameters, and changes to the overall optimization caused by auxiliary backpropagation still need specification.
 4. **Fisher/noise metrics:** A common fixed PSD matrix differs from a matrix adapted to the current sample. Positive definiteness does not show that noise rather than signal is suppressed. Retain this only with a basis in task-gradient noise or KL/Fisher structure and affordable derivative costs.
 5. **Blackwell comparison of experiments, active experimentation, sequential tests, and selective prediction:** These can help define information and decision value. Unknown conditional likelihoods, calibration, correlated observations, and whether abstention is allowed must be addressed.

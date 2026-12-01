@@ -4,18 +4,18 @@
 
 固定实际 rollout、Y、动作前 S、有效 mask、组内到达者、根标准差和全部回合，不训练新模型，不增加探针。从实际 51 份信用账本重放三种系数：
 
-$$
+```math
  A^Y_i=\frac{Y_i-\bar Y_g}{d_g},\qquad
  A^{center}_{i,t}=\frac{\Delta_{i,t}-\bar\Delta_{R}}{d_g},\qquad
  A^{LOO}_{i,t}=\frac{\Delta_{i,t}-\bar\Delta_{-i}}{d_g},
  \quad \Delta_{i,t}=Y_i-S_{i,t},\ d_g=\sigma_g(Y)+10^{-6}.
-$$
+```
 
 只在原实现可写的混合组有效组轮进行比较；单成员、缺测或纯组按真实回退保持 stock。对 m≥2，**同一个目标 Δ 的普通中心化与 LOO 存在精确关系**：
 
-$$
+```math
 A^{LOO}_{i,t}=\frac{m}{m-1}A^{center}_{i,t}.
-$$
+```
 
 LOO 只改变幅值，不改变方向或零点。同一根组深度变化导致 m 变化，退到更小组轮的优势加权更强。首轮 S=0，完整有效 G8 的实际根优势为 8/7 倍 stock，不是原样。实际账本优势与独立双精度重放的最大绝对误差 2.99e−7。
 

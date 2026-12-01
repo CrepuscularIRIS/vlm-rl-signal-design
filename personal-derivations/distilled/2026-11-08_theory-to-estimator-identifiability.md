@@ -21,30 +21,30 @@
 
 ## 2. Group → Game 与统计估计分别回答什么
 
-原文第 31–63 行重述 PD-001：奖励各只依赖自身轨迹、不作标准差归一化、允许独立单方偏离时，\(u_i=R_i-\bar R\) 对应 \(\Psi=(1-1/G)\sum_jR_j\) 的 exact potential。其单方改进等价于提高自身奖励，尚不产生真实共享策略 GRPO 的收敛或梯度性质。
+原文第 31–63 行重述 PD-001：奖励各只依赖自身轨迹、不作标准差归一化、允许独立单方偏离时，$`u_i=R_i-\bar R`$ 对应 $`\Psi=(1-1/G)\sum_jR_j`$ 的 exact potential。其单方改进等价于提高自身奖励，尚不产生真实共享策略 GRPO 的收敛或梯度性质。
 
 Game 视角关注效用与优化结构；U-statistics / control variates 视角关注同题随机样本构成的估计量。哪个更有用取决于待回答问题，不能仅凭理论名称排序。
 
 ### 一个明确范围的估计器复核
 
-**整理补充：**固定同一道题，\(G>1\) 条完整轨迹由固定当前策略条件独立同分布采样。记整条策略动作序列的 score 为 \(S_i=\nabla_\theta\log p_\theta(\tau_i)\)，环境机制与奖励不额外依赖 \(\theta\)。假设可交换求导与期望，相关矩存在，\(\mathbb E[S_i]=0\)；不加入标准差、clipping、长度权重或 KL。
+**整理补充：**固定同一道题，$`G>1`$ 条完整轨迹由固定当前策略条件独立同分布采样。记整条策略动作序列的 score 为 $`S_i=\nabla_\theta\log p_\theta(\tau_i)`$，环境机制与奖励不额外依赖 $`\theta`$。假设可交换求导与期望，相关矩存在，$`\mathbb E[S_i]=0`$；不加入标准差、clipping、长度权重或 KL。
 
 定义包含自身的组均值估计器与对称核：
 
-\[
+```math
 \widehat g_{\rm center}=\frac1G\sum_i S_i(R_i-\bar R),\qquad
 k_{ij}=\frac12(S_i-S_j)(R_i-R_j),\qquad
 U_G=\binom G2^{-1}\sum_{i<j}k_{ij}.
-\]
+```
 
 展开可得
 
-\[
+```math
 \widehat g_{\rm center}=\frac{G-1}{G}U_G,\qquad
 \mathbb E[U_G]=\nabla_\theta\mathbb E[R].
-\]
+```
 
-故该 centered 版本的期望是 \((1-1/G)\nabla J\)；使用 leave-one-out 均值的 \(G^{-1}\sum_i S_i(R_i-\bar R_{-i})\) 则等于 \(U_G\)。这里“等价”包含明确的比例因子，不是实际 AdamW 更新必然可用一个学习率变换精确替代。
+故该 centered 版本的期望是 $`(1-1/G)\nabla J`$；使用 leave-one-out 均值的 $`G^{-1}\sum_i S_i(R_i-\bar R_{-i})`$ 则等于 $`U_G`$。这里“等价”包含明确的比例因子，不是实际 AdamW 更新必然可用一个学习率变换精确替代。
 
 [Zhou 等人的论文 v3](https://arxiv.org/html/2603.01162v3)主分析正使用 leave-one-out 简化，并单独讨论其与含自身均值的缩放关系；附录对归一化版本给出带条件的渐近 U-statistic 结果。不能把简化二阶核的精确恒等式直接推广到完整生产 GRPO。
 
@@ -52,82 +52,82 @@ U_G=\binom G2^{-1}\sum_{i<j}k_{ij}.
 
 ## 3. 时间价值增量：先固定策略与信息集合
 
-对应原文第 107–177 行。固定策略 \(\pi\)、固定环境与终局可积奖励 \(R\)，暂不引入中间奖励、折扣或额外成本。令完整历史生成递增信息集 \(\mathcal F_t\)，且动作和后续观察进入 \(\mathcal F_{t+1}\)。定义
+对应原文第 107–177 行。固定策略 $`\pi`$、固定环境与终局可积奖励 $`R`$，暂不引入中间奖励、折扣或额外成本。令完整历史生成递增信息集 $`\mathcal F_t`$，且动作和后续观察进入 $`\mathcal F_{t+1}`$。定义
 
-\[
+```math
 M_t=V^\pi(h_t)=\mathbb E_\pi[R\mid\mathcal F_t],\qquad
 \Delta_t=M_{t+1}-M_t.
-\]
+```
 
 这是条件期望构成的 Doob martingale，故
 
-\[
+```math
 \mathbb E[\Delta_t\mid\mathcal F_t]=0.
-\]
+```
 
-再令 \(\mathcal G_t=\sigma(\mathcal F_t,a_t)\)，有 \(\mathcal F_t\subseteq\mathcal G_t\subseteq\mathcal F_{t+1}\)。以
+再令 $`\mathcal G_t=\sigma(\mathcal F_t,a_t)`$，有 $`\mathcal F_t\subseteq\mathcal G_t\subseteq\mathcal F_{t+1}`$。以
 
-\[
+```math
 Q^\pi(h_t,a_t)=\mathbb E[R\mid\mathcal G_t]
-\]
+```
 
 定义目标，则塔式法则给出原文恒等式
 
-\[
+```math
 \mathbb E[\Delta_t\mid\mathcal G_t]
 =Q^\pi(h_t,a_t)-V^\pi(h_t)=A^\pi(h_t,a_t).
-\]
+```
 
 **整理补充：**这两个条件期望没有冲突：动作前平均了策略随机性；给定具体动作后可以得到非零 Advantage。可进一步写成
 
-\[
+```math
 \Delta_t=A^\pi(h_t,a_t)+\xi_{t+1},\qquad
 \mathbb E[\xi_{t+1}\mid\mathcal G_t]=0.
-\]
+```
 
 一次增量包含动作相对价值与观察/环境随机创新，不能直接当作该次动作的唯一因果信用。最直接用到的是 Doob 条件期望鞅，不需要声称已建立一个新的通用 Doob 分解算法。
 
-在固定有限时域、终止信息集确实揭示最终奖励时，\(M_T=R\)，因而
+在固定有限时域、终止信息集确实揭示最终奖励时，$`M_T=R`$，因而
 
-\[
+```math
 \sum_{t=0}^{T-1}\Delta_t=R-V^\pi(h_0).
-\]
+```
 
-若终止历史只含答案、未揭示随机判分结果或相关隐藏真值，则右端应先写成 \(\mathbb E[R\mid\mathcal F_T]-M_0\)，不能省去末端残差。随机终止也需相应可积/停止条件；本次不主张任意 stopping time 的结论。
+若终止历史只含答案、未揭示随机判分结果或相关隐藏真值，则右端应先写成 $`\mathbb E[R\mid\mathcal F_T]-M_0`$，不能省去末端残差。随机终止也需相应可积/停止条件；本次不主张任意 stopping time 的结论。
 
 ## 4. 把真实价值换成模型分数，误差进入哪里
 
-**整理补充：**原恒等式依赖真实的固定策略条件价值。设近似函数 \(\widetilde V(h)=V^\pi(h)+e(h)\)，则
+**整理补充：**原恒等式依赖真实的固定策略条件价值。设近似函数 $`\widetilde V(h)=V^\pi(h)+e(h)`$，则
 
-\[
+```math
 \mathbb E[\widetilde V(h_{t+1})-\widetilde V(h_t)\mid h_t,a_t]
 =A^\pi(h_t,a_t)
 +\mathbb E[e(h_{t+1})\mid h_t,a_t]-e(h_t).
-\]
+```
 
-如果全域 \(|e|\le\epsilon\)，局部条件期望偏差至多 \(2\epsilon\)；该上界只来自三角不等式，没有证明当前 VLM 满足误差条件。邻步误差结构也可能抵消或放大。
+如果全域 $`|e|\le\epsilon`$，局部条件期望偏差至多 $`2\epsilon`$；该上界只来自三角不等式，没有证明当前 VLM 满足误差条件。邻步误差结构也可能抵消或放大。
 
 teacher 的 gold-answer 概率/对数概率是一个特定预测分数，不自动等于当前策略实际继续执行并成功的概率。分数可用于 shaping 或学习，但需要重新说明目标与条件；其上升不自动证明获得了真实视觉信息。
 
-若只用会遗忘信息的压缩表示 \(Z_t=f(h_t)\)，\(\sigma(Z_t)\) 未必随时间递增，不能直接沿用完整历史过滤的塔式关系。这把 PD-004 的可靠更新与 PD-005 的状态充分性重新带入估计器分析。训练中策略变动、off-policy 数据、折扣、中间成本和 token/tool 时钟差异也需分别处理。
+若只用会遗忘信息的压缩表示 $`Z_t=f(h_t)`$，$`\sigma(Z_t)`$ 未必随时间递增，不能直接沿用完整历史过滤的塔式关系。这把 PD-004 的可靠更新与 PD-005 的状态充分性重新带入估计器分析。训练中策略变动、off-policy 数据、折扣、中间成本和 token/tool 时钟差异也需分别处理。
 
 [Jia & Zhou，JMLR 2022](https://www.jmlr.org/papers/v23/21-0947.html)研究连续时间与连续空间中的 martingale policy evaluation / TD；它是相关理论背景，不能直接作为本段离散 VLM 的全部保证。RUDDER 的回报重分配和 PBRS 的目标保持也分别有其条件，不能由差分形式相似就当作同一估计器。
 
 ## 5. Shapley 的互补信用与联盟定义
 
-原文第 178–214 行用观察联盟 \(S\) 的任务价值 \(v(S)\) 定义
+原文第 178–214 行用观察联盟 $`S`$ 的任务价值 $`v(S)`$ 定义
 
-\[
+```math
 \phi_i=\sum_{S\subseteq N\setminus\{i\}}
 \frac{|S|!(n-|S|-1)!}{n!}
 \big[v(S\cup\{i\})-v(S)\big].
-\]
+```
 
-这是一种在给定 coalition value 下分配交互收益的方式；它与条件于当前历史、当前动作的 \(A^\pi\) 是不同目标，不能互称替代。
+这是一种在给定 coalition value 下分配交互收益的方式；它与条件于当前历史、当前动作的 $`A^\pi`$ 是不同目标，不能互称替代。
 
 **整理补充：**先说明联盟表示保留像素、允许动作还是提供记忆；明确缺失观察的替代、后续策略、预算、外部随机性与基线价值。后一步 crop 若依赖被移除的旧观察，直接删除图像却保留原来的后续动作，可能泄漏信息或形成不可能的轨迹。
 
-对任意定义好的完整联盟函数，Shapley 的总分配可对应 \(v(N)-v(\varnothing)\)；这不自动证明联盟干预具有因果含义，也不自动保持重分配后的折扣目标。参考 [Counterfactual Shapley Credit Assignment，RLC/RLJ 2026 页面](https://rlj.cs.umass.edu/2026/papers/Paper45.html)：其因果构造、奖励重分配与策略保证属于具体设定，本次未完整审核。
+对任意定义好的完整联盟函数，Shapley 的总分配可对应 $`v(N)-v(\varnothing)`$；这不自动证明联盟干预具有因果含义，也不自动保持重分配后的折扣目标。参考 [Counterfactual Shapley Credit Assignment，RLC/RLJ 2026 页面](https://rlj.cs.umass.edu/2026/papers/Paper45.html)：其因果构造、奖励重分配与策略保证属于具体设定，本次未完整审核。
 
 互补观察意味着贡献依赖已获证据集合，呼应 PD-003 的多步 VOI 反例。但标准时间价值在正确历史与后续策略下也可以表达互补性；不能因此断言 Shapley 普遍优于 TD / GAE。
 
@@ -138,7 +138,7 @@ teacher 的 gold-answer 概率/对数概率是一个特定预测分数，不自�
 - 目标前缀：完整历史、当前可见输入、环境状态、剩余预算；哪些条件相同，哪些只是近似匹配？
 - 比较动作及采样概率：从同一条件状态选取哪些替代动作，是否有必要的支持覆盖？
 - 后续机制：同一后续策略是否重新响应，环境与工具如何返回，是否控制随机性？
-- 目标量：\(Q^\pi\)、\(A^\pi\)、两个动作的 \(Q\) 差、实际结果差，还是某种 coalition contribution？
+- 目标量：$`Q^\pi`$、$`A^\pi`$、两个动作的 $`Q`$ 差、实际结果差，还是某种 coalition contribution？
 - 估计方式：匹配误差、有限样本噪声、off-policy 校正与总成本如何处理？
 
 同前缀分支可减少一类差异，不自动消除后续采样方差、裁判误差或全部因果问题。不同历史也并非永远不能比较：若建立了相关策略范围内的充分状态/等价关系，可以讨论合并；语义相近文字、同一 crop 坐标或相同 Observation ID 本身不完成该证明。

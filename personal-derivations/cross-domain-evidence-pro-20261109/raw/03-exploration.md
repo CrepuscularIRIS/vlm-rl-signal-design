@@ -158,9 +158,9 @@
 
 Ng、Harada、Russell 的 [*Policy invariance under reward transformations: Theory and application to reward shaping*（1999）](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf)，本次核了定理及相关证明段落，阅读层级为**方法/附录**。其核心形式是：
 
-\[
+```math
 F(s,a,s')=\gamma\Phi(s')-\Phi(s).
-\]
+```
 
 保持性质针对该形式与定理条件。**confidence 门控、每次调用惩罚、按熵重标优势，均不能仅凭“辅助信号”这一名称继承该保证。** 对可变长度、会早停或耗尽预算的计划，终止边界也属于需要明确的形式条件。这里支持的是你们所借用的研究方法——先规定保持性质——而不是已经构造好了跨领域势函数。[people.eecs.berkeley.edu](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf?utm_source=chatgpt.com)
 
@@ -182,7 +182,7 @@ Hay、Russell、Tolpin、Shimony 的 [*Selecting Computations: Theory and Applic
 
 ### 3.4 另一个有用的负面核查：看似合理的中间奖励也会退化
 
-Bowen Jin 等的 [*An Empirical Study on Reinforcement Learning for Reasoning-Search Interleaved LLM Agents*（2025）](https://arxiv.org/pdf/2505.15117)，阅读层级为**方法/附录**。表2给检索到 gold-answer 子串的轨迹增加中间奖励，\(\lambda_r=0.1\)：
+Bowen Jin 等的 [*An Empirical Study on Reinforcement Learning for Reasoning-Search Interleaved LLM Agents*（2025）](https://arxiv.org/pdf/2505.15117)，阅读层级为**方法/附录**。表2给检索到 gold-answer 子串的轨迹增加中间奖励，$`\lambda_r=0.1`$：
 
 - 3B/PPO 平均 EM：**0.389→0.340**。
 - 7B/PPO 平均 EM：**0.434→0.419**。

@@ -20,16 +20,16 @@
 
 唯一核心干预是这个潜势的构造。令内部历史的潜势为估计值减去独立轨迹库的起点成功率，起点及所有终点潜势设为零。对完整有限回合、gamma=1：
 
-\[
+```math
 r'_t=r_t+\alpha[\Phi(h_{t+1})-\Phi(h_t)],\qquad
 \sum_t r'_t=Y.
-\]
+```
 
 实际训练使用每轮完整剩余回报，对该轮所有 assistant token 给出：
 
-\[
+```math
 A_{i,t}=Y_i-b_{-i}-\alpha\Phi(h_{i,t}).
-\]
+```
 
 它不是直接把局部潜势增量当成上一次 crop 的因果奖励。终局回报相等不等于有限步 clipped GRPO 更新相同。候选为陈述特定梯度等式，采用固定归约分母、移除组标准差除法，并把原始全对/全错过滤移到最终系数构造之后。因此必须有**完全相同训练接口下 alpha=0**的对照，再比较现有 GRPO，才能区分信号与接口改动。
 
@@ -47,10 +47,10 @@ A_{i,t}=Y_i-b_{-i}-\alpha\Phi(h_{i,t}).
 
 核心干预是如何消费这个区间：同一个信用系数作用于整轮，先聚合 token 的 clipped gain，再取该信用区间内最坏值：
 
-\[
+```math
 B_j=\min_{c\in I_j}\frac1{|a_j|}\sum_t[\operatorname{PPOgain}(\rho_{jt},c)-c],
 \qquad J=J_{\mathrm{GRPO}}+\lambda\,\operatorname{mean}_j B_j.
-\]
+```
 
 它改变 actor 更新目标，没有 PBRS 的最优策略不变保证。原始全对/全错组过滤仍保留，因此不能声称从这些已丢弃的组中提取训练信号。
 
