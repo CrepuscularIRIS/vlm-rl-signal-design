@@ -1,0 +1,13 @@
+{
+  "source_sha256": {
+    "independent_summary.json": "b1f1c523762d8ac5b6368fc6622070afe22243631974137150a9486df4ebc5b4",
+    "RESERVE_AUDIT.zh.md": "27d2e90d3f4490dc3d2f3507780b7f20b87a83e2427bb9eb8487b20f5f888595",
+    "tree_summary.json": "20ee28aa30df2de6e5fd944ab9bcdeaa319767bcd0c0c176a65030af6103cb71",
+    "TREE_AUDIT.zh.md": "152a437c1d73f0d16562757da3f3f125c800f7840adce40c7ccbffb973827740",
+    "result.json": "ee6525a27e2ce844065b8016b8c1dc4535792fded1296f9429309d0352e6efb3",
+    "CPU_REPLAY.json": "a21fcb3ad0ce0f7c0ae65a6480021c19568be8c6f5302fd319982b3319b1c5fa",
+    "tree_credit.py": "1065de9f465946499a983f1622b3669c36dc55c8b445926710303cecb3e1bedf",
+    "DESIGN.zh.md": "2fbdc1e6f4f14e02baba0cf81c05d2488da3ae2651ed1533ad1bbc10c76aec6f"
+  },
+  "scope": "Aggregate evidence and original public-ready code snapshot, no raw family records, images, machine paths or weights."
+}

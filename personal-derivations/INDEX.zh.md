@@ -1,5 +1,7 @@
 # Personal Derivations · 完整研究推导公开归档
 
+**2026-12-01 补充构造：** [信念更新驱动的 Conditional Continue（清晰度场、认知信念、同前缀信用与Physical-LCA）](BELIEF_CONDITIONED_CONTINUE_20261201.zh.md)。
+
 **2026-11-30 EST**。来源为原工作区 personal-derivations/，含 11月8–14日的完整个人推导和之后追加的11月16/19日衍生研究框架。历史公式、方案分歧、原始咨询文本、评审和未完成状态按原目录保留；不因当前实验失败而覆盖原推导。
 
 **主阅读入口（完整连续正文，不需逐篇查阅）：** [个人推导综合正文：发现、定理、公式、反例及训练设计](CORE_DERIVATIONS.zh.md)。

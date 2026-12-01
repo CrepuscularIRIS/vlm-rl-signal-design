@@ -1,0 +1,1131 @@
+{
+  "scope": "27 independent comparable families, fixed-prefix readout, zero training",
+  "models": {
+    "SFT": {
+      "n_observed": 27,
+      "n_expected": 27,
+      "complete": true,
+      "prefix_match": 27,
+      "by_state": {
+        "low": {
+          "n": 11,
+          "expected_n": 11,
+          "natural_final_correct": 4,
+          "self_natural_no_delivered_crop": 1,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 11,
+                "present": 11
+              },
+              "self": {
+                "right": 2,
+                "valid": 11,
+                "present": 11
+              },
+              "best": {
+                "right": 4,
+                "valid": 11,
+                "present": 11
+              },
+              "ceiling": {
+                "right": 11,
+                "valid": 11,
+                "present": 11
+              },
+              "clean_high": {
+                "right": 11,
+                "valid": 11,
+                "present": 11
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "best_to_ceiling": {
+                "strict_gain": 7,
+                "rescue": 7,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 11
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 11,
+                "present": 11
+              },
+              "self": {
+                "right": 2,
+                "valid": 11,
+                "present": 11
+              },
+              "best": {
+                "right": 4,
+                "valid": 11,
+                "present": 11
+              },
+              "ceiling": {
+                "right": 11,
+                "valid": 11,
+                "present": 11
+              },
+              "clean_high": {
+                "right": 11,
+                "valid": 11,
+                "present": 11
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "best_to_ceiling": {
+                "strict_gain": 7,
+                "rescue": 7,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 11
+              }
+            }
+          }
+        },
+        "wrong": {
+          "n": 13,
+          "expected_n": 13,
+          "natural_final_correct": 0,
+          "self_natural_no_delivered_crop": 0,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 13,
+                "present": 13
+              },
+              "self": {
+                "right": 0,
+                "valid": 12,
+                "present": 13
+              },
+              "best": {
+                "right": 0,
+                "valid": 13,
+                "present": 13
+              },
+              "ceiling": {
+                "right": 11,
+                "valid": 13,
+                "present": 13
+              },
+              "clean_high": {
+                "right": 11,
+                "valid": 13,
+                "present": 13
+              },
+              "self_to_best": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 12
+              },
+              "best_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 13
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 13
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 13
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 13,
+                "present": 13
+              },
+              "self": {
+                "right": 0,
+                "valid": 12,
+                "present": 13
+              },
+              "best": {
+                "right": 0,
+                "valid": 13,
+                "present": 13
+              },
+              "ceiling": {
+                "right": 11,
+                "valid": 13,
+                "present": 13
+              },
+              "clean_high": {
+                "right": 11,
+                "valid": 13,
+                "present": 13
+              },
+              "self_to_best": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 12
+              },
+              "best_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 13
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 13
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 13
+              }
+            }
+          }
+        },
+        "partial": {
+          "n": 3,
+          "expected_n": 3,
+          "natural_final_correct": 0,
+          "self_natural_no_delivered_crop": 1,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 3,
+                "present": 3
+              },
+              "self": {
+                "right": 0,
+                "valid": 3,
+                "present": 3
+              },
+              "best": {
+                "right": 2,
+                "valid": 3,
+                "present": 3
+              },
+              "ceiling": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "clean_high": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "best_to_ceiling": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 3,
+                "rescue": 3,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 3
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 3,
+                "present": 3
+              },
+              "self": {
+                "right": 0,
+                "valid": 3,
+                "present": 3
+              },
+              "best": {
+                "right": 2,
+                "valid": 3,
+                "present": 3
+              },
+              "ceiling": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "clean_high": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "best_to_ceiling": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 3,
+                "rescue": 3,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 3
+              }
+            }
+          }
+        },
+        "miss": {
+          "n": 16,
+          "expected_n": 16,
+          "natural_final_correct": 0,
+          "self_natural_no_delivered_crop": 1,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 16,
+                "present": 16
+              },
+              "self": {
+                "right": 0,
+                "valid": 15,
+                "present": 16
+              },
+              "best": {
+                "right": 2,
+                "valid": 16,
+                "present": 16
+              },
+              "ceiling": {
+                "right": 14,
+                "valid": 16,
+                "present": 16
+              },
+              "clean_high": {
+                "right": 14,
+                "valid": 16,
+                "present": 16
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 15
+              },
+              "best_to_ceiling": {
+                "strict_gain": 12,
+                "rescue": 12,
+                "harm": 0,
+                "valid_pairs": 16
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 14,
+                "rescue": 14,
+                "harm": 0,
+                "valid_pairs": 16
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 16
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 16,
+                "present": 16
+              },
+              "self": {
+                "right": 0,
+                "valid": 15,
+                "present": 16
+              },
+              "best": {
+                "right": 2,
+                "valid": 16,
+                "present": 16
+              },
+              "ceiling": {
+                "right": 14,
+                "valid": 16,
+                "present": 16
+              },
+              "clean_high": {
+                "right": 14,
+                "valid": 16,
+                "present": 16
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 15
+              },
+              "best_to_ceiling": {
+                "strict_gain": 12,
+                "rescue": 12,
+                "harm": 0,
+                "valid_pairs": 16
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 14,
+                "rescue": 14,
+                "harm": 0,
+                "valid_pairs": 16
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 16
+              }
+            }
+          }
+        },
+        "ALL": {
+          "n": 27,
+          "expected_n": 27,
+          "natural_final_correct": 4,
+          "self_natural_no_delivered_crop": 2,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 27,
+                "present": 27
+              },
+              "self": {
+                "right": 2,
+                "valid": 26,
+                "present": 27
+              },
+              "best": {
+                "right": 6,
+                "valid": 27,
+                "present": 27
+              },
+              "ceiling": {
+                "right": 25,
+                "valid": 27,
+                "present": 27
+              },
+              "clean_high": {
+                "right": 25,
+                "valid": 27,
+                "present": 27
+              },
+              "self_to_best": {
+                "strict_gain": 4,
+                "rescue": 4,
+                "harm": 0,
+                "valid_pairs": 26
+              },
+              "best_to_ceiling": {
+                "strict_gain": 19,
+                "rescue": 19,
+                "harm": 0,
+                "valid_pairs": 27
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 25,
+                "rescue": 25,
+                "harm": 0,
+                "valid_pairs": 27
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 27
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 27,
+                "present": 27
+              },
+              "self": {
+                "right": 2,
+                "valid": 26,
+                "present": 27
+              },
+              "best": {
+                "right": 6,
+                "valid": 27,
+                "present": 27
+              },
+              "ceiling": {
+                "right": 25,
+                "valid": 27,
+                "present": 27
+              },
+              "clean_high": {
+                "right": 25,
+                "valid": 27,
+                "present": 27
+              },
+              "self_to_best": {
+                "strict_gain": 4,
+                "rescue": 4,
+                "harm": 0,
+                "valid_pairs": 26
+              },
+              "best_to_ceiling": {
+                "strict_gain": 19,
+                "rescue": 19,
+                "harm": 0,
+                "valid_pairs": 27
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 25,
+                "rescue": 25,
+                "harm": 0,
+                "valid_pairs": 27
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 27
+              }
+            }
+          }
+        }
+      }
+    },
+    "GRPO": {
+      "n_observed": 27,
+      "n_expected": 27,
+      "complete": true,
+      "prefix_match": 27,
+      "by_state": {
+        "low": {
+          "n": 11,
+          "expected_n": 11,
+          "natural_final_correct": 2,
+          "self_natural_no_delivered_crop": 0,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 3,
+                "present": 11
+              },
+              "self": {
+                "right": 1,
+                "valid": 6,
+                "present": 11
+              },
+              "best": {
+                "right": 1,
+                "valid": 6,
+                "present": 11
+              },
+              "ceiling": {
+                "right": 10,
+                "valid": 11,
+                "present": 11
+              },
+              "clean_high": {
+                "right": 9,
+                "valid": 10,
+                "present": 11
+              },
+              "self_to_best": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 4
+              },
+              "best_to_ceiling": {
+                "strict_gain": 9,
+                "rescue": 9,
+                "harm": 0,
+                "valid_pairs": 6
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 10,
+                "rescue": 10,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": -1,
+                "rescue": 0,
+                "harm": 1,
+                "valid_pairs": 10
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 1,
+                "valid": 11,
+                "present": 11
+              },
+              "self": {
+                "right": 1,
+                "valid": 11,
+                "present": 11
+              },
+              "best": {
+                "right": 1,
+                "valid": 11,
+                "present": 11
+              },
+              "ceiling": {
+                "right": 10,
+                "valid": 11,
+                "present": 11
+              },
+              "clean_high": {
+                "right": 10,
+                "valid": 11,
+                "present": 11
+              },
+              "self_to_best": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 11
+              },
+              "best_to_ceiling": {
+                "strict_gain": 9,
+                "rescue": 9,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 9,
+                "rescue": 9,
+                "harm": 0,
+                "valid_pairs": 11
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 11
+              }
+            }
+          }
+        },
+        "wrong": {
+          "n": 13,
+          "expected_n": 13,
+          "natural_final_correct": 1,
+          "self_natural_no_delivered_crop": 0,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 1,
+                "present": 13
+              },
+              "self": {
+                "right": 0,
+                "valid": 7,
+                "present": 13
+              },
+              "best": {
+                "right": 2,
+                "valid": 9,
+                "present": 13
+              },
+              "ceiling": {
+                "right": 11,
+                "valid": 13,
+                "present": 13
+              },
+              "clean_high": {
+                "right": 12,
+                "valid": 12,
+                "present": 13
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 7
+              },
+              "best_to_ceiling": {
+                "strict_gain": 9,
+                "rescue": 9,
+                "harm": 0,
+                "valid_pairs": 9
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 1
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 12
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 13,
+                "present": 13
+              },
+              "self": {
+                "right": 0,
+                "valid": 13,
+                "present": 13
+              },
+              "best": {
+                "right": 2,
+                "valid": 13,
+                "present": 13
+              },
+              "ceiling": {
+                "right": 11,
+                "valid": 13,
+                "present": 13
+              },
+              "clean_high": {
+                "right": 12,
+                "valid": 13,
+                "present": 13
+              },
+              "self_to_best": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 13
+              },
+              "best_to_ceiling": {
+                "strict_gain": 9,
+                "rescue": 9,
+                "harm": 0,
+                "valid_pairs": 13
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 13
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 13
+              }
+            }
+          }
+        },
+        "partial": {
+          "n": 3,
+          "expected_n": 3,
+          "natural_final_correct": 1,
+          "self_natural_no_delivered_crop": 0,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 0,
+                "present": 3
+              },
+              "self": {
+                "right": 0,
+                "valid": 1,
+                "present": 3
+              },
+              "best": {
+                "right": 1,
+                "valid": 1,
+                "present": 3
+              },
+              "ceiling": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "clean_high": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "self_to_best": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 1
+              },
+              "best_to_ceiling": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 1
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 3,
+                "rescue": 3,
+                "harm": 0,
+                "valid_pairs": 0
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 3
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 3,
+                "present": 3
+              },
+              "self": {
+                "right": 0,
+                "valid": 3,
+                "present": 3
+              },
+              "best": {
+                "right": 1,
+                "valid": 2,
+                "present": 3
+              },
+              "ceiling": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "clean_high": {
+                "right": 3,
+                "valid": 3,
+                "present": 3
+              },
+              "self_to_best": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 2
+              },
+              "best_to_ceiling": {
+                "strict_gain": 2,
+                "rescue": 2,
+                "harm": 0,
+                "valid_pairs": 2
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 3,
+                "rescue": 3,
+                "harm": 0,
+                "valid_pairs": 3
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 0,
+                "harm": 0,
+                "valid_pairs": 3
+              }
+            }
+          }
+        },
+        "miss": {
+          "n": 16,
+          "expected_n": 16,
+          "natural_final_correct": 2,
+          "self_natural_no_delivered_crop": 0,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 1,
+                "present": 16
+              },
+              "self": {
+                "right": 0,
+                "valid": 8,
+                "present": 16
+              },
+              "best": {
+                "right": 3,
+                "valid": 10,
+                "present": 16
+              },
+              "ceiling": {
+                "right": 14,
+                "valid": 16,
+                "present": 16
+              },
+              "clean_high": {
+                "right": 15,
+                "valid": 15,
+                "present": 16
+              },
+              "self_to_best": {
+                "strict_gain": 3,
+                "rescue": 3,
+                "harm": 0,
+                "valid_pairs": 8
+              },
+              "best_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 10
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 14,
+                "rescue": 14,
+                "harm": 0,
+                "valid_pairs": 1
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 15
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 0,
+                "valid": 16,
+                "present": 16
+              },
+              "self": {
+                "right": 0,
+                "valid": 16,
+                "present": 16
+              },
+              "best": {
+                "right": 3,
+                "valid": 15,
+                "present": 16
+              },
+              "ceiling": {
+                "right": 14,
+                "valid": 16,
+                "present": 16
+              },
+              "clean_high": {
+                "right": 15,
+                "valid": 16,
+                "present": 16
+              },
+              "self_to_best": {
+                "strict_gain": 3,
+                "rescue": 3,
+                "harm": 0,
+                "valid_pairs": 15
+              },
+              "best_to_ceiling": {
+                "strict_gain": 11,
+                "rescue": 11,
+                "harm": 0,
+                "valid_pairs": 15
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 14,
+                "rescue": 14,
+                "harm": 0,
+                "valid_pairs": 16
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 16
+              }
+            }
+          }
+        },
+        "ALL": {
+          "n": 27,
+          "expected_n": 27,
+          "natural_final_correct": 4,
+          "self_natural_no_delivered_crop": 0,
+          "best_no_delivered_crop": 0,
+          "reading": {
+            "natural": {
+              "pre": {
+                "right": 0,
+                "valid": 4,
+                "present": 27
+              },
+              "self": {
+                "right": 1,
+                "valid": 14,
+                "present": 27
+              },
+              "best": {
+                "right": 4,
+                "valid": 16,
+                "present": 27
+              },
+              "ceiling": {
+                "right": 24,
+                "valid": 27,
+                "present": 27
+              },
+              "clean_high": {
+                "right": 24,
+                "valid": 25,
+                "present": 27
+              },
+              "self_to_best": {
+                "strict_gain": 3,
+                "rescue": 4,
+                "harm": 1,
+                "valid_pairs": 12
+              },
+              "best_to_ceiling": {
+                "strict_gain": 20,
+                "rescue": 20,
+                "harm": 0,
+                "valid_pairs": 16
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 24,
+                "rescue": 24,
+                "harm": 0,
+                "valid_pairs": 4
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 0,
+                "rescue": 1,
+                "harm": 1,
+                "valid_pairs": 25
+              }
+            },
+            "commit": {
+              "pre": {
+                "right": 1,
+                "valid": 27,
+                "present": 27
+              },
+              "self": {
+                "right": 1,
+                "valid": 27,
+                "present": 27
+              },
+              "best": {
+                "right": 4,
+                "valid": 26,
+                "present": 27
+              },
+              "ceiling": {
+                "right": 24,
+                "valid": 27,
+                "present": 27
+              },
+              "clean_high": {
+                "right": 25,
+                "valid": 27,
+                "present": 27
+              },
+              "self_to_best": {
+                "strict_gain": 3,
+                "rescue": 4,
+                "harm": 1,
+                "valid_pairs": 26
+              },
+              "best_to_ceiling": {
+                "strict_gain": 20,
+                "rescue": 20,
+                "harm": 0,
+                "valid_pairs": 26
+              },
+              "pre_to_ceiling": {
+                "strict_gain": 23,
+                "rescue": 23,
+                "harm": 0,
+                "valid_pairs": 27
+              },
+              "ceiling_to_clean_high": {
+                "strict_gain": 1,
+                "rescue": 1,
+                "harm": 0,
+                "valid_pairs": 27
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

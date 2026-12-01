@@ -1,0 +1,25 @@
+{
+  "questions": 256,
+  "tail_questions": 192,
+  "sibling_1_0": [
+    1.0,
+    -1.0
+  ],
+  "max_gradient_abs_error": 9.313225746154785e-10,
+  "counts": {
+    "groups": 256,
+    "mixed_groups": 173,
+    "eligible_roots": 1024,
+    "mixed_roots": 293,
+    "root_tokens": 100499,
+    "suffix_tokens": 693946,
+    "root_nonzero_tokens": 64020,
+    "suffix_nonzero_tokens": 222824,
+    "changed_tokens": 286844,
+    "original_policy_tokens": 892051,
+    "dedup_policy_tokens": 794445,
+    "duplicated_policy_tokens_removed": 97606,
+    "placeholder_rows": 47
+  },
+  "scope": "actual 256 fixed receipt replay; deployed seq loss plus microbatch nominal-row scaling and compaction; no actor weights"
+}

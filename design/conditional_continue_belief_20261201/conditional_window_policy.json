@@ -1,0 +1,64 @@
+{
+  "fit_questions": 128,
+  "test_questions": 128,
+  "fit_counts": {
+    "native": {
+      "pairs": 270,
+      "wide_win": 40,
+      "narrow_win": 43
+    },
+    "undersampled": {
+      "pairs": 99,
+      "wide_win": 13,
+      "narrow_win": 16
+    }
+  },
+  "per_state_rule": {
+    "native": "narrow",
+    "undersampled": "narrow"
+  },
+  "pooled_rule": "narrow",
+  "test_eligible": {
+    "undersampled": 83,
+    "native": 297
+  },
+  "test_counts": {
+    "native": {
+      "wide_win": 43,
+      "narrow_win": 50
+    },
+    "undersampled": {
+      "wide_win": 18,
+      "narrow_win": 9
+    }
+  },
+  "test_root_slots": 512,
+  "percent": {
+    "uniform": 55.76171875,
+    "pooled": 55.56640625,
+    "conditional": 55.56640625
+  },
+  "paired_differences": {
+    "conditional_minus_natural": {
+      "pp": -0.1953125,
+      "paired_ci95_pp": [
+        -2.34375,
+        1.953125
+      ]
+    },
+    "conditional_minus_pooled": {
+      "pp": 0.0,
+      "paired_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "pooled_minus_natural": {
+      "pp": -0.1953125,
+      "paired_ci95_pp": [
+        -2.34375,
+        1.953125
+      ]
+    }
+  }
+}
