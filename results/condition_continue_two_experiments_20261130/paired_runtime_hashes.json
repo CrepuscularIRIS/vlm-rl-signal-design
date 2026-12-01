@@ -1,0 +1,10 @@
+{
+  "paired_credit.py": "63cca8a3c6135771e4114f361c7e5dd1ccc7b20966adefb472f021f44db86cb3",
+  "paired_rollout.py": "644418ff04b4d25b020923f16071eeb273e167c6cde0dff0a76ebd2d743e37d8",
+  "paired_live.py": "270700a86d6a3b8e7d76221df80c3e266e27545ab409508071d54175dcfc1a50",
+  "easyr1_caption.py": "ef865c812272bdb9d74843ae4abcb9a6c27e5ce921ce9401f6754ba1244a8572",
+  "update_ledger.py": "de63dcf34c85ec75b8ebba2b8195d3e64be80c8d38ad5aee69fc439be3cc6199",
+  "rolling_checkpoint.py": "b5ebfcb68199eb124bf57a31318eaa96a18d2eaaab4032720108fce047931355",
+  "stage_gate.py": "919ed5607f1f4d75eb1e94be15d82fbd656447eaf27ecc5d4965f10d789b7824",
+  "pass1_uids.txt": "1c699d0b674c2126dc0c216fb3e3ccd0105f9c9ea2a355146eddfd23ad584e98"
+}

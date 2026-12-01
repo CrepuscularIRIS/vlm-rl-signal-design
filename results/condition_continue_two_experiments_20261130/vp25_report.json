@@ -1,0 +1,603 @@
+{
+  "status": "pass",
+  "n": 200,
+  "sets": {
+    "all": {
+      "n": 25,
+      "cells": {
+        "standard/standard/full": {
+          "correct": 15,
+          "valid": 25,
+          "na": 0
+        },
+        "standard/standard/clean": {
+          "correct": 14,
+          "valid": 25,
+          "na": 0
+        },
+        "standard/shadow/full": {
+          "correct": 11,
+          "valid": 25,
+          "na": 0
+        },
+        "standard/shadow/clean": {
+          "correct": 8,
+          "valid": 25,
+          "na": 0
+        },
+        "shadow/standard/full": {
+          "correct": 14,
+          "valid": 25,
+          "na": 0
+        },
+        "shadow/standard/clean": {
+          "correct": 12,
+          "valid": 25,
+          "na": 0
+        },
+        "shadow/shadow/full": {
+          "correct": 11,
+          "valid": 25,
+          "na": 0
+        },
+        "shadow/shadow/clean": {
+          "correct": 7,
+          "valid": 25,
+          "na": 0
+        }
+      },
+      "paired": {
+        "text_clean_minus_full/standard/standard": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 15,
+          "b_correct": 14,
+          "wrong_to_right": 3,
+          "right_to_wrong": 4
+        },
+        "text_clean_minus_full/standard/shadow": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 11,
+          "b_correct": 8,
+          "wrong_to_right": 1,
+          "right_to_wrong": 4
+        },
+        "text_clean_minus_full/shadow/standard": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 14,
+          "b_correct": 12,
+          "wrong_to_right": 1,
+          "right_to_wrong": 3
+        },
+        "text_clean_minus_full/shadow/shadow": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 11,
+          "b_correct": 7,
+          "wrong_to_right": 0,
+          "right_to_wrong": 4
+        },
+        "clean_reader_shadow_minus_standard/standard": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 14,
+          "b_correct": 12,
+          "wrong_to_right": 2,
+          "right_to_wrong": 4
+        },
+        "clean_reader_shadow_minus_standard/shadow": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 8,
+          "b_correct": 7,
+          "wrong_to_right": 1,
+          "right_to_wrong": 2
+        },
+        "clean_stack_shadow_minus_standard/standard": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 14,
+          "b_correct": 8,
+          "wrong_to_right": 4,
+          "right_to_wrong": 10
+        },
+        "clean_stack_shadow_minus_standard/shadow": {
+          "n": 25,
+          "paired_valid": 25,
+          "na": 0,
+          "a_correct": 12,
+          "b_correct": 7,
+          "wrong_to_right": 5,
+          "right_to_wrong": 10
+        }
+      }
+    },
+    "natural_both": {
+      "n": 22,
+      "cells": {
+        "standard/standard/full": {
+          "correct": 15,
+          "valid": 22,
+          "na": 0
+        },
+        "standard/standard/clean": {
+          "correct": 13,
+          "valid": 22,
+          "na": 0
+        },
+        "standard/shadow/full": {
+          "correct": 8,
+          "valid": 22,
+          "na": 0
+        },
+        "standard/shadow/clean": {
+          "correct": 5,
+          "valid": 22,
+          "na": 0
+        },
+        "shadow/standard/full": {
+          "correct": 14,
+          "valid": 22,
+          "na": 0
+        },
+        "shadow/standard/clean": {
+          "correct": 12,
+          "valid": 22,
+          "na": 0
+        },
+        "shadow/shadow/full": {
+          "correct": 8,
+          "valid": 22,
+          "na": 0
+        },
+        "shadow/shadow/clean": {
+          "correct": 5,
+          "valid": 22,
+          "na": 0
+        }
+      },
+      "paired": {
+        "text_clean_minus_full/standard/standard": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 15,
+          "b_correct": 13,
+          "wrong_to_right": 2,
+          "right_to_wrong": 4
+        },
+        "text_clean_minus_full/standard/shadow": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 8,
+          "b_correct": 5,
+          "wrong_to_right": 1,
+          "right_to_wrong": 4
+        },
+        "text_clean_minus_full/shadow/standard": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 14,
+          "b_correct": 12,
+          "wrong_to_right": 1,
+          "right_to_wrong": 3
+        },
+        "text_clean_minus_full/shadow/shadow": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 8,
+          "b_correct": 5,
+          "wrong_to_right": 0,
+          "right_to_wrong": 3
+        },
+        "clean_reader_shadow_minus_standard/standard": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 13,
+          "b_correct": 12,
+          "wrong_to_right": 2,
+          "right_to_wrong": 3
+        },
+        "clean_reader_shadow_minus_standard/shadow": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 5,
+          "b_correct": 5,
+          "wrong_to_right": 1,
+          "right_to_wrong": 1
+        },
+        "clean_stack_shadow_minus_standard/standard": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 13,
+          "b_correct": 5,
+          "wrong_to_right": 2,
+          "right_to_wrong": 10
+        },
+        "clean_stack_shadow_minus_standard/shadow": {
+          "n": 22,
+          "paired_valid": 22,
+          "na": 0,
+          "a_correct": 12,
+          "b_correct": 5,
+          "wrong_to_right": 3,
+          "right_to_wrong": 10
+        }
+      }
+    },
+    "round_limit": {
+      "n": 3,
+      "cells": {
+        "standard/standard/full": {
+          "correct": 0,
+          "valid": 3,
+          "na": 0
+        },
+        "standard/standard/clean": {
+          "correct": 1,
+          "valid": 3,
+          "na": 0
+        },
+        "standard/shadow/full": {
+          "correct": 3,
+          "valid": 3,
+          "na": 0
+        },
+        "standard/shadow/clean": {
+          "correct": 3,
+          "valid": 3,
+          "na": 0
+        },
+        "shadow/standard/full": {
+          "correct": 0,
+          "valid": 3,
+          "na": 0
+        },
+        "shadow/standard/clean": {
+          "correct": 0,
+          "valid": 3,
+          "na": 0
+        },
+        "shadow/shadow/full": {
+          "correct": 3,
+          "valid": 3,
+          "na": 0
+        },
+        "shadow/shadow/clean": {
+          "correct": 2,
+          "valid": 3,
+          "na": 0
+        }
+      },
+      "paired": {
+        "text_clean_minus_full/standard/standard": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 0,
+          "b_correct": 1,
+          "wrong_to_right": 1,
+          "right_to_wrong": 0
+        },
+        "text_clean_minus_full/standard/shadow": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 3,
+          "b_correct": 3,
+          "wrong_to_right": 0,
+          "right_to_wrong": 0
+        },
+        "text_clean_minus_full/shadow/standard": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 0,
+          "b_correct": 0,
+          "wrong_to_right": 0,
+          "right_to_wrong": 0
+        },
+        "text_clean_minus_full/shadow/shadow": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 3,
+          "b_correct": 2,
+          "wrong_to_right": 0,
+          "right_to_wrong": 1
+        },
+        "clean_reader_shadow_minus_standard/standard": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 1,
+          "b_correct": 0,
+          "wrong_to_right": 0,
+          "right_to_wrong": 1
+        },
+        "clean_reader_shadow_minus_standard/shadow": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 3,
+          "b_correct": 2,
+          "wrong_to_right": 0,
+          "right_to_wrong": 1
+        },
+        "clean_stack_shadow_minus_standard/standard": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 1,
+          "b_correct": 3,
+          "wrong_to_right": 2,
+          "right_to_wrong": 0
+        },
+        "clean_stack_shadow_minus_standard/shadow": {
+          "n": 3,
+          "paired_valid": 3,
+          "na": 0,
+          "a_correct": 0,
+          "b_correct": 2,
+          "wrong_to_right": 2,
+          "right_to_wrong": 0
+        }
+      }
+    },
+    "standard_only": {
+      "n": 16,
+      "cells": {
+        "standard/standard/full": {
+          "correct": 14,
+          "valid": 16,
+          "na": 0
+        },
+        "standard/standard/clean": {
+          "correct": 11,
+          "valid": 16,
+          "na": 0
+        },
+        "standard/shadow/full": {
+          "correct": 3,
+          "valid": 16,
+          "na": 0
+        },
+        "standard/shadow/clean": {
+          "correct": 1,
+          "valid": 16,
+          "na": 0
+        },
+        "shadow/standard/full": {
+          "correct": 12,
+          "valid": 16,
+          "na": 0
+        },
+        "shadow/standard/clean": {
+          "correct": 10,
+          "valid": 16,
+          "na": 0
+        },
+        "shadow/shadow/full": {
+          "correct": 2,
+          "valid": 16,
+          "na": 0
+        },
+        "shadow/shadow/clean": {
+          "correct": 0,
+          "valid": 16,
+          "na": 0
+        }
+      },
+      "paired": {
+        "text_clean_minus_full/standard/standard": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 14,
+          "b_correct": 11,
+          "wrong_to_right": 1,
+          "right_to_wrong": 4
+        },
+        "text_clean_minus_full/standard/shadow": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 3,
+          "b_correct": 1,
+          "wrong_to_right": 1,
+          "right_to_wrong": 3
+        },
+        "text_clean_minus_full/shadow/standard": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 12,
+          "b_correct": 10,
+          "wrong_to_right": 1,
+          "right_to_wrong": 3
+        },
+        "text_clean_minus_full/shadow/shadow": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 2,
+          "b_correct": 0,
+          "wrong_to_right": 0,
+          "right_to_wrong": 2
+        },
+        "clean_reader_shadow_minus_standard/standard": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 11,
+          "b_correct": 10,
+          "wrong_to_right": 2,
+          "right_to_wrong": 3
+        },
+        "clean_reader_shadow_minus_standard/shadow": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 1,
+          "b_correct": 0,
+          "wrong_to_right": 0,
+          "right_to_wrong": 1
+        },
+        "clean_stack_shadow_minus_standard/standard": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 11,
+          "b_correct": 1,
+          "wrong_to_right": 0,
+          "right_to_wrong": 10
+        },
+        "clean_stack_shadow_minus_standard/shadow": {
+          "n": 16,
+          "paired_valid": 16,
+          "na": 0,
+          "a_correct": 10,
+          "b_correct": 0,
+          "wrong_to_right": 0,
+          "right_to_wrong": 10
+        }
+      }
+    },
+    "shadow_only": {
+      "n": 9,
+      "cells": {
+        "standard/standard/full": {
+          "correct": 1,
+          "valid": 9,
+          "na": 0
+        },
+        "standard/standard/clean": {
+          "correct": 3,
+          "valid": 9,
+          "na": 0
+        },
+        "standard/shadow/full": {
+          "correct": 8,
+          "valid": 9,
+          "na": 0
+        },
+        "standard/shadow/clean": {
+          "correct": 7,
+          "valid": 9,
+          "na": 0
+        },
+        "shadow/standard/full": {
+          "correct": 2,
+          "valid": 9,
+          "na": 0
+        },
+        "shadow/standard/clean": {
+          "correct": 2,
+          "valid": 9,
+          "na": 0
+        },
+        "shadow/shadow/full": {
+          "correct": 9,
+          "valid": 9,
+          "na": 0
+        },
+        "shadow/shadow/clean": {
+          "correct": 7,
+          "valid": 9,
+          "na": 0
+        }
+      },
+      "paired": {
+        "text_clean_minus_full/standard/standard": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 1,
+          "b_correct": 3,
+          "wrong_to_right": 2,
+          "right_to_wrong": 0
+        },
+        "text_clean_minus_full/standard/shadow": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 8,
+          "b_correct": 7,
+          "wrong_to_right": 0,
+          "right_to_wrong": 1
+        },
+        "text_clean_minus_full/shadow/standard": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 2,
+          "b_correct": 2,
+          "wrong_to_right": 0,
+          "right_to_wrong": 0
+        },
+        "text_clean_minus_full/shadow/shadow": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 9,
+          "b_correct": 7,
+          "wrong_to_right": 0,
+          "right_to_wrong": 2
+        },
+        "clean_reader_shadow_minus_standard/standard": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 3,
+          "b_correct": 2,
+          "wrong_to_right": 0,
+          "right_to_wrong": 1
+        },
+        "clean_reader_shadow_minus_standard/shadow": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 7,
+          "b_correct": 7,
+          "wrong_to_right": 1,
+          "right_to_wrong": 1
+        },
+        "clean_stack_shadow_minus_standard/standard": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 3,
+          "b_correct": 7,
+          "wrong_to_right": 4,
+          "right_to_wrong": 0
+        },
+        "clean_stack_shadow_minus_standard/shadow": {
+          "n": 9,
+          "paired_valid": 9,
+          "na": 0,
+          "a_correct": 2,
+          "b_correct": 7,
+          "wrong_to_right": 5,
+          "right_to_wrong": 0
+        }
+      }
+    }
+  },
+  "clean_version": "neutral protocol skeleton: Prior reasoning omitted. Historical semantic body removed; v1 empty-body results archived separately",
+  "scope": "25 selected natural flips; forced greedy single turn; no generalization to full benchmark; NA excluded from paired denominators"
+}

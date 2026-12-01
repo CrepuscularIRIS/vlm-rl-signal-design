@@ -1,5 +1,8 @@
 # 结果索引
 
+**2026-11-30 · Condition Continue 双实验总况：** [统一 B11 结果及正在训练的 Exp2](condition_continue_two_experiments_20261130/REPORT.zh.md) · [两实验公式与实现](condition_continue_two_experiments_20261130/EXPERIMENTS.zh.md) · [LOO 51步复算](condition_continue_two_experiments_20261130/LOO_AUDIT.zh.md)。Exp1 B11 Macro 56.64% vs 标准GRPO 57.80%；仅 LOO 相比同一 Δ 普通中心化的绝对优势量 +15.00%，0 符号变化。Exp2 已完成第1步 warmup，B11 未测。
+
+
 **2026-11-30 · Shadow Commit LOO-PBRS（Formal B11，51步完整训练）：** [方法、训练与正式 B11 汇总](shadow_commit_loo_b11_20261130/REPORT.zh.md) · [公式](shadow_commit_loo_b11_20261130/METHOD.zh.md) · [B11 九榜对照](shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md)。Shadow Commit Micro 53.13%、Macro 56.64%、4.950 裁/题；标准 GRPO 53.87%、57.80%、4.248 裁/题；同题净 −61，未获得总体收益。
 
 

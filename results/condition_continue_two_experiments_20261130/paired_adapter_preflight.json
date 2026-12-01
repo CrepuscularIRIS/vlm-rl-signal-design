@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "no_gpu": true,
+  "paired_hook": true,
+  "shadow_probe_hook": false,
+  "loo": false,
+  "root_stock": true,
+  "stop_step": 8,
+  "save_freq": 2
+}

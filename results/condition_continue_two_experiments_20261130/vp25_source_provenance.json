@@ -1,0 +1,6 @@
+{
+  "raw_server_report_sha256": "e9d34aa924c7b75cb164f2bbabd39e127246ab5145195b677976e35f463a8aaa",
+  "published_report_sha256": "e268607a0cde8bba01aa781b68e7ae7fba94a96e717085e7873d7b353ceda875",
+  "published_change": "trim trailing blank lines only",
+  "raw_server_aggregate_sha256": "2c6814ce4e119def27a06609d091bccb69ade172b78b3c58abf4480756eed169"
+}

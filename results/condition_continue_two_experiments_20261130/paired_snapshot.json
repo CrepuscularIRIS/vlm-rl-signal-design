@@ -1,0 +1,162 @@
+{
+  "snapshot_utc": "2026-12-01T02:50:17.680951+00:00",
+  "tag": "paired_continue_gate8_20261201T022834Z",
+  "training_status": "running_at_snapshot",
+  "completed_gate_steps": [
+    1
+  ],
+  "completed_gate_count": 1,
+  "audit_files": [],
+  "available_credit_calls": [
+    1
+  ],
+  "first_batch_credit": {
+    "mixed_groups": 174,
+    "candidate": 173,
+    "dual_valid": 167,
+    "near_same_window": 57,
+    "eligible": 110,
+    "natural_only_win": 21,
+    "changed_tokens": 3805,
+    "pure_or_empty": 82,
+    "tied": 74,
+    "auxiliary_only_win": 15,
+    "invalid_terminal": 3,
+    "missing_second_view": 3,
+    "total_policy_tokens": 869436,
+    "groups": 256,
+    "all_natural_second_tokens": 192355,
+    "changed_second_tokens": 3805,
+    "seq_outer_abs_addon": 0.004384446629434167
+  },
+  "first_batch_aux_timing": [
+    {
+      "rank": 0,
+      "seconds": 43.55845094099641,
+      "requests": 43
+    },
+    {
+      "rank": 1,
+      "seconds": 41.35499536246061,
+      "requests": 41
+    },
+    {
+      "rank": 2,
+      "seconds": 42.72761110588908,
+      "requests": 42
+    },
+    {
+      "rank": 3,
+      "seconds": 46.82017549499869,
+      "requests": 44
+    }
+  ],
+  "first_batch_aux_totals": {
+    "mixed_groups": 174,
+    "candidate": 173,
+    "pure_or_empty": 82,
+    "aux_valid_terminal": 167,
+    "aux_second_delivered": 170,
+    "engine_calls": 80,
+    "generated_tokens": 73073,
+    "processed_tokens": 3757223
+  },
+  "ledger_rollup": {
+    "1": {
+      "n": 2048,
+      "correct": 1128.0,
+      "crops": 6751,
+      "gen_tokens": 874331,
+      "excluded": 8
+    }
+  },
+  "optimizer_gate": [
+    {
+      "step": 1,
+      "world": 4,
+      "timing": {
+        "gen": 413.71060664206743,
+        "reward": 10.223134934902191,
+        "old": 223.35831697657704,
+        "adv": 6.113284904509783,
+        "update_actor": 475.38747899606824,
+        "step": 1130.4278363101184
+      },
+      "actor": [
+        {
+          "rank": 0,
+          "lr": [
+            0.0
+          ],
+          "grad_finite": true,
+          "optimizer_steps": 8,
+          "frozen_unchanged": true,
+          "parameter_delta": 0.0,
+          "old_logprob_max_abs": 0.0
+        },
+        {
+          "rank": 1,
+          "lr": [
+            0.0
+          ],
+          "grad_finite": true,
+          "optimizer_steps": 8,
+          "frozen_unchanged": true,
+          "parameter_delta": 0.0,
+          "old_logprob_max_abs": 0.0
+        },
+        {
+          "rank": 2,
+          "lr": [
+            0.0
+          ],
+          "grad_finite": true,
+          "optimizer_steps": 8,
+          "frozen_unchanged": true,
+          "parameter_delta": 0.0,
+          "old_logprob_max_abs": 0.0
+        },
+        {
+          "rank": 3,
+          "lr": [
+            0.0
+          ],
+          "grad_finite": true,
+          "optimizer_steps": 8,
+          "frozen_unchanged": true,
+          "parameter_delta": 0.0,
+          "old_logprob_max_abs": 0.0
+        }
+      ],
+      "credit": {
+        "mixed_groups": 174,
+        "candidate": 173,
+        "dual_valid": 167,
+        "near_same_window": 57,
+        "eligible": 110,
+        "natural_only_win": 21,
+        "changed_tokens": 3805,
+        "pure_or_empty": 82,
+        "tied": 74,
+        "auxiliary_only_win": 15,
+        "invalid_terminal": 3,
+        "missing_second_view": 3,
+        "total_policy_tokens": 869436,
+        "groups": 256,
+        "all_natural_second_tokens": 192355,
+        "changed_second_tokens": 3805,
+        "seq_outer_abs_addon": 0.004384446629434167
+      },
+      "elapsed_s": 1288.9596059322357,
+      "stop": false
+    }
+  ],
+  "exit_code": null,
+  "source_sha256": {
+    "credit_rows_01.jsonl": "87ded92e79b58fe3b32e439b3f7b9883f404ca320f764248dcea2329eccf5284",
+    "first_batch_credit_record_sha256": "e245032d8aca6a586e873216a81fa28d310c272ad7a34fd17af096eff35e1fc6"
+  },
+  "stop_step": 8,
+  "schedule_steps": 51,
+  "formal_B11": "not run / no result"
+}
