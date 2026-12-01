@@ -264,8 +264,8 @@ g_{it}=s_{it}[R_i-b_{-i}(h_{it})-q(h_{it},a_{it})]
 一个梯度上升surrogate为
 
 ```math
-L=\operatorname{sg}[R-b-q(A)]\log\pi_\theta(A\mid h)
-+\sum_a\pi_\theta(a\mid h)\operatorname{sg}[q(h,a)].
+L=\mathrm{sg}[R-b-q(A)]\log\pi_\theta(A\mid h)
++\sum_a\pi_\theta(a\mid h)\,\mathrm{sg}[q(h,a)].
 ```
 
 要保留第二项对 $`\pi`$ 的导数。代理可以不准，但补偿必须正确；不能用当前轨迹未来R拟合自己，detach不等于统计独立。
@@ -310,12 +310,12 @@ J(\psi\mid h)=\sum_{p\in\mathcal P(h)}\rho_\psi(p\mid h)Q_p(h),
 若用估值选择计划，族内一致误差为 $`\epsilon`$，贪心选择的族内损失不超过 $`2\epsilon`$。压缩输入为z，菜单缺口和特征损失还须另算：
 
 ```math
-\delta_{\rm cover}
+\delta_{\mathrm{cover}}
 =\mathbb E_h[V^*(h)-\max_pQ_p(h)],
 ```
 
 ```math
-\delta_{\rm feature}
+\delta_{\mathrm{feature}}
 =\mathbb E_h\max_pQ_p(h)
 -\mathbb E_z\max_p\mathbb E[Q_p(h)\mid z].
 ```
@@ -324,7 +324,7 @@ J(\psi\mid h)=\sum_{p\in\mathcal P(h)}\rho_\psi(p\mid h)Q_p(h),
 
 ```math
 \mathbb E[V^*(h)-Q_{\widehat p(z)}(h)]
-\le\delta_{\rm cover}+\delta_{\rm feature}+2\epsilon.
+\le\delta_{\mathrm{cover}}+\delta_{\mathrm{feature}}+2\epsilon.
 ```
 
 小MSE不等于一致界；不知菜单外价值时，不能把“所有试过的计划都失败”写成停止已最优。

@@ -21,20 +21,20 @@
 原文第 27–82 行将立即回答的理想价值写为
 
 ```math
-V_{\rm answer}(h)=\max_y\mathbb E[R(y,z)\mid h],
+V_{\mathrm{answer}}(h)=\max_y\mathbb E[R(y,z)\mid h],
 ```
 
 其中 $`z`$ 是真实场景或任务相关状态，$`h`$ 是已有历史。对候选观察动作 $`c`$，原文的单步净值可整理为
 
 ```math
-\operatorname{NetVOI}_1(c\mid h)
-=\mathbb E_{o\mid h,c}[V_{\rm answer}(h\oplus(c,o))]
--V_{\rm answer}(h)-\alpha\mathbb E[C(c,o)\mid h,c].
+\mathrm{NetVOI}_1(c\mid h)
+=\mathbb E_{o\mid h,c}[V_{\mathrm{answer}}(h\oplus(c,o))]
+-V_{\mathrm{answer}}(h)-\alpha\mathbb E[C(c,o)\mid h,c].
 ```
 
 原文成本权重使用 $`\lambda`$，此处改用 $`\alpha`$，避免与 PD-002 的 GAE trace 参数混淆；成本可能随观察及后续处理变化，因此显式写成条件期望。比较的是增量成本，应包含由该次观察引出的额外处理。
 
-**成立范围：**本式假设观察一次后作答；回答与观察分布的价值可被正确估计，且成本尺度与收益可比较。对 0/1 正确奖励，理想 $`V_{\rm answer}`$ 是后验最优答案的正确概率；它不等于模型自报的信心。
+**成立范围：**本式假设观察一次后作答；回答与观察分布的价值可被正确估计，且成本尺度与收益可比较。对 0/1 正确奖励，理想 $`V_{\mathrm{answer}}`$ 是后验最优答案的正确概率；它不等于模型自报的信心。
 
 原文用预期 KL 定义的信息增益衡量观察降低多少不确定性；是否有决策价值还取决于奖励函数与可选答案。即便信息只涉及答案相关变量，降低熵最多的观察也不一定改善决策最多。只看 bbox token 的生成熵，又是动作选择分布的不确定性，与这两者分别定义。
 
@@ -44,7 +44,7 @@ V_{\rm answer}(h)=\max_y\mathbb E[R(y,z)\mid h],
 
 ## 3. 单步停止条件的边界
 
-据原文第 65–73 行，$`\max_c\operatorname{NetVOI}_1(c\mid h)\le0`$ 时，立即回答是“至多再观察一次”的最优选择之一。原文已说明这是单步近似；**整理补充：**不能把它直接推广为任意多轮探索的充分停止条件。
+据原文第 65–73 行，$`\max_c\,\mathrm{NetVOI}_1(c\mid h)\le0`$ 时，立即回答是“至多再观察一次”的最优选择之一。原文已说明这是单步近似；**整理补充：**不能把它直接推广为任意多轮探索的充分停止条件。
 
 手工反例：令两个独立均匀二进制视觉事实为 $`x_1,x_2`$，答案是 $`y=x_1\oplus x_2`$。观察动作分别无噪声读出一位，每次成本对应奖励单位 0.1。
 
@@ -59,7 +59,7 @@ V_{\rm answer}(h)=\max_y\mathbb E[R(y,z)\mid h],
 对净效用目标，一种有限步、成本可加设定下的长期比较为
 
 ```math
-V^*(h)=\max\left\{V_{\rm answer}(h),\quad
+V^*(h)=\max\left\{V_{\mathrm{answer}}(h),\quad
 \sup_c\mathbb E_{o\mid h,c}[V^*(h\oplus(c,o))-\alpha C(c,o)]\right\}.
 ```
 

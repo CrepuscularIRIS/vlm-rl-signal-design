@@ -76,7 +76,7 @@ Lauritzen–Spiegelhalter 的经典保证依赖正确的联合分布分解及相
 对专门的证据聚合器 $`\Gamma`$，可以要求别名幂等：
 
 ```math
-\Gamma(E\cup\{e,\operatorname{alias}(e)\})
+\Gamma(E\cup\{e,\mathrm{alias}(e)\})
 =\Gamma(E\cup\{e\}).
 ```
 
@@ -100,7 +100,7 @@ P(P_L,P_H\mid Y)
 ```math
 \pi_\theta(\cdot\mid A,M)
 =
-\pi_\theta(\cdot\mid A,\operatorname{reanalyze}(M)).
+\pi_\theta(\cdot\mid A,\mathrm{reanalyze}(M)).
 ```
 
 否则会同时禁止必要重算、记忆恢复和纠错。可以约束“独立证据计数不增加”，不能因此约束“答案分布不得改变”。
@@ -336,7 +336,7 @@ p^{\pi_1}(h)-p^{\pi_0}(h) [supporting file retained locally]).
 **Actor 奖励。**设目标为 $`R`$，起始预测固定，终端令 $`q_T=R`$。完整评分改善为
 
 ```math
-D_{\rm total}=(R-q_0)^2
+D_{\mathrm{total}}=(R-q_0)^2
 =q_0^2+(1-2q_0)R.
 ```
 
@@ -348,7 +348,7 @@ D_i-\bar D=(1-2q_0)(R_i-\bar R).
 
 它可能抵消、反向，或只是按题重新加权，并没有新增证据监督。
 
-具体地，冻结 $`q_0=0.9`$，若 actor 得分为 $`R+2D_{\rm total}`$，成功得
+具体地，冻结 $`q_0=0.9`$，若 actor 得分为 $`R+2D_{\mathrm{total}}`$，成功得
 
 ```math
 1+2(0.1)^2=1.02,
@@ -394,7 +394,7 @@ $`\kappa_j`$ 可以是“一次指定观察，再按冻结 policy 继续”，�
 x(h)=
 \bigl(
 \text{可访问证据},\text{旧判断与记忆},
-b_{\rm token},b_{\rm tool},\mathcal U_{\rm legal},\nu
+b_{\mathrm{token}},b_{\mathrm{tool}},\mathcal U_{\mathrm{legal}},\nu
 \bigr),
 ```
 

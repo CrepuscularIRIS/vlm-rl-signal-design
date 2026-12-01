@@ -51,7 +51,7 @@
 ### 3.1 第一部分：结果 advantage 不改
 
 $$
-A_i=\frac{V_iY_i-\overline{VY}}{\operatorname{std}(VY)+\epsilon}
+A_i=\frac{V_iY_i-\overline{VY}}{\mathrm{std}(VY)+\epsilon}
 $$
 
 不增加任何过程奖励，不使用标注评分器。动态采样沿用 DAPO（见 3.5）。

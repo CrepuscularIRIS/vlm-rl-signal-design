@@ -97,12 +97,12 @@ $$\phi(v_{i,k}, T) = \underbrace{\frac{|v_{i,k} \cap T|}{|T|}}_{\text{目标覆�
 
 #### 版本 v4：终态累积势能 + 整轨动作占比加权中心化（当前服务器在训版本）
 $$S_i = C^{\text{B4}}(h_{i, K_i}), \qquad d_i = S_i - \frac{\sum_{j \in H_{g,y}} q_j S_j}{\sum_{j \in H_{g,y}} q_j} \in (-1, 1)$$
-$$A_{i, u}^{\text{(v4)}} = A_i^Y \cdot \Big(1 + \mathbf{1}\!\left[u \in \bigcup_{t=1}^{K_i} I_{i,t}\right] \lambda \, \operatorname{sgn}(A_i^Y) \, d_i\Big)$$
+$$A_{i, u}^{\text{(v4)}} = A_i^Y \cdot \Big(1 + \mathbf{1}\!\left[u \in \bigcup_{t=1}^{K_i} I_{i,t}\right] \lambda \, \mathrm{sgn}(A_i^Y) \, d_i\Big)$$
 - **特点**：纯粹按整条轨迹最终集齐的证据质量 $S_i$ 给同终奖兄弟排序，同一条轨迹内的所有 `<grounding>` 步共享同一个偏差 $d_i$；不惩罚“先看无分表头线索、第二步再命中目标”的条件探索，但也让轨迹内的“前序偏航错裁步”和“看清后的冗余重复裁图步”搭上有效裁图步的便车。
 
 #### 版本 v5：逐轮边际势能增量 + 单步动作占比加权中心化（五环行为全串联版本）
 $$g_{i,t} = C^{\text{B4}}(h_{i,t}) - C^{\text{B4}}(h_{i,t-1}) \in [0, 1), \qquad \delta_{i,t} = g_{i,t} - \frac{\sum_{j \in H_{g,y}}\sum_{k=1}^{K_j} q_{j,k}\, g_{j,k}}{\sum_{j \in H_{g,y}}\sum_{k=1}^{K_j} q_{j,k}} \in (-1, 1)$$
-$$A_{i, u}^{\text{(v5)}} = A_i^Y \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i,t}] \, \lambda \, \operatorname{sgn}(A_i^Y) \, \delta_{i,t}\Big)$$
+$$A_{i, u}^{\text{(v5)}} = A_i^Y \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i,t}] \, \lambda \, \mathrm{sgn}(A_i^Y) \, \delta_{i,t}\Big)$$
 - **特点**：利用 $\sum_{t=1}^{K_i} g_{i,t} = S_i$ 的望远镜性质，将信用精确下沉到每一步裁图动作——首裁命中或多区补齐步（$g_{i,t} > \bar{g}_H$）获正调制 $\delta_{i,t} > 0$；偏航错裁步与**证据饱和后的冗余重裁步**（$g_{i,t} = 0$）自动获负调制 $\delta_{i,t} = -\bar{g}_H < 0$，无需额外引入 $-\rho$ 裁图税超参即可在一条方程内串联**「直答保护 $\to$ 探索补齐 $\to$ 偏航恢复 $\to$ 够看即停」**。
 - **86 层 / 1,273 次真实裁图的 CPU 回放实测差异与潜在边界**：
   1. 在 `546` 次零边际进展裁图中，v5 将其中 **`268` 次原本在 v4 下搭便车拿正激励的动作改为了负调制**；
@@ -176,8 +176,8 @@ Choice:
 ## 4. 训练器注入安全性证明、零优势纯色组权衡与评测体系
 
 ### 4.1 乘性保号 `<grounding>` 调制的四条数学保证
-无论是 v4（$d_i \in (-1, 1)$）还是 v5（$\delta_{i,t} \in (-1, 1)$），统一采用乘性调制 $A_{i,u} = A_i^Y \big(1 + \lambda \operatorname{sgn}(A_i^Y) \delta\big)$（$u \in I_{i,t},\ \lambda \in (0, 1]$，默认 $\lambda = 1.0$）：
-1. **严格保号无反转**：因被中心化量严格落在 $[0, 1)$ 且权重为正，偏差恒满足 $|\delta| < 1$；对任意 $\lambda \in (0, 1]$，乘子 $1 + \lambda \operatorname{sgn}(A_i^Y)\delta > 0$ 恒正。即便在 `7:1` 极端偏态混合组（$|A_i^Y| \approx 0.3535$）中也绝不发生优势变号，无需早期加法方案中的长度反比放缩 $L_i/(K_i n_{i,t})$、`0.85` 截断或 `τ=0.40` 封顶。
+无论是 v4（$d_i \in (-1, 1)$）还是 v5（$\delta_{i,t} \in (-1, 1)$），统一采用乘性调制 $A_{i,u} = A_i^Y \big(1 + \lambda \mathrm{sgn}(A_i^Y) \delta\big)$（$u \in I_{i,t},\ \lambda \in (0, 1]$，默认 $\lambda = 1.0$）：
+1. **严格保号无反转**：因被中心化量严格落在 $[0, 1)$ 且权重为正，偏差恒满足 $|\delta| < 1$；对任意 $\lambda \in (0, 1]$，乘子 $1 + \lambda \mathrm{sgn}(A_i^Y)\delta > 0$ 恒正。即便在 `7:1` 极端偏态混合组（$|A_i^Y| \approx 0.3535$）中也绝不发生优势变号，无需早期加法方案中的长度反比放缩 $L_i/(K_i n_{i,t})$、`0.85` 截断或 `τ=0.40` 封顶。
 2. **`loss_avg_mode="seq"` 下层内优势增量精确守恒**：同终答层 $H_{g,y}$ 内所有轨迹共享同一基础标量 $A_i^Y = A_{g,y}^Y$，经 `1/L_i` 序列平均后，全层优势增量总和 $\lambda |A_{g,y}^Y| \sum_{i \in H}\sum_t q_{i,t}\delta_{i,t} \equiv 0$（已由真实训练 Step 2 回执验证残差 $< 10^{-7}$）。
 3. **错答 `<answer>` 零直接辅助梯度**：经 CPU 自动微分与服务器生效配置双重核实，`actor.loss_type = "default"`（逐 token PPO 比率，非序列均值比率 `"gspo"`），`<think>` 与 `<answer>` 区间优势未做任何改动，错题错误答案上的直接辅助梯度严格为 `0`。
 4. **$\lambda = 0$ 逐位恒等退化**：$\lambda = 0$ 时跳过一切辅助计算直接返回原张量对象，逐位等价于 Group 1 标准 `GRPO`。

@@ -194,12 +194,12 @@ A^\pi(s_t,a_t)
 ```math
 \mathcal A_{\pi,\nu}(\pi')
 \ge
-\operatorname{OPT}(\mathcal A_{\pi,\nu})-\varepsilon.
+\mathrm{OPT}(\mathcal A_{\pi,\nu})-\varepsilon.
 ```
 
 这里的 OPT 是对所有逐状态可选策略优化。若只在受限神经策略类中搜索，还要计入表达与优化误差。
 
-结合优势估计误差 $`\varepsilon/3`$、停止阈值 $`2\varepsilon/3`$ 和保守步长，原 Theorem 4.4 给出高概率的重启目标改善及有限次贪心器调用保证，停止时有 $`\operatorname{OPT}\lt 2\varepsilon`$。原文给出的调用上界为 $`72R_{\max}^2/\varepsilon^2`$。**这不是总训练计算量，也没有免费提供大模型的近似贪心器。**[people.eecs.berkeley.edu+1](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/KakadeLangford-icml2002.pdf?utm_source=chatgpt.com)
+结合优势估计误差 $`\varepsilon/3`$、停止阈值 $`2\varepsilon/3`$ 和保守步长，原 Theorem 4.4 给出高概率的重启目标改善及有限次贪心器调用保证，停止时有 $`\mathrm{OPT}\lt 2\varepsilon`$。原文给出的调用上界为 $`72R_{\max}^2/\varepsilon^2`$。**这不是总训练计算量，也没有免费提供大模型的近似贪心器。**[people.eecs.berkeley.edu+1](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/KakadeLangford-icml2002.pdf?utm_source=chatgpt.com)
 
 ## 2.4 覆盖常数传递的究竟是什么
 
@@ -549,7 +549,7 @@ F=M\nabla J,
 
 ```math
 M=
-\operatorname{diag}\!\left(
+\mathrm{diag}\!\left(
 I,\frac{\mu_L}{p}I_L,\frac{\mu_S}{1-p}I_S
 \right).
 ```
@@ -909,10 +909,10 @@ Greensmith 等人的原始研究同样强调：baseline 的主要价值在方差
 分层采样也不是无条件降方差。两臂差值的方差为
 
 ```math
-\operatorname{Var}(R_L-R_S)
+\mathrm{Var}(R_L-R_S)
 =
-\operatorname{Var}(R_L)+\operatorname{Var}(R_S)
--2\operatorname{Cov}(R_L,R_S).
+\mathrm{Var}(R_L)+\mathrm{Var}(R_S)
+-2\,\mathrm{Cov}(R_L,R_S).
 ```
 
 必须说明采样预算、分配和配对协方差。

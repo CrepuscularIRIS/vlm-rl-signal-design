@@ -32,7 +32,7 @@ Game 视角关注效用与优化结构；U-statistics / control variates 视角�
 定义包含自身的组均值估计器与对称核：
 
 ```math
-\widehat g_{\rm center}=\frac1G\sum_i S_i(R_i-\bar R),\qquad
+\widehat g_{\mathrm{center}}=\frac1G\sum_i S_i(R_i-\bar R),\qquad
 k_{ij}=\frac12(S_i-S_j)(R_i-R_j),\qquad
 U_G=\binom G2^{-1}\sum_{i<j}k_{ij}.
 ```
@@ -40,7 +40,7 @@ U_G=\binom G2^{-1}\sum_{i<j}k_{ij}.
 展开可得
 
 ```math
-\widehat g_{\rm center}=\frac{G-1}{G}U_G,\qquad
+\widehat g_{\mathrm{center}}=\frac{G-1}{G}U_G,\qquad
 \mathbb E[U_G]=\nabla_\theta\mathbb E[R].
 ```
 

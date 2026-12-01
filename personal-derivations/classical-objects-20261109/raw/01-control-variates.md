@@ -37,9 +37,9 @@ Hammersley 与 Handscomb 的《Monte Carlo Methods》（1964）§5.5 正是把�
 ```math
 \mathbb E[X]=\mathbb E[Z]=\frac53,
 \qquad
-\operatorname{Var}(X)=\frac{26}{9},
+\mathrm{Var}(X)=\frac{26}{9},
 \qquad
-\operatorname{Var}(Z)=\frac29.
+\mathrm{Var}(Z)=\frac29.
 ```
 
 代理在 $`U=1`$ 时明显不准确，却仍然有效。反过来，如果把补偿误写成 $`1`$，新输出就是 $`1,0,1`$，均值变成 $`2/3`$，直接偏离目标。
@@ -49,16 +49,16 @@ Hammersley 与 Handscomb 的《Monte Carlo Methods》（1964）§5.5 正是把�
 但代理也可能把波动放大。取 $`q=-2U`$，正确补偿为 $`-2`$，输出变成 $`(-2,1,6)`$：均值仍为 $`5/3`$，方差却升到 $`98/9`$。原因是
 
 ```math
-\operatorname{Var}(X-q+\mathbb E q)
+\mathrm{Var}(X-q+\mathbb E q)
 =
-\operatorname{Var}(X)+\operatorname{Var}(q)
--2\operatorname{Cov}(X,q).
+\mathrm{Var}(X)+\mathrm{Var}(q)
+-2\,\mathrm{Cov}(X,q).
 ```
 
 因此，系数为 $`1`$ 时，减方差需要
 
 ```math
-2\operatorname{Cov}(X,q)>\operatorname{Var}(q).
+2\,\mathrm{Cov}(X,q)>\mathrm{Var}(q).
 ```
 
 这里讨论的是**精确补偿版本**。用无偏的随机估计替代补偿，也可能保持均值，但会引入另一层随机性；未知偏差的近似补偿则没有这个保证。
@@ -165,7 +165,7 @@ C^+=\mathbb E[sq^+]=(-2,1,1)/9.
 原始估计器：
 
 ```math
-\mathcal V_{\rm raw}
+\mathcal V_{\mathrm{raw}}
 =
 \frac{0+2/3+8/3}{3}-\frac29
 =\frac89.
@@ -193,7 +193,7 @@ $`(1,1,-2)/9,(1,1,-2)/9,(-2,-2,4)/9`$，所以
 此时 $`Z_-=2sR-m`$，因此
 
 ```math
-\mathcal V_- =4\mathcal V_{\rm raw}=\frac{32}{9}.
+\mathcal V_- =4\mathcal V_{\mathrm{raw}}=\frac{32}{9}.
 ```
 
 **两组正确估计器均值完全相同，一组减方差，一组增方差。**
@@ -207,13 +207,13 @@ $`(1,1,-2)/9,(1,1,-2)/9,(-2,-2,4)/9`$，所以
 ```math
 s(A)[R-q(A)]+\mathbb E[sq]
 =
-s(A)[R-b_{\rm eff}],
+s(A)[R-b_{\mathrm{eff}}],
 ```
 
 其中
 
 ```math
-b_{\rm eff}=(1-p)q_1+p q_2.
+b_{\mathrm{eff}}=(1-p)q_1+p q_2.
 ```
 
 所以，**真正只有两个离散动作时，这种形式可以完全退化为普通标量 baseline**。三动作例子才更清楚地展示额外空间。
@@ -335,7 +335,7 @@ DeepSeekMath 原始 GRPO 目标同时包含组标准化、逐序列长度归一�
 
 - 未裁剪的重要性比可以匹配**固定历史下的动作分布**，却不自动修正旧历史分布和旧后续策略。
 
-- $`\min(\rho A,\operatorname{clip}(\rho)A)`$ 对学习信号不是线性的；把 $`A`$ 换成 $`A-q`$ 会改变 clipping 分支。
+- $`\min(\rho A,\mathrm{clip}(\rho)A)`$ 对学习信号不是线性的；把 $`A`$ 换成 $`A-q`$ 会改变 clipping 分支。
 
 - 给现有标准化估计器合法地加一个零均值控制项，最多保持它原来的期望，不能因此宣布它等于 $`\nabla\mathbb E[R]`$。
 
@@ -373,7 +373,7 @@ R=Q^\pi(h,a)+\varepsilon,
 ={}&
 \mathcal V_{a\mid h}\!\left(s(a)[Q^\pi(h,a)-b-q(h,a)]\right)\\
 &+\mathbb E_{a\mid h}
-\left[\|s(a)\|^2\operatorname{Var}(R\mid h,a)\right].
+\left[\|s(a)\|^2\,\mathrm{Var}(R\mid h,a)\right].
 \end{aligned}
 ```
 
@@ -455,14 +455,14 @@ P_{\theta,k}(h)=\sum_{v\in C_k(h)}\pi_\theta(v\mid h),
 \frac1G\sum_{i,t}
 \left[
 \log\pi_\theta(a_{it}\mid h_{it})
-\,\operatorname{sg}(R_i-b_{-i}-q_{it})
+\,\mathrm{sg}(R_i-b_{-i}-q_{it})
 +
-\sum_kP_{\theta,k}(h_{it})\operatorname{sg}(u_{it,k})
+\sum_kP_{\theta,k}(h_{it})\,\mathrm{sg}(u_{it,k})
 \right].
 }
 ```
 
-其中 $`\operatorname{sg}`$ 表示停止梯度。未启用控制变量的位置设 $`q=0`$，仍保留原策略梯度项；只对策略实际采样的动作或 token 记 score。
+其中 $`\mathrm{sg}`$ 表示停止梯度。未启用控制变量的位置设 $`q=0`$，仍保留原策略梯度项；只对策略实际采样的动作或 token 记 score。
 
 ```text
 q_snapshot = 冻结的历史代理

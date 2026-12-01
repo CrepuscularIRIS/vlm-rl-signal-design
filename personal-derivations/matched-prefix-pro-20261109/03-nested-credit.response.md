@@ -75,7 +75,7 @@ E[Zb(y)]=0.
 ```math
 \mathcal V(X)
 =
-\operatorname{tr}\operatorname{Cov}(X)
+\mathrm{tr}\,\,\mathrm{Cov}(X)
 =
 E\|X-EX\|^2.
 ```
@@ -190,7 +190,7 @@ g_c=\frac12(0.8-0.2)=0.3.
 重复答案的可靠性结论是
 
 ```math
-\operatorname{Var}(\widehat q_i\mid c_i)
+\mathrm{Var}(\widehat q_i\mid c_i)
 =\frac{0.16}{K}.
 ```
 
@@ -226,7 +226,7 @@ T(c,a)=\nabla_\theta\log\pi_\theta(a\mid h_c),
 ```math
 q(c)=E[R\mid h,c],
 \qquad
-v(c)=\operatorname{Var}(R\mid h,c),
+v(c)=\mathrm{Var}(R\mid h,c),
 \qquad
 \mu=E_cq(c).
 ```
@@ -352,7 +352,7 @@ E[J_h\nabla\log d_\theta(h)].
 ```math
 \mathcal V(\widehat g)
 =
-\operatorname{tr}\operatorname{Cov}(\widehat g)
+\mathrm{tr}\,\,\mathrm{Cov}(\widehat g)
 =
 E\|\widehat g-E\widehat g\|^2.
 ```
@@ -404,7 +404,7 @@ E[Tq(c)\mid c]=0,
 
 ```math
 M=E\|S\|^2,\qquad
-\sigma_b^2=\operatorname{Var}_c q(c),\qquad
+\sigma_b^2=\mathrm{Var}_c q(c),\qquad
 \sigma_w^2=E_cv(c),
 ```
 
@@ -430,7 +430,7 @@ E_0=M\sigma_w^2.
 +
 \frac{D_0+E_0/K}{G(G-1)}.
 }
-\tag{C}
+\qquad\text{(C)}
 ```
 
 第二项来自有限 $`G`$ 下相互复用的 LOO baseline。仅把裸回报方差替换成 score 加权方差，还不足以得到完整结果。
@@ -470,13 +470,13 @@ F=E_c[N(c)v(c)+\|m(c)\|^2],
 ```
 
 ```math
-A_{\rm all}
+A_{\mathrm{all}}
 =
 \mathcal V_c\!\left(S(q-\mu)+m(c)\right),
 ```
 
 ```math
-B_{\rm all}
+B_{\mathrm{all}}
 =
 E_{c,a}\left\|(S+T)(R-q)-m(c)\right\|^2.
 ```
@@ -487,15 +487,15 @@ E_{c,a}\left\|(S+T)(R-q)-m(c)\right\|^2.
 \boxed{
 \mathcal V(C+W)
 =
-\frac{A_{\rm all}}G
+\frac{A_{\mathrm{all}}}G
 +
-\frac{B_{\rm all}}{GK}
+\frac{B_{\mathrm{all}}}{GK}
 +
 \frac{F}{GK(K-1)}
 +
 \frac{D_0+E_0/K}{G(G-1)}.
 }
-\tag{J}
+\qquad\text{(J)}
 ```
 
 **这是题设设计下的等式，不是忽略协方差后的近似。**
@@ -508,7 +508,7 @@ E_{c,a}\left\|(S+T)(R-q)-m(c)\right\|^2.
   \xi=(S+T)(R-q)-m(c).
   ```
   
-  内层 LOO 的二阶剩余与单答案函数正交，因此条件方差是 $`B_{\rm all}/K`$ 对应部分，加上内层有限样本修正。
+  内层 LOO 的二阶剩余与单答案函数正交，因此条件方差是 $`B_{\mathrm{all}}/K`$ 对应部分，加上内层有限样本修正。
 2. 对 crop 使用条件方差分解，再加回外层 LOO 的二阶剩余，得到式 J。
 
 若想直接看两层交叉项，令
@@ -520,11 +520,11 @@ d(c)=E[T(R-q)^2\mid c].
 则
 
 ```math
-\operatorname{tr}\operatorname{Cov}(C,W)
+\mathrm{tr}\,\,\mathrm{Cov}(C,W)
 =
 \frac1G
 \left[
-\operatorname{tr}\operatorname{Cov}_c(S(q-\mu),m)
+\mathrm{tr}\,\,\mathrm{Cov}_c(S(q-\mu),m)
 +
 \frac{E[S^\top d]}K
 \right].
@@ -563,7 +563,7 @@ G(c_1+Kc_2)=H
 连续优化得到
 
 ```math
-K^*_{\rm mean}
+K^*_{\mathrm{mean}}
 =
 \sqrt{\frac{c_1\sigma_w^2}{c_2\sigma_b^2}}.
 ```
@@ -592,7 +592,7 @@ c_2A_b-\frac{c_1B_c}{K^2},
 
 ```math
 \boxed{
-K^*_{\rm grad,b}
+K^*_{\mathrm{grad,b}}
 =
 \sqrt{\frac{c_1B_c}{c_2A_b}}.
 }
@@ -615,7 +615,7 @@ K^*_{\rm grad,b}
 ```math
 (c_1+c_2K)
 \left[
-A_{\rm all}+\frac{B_{\rm all}}K+\frac{F}{K(K-1)}
+A_{\mathrm{all}}+\frac{B_{\mathrm{all}}}K+\frac{F}{K(K-1)}
 \right].
 ```
 
@@ -678,7 +678,7 @@ S(q-\mu)\equiv0.4,
 | 5 | 100 | 0.001780000 | 0.000214141 |
 | 9 | 60 | 0.002833333 | 0.000259887 |
 
-标量公式给 $`K^*_{\rm mean}=0.75`$：允许 $`K=1`$ 就选 1；要求两层 LOO 就选最小的 2。
+标量公式给 $`K^*_{\mathrm{mean}}=0.75`$：允许 $`K=1`$ 就选 1；要求两层 LOO 就选最小的 2。
 
 但 $`K=4`$ 的梯度方差小于 $`K=2`$，而 $`K=9`$ 又变差。这已经反驳标量公式的普遍迁移，不需要把这张局部枚举表冒充全整数最优证明。
 
@@ -742,8 +742,8 @@ v(c)\longrightarrow v(c)/K.
 但答案梯度未必为零。例如
 
 ```math
-q_A(\phi)=\operatorname{sigmoid}(\phi),\qquad
-q_B(\phi)=\operatorname{sigmoid}(2\phi).
+q_A(\phi)=\mathrm{sigmoid}(\phi),\qquad
+q_B(\phi)=\mathrm{sigmoid}(2\phi).
 ```
 
 在 $`\phi=0`$，两者均为 $`1/2`$，所以 $`\rho=0`$；答案梯度分别为 $`1/4,1/2`$，平均为 $`3/8`$。之后两个 crop 的价值还可能分化。

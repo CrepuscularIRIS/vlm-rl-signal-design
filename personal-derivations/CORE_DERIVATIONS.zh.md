@@ -31,7 +31,7 @@ o_{t+1} &= \mathcal{T}(I_0,a_t,h_t).
 
 ```math
 \begin{aligned}
-Q_a^\pi(h,b)&=\mathbb{E}_\pi[Y\mid h,b,\operatorname{do}(a)],\\
+Q_a^\pi(h,b)&=\mathbb{E}_\pi[Y\mid h,b,\mathrm{do}(a)],\\
 V^\pi(h,b)&=\sum_a \pi(a\mid h,b)Q_a^\pi(h,b).
 \end{aligned}
 ```
@@ -123,7 +123,7 @@ G30 的成对估计可将同状态两个真实结局用于线性策略梯度：�
 
 ```math
 \bar Y=\frac1G\sum_jY_j,\qquad
-A_i^Y=\frac{Y_i-\bar Y}{d_g},\quad d_g=\operatorname{std}_{g,\mathrm{sample}}(Y)+\epsilon.
+A_i^Y=\frac{Y_i-\bar Y}{d_g},\quad d_g=\mathrm{std}_{g,\mathrm{sample}}(Y)+\epsilon.
 ```
 
 在只含组中心化、不含随机标准差的简化问题中，把每条轨迹视为博弈坐标，效用 $`u_i=Y_i-\bar Y`$，全局势 $`\Psi=\frac{G-1}{G}\sum_jY_j`$，固定其余轨迹后有 $`\Delta_i u_i=\Delta_i\Psi`$（G01）。这个简化势结构可用于分析各轨迹相对效用的变化；在真实共享参数训练中，将 std、clip 与 loss 归约纳入实现校验。
@@ -250,7 +250,7 @@ J_{\lambda}=J+\lambda\,\mathbb{E}_h[\mu_LQ_L(h)+\mu_SQ_S(h)].
 若固定 $`h`$ 采 $`G`$ 个 crop，每个 crop 后续独立采 $`K`$ 个答案，记 $`\bar Y_i=K^{-1}\sum_jY_{ij}`$。全方差给出
 
 ```math
-\operatorname{Var}(\widehat Y)
+\mathrm{Var}(\widehat Y)
 =\frac{\sigma_{\mathrm{between}}^2}{G}
 +\frac{\sigma_{\mathrm{within}}^2}{GK}.
 ```
@@ -269,7 +269,7 @@ K^*=\sqrt{\frac{c_0\sigma_{\mathrm{within}}^2}{c_1\sigma_{\mathrm{between}}^2}}.
 
 ```math
 \mathcal{S}(f)=\{E_1,E_2,\ldots\},\qquad
-\operatorname{supported}(f)=\mathbf{1}[\exists E_j:\ E_j\ \text{valid}].
+\mathrm{supported}(f)=\mathbf{1}[\exists E_j:\ E_j\ \text{valid}].
 ```
 
 **作用于：** 对回退过程中被新观察证伪的假设进行局部撤回，保留独立有效的支持，减少旧错误对新观察的干扰。通过实际送入模型的有效上下文落实撤回；对尚无支持的命题保留 unknown。
@@ -295,7 +295,7 @@ K^*=\sqrt{\frac{c_0\sigma_{\mathrm{within}}^2}{c_1\sigma_{\mathrm{between}}^2}}.
 ```math
 D_{i,t}=Y_i-S_{i,t},\qquad
 A_{i,t}^{\mathrm{shadow}}=
-\frac{D_{i,t}-\operatorname{mean}_{j\ne i}D_{j,t}}{d_g}
+\frac{D_{i,t}-\mathrm{mean}_{j\ne i}D_{j,t}}{d_g}
 ```
 
 覆盖到自然整轮（具体根轮、有效到达者和回退定义见[实现公式](../results/shadow_commit_loo_b11_20261130/METHOD.zh.md)）。它把 G02 的 history baseline、G03 的立即答参照及 G04 的 LOO 组合为整轮优势。观察选择、立即答/自然续写的解码变化、执行与回答随机差以及不同首裁历史共同进入该信号。

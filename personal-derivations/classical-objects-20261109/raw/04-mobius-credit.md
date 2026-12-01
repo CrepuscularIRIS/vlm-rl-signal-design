@@ -261,7 +261,7 @@ c_a=\sum_{\substack{I\subseteq T\\a\in I}}w_{a,I}d(I),
 
 ```math
 \boxed{
-d(I)=\sum_{S\subseteq\operatorname{Max}(I)}
+d(I)=\sum_{S\subseteq\,\mathrm{Max}(I)}
 (-1)^{|S|}F(I\setminus S)
 }.
 ```

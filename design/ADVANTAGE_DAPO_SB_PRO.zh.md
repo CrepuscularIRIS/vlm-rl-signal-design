@@ -41,7 +41,7 @@
 你定义的量更准确地应写成：
 
 \[
-\Phi(h)=P_{\pi_{\rm probe}}
+\Phi(h)=P_{\pi_{\mathrm{probe}}}
 \big(\text{现在停止搜索并直接答对}\mid h\big).
 \]
 
@@ -124,7 +124,7 @@ Ng 等人的势能整形理论针对的是满足相应条件的完整奖励变�
 \[
 b_{i,k}
 =
-P_{\pi_{\rm probe}}
+P_{\pi_{\mathrm{probe}}}
 \big(y^\star\mid
 q,\text{截至此时实际看过的视图},
 \text{强制直接作答}\big).
@@ -204,7 +204,7 @@ C=(-0.1,\ -0.1,\ -0.9,\ -0.9).
 当前 DAPO 优势为：
 
 \[
-A^{\rm DAPO}_{q,i}
+A^{\mathrm{DAPO}}_{q,i}
 =
 \frac{Y_{q,i}-\bar Y_q}{\sigma_q+\epsilon}.
 \]
@@ -213,7 +213,7 @@ A^{\rm DAPO}_{q,i}
 
 \[
 \boxed{
-A^{\rm SB}_{q,i,t}
+A^{\mathrm{SB}}_{q,i,t}
 =
 \frac{Y_{q,i}-b_{q,i,k(t)}}{\sigma_q+\epsilon}.
 }
@@ -231,10 +231,10 @@ A^{\rm SB}_{q,i,t}
 对于 8 条轨迹的二元混合组，样本标准差至少为 \(1/\sqrt8\)。由于 \(Y-b\in[-1,1]\)，忽略稳定项时：
 
 \[
-|A^{\rm SB}|\le \sqrt8.
+|A^{\mathrm{SB}}|\le \sqrt8.
 \]
 
-因此第一版不需要额外引入一个用于放大局部概率差的 \(\beta\)，也不需要除以很小的局部 \(\operatorname{std}(\delta)\)。
+因此第一版不需要额外引入一个用于放大局部概率差的 \(\beta\)，也不需要除以很小的局部 \(\mathrm{std}(\delta)\)。
 
 ### 3. 信用必须赋给真实生成的整个 assistant 回合
 
@@ -300,7 +300,7 @@ A^{(\lambda)}_{q,i,k}
 
 现在得到一条清晰的方法谱系：
 
-**当 \(\lambda=0\)**，工具回合使用相邻势能差，最终回合使用 \(Y-b_{\rm final}\)。这是补上终答校正后的局部 VPC。
+**当 \(\lambda=0\)**，工具回合使用相邻势能差，最终回合使用 \(Y-b_{\mathrm{final}}\)。这是补上终答校正后的局部 VPC。
 
 **当 \(\lambda=1\)**，所有中间项相消：
 

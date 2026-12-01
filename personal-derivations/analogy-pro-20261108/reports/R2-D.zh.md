@@ -25,7 +25,7 @@ Pro 承认原先将 $`u=\nabla L_{aux}`$ 与 $`g+2u`$ 配对错误。统一目�
 ```math
 E[\Delta J\mid\mathcal F_k]\ge
 \alpha g^TPg-\frac{L\alpha^2}{2}
-(\|Pg\|^2+\operatorname{tr}(P\Sigma P)).
+(\|Pg\|^2+\mathrm{tr}(P\Sigma P)).
 ```
 
 若同批估计 $`P`$，均值变为 $`\bar Pg+b`$，其中 $`b=E[(P-\bar P)\xi\mid\mathcal F_k]`$。停止求导不消除这个相关项。

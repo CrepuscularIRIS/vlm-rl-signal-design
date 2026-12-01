@@ -146,8 +146,8 @@ Z'_i=Z_i-\Phi(h_0)=Z_i-c.
 
 ```math
 A'_i
-=\frac{Z'_i-\overline{Z'}}{\operatorname{std}(Z')+\epsilon}
-=\frac{Z_i-\bar Z}{\operatorname{std}(Z)+\epsilon}
+=\frac{Z'_i-\overline{Z'}}{\mathrm{std}(Z')+\epsilon}
+=\frac{Z_i-\bar Z}{\mathrm{std}(Z)+\epsilon}
 =A_i.
 ```
 

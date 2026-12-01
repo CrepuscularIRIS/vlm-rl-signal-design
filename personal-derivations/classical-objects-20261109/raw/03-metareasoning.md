@@ -35,7 +35,7 @@ v_0(s)=\mathbb E[R(a_0(s),Y)\mid s].
 ```math
 Q_p(s)=\mathbb E[R(a_0(s_\tau),Y)-\lambda C_p\mid s,p],
 \qquad
-\operatorname{VOC}(p\mid s)=Q_p(s)-v_0(s).
+\mathrm{VOC}(p\mid s)=Q_p(s)-v_0(s).
 ```
 
 这些期望按真实生成分布定义；现实 Agent 通常不知道它们。
@@ -43,7 +43,7 @@ Q_p(s)=\mathbb E[R(a_0(s_\tau),Y)-\lambda C_p\mid s,p],
 **Myopic VOC** 强制“只做一次观察，然后停止”：
 
 ```math
-\operatorname{VOC}_1(m\mid s)
+\mathrm{VOC}_1(m\mid s)
 =\mathbb E[v_0(s')\mid s,m]-v_0(s)-\lambda c_m.
 ```
 
@@ -103,7 +103,7 @@ P(A\mid S)=P(A\mid F)=0.6.
 ```
 
 ```math
-\operatorname{VOC}_1(\text{定位})=0-0.02=-0.02.
+\mathrm{VOC}_1(\text{定位})=0-0.02=-0.02.
 ```
 
 将 STOP 的增量定义为零，得到
@@ -140,7 +140,7 @@ P(A\mid S)=P(A\mid F)=0.6.
 ```
 
 ```math
-\boxed{\operatorname{VOC}(p)=0.75-0.04-0.60=0.11>0.}
+\boxed{\mathrm{VOC}(p)=0.75-0.04-0.60=0.11>0.}
 ```
 
 从中间节点也能核对：成功定位后，读取的净增益为 $`0.9-0.04-0.6=0.26`$；起点净增益就是 $`-0.02+0.5×0.26=0.11`$。
@@ -252,21 +252,21 @@ q_{p^*}-q_{\hat p}
 \le2\epsilon.
 ```
 
-中间项不大于零。因此价值间隔超过 $`2\epsilon`$ 时不会选错；接近停止边界的计划最容易误判。停止优势 $`\Delta_p=q_p-q_{\rm STOP}`$ 的估计误差也至多为 $`2\epsilon`$。若同时估计奖励和成本，净值误差可由 $`\epsilon_R+\lambda\epsilon_C`$ 控制。
+中间项不大于零。因此价值间隔超过 $`2\epsilon`$ 时不会选错；接近停止边界的计划最容易误判。停止优势 $`\Delta_p=q_p-q_{\mathrm{STOP}}`$ 的估计误差也至多为 $`2\epsilon`$。若同时估计奖励和成本，净值误差可由 $`\epsilon_R+\lambda\epsilon_C`$ 控制。
 
 但小均方误差不自动给出这个逐状态一致界；$`\epsilon`$ 更不是一次末端 $`R`$ 能告知的量。
 
 还必须单独定义两种缺口。以**相同预算、相同冻结回答器**为比较基础，令 $`V^*(h)`$ 允许全部合法观察策略：
 
 ```math
-\delta_{\rm cover}
+\delta_{\mathrm{cover}}
 =\mathbb E_h\!\left[V^*(h)-\max_{p\in\mathcal P(h)}Q_p(h)\right],
 ```
 
 表示有限短计划菜单漏掉的价值。再令
 
 ```math
-\delta_{\rm feature}
+\delta_{\mathrm{feature}}
 =\mathbb E_h\max_pQ_p(h)-\mathbb E_x\max_pq_p(x),
 ```
 
@@ -275,7 +275,7 @@ q_{p^*}-q_{\hat p}
 ```math
 \boxed{
 \mathbb E[V^*(h)-Q_{\hat p(x)}(h)]
-\le\delta_{\rm cover}+\delta_{\rm feature}+2\epsilon.
+\le\delta_{\mathrm{cover}}+\delta_{\mathrm{feature}}+2\epsilon.
 }
 ```
 
@@ -306,7 +306,7 @@ q_{p^*}-q_{\hat p}
 
 ```math
 g_t=
-\bigl(R-\operatorname{sg}[\hat q_{\rm STOP}(h_t)]\bigr)
+\bigl(R-\mathrm{sg}[\hat q_{\mathrm{STOP}}(h_t)]\bigr)
 \nabla_\theta\log\pi_\theta(u_t\mid h_t).
 ```
 

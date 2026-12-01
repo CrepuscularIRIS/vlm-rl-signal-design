@@ -7,8 +7,8 @@
 相对 outcome-only GRPO，改动位置是 **advantage**：保留 stock GRPO 的第一项，额外加入同题、同结果、可评分轨迹中的中心化 S。训练奖励保持 r=V·Y，不加入 S：
 
 $$
-A_i=\frac{r_i-\bar r_g}{\operatorname{std}_{sample,g}(r)+10^{-6}}
-+0.1\left(S_i-\operatorname{mean}_{j\in H_i}S_j\right),\qquad
+A_i=\frac{r_i-\bar r_g}{\mathrm{std}_{sample,g}(r)+10^{-6}}
++0.1\left(S_i-\mathrm{mean}_{j\in H_i}S_j\right),\qquad
 H_i=\{j:uid_j=uid_i,\ r_j=r_i,\ j\text{ 可评分}\}.
 $$
 

@@ -86,8 +86,8 @@ b 是对当前动作无依赖的合法参考，q 是动作相关代理；b 的 s
 每个训练决策：①保留真实终局 R；②读取合法 b 和冻结 q；③采样项使用 R−b−q(A)；④再加入全菜单补偿。一个用于梯度上升的局部 surrogate 为：
 
 ```math
-L=\operatorname{sg}[R-b-q(A)]\log\pi(A|h)
-+\sum_a\pi(a|h)\operatorname{sg}[q(h,a)].
+L=\mathrm{sg}[R-b-q(A)]\log\pi(A|h)
++\sum_a\pi(a|h)\,\mathrm{sg}[q(h,a)].
 ```
 
 训练通常最小化 −L。关键是第二项：保留对 π 的导数，阻断 q 的导数；否则“补偿”不会产生所需梯度。q 可来自旧数据拟合的小预测器，不要求精确，但不得把当前轨迹未来答案泄漏进构造。此式只表示固定历史处的 on-policy 局部 actor 更新，不是已经实现的 trainer。

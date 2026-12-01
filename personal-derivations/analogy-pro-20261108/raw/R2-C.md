@@ -12,7 +12,7 @@
 
 - $`u`$：第一次 crop，返回定位坐标 $`\ell`$ 和任务位 $`U`$；
 
-- $`v`$：执行 $`\operatorname{crop}(\ell)`$，得到任务位 $`V`$；
+- $`v`$：执行 $`\mathrm{crop}(\ell)`$，得到任务位 $`V`$；
 
 - $`r`$：复述 $`u`$ 返回的 $`U`$，不读取 $`v`$。
 
@@ -124,14 +124,14 @@ x_0=\varnothing<x_1=u<x_2=uv<x_3=uvr.
 沿用 $`u,v,r`$。令
 
 ```math
-A\sim\operatorname{Bern}(p)
+A\sim\,\mathrm{Bern}(p)
 ```
 
 决定是否执行 $`u`$；只有 $`A=1`$ 时，再分别采样
 
 ```math
-B\sim\operatorname{Bern}(q),\qquad
-C\sim\operatorname{Bern}(z)
+B\sim\,\mathrm{Bern}(q),\qquad
+C\sim\,\mathrm{Bern}(z)
 ```
 
 决定执行 $`v`$ 和复述。最终作答程序固定，不受这三个门控参数影响。
@@ -189,13 +189,13 @@ s_r=A(C-z).
 
 ```math
 r_u=r_v=\frac14AB,\qquad r_r=0,\qquad
-r_{\rm end}=R-\frac12AB.
+r_{\mathrm{end}}=R-\frac12AB.
 ```
 
 逐样本严格满足
 
 ```math
-r_u+r_v+r_r+r_{\rm end}=R.
+r_u+r_v+r_r+r_{\mathrm{end}}=R.
 ```
 
 若使用这些份额的 return-to-go，第一步仍收到 $`R`$，第二步却收到
@@ -216,7 +216,7 @@ R-\frac14AB.
 
 ```math
 \boxed{
-\mathbb E\widehat g_{\rm split,RTG}
+\mathbb E\widehat g_{\mathrm{split,RTG}}
 =(1/16,\ 1/32,\ 0).
 }
 ```
@@ -267,7 +267,7 @@ M_3-M_2=0.
 
 - $`u`$：第一次 crop，返回定位坐标 $`\ell`$ 和任务位 $`U`$；
 
-- $`v`$：执行 $`\operatorname{crop}(\ell)`$，取得任务位 $`V`$；
+- $`v`$：执行 $`\mathrm{crop}(\ell)`$，取得任务位 $`V`$；
 
 - $`r`$：复述第一次返回的 $`U`$，不依赖 $`v`$。
 
@@ -390,14 +390,14 @@ F(u)=\frac12
 沿用上述三节点。首先
 
 ```math
-A\sim\operatorname{Bern}(p)
+A\sim\,\mathrm{Bern}(p)
 ```
 
 决定是否执行 $`u`$。仅当 $`A=1`$ 时，再采样
 
 ```math
-B\sim\operatorname{Bern}(q),\qquad
-C\sim\operatorname{Bern}(z),
+B\sim\,\mathrm{Bern}(q),\qquad
+C\sim\,\mathrm{Bern}(z),
 ```
 
 分别决定是否执行 $`v`$ 和复述 $`r`$。最终消费程序固定，不受这三个 logit 参数影响。
@@ -463,13 +463,13 @@ AB/4+AB/4=AB/2,
 
 ```math
 r_u=r_v=AB/4,\qquad r_r=0,\qquad
-r_{\rm end}=R-AB/2.
+r_{\mathrm{end}}=R-AB/2.
 ```
 
 则每条轨迹都有
 
 ```math
-r_u+r_v+r_r+r_{\rm end}=R.
+r_u+r_v+r_r+r_{\mathrm{end}}=R.
 ```
 
 但使用 return-to-go 时：
@@ -484,7 +484,7 @@ r_u+r_v+r_r+r_{\rm end}=R.
 
 ```math
 \boxed{
-\mathbb E\widehat g_{\rm split,RTG}
+\mathbb E\widehat g_{\mathrm{split,RTG}}
 =(1/16,\ 1/32,\ 0).
 }
 ```
@@ -533,7 +533,7 @@ M_2-M_1=\frac12A(B-q),
 本例只让三个门控参数可学习。推广到共享语言 policy，命令 score 必须包括
 
 ```math
-S_{\rm cmd}
+S_{\mathrm{cmd}}
 =\sum_{\text{工具名、坐标、参数、结束符}}
 \nabla_\theta\log\pi_\theta(a_t\mid H_t).
 ```
@@ -544,7 +544,7 @@ S_{\rm cmd}
 
 ```math
 R\sum_{t\in\text{block}}s_t
-=RS_{\rm block},
+=RS_{\mathrm{block}},
 ```
 
 这是逐样本恒等式。块边界应在线确定；按最终成功结果筛块后，不能直接继承原证明。
@@ -623,7 +623,7 @@ P(H_0\mid +)=81/82,\qquad P(H_0\mid -)=1/2.
 现在保留一个条件计划：第一观察为正则停止，为负则再观察一次。负分支从 $`1/2`$ 出发，第二次诊断后准确率为 $`0.9`$。完整计划得到
 
 ```math
-p_{\rm plan}
+p_{\mathrm{plan}}
 =0.82\frac{81}{82}+0.18(0.9)
 =0.972,
 ```
@@ -654,7 +654,7 @@ P(H_1):\quad0.1\to0.5\to0.9,
 V_b(x)=
 \max\left\{
 S(x),\
-\max_{c\ {\rm legal}}
+\max_{c\ {\mathrm{legal}}}
 \mathbb E[V_{b-k(c)}(x')]
 \right\}.
 ```
@@ -752,7 +752,7 @@ E=\max\{\epsilon_0,\epsilon+\lambda\delta\}.
 在 C2 中，
 
 ```math
-\partial_{\operatorname{logit}p}J
+\partial_{\mathrm{logit}\,p}J
 =\frac12p(1-p)q.
 ```
 
@@ -772,7 +772,7 @@ E=\max\{\epsilon_0,\epsilon+\lambda\delta\}.
 入口 B 的对象是策略，而不是价值预测。固定底层程序，令
 
 ```math
-J_{\rm route}(\psi)
+J_{\mathrm{route}}(\psi)
 =\sum_k\rho_\psi(k\mid h)
 \mathbb E[R-\lambda C\mid h;\kappa_k].
 ```

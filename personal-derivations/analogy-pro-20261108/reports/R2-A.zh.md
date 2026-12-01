@@ -19,8 +19,8 @@ Pro 的 $`G=3`$ 小例表明：借助先前学得的条件结构，全成功组�
 **方差对象：**若整个组的控制项为 $`C`$，应比较
 
 ```math
-\operatorname{tr}Var(\hat g_0-C)
-=\operatorname{tr}Var(\hat g_0)+E\|C\|^2
+\mathrm{tr}\,Var(\hat g_0-C)
+=\mathrm{tr}\,Var(\hat g_0)+E\|C\|^2
 -2E[(\hat g_0-g)^TC].
 ```
 

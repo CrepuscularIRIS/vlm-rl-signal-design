@@ -202,7 +202,7 @@ p\nabla Q_L
 对一个独立门 logit $`\ell`$，第一项为
 
 ```math
-\frac{\partial V}{\partial\ell}\Big|_{\rm gate}
+\frac{\partial V}{\partial\ell}\Big|_{\mathrm{gate}}
 =
 p(1-p)\Delta.
 ```
@@ -254,13 +254,13 @@ g_\ell=0.9\times0.1\times0.4=0.036.
 并且
 
 ```math
-\operatorname{Var}(D)=0.34.
+\mathrm{Var}(D)=0.34.
 ```
 
 独立重复 $`n`$ 对后，
 
 ```math
-\operatorname{Var}(\widehat\Delta)=\frac{0.34}{n}.
+\mathrm{Var}(\widehat\Delta)=\frac{0.34}{n}.
 ```
 
 例如 $`n=100`$ 时，差值均值的标准误约为 $`0.0583`$，相应门梯度估计的标准误约为 $`0.00525`$。
@@ -320,7 +320,7 @@ p\frac{\partial Q_L}{\partial\beta}
 
 ## 五、最低复杂度算法与明确的 loss
 
-以下固定采样快照 $`\theta_0`$，以 $`\operatorname{sg}`$ 表示停止梯度。所有 $`S`$ 都是需要**最大化**的 surrogate；使用梯度下降时取
+以下固定采样快照 $`\theta_0`$，以 $`\mathrm{sg}`$ 表示停止梯度。所有 $`S`$ 都是需要**最大化**的 surrogate；使用梯度下降时取
 
 ```math
 \mathcal L=-S.
@@ -338,9 +338,9 @@ p\frac{\partial Q_L}{\partial\beta}
 
 ```math
 \boxed{
-S_{\rm gate}(\theta)
+S_{\mathrm{gate}}(\theta)
 =
-p_\theta(h)\operatorname{sg}(\widehat\Delta).
+p_\theta(h)\,\mathrm{sg}(\widehat\Delta).
 }
 ```
 
@@ -370,9 +370,9 @@ f_0(\theta)
 \boxed{
 S_A(\theta)
 =
-p_\theta(h)\operatorname{sg}(\widehat\Delta)
+p_\theta(h)\,\mathrm{sg}(\widehat\Delta)
 +
-\operatorname{sg}(R_0)f_0(\theta).
+\mathrm{sg}(R_0)f_0(\theta).
 }
 ```
 
@@ -393,11 +393,11 @@ p\nabla Q_L
 但如果原始其他 token 继续使用现有 GRPO，而不是上式的真实回报 score 项，准确说法应是
 
 ```math
-S_{A,\rm hybrid}
+S_{A,\mathrm{hybrid}}
 =
-S_{\rm GRPO}^{\text{原轨迹、其余 score}}
+S_{\mathrm{GRPO}}^{\text{原轨迹、其余 score}}
 +
-S_{\rm gate}.
+S_{\mathrm{gate}}.
 ```
 
 这可以是有用的实践方案，但不能自动宣称它是完整原任务梯度的无偏估计。组内标准差、clipping、KL 和长度归一化都需分别分析。也应当**替换原门项**，避免保留原门训练后又额外加一次。
@@ -418,11 +418,11 @@ f_{ai}(\theta)=\log K_\theta(Y_{ai}\mid h,a).
 \boxed{
 \begin{aligned}
 S_B(\theta)
-={}&p_\theta(h)\operatorname{sg}(\widehat\Delta)\\
-&+\frac{\operatorname{sg}(p_0)}{n_L}
- \sum_i\operatorname{sg}(R_{Li})f_{Li}(\theta)\\
-&+\frac{\operatorname{sg}(1-p_0)}{n_S}
- \sum_i\operatorname{sg}(R_{Si})f_{Si}(\theta).
+={}&p_\theta(h)\,\mathrm{sg}(\widehat\Delta)\\
+&+\frac{\mathrm{sg}(p_0)}{n_L}
+ \sum_i\,\mathrm{sg}(R_{Li})f_{Li}(\theta)\\
+&+\frac{\mathrm{sg}(1-p_0)}{n_S}
+ \sum_i\,\mathrm{sg}(R_{Si})f_{Si}(\theta).
 \end{aligned}
 }
 ```
@@ -521,7 +521,7 @@ b(h)=\sum_a\nabla\pi(a\mid h)Q(h,a).
 若只用选中节点代表所有节点的贡献，节点纳入概率为 $`\rho(h)`$，则需要
 
 ```math
-\widehat G_{\rm selected}
+\widehat G_{\mathrm{selected}}
 =
 \sum_t\frac{I_t}{\rho(H_t)}\widehat g(H_t).
 ```
@@ -540,9 +540,9 @@ b(h)=\sum_a\nabla\pi(a\mid h)Q(h,a).
 G_0+
 \sum_t I_t
 \left(
-\widehat g_{\rm pair}(H_t)
+\widehat g_{\mathrm{pair}}(H_t)
 -
-\widehat g_{\rm old}(H_t)
+\widehat g_{\mathrm{old}}(H_t)
 \right),
 ```
 
@@ -561,12 +561,12 @@ G_0+
 \nabla J
 =
 \mathbb E\left[
-s_{\rm pre}(H)V(H)+\nabla V(H)
+s_{\mathrm{pre}}(H)V(H)+\nabla V(H)
 \right].
 }
 ```
 
-其中 $`s_{\rm pre}`$ 是生成该前缀的模型动作 score。可以用
+其中 $`s_{\mathrm{pre}}`$ 是生成该前缀的模型动作 score。可以用
 
 ```math
 \widehat V=p_0\widehat Q_L+(1-p_0)\widehat Q_S
@@ -595,9 +595,9 @@ s_{\rm pre}(H)V(H)+\nabla V(H)
 
 ```math
 \boxed{
-C_{\rm extra}
+C_{\mathrm{extra}}
 =
-pC_{\rm STOP}+(1-p)C_{\rm LOOK}.
+pC_{\mathrm{STOP}}+(1-p)C_{\mathrm{LOOK}}.
 }
 ```
 
@@ -618,13 +618,13 @@ pC_{\rm STOP}+(1-p)C_{\rm LOOK}.
 
 ```math
 k=p(1-p),\qquad
-\sigma_a^2=\operatorname{Var}(R_a\mid h).
+\sigma_a^2=\mathrm{Var}(R_a\mid h).
 ```
 
 在各臂内部、两臂之间均独立，且样本数预先固定时，
 
 ```math
-\operatorname{Var}(\widehat g_\ell)
+\mathrm{Var}(\widehat g_\ell)
 =
 k^2\left(
 \frac{\sigma_L^2}{n_L}
@@ -674,16 +674,16 @@ n_L=6.88,\qquad n_S=25.62.
 对配对续写，
 
 ```math
-\operatorname{Var}(\widehat\Delta)
+\mathrm{Var}(\widehat\Delta)
 =
 \frac{
 \sigma_L^2+\sigma_S^2
 -
-2\operatorname{Cov}(R_L,R_S)}
+2\,\mathrm{Cov}(R_L,R_S)}
 {m}.
 ```
 
-第一例取同一 $`U\sim{\rm Unif}(0,1)`$：
+第一例取同一 $`U\sim{\mathrm{Unif}}(0,1)`$：
 
 ```math
 R_L=\mathbf1\{U<0.9\},\qquad
@@ -755,7 +755,7 @@ F_t=\Phi(H_{t+1})-\Phi(H_t)
 从同一 $`h`$ 出发，两臂都减去相同量，因此
 
 ```math
-Q_L^{\rm shaped}(h)-Q_S^{\rm shaped}(h)
+Q_L^{\mathrm{shaped}}(h)-Q_S^{\mathrm{shaped}}(h)
 =
 Q_L(h)-Q_S(h).
 ```
@@ -781,12 +781,12 @@ Q_L(h)-Q_S(h).
 BPO 第 4.4 节 Theorem 2 比较的是未标准化 LOO **优势标量**的方差：
 
 ```math
-\operatorname{Var}(\widehat A_k^{\rm BPO}\mid s_0)
+\mathrm{Var}(\widehat A_k^{\mathrm{BPO}}\mid s_0)
 =
-\operatorname{Var}(\widehat A_k^{\rm LOO}\mid s_0)
+\mathrm{Var}(\widehat A_k^{\mathrm{LOO}}\mid s_0)
 -
 \frac{K}{K-1}
-\operatorname{Var}(V^\pi(S_t)\mid s_0).
+\mathrm{Var}(V^\pi(S_t)\mid s_0).
 ```
 
 原定理陈述取 $`t\gt 0`$。把相同全方差分解延伸到固定根节点 $`t=0`$，被减项为零。

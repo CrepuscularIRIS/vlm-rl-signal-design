@@ -187,16 +187,16 @@ DAPO 累计生成到 4,096 组是在第 18 步，该步的权重没有保留。H
 | strat | GRPO + 0.1·同结果层中心化 S | V·Y | 0.2 / 0.3 | 无 | psi v2；32步，n=8，seed42 |
 | **max2（新）** | 组内 z-score | V·(Y + 0.1·m·S)，S 用 psi v2（max 模式） | 0.2 / 0.3 | 无 | L1 索引，m = 1 的题共 3,077 道 |
 
-strat：$A_i=(r_i-\bar r_g)/(\operatorname{std}_{sample,g}(r)+10^{-6})+0.1(S_i-\operatorname{mean}_{j\in H_i}S_j)$，$H_i$ 为同题、同二值训练结果 $r=VY$、可评分的轨迹；不可评分或层内少于两条时第二项为0。第二项只中心化、不再除标准差，广播到全部有效response token。S=clip(psi_T−psi_0,0,1)，psi=max(prox,.25·explore)，prox为最大IoU与目标并集覆盖均值，explore为全部历史裁图并集面积比。原图不算crop。与GRPO只改advantage；GRPO+A使用psi v1且改奖励，二者不是单变量消融。[实现快照](../results/sgv3_20261105/stratified_adv.py)与[完整设定](../results/sgv3_20261105/REPORT.zh.md)。
+strat：$A_i=(r_i-\bar r_g)/(\mathrm{std}_{sample,g}(r)+10^{-6})+0.1(S_i-\mathrm{mean}_{j\in H_i}S_j)$，$H_i$ 为同题、同二值训练结果 $r=VY$、可评分的轨迹；不可评分或层内少于两条时第二项为0。第二项只中心化、不再除标准差，广播到全部有效response token。S=clip(psi_T−psi_0,0,1)，psi=max(prox,.25·explore)，prox为最大IoU与目标并集覆盖均值，explore为全部历史裁图并集面积比。原图不算crop。与GRPO只改advantage；GRPO+A使用psi v1且改奖励，二者不是单变量消融。[实现快照](../results/sgv3_20261105/stratified_adv.py)与[完整设定](../results/sgv3_20261105/REPORT.zh.md)。
 
 #### GRPO（对照）
 
 $$
-A_i=\frac{r_i-\operatorname{mean}_{g}(r)}{\operatorname{std}_{g}(r)+10^{-6}},\qquad r_i=V_iY_i
+A_i=\frac{r_i-\mathrm{mean}_{g}(r)}{\mathrm{std}_{g}(r)+10^{-6}},\qquad r_i=V_iY_i
 $$
 
 $$
-\mathcal{L}=-\frac{1}{T}\sum_{i,t}\min\Big(\rho_{i,t}A_i,\ \operatorname{clip}(\rho_{i,t},\,1-0.2,\,1+0.3)\,A_i\Big)
+\mathcal{L}=-\frac{1}{T}\sum_{i,t}\min\Big(\rho_{i,t}A_i,\ \mathrm{clip}(\rho_{i,t},\,1-0.2,\,1+0.3)\,A_i\Big)
 $$
 
 $A_i$ 铺到该轨迹的全部 assistant token；8 条全对或全错时 $A_i=0$。$A<0$ 时另有 dual clip $3.0$。
@@ -206,7 +206,7 @@ $A_i$ 铺到该轨迹的全部 assistant token；8 条全对或全错时 $A_i=0$
 advantage 与 GRPO 相同，差别在进入更新的题组：
 
 $$
-\text{keep group } g \iff 0.01<\operatorname{mean}_g(Y)<0.99
+\text{keep group } g \iff 0.01<\mathrm{mean}_g(Y)<0.99
 $$
 
 保留的组不足 128 个时继续补采（最多 100 次）。本 run 共生成 7,872 个题组，进入更新 4,096 组。clip high 为 0.28。
@@ -215,7 +215,7 @@ $$
 
 $$
 s_i=\frac{1}{\lvert y_i\rvert}\sum_t\big(\log\pi_\theta(y_{i,t})-\log\pi_{\text{old}}(y_{i,t})\big),\qquad
-\mathcal{L}_i=-\min\Big(e^{s_i}A_i,\ \operatorname{clip}(e^{s_i},\,1-3\times10^{-4},\,1+4\times10^{-4})\,A_i\Big)
+\mathcal{L}_i=-\min\Big(e^{s_i}A_i,\ \mathrm{clip}(e^{s_i},\,1-3\times10^{-4},\,1+4\times10^{-4})\,A_i\Big)
 $$
 
 同一序列的所有 token 共用 $e^{s_i}$；loss 先在序列内平均，再跨序列平均。
@@ -223,7 +223,7 @@ $$
 #### GiGPO
 
 $$
-A_{i,k}=A^{\text{episode}}_i+1.0\cdot\frac{r_i-\operatorname{mean}_{a}(r)}{\operatorname{std}_{a}(r)+10^{-6}}
+A_{i,k}=A^{\text{episode}}_i+1.0\cdot\frac{r_i-\mathrm{mean}_{a}(r)}{\mathrm{std}_{a}(r)+10^{-6}}
 $$
 
 $a$ 是第 $k$ 个回合的锚点组。同一题中“已收视图、已执行裁图框、已用裁图数、步序号”都相同的回合属于同一个锚点组；单成员组的 step 项为 0。step 项只加在该回合的生成 token 上。
@@ -237,12 +237,12 @@ $$
 分叉监督：在首个动作之前的前缀 $h$ 处，强制 answer 续写 4 条、强制 crop 续写 4 条，各自续到终止。
 
 $$
-D=\operatorname{sg}\big(\bar R_{\text{answer}}-\bar R_{\text{crop}}\big),\qquad
+D=\mathrm{sg}\big(\bar R_{\text{answer}}-\bar R_{\text{crop}}\big),\qquad
 z=\log\pi(\text{answer tag}\mid h)-\log\pi(\text{grounding tag}\mid h)
 $$
 
 $$
-\ell=\operatorname{relu}(D)\,\operatorname{softplus}(-z)+\operatorname{relu}(-D)\,\operatorname{softplus}(z),\qquad
+\ell=\mathrm{relu}(D)\,\mathrm{softplus}(-z)+\mathrm{relu}(-D)\,\mathrm{softplus}(z),\qquad
 \mathcal{L}=\mathcal{L}_{\text{RLOO}}+\frac{\beta}{H_0}\sum_q\ell_q,\quad \beta=\tfrac{1}{256},\ H_0=32
 $$
 
@@ -252,7 +252,7 @@ advantage 同 GRPO。把非最终回合的 assistant token 合并为中间段 $I
 
 $$
 \mathcal{L}=0.5\cdot\frac{1}{\lvert I\rvert}\sum_{t\in I}\ell_t+\frac{1}{\lvert F\rvert}\sum_{t\in F}\ell_t,\qquad
-\ell_t=-\min\big(\rho_tA,\ \operatorname{clip}(\rho_t,0.8,1.24)\,A\big)
+\ell_t=-\min\big(\rho_tA,\ \mathrm{clip}(\rho_t,0.8,1.24)\,A\big)
 $$
 
 #### SAPO
@@ -269,7 +269,7 @@ $\hat A_k$ 在有效 turn 之间做方差归一，再广播到该轮生成 token
 
 $$
 r_i=V_i\Big(Y_i+0.25\,m_q\,\Phi_\tau\Big),\qquad
-\Phi_\tau=\frac{1}{J}\sum_{j=1}^{J}\min\Big(1,\ \tfrac12\big(\max_{v\in\mathcal{C}_j}\operatorname{IoU}(b_j,v)+\operatorname{cover}(b_j,\textstyle\bigcup\mathcal{C}_j)\big)\Big)
+\Phi_\tau=\frac{1}{J}\sum_{j=1}^{J}\min\Big(1,\ \tfrac12\big(\max_{v\in\mathcal{C}_j}\,\mathrm{IoU}(b_j,v)+\mathrm{cover}(b_j,\textstyle\bigcup\mathcal{C}_j)\big)\Big)
 $$
 
 $b_j$ 为第 $j$ 个 L1 证据框。$\mathcal{C}_j=\{v:\lvert b_j\cap v\rvert/\lvert v\rvert\ge\tau\}$，$\tau=0.005$，即只计入目标框在裁图中占比足够的裁图。原图不计入。
@@ -323,7 +323,7 @@ $$
 
 $$
 y_i=\mathbb{1}[r_i\ge1],\qquad s'_i=r_i-y_i,\qquad
-A_i=\frac{(y_i-\bar y)+(s'_i-\bar s')}{\max\big(\operatorname{std}(y),\ 1/\sqrt{G}\big)}
+A_i=\frac{(y_i-\bar y)+(s'_i-\bar s')}{\max\big(\mathrm{std}(y),\ 1/\sqrt{G}\big)}
 $$
 
 因为 $\lambda S\le0.1<1$，$r$ 可以精确拆成 $y$ 和 $s'$。全错或全对组中 $\lvert A_i\rvert\le\lambda\sqrt{G}=0.28$；混合组里，过程项不会翻转任务项的符号（$\lambda<1/(G-1)$）。
@@ -342,7 +342,7 @@ $$
 
 $$
 r_i=V_i\big(Y_i+0.1\,m_q\,S_i\big),\qquad
-A_i=\frac{r_i-\operatorname{mean}_{g}(r)}{\operatorname{std}_{g}(r)+10^{-6}}
+A_i=\frac{r_i-\mathrm{mean}_{g}(r)}{\mathrm{std}_{g}(r)+10^{-6}}
 $$
 
 S、资格 $m_q$ 的定义与 A+B 完全相同；advantage 为标准 GRPO（不用 B 的任务尺度归一）。对 GRPO 的唯一变量是奖励中的 $0.1\,m_q S_i$；对 A+B 的唯一变量是 advantage 归一方式。
@@ -351,17 +351,17 @@ S、资格 $m_q$ 的定义与 A+B 完全相同；advantage 为标准 GRPO（不�
 
 $$
 r_i=V_i\big(Y_i+0.1\,m_q\,S_i\big),\qquad
-A_i=\frac{r_i-\operatorname{mean}_{g}(r)}{\operatorname{std}_{g}(r)+10^{-6}}
+A_i=\frac{r_i-\mathrm{mean}_{g}(r)}{\mathrm{std}_{g}(r)+10^{-6}}
 $$
 
 $$
-\operatorname{prox}_b=\tfrac12\Big(\max_{c\in C}\operatorname{IoU}(b,c)+\frac{\lvert b\cap\bigcup C\rvert}{\lvert b\rvert}\Big),\quad
-\operatorname{prox}=\max_{\mathcal S\in\mathcal E_q}\frac{1}{\lvert\mathcal S\rvert}\sum_{b\in\mathcal S}\operatorname{prox}_b,\quad
-\operatorname{explore}=\frac{\lvert\bigcup C\rvert}{WH}
+\mathrm{prox}_b=\tfrac12\Big(\max_{c\in C}\,\mathrm{IoU}(b,c)+\frac{\lvert b\cap\bigcup C\rvert}{\lvert b\rvert}\Big),\quad
+\mathrm{prox}=\max_{\mathcal S\in\mathcal E_q}\frac{1}{\lvert\mathcal S\rvert}\sum_{b\in\mathcal S}\,\mathrm{prox}_b,\quad
+\mathrm{explore}=\frac{\lvert\bigcup C\rvert}{WH}
 $$
 
 $$
-\psi=\max\big(\operatorname{prox},\ 0.25\cdot\operatorname{explore}\big),\qquad S_i=\operatorname{clip}(\psi_T-\psi_0,\,0,\,1)
+\psi=\max\big(\mathrm{prox},\ 0.25\cdot\,\mathrm{explore}\big),\qquad S_i=\mathrm{clip}(\psi_T-\psi_0,\,0,\,1)
 $$
 
 - $C$ 为已执行的裁图框（原图不算裁图），$\psi_0$ 只有原图，因此 $\psi_0=0$；$b$ 为 L1 证据框。max2 用 `--sets l1` 索引：每题 $\mathcal E_q$ 只有一组，即该题全部 L1 框（3,077 道可判题均如此，已从索引核对），所以 prox 就是全部 L1 框 prox_b 的平均。
@@ -449,7 +449,7 @@ $$
 $$
 
 $$
-A_{i,t}=\frac{\hat A_{i,k(t)}}{\sigma_q+\epsilon},\qquad \sigma_q=\operatorname{std}_g(Y)
+A_{i,t}=\frac{\hat A_{i,k(t)}}{\sigma_q+\epsilon},\qquad \sigma_q=\mathrm{std}_g(Y)
 $$
 
 $\lambda=1$ 时 $\hat A_{i,k}=Y_i-b_{i,k}$：第 $k$ 回合的 token 用“该回合之前强制作答的成功率”作基线，代替 DAPO 的组均值 $\bar Y_q$。$A_{i,t}$ 铺到第 $k(t)$ 回合的生成 token；回执和图像 token 为 0。题组仍由 DAPO 的过滤决定（只有混合组进入更新）。

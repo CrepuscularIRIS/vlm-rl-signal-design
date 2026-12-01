@@ -24,7 +24,7 @@ g=\nabla J=\mathbb E[RS].
 LOO 与成对比较逐样本等价：
 
 ```math
-\widehat g_{\rm LOO}
+\widehat g_{\mathrm{LOO}}
 =\frac1G\sum_iS_i(R_i-\bar R_{-i})
 =\frac1{G(G-1)}
 \sum_{i<j}(S_i-S_j)(R_i-R_j).
@@ -33,8 +33,8 @@ LOO 与成对比较逐样本等价：
 普通组均值中心化只是
 
 ```math
-\widehat g_{\rm center}
-=\frac{G-1}{G}\widehat g_{\rm LOO}.
+\widehat g_{\mathrm{center}}
+=\frac{G-1}{G}\widehat g_{\mathrm{LOO}}.
 ```
 
 因此，U-statistic 在这里提供解释和分析工具，没有新增信用信息。以下均讨论采样版本处的原始 policy gradient；过期样本、重要性比截断和组标准差归一化需要另算偏差。
@@ -69,7 +69,7 @@ P(A_{it}\mid\mathcal I_{it})
 ```math
 \mathcal I_{it}
 =\sigma\!\left(
-X,\theta,D_{\rm old},H_{it},\{\tau_j:j\ne i\}
+X,\theta,D_{\mathrm{old}},H_{it},\{\tau_j:j\ne i\}
 \right).
 ```
 
@@ -109,7 +109,7 @@ X,\theta,D_{\rm old},H_{it},\{\tau_j:j\ne i\}
 因此，错误但合法的 baseline 可以无偏；准确但读取自身未来的 baseline 可以有偏。一个保守界为
 
 ```math
-\|\operatorname{Bias}\|
+\|\mathrm{Bias}\|
 \le\frac1G\sum_{i,t}
 \sqrt{\mathbb E\|s_{it}\|^2\,\mathbb E\eta_{it}^2}.
 ```
@@ -117,7 +117,7 @@ X,\theta,D_{\rm old},H_{it},\{\tau_j:j\ne i\}
 若只优化单步平方范数，最优标量参照是
 
 ```math
-b_t^{\rm local}(H)
+b_t^{\mathrm{local}}(H)
 =
 \frac{\mathbb E[\|s_t\|^2R\mid H]}
 {\mathbb E[\|s_t\|^2\mid H]},
@@ -136,9 +136,9 @@ C=\frac1G\sum_{i,t}s_{it}b_{it}.
 
 ```math
 \boxed{
-\operatorname{tr}\operatorname{Var}(\widehat g_0-C)
+\mathrm{tr}\,\,\mathrm{Var}(\widehat g_0-C)
 =
-\operatorname{tr}\operatorname{Var}(\widehat g_0)
+\mathrm{tr}\,\,\mathrm{Var}(\widehat g_0)
 +\mathbb E\|C\|^2
 -2\mathbb E[(\widehat g_0-g)^\top C].
 }
@@ -151,8 +151,8 @@ C=\frac1G\sum_{i,t}s_{it}b_{it}.
 只考察一个不影响上游历史分布的参数块。设
 
 ```math
-H\sim\operatorname{Bern}(1/2),\quad
-A\sim\operatorname{Bern}(1/2),\quad
+H\sim\,\mathrm{Bern}(1/2),\quad
+A\sim\,\mathrm{Bern}(1/2),\quad
 R=H\lor A,\quad s=A-\tfrac12.
 ```
 
@@ -173,7 +173,7 @@ LOO 全为零；条件估计给出 $`\widehat g_b=1/12`$，其总体期望是正
 取 $`G=2`$：
 
 ```math
-A_1,A_2\overset{\rm iid}{\sim}\operatorname{Bern}(1/2),
+A_1,A_2\overset{\mathrm{iid}}{\sim}\,\mathrm{Bern}(1/2),
 \quad R_1=R_2\equiv0,\quad s_i=A_i-\tfrac12.
 ```
 
@@ -194,10 +194,10 @@ b_1=A_2,\qquad b_2=A_1.
 得到
 
 ```math
-\widehat g_{\rm recenter}
+\widehat g_{\mathrm{recenter}}
 =\frac14(A_1-A_2)^2,
 \qquad
-\boxed{\mathbb E\widehat g_{\rm recenter}=\frac18\ne0.}
+\boxed{\mathbb E\widehat g_{\mathrm{recenter}}=\frac18\ne0.}
 ```
 
 别人合法的 baseline 含着自己的动作，组均值将它带回了自己的权重。这比有限组缩放更严重：原梯度为零，却制造了更新。
@@ -350,7 +350,7 @@ R[(A-\tfrac12)+(B-\tfrac12)]\equiv0.
 **按结果选择边界或保留段落，通常不是停止时刻操作。**纯重新分组仍无害；结果选择后删掉其他段、再套段首 baseline，则需要重推。最小例子：
 
 ```math
-A\sim\operatorname{Bern}(1/2),\quad R=A,\quad b=1/2,
+A\sim\,\mathrm{Bern}(1/2),\quad R=A,\quad b=1/2,
 ```
 
 只保留成功段时，
@@ -389,7 +389,7 @@ J=\tfrac12+\tfrac12p_1p_2.
 第一步因此没有更新，但真实梯度是
 
 ```math
-\frac{\partial J}{\partial\operatorname{logit}p_1}
+\frac{\partial J}{\partial\,\mathrm{logit}\,p_1}
 =\tfrac12p_1(1-p_1)p_2
 =\tfrac1{16}\quad(p_1=p_2=1/2).
 ```
@@ -436,7 +436,7 @@ M_1-M_0=\tfrac12p_2(A_1-p_1),
 最轻版本使用缓存表示 $`z(H)`$ 和独立小头：
 
 ```math
-b_\phi(H)=f_\phi(\operatorname{sg}z(H)).
+b_\phi(H)=f_\phi(\mathrm{sg}\,z(H)).
 ```
 
 数据只需现有 prefix、动作和末奖。线性头约 $`d+1`$ 参数，每边界 $`O(d)`$；旧批次单头最轻，同批交叉拟合需要多个拟合过程。同轨迹多个 prefix 共用一个末奖，不能算成独立标签。
@@ -486,10 +486,10 @@ g_q=s(A)[R-q(h,A)]+\mu_q(h).
 令 $`Q(h,a)=\mathbb E[R\mid h,a]`$、$`e=q-Q`$，则
 
 ```math
-\operatorname{tr}\operatorname{Var}(g_q\mid h)
+\mathrm{tr}\,\,\mathrm{Var}(g_q\mid h)
 =
-\mathbb E[\|s\|^2\operatorname{Var}(R\mid h,A)\mid h]
-+\operatorname{tr}\operatorname{Var}_A(s(A)e(h,A)).
+\mathbb E[\|s\|^2\,\mathrm{Var}(R\mid h,A)\mid h]
++\mathrm{tr}\,\,\mathrm{Var}_A(s(A)e(h,A)).
 ```
 
 精确 $`Q`$ 消除的是该步动作采样噪声。整体方差仍应使用入口一的全轨迹控制变量公式分析。
@@ -518,10 +518,10 @@ b=pq_0+(1-p)q_1.
 例如在固定训练数据上加入
 
 ```math
-L_{\rm aux}
+L_{\mathrm{aux}}
 =\mathbb E_D[(q_\phi(z_\theta(H))-R)^2],
 \qquad
-\Delta\theta\propto\widehat g-\lambda\nabla_\theta L_{\rm aux}.
+\Delta\theta\propto\widehat g-\lambda\nabla_\theta L_{\mathrm{aux}}.
 ```
 
 它可能改善表示，但通常不是原任务梯度的无偏估计。独立头只改善测量；回传主干才改变表示，同时增加计算和目标冲突。

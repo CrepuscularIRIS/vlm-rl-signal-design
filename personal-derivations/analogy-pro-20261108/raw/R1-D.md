@@ -93,7 +93,7 @@ M=\mathbb E[\phi_t\phi_t^\top]\succ0,
 
 ```math
 p(z\mid x)\propto p(z)
-\exp\{-\beta D_{\rm KL}[p(y\mid x)\Vert p(y\mid z)]\}.
+\exp\{-\beta D_{\mathrm{KL}}[p(y\mid x)\Vert p(y\mid z)]\}.
 ```
 
 任务相关失真由此导出；原文的迭代收敛不意味着解唯一或神经训练达到全局最优。[arxiv.org](https://arxiv.org/pdf/physics/0004057?utm_source=chatgpt.com)
@@ -110,7 +110,7 @@ p(z\mid x)\propto p(z)
 
 - **改更新几何：**用 $`P\nabla J`$，仍优化同一 $`J`$，但更新不再是原欧氏梯度的无偏估计。
 
-- **增加共享参数辅助损失：**优化 $`J-\lambda L_{\rm aux}`$，一般已经增加目标。
+- **增加共享参数辅助损失：**优化 $`J-\lambda L_{\mathrm{aux}}`$，一般已经增加目标。
 
 - **加入约束或硬剪枝：**改变可行集合；只有约束不排除原最优解时，才能保留该最优解。
 
@@ -118,7 +118,7 @@ p(z\mid x)\propto p(z)
 
 ### 零均值与 group centering 也不足以保目标
 
-**【迁移手算】**设 $`R,Z`$ 给定参数 $`a`$ 独立且都服从 $`\operatorname{Bern}(a)`$。在 $`a_0=1/2`$ 冻结辅助分数 $`T=4Z-2`$，则
+**【迁移手算】**设 $`R,Z`$ 给定参数 $`a`$ 独立且都服从 $`\mathrm{Bern}(a)`$。在 $`a_0=1/2`$ 冻结辅助分数 $`T=4Z-2`$，则
 
 ```math
 \mathbb E_{a_0}T=0,\qquad
@@ -153,7 +153,7 @@ $`G=3`$ 时为 $`8/3`$。**未加权总和抵消，不代表逐样本 score 加�
 从此前数据计算一个中间辅助任务梯度
 
 ```math
-u=\nabla_w L_{\rm aux},
+u=\nabla_w L_{\mathrm{aux}},
 \qquad
 P=(I+\lambda uu^\top)^{-1},
 \qquad
@@ -178,7 +178,7 @@ g^\top Pg>0\quad(g\ne0).
 \ge
 \eta g^\top Pg
 -\frac{L\eta^2}{2}
-\left(\|Pg\|^2+\operatorname{tr}(P\Sigma P)\right).
+\left(\|Pg\|^2+\mathrm{tr}(P\Sigma P)\right).
 }
 ```
 
@@ -268,7 +268,7 @@ D_2=\mathbb E_{H,C}(q_C(Z)-p_C(H))^2.
 
 ```math
 B=\mathbb E(R-q_C(Z))^2
-=\mathbb E[\operatorname{Var}(R\mid H,C)]+D_2.
+=\mathbb E[\mathrm{Var}(R\mid H,C)]+D_2.
 ```
 
 所以真实终奖可监督小头；但训练损失不直接给出 $`D_2`$。总体 $`B`$ 是其保守上界，噪声大时这个上界可能很松。

@@ -36,12 +36,12 @@ $$g_{i, t} = \Big(C^{\text{B4}}(h_{i, t}) - C^{\text{B4}}(h_{i, t-1})\Big) \cdot
 1. **全层单步加权均值与净信用 $\delta_{i,t}$**：
    $$\bar{g}_{H_{g,y}} = \frac{\sum_{j \in H_{g, y}} \sum_{k=1}^{K_j} q_{j, k} \, g_{j, k}}{\sum_{j \in H_{g, y}} \sum_{k=1}^{K_j} q_{j, k}} \in [0, 1), \qquad \delta_{i, t} = g_{i, t} - \bar{g}_{H_{g,y}} \in (-1, 1)$$
 2. **逐轮 `<grounding>` 乘性保号合成**（唯一强度 $\lambda \in (0, 1]$，默认推荐无参 $\lambda = 1.0$）：
-   $$A_{i, u} = A_i^Y \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i, t}] \, \lambda \, \operatorname{sgn}(A_i^Y) \, \delta_{i, t}\Big)$$
+   $$A_{i, u} = A_i^Y \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i, t}] \, \lambda \, \mathrm{sgn}(A_i^Y) \, \delta_{i, t}\Big)$$
    *(注：整轨均摊版 $d_i = S_i - \bar{S}_{H,q}$ 可保留为单环境变量对照，用于独立剥离“轨迹排序”与“步级时间定位”的贡献。)*
 
 ### 2.4 一条公式自动串联的 5 类合理行为與 3 条代数保证
 - **行为串联**：① **0 裁直答**无 `<grounding>` 原样保留 $A_i^Y$；② **首裁命中 / 多区补齐**步 $g_{i,t} > \bar{g}_H \implies \delta_{i,t} > 0$ 获正向激励；③ **偏航恢复**中错裁步 $g_{i,1}=0 \implies \delta_{i,1}<0$ 受抑，恢复步 $g_{i,2}>0 \implies \delta_{i,2}>0$ 独享正信用；④ **够看即停**中证据饱和后的重复重裁 $g_{i,t}=0 \implies \delta_{i,t} = -\bar{g}_H < 0$ 自动受罚，无需额外 $-\rho$ 裁图税；⑤ **观察一致性**由末态 $B^{\text{B1}}$ 对截断/丢表头窄窗自动打折。
-- **代数保证**：① $\delta_{i,t} \in (-1, 1) \implies 1 + \lambda \operatorname{sgn}(A_i^Y)\delta_{i,t} > 0$ **100% 严格保号**（7:1 组亦不变号）；② `seq` 归约下层内序列平均优势增量精确守恒 $\sum_{i \in H}\sum_t q_{i,t}\delta_{i,t} \equiv 0$；③ `<think>` 与 `<answer>` 恒保持 $A_i^Y$，错答直接辅助梯度恒为 `0`。
+- **代数保证**：① $\delta_{i,t} \in (-1, 1) \implies 1 + \lambda \mathrm{sgn}(A_i^Y)\delta_{i,t} > 0$ **100% 严格保号**（7:1 组亦不变号）；② `seq` 归约下层内序列平均优势增量精确守恒 $\sum_{i \in H}\sum_t q_{i,t}\delta_{i,t} \equiv 0$；③ `<think>` 与 `<answer>` 恒保持 $A_i^Y$，错答直接辅助梯度恒为 `0`。
 
 ---
 

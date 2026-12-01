@@ -9,7 +9,7 @@
 一题生成$G=8$条主轨迹，组均值$\bar R$落在$(0.01,0.99)$内才保留进入DAPO更新，并补采至128组。二元回报下就是保留混合组。主优势仍为：
 
 $$
-A_i^{\mathrm{main}}=\frac{R_i-\bar R}{\operatorname{std}(R_1,\ldots,R_G)+10^{-6}}.
+A_i^{\mathrm{main}}=\frac{R_i-\bar R}{\mathrm{std}(R_1,\ldots,R_G)+10^{-6}}.
 $$
 
 标准差沿用实现的样本标准差。主response mask只让模型生成的训练token参与，不把工具回执当作模型动作训练。
@@ -77,8 +77,8 @@ $$
 对当前待训练token，使用冻结旧策略的log-prob与当前log-prob之差$d_t$：
 
 $$
-\rho_t=\exp(\operatorname{clip}(d_t,-20,20)),\qquad
-\bar\rho_t=\exp(\operatorname{clip}(d_t,\log0.8,\log1.28)).
+\rho_t=\exp(\mathrm{clip}(d_t,-20,20)),\qquad
+\bar\rho_t=\exp(\mathrm{clip}(d_t,\log0.8,\log1.28)).
 $$
 
 本次沿用主目标的非对称clip和dual clip=3。以最小化loss表示：

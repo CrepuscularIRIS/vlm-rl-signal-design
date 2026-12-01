@@ -7,8 +7,8 @@
 Caption v5.1 仍由同一模型自然决定 locate、re_examine、fallback、commit 等行为并生成实际裁图坐标；不改推理接口，不新增行为头，不强制自然轨迹的词。每题独立 G=8 完整采样，严格规则终答分数 Y∈{0,1}。标准 GRPO 在有效根组上计算：
 
 ```math
-A_i^{\rm GRPO}=\frac{Y_i-\bar Y_g}{\sigma_g+\epsilon},\quad
-\sigma_g=\mathrm{std}_{\rm sample}(\{Y_j:j\in g_{\rm valid}\}),\quad\epsilon=10^{-6}.
+A_i^{\mathrm{GRPO}}=\frac{Y_i-\bar Y_g}{\sigma_g+\epsilon},\quad
+\sigma_g=\mathrm{std}_{\mathrm{sample}}(\{Y_j:j\in g_{\mathrm{valid}}\}),\quad\epsilon=10^{-6}.
 ```
 
 这会让一次真正有用的观察因后面答错而受到整轨负信号，也可能强化已经足够可答之后的冗余观察。Shadow Commit 的参照不是“框对不对”，而是**在自然下一轮动作之前，同一个已经获得的观察历史上，若此时要求提交答案，能否答对**。

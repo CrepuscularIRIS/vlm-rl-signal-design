@@ -72,7 +72,7 @@ C^{\mathrm{B4}}(h_{i,t}) = \frac{1}{M} \sum_{m=1}^{M} \max_{1 \le k \le t,\; T \
 ```
 
 ```math
-A_{i,u} = A_i^{Y} \cdot \left(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i,t}] \cdot \operatorname{sgn}(A_i^{Y}) \cdot \delta_{i,t}\right)
+A_{i,u} = A_i^{Y} \cdot \left(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i,t}] \cdot \mathrm{sgn}(A_i^{Y}) \cdot \delta_{i,t}\right)
 ```
 
 > **说明**：此前跑到第 24 步的 `B4 v4` 使用整轨终态分偏差 $d_i = C^{\mathrm{B4}}(h_{i,K_i}) - \bar{C}_{H,q}$，等幅赋给同轨全部 `<grounding>`；`v5` 改为逐步 $\delta_{i,t}$ 旨在抑制搭便车与饱和后重裁。

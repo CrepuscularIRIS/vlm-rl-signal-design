@@ -106,7 +106,7 @@ V_j=f_j(\mathrm{Pa}_j,U_j).
 
 ```math
 A_t=f_\theta(H_t,U_t),\quad O_t=g(x,A_t,\xi_t),\quad
-H_{t+1}=\operatorname{Append}(H_t,A_t,O_t),\quad
+H_{t+1}=\mathrm{Append}(H_t,A_t,O_t),\quad
 R=\mathbf1\{D=y\}.
 ```
 
@@ -196,7 +196,7 @@ h(Z_i,Z_j)=\tfrac12(R_i-R_j)(S_i-S_j),
 因此普通自含组均值给出：
 
 ```math
-\widehat g_{\rm center}
+\widehat g_{\mathrm{center}}
 =\frac1G\sum_i(R_i-\bar R)S_i
 =\frac{G-1}{G}\widehat g_U.
 ```
@@ -218,9 +218,9 @@ h_2(Z,Z')=-\tfrac12[(R-\mu)S'+(R'-\mu)S].
 直接展开可得 h=g+h₁(Z)+h₁(Z′)+h₂(Z,Z′)，且 E[h₂|Z]=0。有限二阶矩下，对任一梯度坐标：
 
 ```math
-\operatorname{Var}(\widehat g_U)
-=\frac4G\operatorname{Var}(h_1)
-+\frac2{G(G-1)}\operatorname{Var}(h_2).
+\mathrm{Var}(\widehat g_U)
+=\frac4G\,\mathrm{Var}(h_1)
++\frac2{G(G-1)}\,\mathrm{Var}(h_2).
 ```
 
 这是本场景的投影推导：相交 pair 的退化部分因条件均值零而不贡献交叉协方差。因此 G(G−1)/2 个 pair 不能当同数独立样本；主波动通常仍为 1/G 量级。LOO 也不保证优于所有其他 baseline。
@@ -246,7 +246,7 @@ h_2(Z,Z')=-\tfrac12[(R-\mu)S'+(R'-\mu)S].
 普通组中心权重为 (2/3,−1/3,−1/3)，故：
 
 ```math
-\widehat g_{\rm center}
+\widehat g_{\mathrm{center}}
 =\tfrac13(\tfrac13+\tfrac16+\tfrac16)=\tfrac29.
 ```
 
@@ -256,7 +256,7 @@ h_2(Z,Z')=-\tfrac12[(R-\mu)S'+(R'-\mu)S].
 \mathbb E[\widehat g_U]=\tfrac34\cdot\tfrac13=\tfrac14
 =\frac{\partial p}{\partial\theta},
 \qquad
-\mathbb E[\widehat g_{\rm center}]=\tfrac16.
+\mathbb E[\widehat g_{\mathrm{center}}]=\tfrac16.
 ```
 
 全同分组无比较信号，与总体估计无偏并不矛盾。
@@ -267,7 +267,7 @@ h_2(Z,Z')=-\tfrac12[(R-\mu)S'+(R'-\mu)S].
 
 ```math
 b_{it}=f(H_{it},D_{-i}),\qquad
-A_{it}^{\rm cond}=R_i-b_{it}.
+A_{it}^{\mathrm{cond}}=R_i-b_{it}.
 ```
 
 例如用固定表征中的前缀相似度确定非负权重：
@@ -454,13 +454,13 @@ U 是决定异或结果的必要输入，但先揭示 U 的预测增量为零；
 若只用局部预测差：
 
 ```math
-\widehat A_t^{\rm local}=\widehat V_t^+-\widehat V_t,
+\widehat A_t^{\mathrm{local}}=\widehat V_t^+-\widehat V_t,
 ```
 
 则本场景推导为：
 
 ```math
-\mathbb E\!\left[\sum_ts_t\widehat A_t^{\rm local}\right]
+\mathbb E\!\left[\sum_ts_t\widehat A_t^{\mathrm{local}}\right]
 -\nabla J
 =\sum_t\mathbb E[s_te_t^+].
 ```
@@ -468,7 +468,7 @@ U 是决定异或结果的必要输入，但先揭示 U 的预测增量为零；
 动作前误差项因可测性而消失，动作后误差不能自动消失。因此：
 
 ```math
-\|\operatorname{Bias}\|
+\|\mathrm{Bias}\|
 \leq\sum_t
 \sqrt{\mathbb E\|s_t\|^2}\sqrt{\mathbb E(e_t^+)^2}.
 ```
@@ -487,8 +487,8 @@ A_t^\lambda=(1-\lambda)(R-\widehat V_t)
 若动作后值精确，对单个 score 坐标，令 X=s(R−b)、Y=s(V⁺−b)=E[X|F⁺]，则：
 
 ```math
-\operatorname{Var}((1-\lambda)X+\lambda Y)
-=\operatorname{Var}(Y)+(1-\lambda)^2\mathbb E[\operatorname{Var}(X\mid\mathcal F^+)].
+\mathrm{Var}((1-\lambda)X+\lambda Y)
+=\mathrm{Var}(Y)+(1-\lambda)^2\mathbb E[\mathrm{Var}(X\mid\mathcal F^+)].
 ```
 
 这是单步、精确投影的方差性质；总轨迹梯度有跨时协方差，近似预测有额外误差，不能把它推广成整体必然降方差。
@@ -505,7 +505,7 @@ A_t^\lambda=(1-\lambda)(R-\widehat V_t)
 第三种入口是用既有终奖训练预测头：
 
 ```math
-L_{\rm pred}(\phi)=\sum_{i,k}(f_\phi(z_{ik})-R_i)^2.
+L_{\mathrm{pred}}(\phi)=\sum_{i,k}(f_\phi(z_{ik})-R_i)^2.
 ```
 
 它是终奖监督的预测学习，不是给自报信心加奖励。若只训练独立小头，actor 仍由合法 baseline 驱动；若辅助梯度进入共享主干，总更新就含额外目标，不能再称纯原奖励梯度。
@@ -515,7 +515,7 @@ L_{\rm pred}(\phi)=\sum_{i,k}(f_\phi(z_{ik})-R_i)^2.
 第一，似然分解不变量。保留原生成机制和终止概率，一个块 B 的 score 为：
 
 ```math
-S_B=\nabla\log p_\theta(A_B\mid H_{\rm start})
+S_B=\nabla\log p_\theta(A_B\mid H_{\mathrm{start}})
 =\sum_{t\in B}s_t.
 ```
 

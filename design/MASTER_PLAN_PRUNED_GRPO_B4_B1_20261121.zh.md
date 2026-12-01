@@ -69,7 +69,7 @@ $$\delta_{i, t} = \begin{cases} g_{i, t} - \dfrac{\sum_{j \in H_{g, y}} \sum_{k=
 
 ### 方程 3：逐轮 `<grounding>` 乘性保号动作优势调制（`loss_type="default"`, `loss_avg_mode="seq"`）
 对任意耦合强度 $\lambda \in (0, 1]$（默认推荐无参 $\lambda = 1.0$），由于 $g_{j,k} \in [0, 1) \implies \delta_{i,t} \in (-1, 1)$，无需任何截断常数即可天然保证 100% 严格保号与 `seq` 归约下层内序列平均优势增量守恒（$\sum_{i \in H_{g,y}}\sum_t q_{i,t} \delta_{i,t} = 0$）：
-$$A_{i, u} = A_{i, u}^{\text{GRPO}}(Y) \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i, t}] \, \lambda \, \operatorname{sgn}\!\big(A_{i, u}^{\text{GRPO}}(Y)\big) \, \delta_{i, t}\Big)$$
+$$A_{i, u} = A_{i, u}^{\text{GRPO}}(Y) \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i, t}] \, \lambda \, \mathrm{sgn}\!\big(A_{i, u}^{\text{GRPO}}(Y)\big) \, \delta_{i, t}\Big)$$
 - **五环行为全串联**：① 0 裁直答保原优势；② 首裁命中/多区补齐获正激励；③ 偏航错裁受抑、恢复步独享正信用；④ 证据够看后的重复重裁因 $g_{i,t}=0 \implies \delta_{i,t}<0$ 自动受抑（内生 STOP）；⑤ 截断/错绑窄窗在 Group 3 被 $B^{\text{B1}}$ 自动折现；`<think>` 与 `<answer>` 恒保持原版 $A_i^Y$。
 
 ---

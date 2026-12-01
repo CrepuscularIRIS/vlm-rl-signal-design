@@ -264,8 +264,8 @@ g_{it}=s_{it}[R_i-b_{-i}(h_{it})-q(h_{it},a_{it})]
 A gradient-ascent surrogate is
 
 ```math
-L=\operatorname{sg}[R-b-q(A)]\log\pi_\theta(A\mid h)
-+\sum_a\pi_\theta(a\mid h)\operatorname{sg}[q(h,a)].
+L=\mathrm{sg}[R-b-q(A)]\log\pi_\theta(A\mid h)
++\sum_a\pi_\theta(a\mid h)\,\mathrm{sg}[q(h,a)].
 ```
 
 Retain the derivative of the second term through $`\pi`$. The proxy may be inaccurate, but the compensation must be correct. Fitting the proxy to the current trajectory's own future R and then detaching it does not establish statistical independence.
@@ -310,12 +310,12 @@ A value head need not be trained first. However, the learned component is the ro
 If estimated values select the plan and the uniform within-family error is $`\epsilon`$, greedy selection incurs at most $`2\epsilon`$ within-family loss. With compressed input z, menu and feature gaps must also be accounted for:
 
 ```math
-\delta_{\rm cover}
+\delta_{\mathrm{cover}}
 =\mathbb E_h[V^*(h)-\max_pQ_p(h)],
 ```
 
 ```math
-\delta_{\rm feature}
+\delta_{\mathrm{feature}}
 =\mathbb E_h\max_pQ_p(h)
 -\mathbb E_z\max_p\mathbb E[Q_p(h)\mid z].
 ```
@@ -324,7 +324,7 @@ Under compatible comparison budgets, feasible menus, and feasibility information
 
 ```math
 \mathbb E[V^*(h)-Q_{\widehat p(z)}(h)]
-\le\delta_{\rm cover}+\delta_{\rm feature}+2\epsilon.
+\le\delta_{\mathrm{cover}}+\delta_{\mathrm{feature}}+2\epsilon.
 ```
 
 Small MSE does not establish a uniform bound. When the value outside the menu is unknown, "all tried plans failed" does not establish that stopping is optimal.

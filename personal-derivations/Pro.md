@@ -53,12 +53,12 @@ p=\sigma(z)=P(\mathrm{look}\mid h),
 
 ```math
 q_{\mathrm{look}}
-=P(\mathrm{correct}\mid h,\operatorname{do}(\mathrm{look})),
+=P(\mathrm{correct}\mid h,\mathrm{do}(\mathrm{look})),
 ```
 
 ```math
 q_{\mathrm{answer}}
-=P(\mathrm{correct}\mid h,\operatorname{do}(\mathrm{answer})).
+=P(\mathrm{correct}\mid h,\mathrm{do}(\mathrm{answer})).
 ```
 
 在**固定后续策略、只改变这个门控概率**的局部模型下：
@@ -90,7 +90,7 @@ p(1-p)\bigl(q_{\mathrm{look}}-q_{\mathrm{answer}}\bigr).
 ```math
 Q^\pi(h,a)
 =
-\mathbb E[R\mid h,\operatorname{do}(a),\text{后续使用 }\pi],
+\mathbb E[R\mid h,\mathrm{do}(a),\text{后续使用 }\pi],
 ```
 
 ```math

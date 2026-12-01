@@ -52,8 +52,8 @@ f(p)=\max_k\{g_k(p)+h_k(p)f(S_kp)\}.
 ```math
 \lambda^*(\hat\theta)\in
 \arg\max_{\lambda\in\Delta(\mathcal A)}
-\min_{\varphi\in\operatorname{Alt}(\hat\theta)}
-\sum_a\lambda_aD_{\rm KL}(f_{\hat\theta}^a\Vert f_\varphi^a).
+\min_{\varphi\in\,\mathrm{Alt}(\hat\theta)}
+\sum_a\lambda_aD_{\mathrm{KL}}(f_{\hat\theta}^a\Vert f_\varphi^a).
 ```
 
 **经典性质：**在有限参数与实验、已知似然、条件独立重复采样、有限对数似然比方差等条件下，程序达到采样成本趋零时的首阶风险最优性。主证明要求各实验具有正区分率；原文另讨论覆盖性采样的放宽，也明确警告初期估计差时会选错实验。[scispace.com+2](https://scispace.com/pdf/sequential-design-of-experiments-35s4z9r8a6.pdf?utm_source=chatgpt.com)
@@ -175,7 +175,7 @@ c_1+c_2=F(\{1,2\})-F(\varnothing)=\tfrac12.
 真实四方案各有 $`n`$ 个独立二元终奖时，四个样本均值的差分可无偏估计所定义的交互，且
 
 ```math
-\operatorname{Var}(\widehat I_{12})\le 1/n.
+\mathrm{Var}(\widehat I_{12})\le 1/n.
 ```
 
 但同图的 $`G`$ 条普通 rollout 不会自动填满四格对照：它们可能有不同前缀、预算及后续策略。
@@ -197,7 +197,7 @@ c_1+c_2=F(\{1,2\})-F(\varnothing)=\tfrac12.
 令状态为
 
 ```math
-x=(E,m,\mathcal H,b_{\rm tool},b_{\rm token}),
+x=(E,m,\mathcal H,b_{\mathrm{tool}},b_{\mathrm{token}}),
 ```
 
 其中 $`E`$ 是已开放观察及来源，$`m`$ 是解释和计算记忆，$`\mathcal H`$ 保存暂定解释与竞争解释。候选解释用于提议动作，不自动充当真值。动作包括立即作答、crop/zoom、有限推理块；预留最终作答预算，每个继续块消耗正预算。
@@ -234,7 +234,7 @@ $`A`$ 的阳性很常见，但似然比为 1、KL 为 0，不应强化 $`H_0`$�
 对 $`B`$，区分率为
 
 ```math
-D_{\rm KL}(P_B^{H_0}\Vert P_B^{H_1})
+D_{\mathrm{KL}}(P_B^{H_0}\Vert P_B^{H_1})
 =0.8\log9.
 ```
 
@@ -316,7 +316,7 @@ C_\kappa(x)=\mathbb E[N\mid x,\kappa].
 
 ```math
 \widehat\Delta_\kappa
-=\widehat Q_\kappa-c\widehat C_\kappa-\widehat Q_{\rm stop}
+=\widehat Q_\kappa-c\widehat C_\kappa-\widehat Q_{\mathrm{stop}}
 ```
 
 满足

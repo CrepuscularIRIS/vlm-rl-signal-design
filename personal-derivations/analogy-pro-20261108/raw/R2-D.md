@@ -1,12 +1,12 @@
 # R2-D：辅助信号的激励、更新几何与最小代理
 
-**先纠正符号：上一轮把 $`u=\nabla L_{\rm aux}`$ 与 $`g+2u`$ 配在一起，是错误的。**以下统一使用
+**先纠正符号：上一轮把 $`u=\nabla L_{\mathrm{aux}}`$ 与 $`g+2u`$ 配在一起，是错误的。**以下统一使用
 
 ```math
-g=\nabla J,\qquad u=\nabla L_{\rm aux}.
+g=\nabla J,\qquad u=\nabla L_{\mathrm{aux}}.
 ```
 
-最大化 $`J-2L_{\rm aux}`$ 的方向应为
+最大化 $`J-2L_{\mathrm{aux}}`$ 的方向应为
 
 ```math
 g-2u.
@@ -60,8 +60,8 @@ Z=\text{辅助监测},\qquad
 令同一 policy 生成答案和报告：
 
 ```math
-A\sim\operatorname{Bern}(p),\quad
-Z\sim\operatorname{Bern}(q),\quad
+A\sim\,\mathrm{Bern}(p),\quad
+Z\sim\,\mathrm{Bern}(q),\quad
 p=\sigma(\alpha),\ q=\sigma(\beta).
 ```
 
@@ -90,7 +90,7 @@ M=Z-\frac12.
 \boxed{\mathbb E[SM]=(0,1/4)}.
 ```
 
-用 $`R+\gamma M`$ 作 score 权重，就增加了报告方向的激励。这里 $`M`$ 是奖励分数，不是待最小化的 $`L_{\rm aux}`$。
+用 $`R+\gamma M`$ 作 score 权重，就增加了报告方向的激励。这里 $`M`$ 是奖励分数，不是待最小化的 $`L_{\mathrm{aux}}`$。
 
 对 $`G=3`$ 独立样本，逐组虽有
 
@@ -216,7 +216,7 @@ J(w+\Delta w)-J(w)
 \ge
 \alpha g^\top Pg
 -\frac{L\alpha^2}{2}
-\left(\|Pg\|^2+\operatorname{tr}(P\Sigma P)\right).
+\left(\|Pg\|^2+\mathrm{tr}(P\Sigma P)\right).
 }
 ```
 
@@ -245,17 +245,17 @@ b=\mathbb E[(P-\bar P)\xi\mid\mathcal F_k].
 \boxed{\mathbb E[P\widehat g\mid\mathcal F_k]=\bar Pg+b.}
 ```
 
-令 $`\Gamma=\operatorname{Cov}(P\widehat g\mid\mathcal F_k)`$，改善界成为
+令 $`\Gamma=\mathrm{Cov}(P\widehat g\mid\mathcal F_k)`$，改善界成为
 
 ```math
 \mathbb E[\Delta J\mid\mathcal F_k]
 \ge
 \alpha g^\top(\bar Pg+b)
 -\frac{L\alpha^2}{2}
-\left(\|\bar Pg+b\|^2+\operatorname{tr}\Gamma\right).
+\left(\|\bar Pg+b\|^2+\mathrm{tr}\Gamma\right).
 ```
 
-不能把二次项直接替换为 $`\operatorname{tr}(\bar P\Sigma\bar P)`$。停止对 $`P`$ 求导也不会消除 $`b`$。
+不能把二次项直接替换为 $`\mathrm{tr}(\bar P\Sigma\bar P)`$。停止对 $`P`$ 求导也不会消除 $`b`$。
 
 最小反例：$`g=1`$，无偏 $`\widehat g`$ 等概率为 $`4,-2`$；分别取 $`P=0.1,1`$。始终正定有界，但
 
@@ -277,7 +277,7 @@ J(w)=\frac12+w_1-\frac12(w_1^2+w_2^2),\qquad w=0,
 
 ```math
 \widehat g=(1,\pm3),\qquad
-g=(1,0),\quad \Sigma=\operatorname{diag}(0,9).
+g=(1,0),\quad \Sigma=\mathrm{diag}(0,9).
 ```
 
 固定步长 $`\alpha=0.1`$：
@@ -285,8 +285,8 @@ g=(1,0),\quad \Sigma=\operatorname{diag}(0,9).
 | 度量 | 更新点 | 精确期望增益 |
 | --- | --- | --- |
 | $`I`$ | $`(0.1,\pm0.3)`$ | $`0.05`$ |
-| $`\lambda=9,u=e_2`$：$`\operatorname{diag}(1,0.1)`$ | $`(0.1,\pm0.03)`$ | $`0.09455`$ |
-| $`\lambda=9,u=e_1`$：$`\operatorname{diag}(0.1,1)`$ | $`(0.01,\pm0.3)`$ | $`-0.03505`$ |
+| $`\lambda=9,u=e_2`$：$`\mathrm{diag}(1,0.1)`$ | $`(0.1,\pm0.03)`$ | $`0.09455`$ |
+| $`\lambda=9,u=e_1`$：$`\mathrm{diag}(0.1,1)`$ | $`(0.01,\pm0.3)`$ | $`-0.03505`$ |
 
 第二行压缩纯噪声、保留信号，确实改善结果。第三行压缩真实信号、留下噪声，甚至导致期望下降。三个更新点的目标值均在 $`[0,1]`$，可作为局部成功率模型。
 
@@ -319,7 +319,7 @@ F=\mathbb E[s_ws_w^\top],
 对应局部平均 KL 的二阶项
 
 ```math
-\mathbb E_h D_{\rm KL}
+\mathbb E_h D_{\mathrm{KL}}
 (\pi_\theta\Vert\pi_{\theta+\Delta})
 =\frac12\Delta^\top F\Delta+o(\|\Delta\|^2).
 ```
@@ -340,7 +340,7 @@ F=\mathbb E[s_ws_w^\top],
 \mathcal K=\{\kappa_1,\ldots,\kappa_m\}.
 ```
 
-给定前缀 $`H`$，外生选择 $`C\sim\operatorname{Uniform}[m]`$，执行 $`\kappa_C`$。记
+给定前缀 $`H`$，外生选择 $`C\sim\,\mathrm{Uniform}[m]`$，执行 $`\kappa_C`$。记
 
 ```math
 p_j(H)=\mathbb E[R^j\mid H],\qquad Z=e(H),
@@ -365,9 +365,9 @@ D_2=\mathbb E_{H,C}(q_C(Z)-p_C(H))^2.
 ```math
 \boxed{
 D_2=
-\underbrace{\mathbb E(p_C-\bar p_C)^2}_{D_{\rm comp}}
+\underbrace{\mathbb E(p_C-\bar p_C)^2}_{D_{\mathrm{comp}}}
 +
-\underbrace{\mathbb E(q_C-\bar p_C)^2}_{D_{\rm fit}}.
+\underbrace{\mathbb E(q_C-\bar p_C)^2}_{D_{\mathrm{fit}}}.
 }
 ```
 
@@ -377,12 +377,12 @@ D_2=
 \boxed{
 B=\mathbb E(R-q_C)^2
 =
-\underbrace{\mathbb E\operatorname{Var}(R\mid H,C)}_{N}
-+D_{\rm comp}+D_{\rm fit}.
+\underbrace{\mathbb E\,\mathrm{Var}(R\mid H,C)}_{N}
++D_{\mathrm{comp}}+D_{\mathrm{fit}}.
 }
 ```
 
-$`N`$ 是相对于当前前缀和固定程序仍存在的随机性；$`D_{\rm comp}`$ 是编码丢失的预测信息；$`D_{\rm fit}`$ 包括头的容量限制与拟合误差。它们是总体量，不能由低训练损失或单次终奖直接分离。
+$`N`$ 是相对于当前前缀和固定程序仍存在的随机性；$`D_{\mathrm{comp}}`$ 是编码丢失的预测信息；$`D_{\mathrm{fit}}`$ 包括头的容量限制与拟合误差。它们是总体量，不能由低训练损失或单次终奖直接分离。
 
 ### 2. 从 $`D_2`$ 到有限选择损失
 
@@ -407,7 +407,7 @@ p_{j^*}-p_{\widehat j}
 \boxed{
 \mathbb E[p_{j^*}-p_{\widehat j}]
 \le\sqrt{2mD_2}
-=\sqrt{2m(D_{\rm comp}+D_{\rm fit})}.
+=\sqrt{2m(D_{\mathrm{comp}}+D_{\mathrm{fit}})}.
 }
 ```
 
@@ -439,7 +439,7 @@ B=
 **Policy 漂移。**在相同前缀分布、冻结编码与头下，定义
 
 ```math
-D_{\rm drift}
+D_{\mathrm{drift}}
 =\mathbb E(p_C^{\,1}-p_C^{\,0})^2.
 ```
 
@@ -447,7 +447,7 @@ D_{\rm drift}
 
 ```math
 \boxed{\sqrt{D_2^{\,1}}
-\le\sqrt{D_2^{\,0}}+\sqrt{D_{\rm drift}}.}
+\le\sqrt{D_2^{\,0}}+\sqrt{D_{\mathrm{drift}}}.}
 ```
 
 它一般带交叉项，不应硬写成三项正交和。前缀分布、编码或头也变化时，还要分别处理，不能拿旧平均损失直接替代当前风险。
@@ -474,7 +474,7 @@ $`U_q`$ 是相对于预测建议的行为差，不是某条语义信息实际产
 **常数编码。**令 $`H=Y`$ 为公平比特，两个程序分别答 0、1。常数 $`Z`$ 的理想头均为 $`1/2`$，有
 
 ```math
-D_{\rm comp}=1/4,\qquad D_{\rm fit}=N=0.
+D_{\mathrm{comp}}=1/4,\qquad D_{\mathrm{fit}}=N=0.
 ```
 
 完整历史可达准确率 1，编码后只有 $`1/2`$。若忽略 $`C`$，均匀程序下的边际 $`R`$ 本来就与 $`H`$ 独立，单头还会掩盖这项丢失。该例的 IB 目标化为 $`(1-\beta)I(H;Z)`$；$`\beta\lt 1`$ 时常数编码甚至是目标允许的最优解。
@@ -529,12 +529,12 @@ V_L^*\ge V_H^*\ge V_Z^*.
 
 ```math
 \boxed{
-V_L^*-V_{\rm actor}
+V_L^*-V_{\mathrm{actor}}
 =
 \underbrace{V_L^*-V_H^*}_{访问损失}
 +\underbrace{V_H^*-V_Z^*}_{编码损失}
 +\underbrace{V_Z^*-V_{\mathcal D}^*}_{解码类别限制}
-+\underbrace{V_{\mathcal D}^*-V_{\rm actor}}_{利用/实现损失}.
++\underbrace{V_{\mathcal D}^*-V_{\mathrm{actor}}}_{利用/实现损失}.
 }
 ```
 

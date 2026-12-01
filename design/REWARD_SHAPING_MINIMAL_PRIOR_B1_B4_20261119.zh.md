@@ -98,10 +98,10 @@ $$\delta_{i, t} = g_{i, t} - \frac{\sum_{j \in H_{g, y}}\sum_{k=1}^{K_j} q_{j, k
 
 无需引入长度反比放大 $L_i/(K_i n_{i,t})$ 或额外封顶常数，直接以唯一耦合强度 $\lambda \in (0, 1]$（默认推荐无参 $\lambda = 1.0$，保守对照 $\lambda = 0.5$）在每轮 `<grounding>` 动作 token $I_{i,t}$ 上做**乘性保号调制**：
 
-$$A_{i, u} = A_{i, u}^{\text{GRPO}}(Y) \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i, t}] \, \lambda \, \operatorname{sgn}\!\big(A_{i, u}^{\text{GRPO}}(Y)\big) \, \delta_{i, t}\Big)$$
+$$A_{i, u} = A_{i, u}^{\text{GRPO}}(Y) \cdot \Big(1 + \sum_{t=1}^{K_i} \mathbf{1}[u \in I_{i, t}] \, \lambda \, \mathrm{sgn}\!\big(A_{i, u}^{\text{GRPO}}(Y)\big) \, \delta_{i, t}\Big)$$
 
 - **五环行为内生串联（100% 代数保号、零截断补丁、零错答污染）**：
-  - **严格保号定理**：因 $q_{j,k} > 0, g_{j,k} \in [0, 1)$，恒有 $\delta_{i,t} \in (-1, 1)$，故对任意 $\lambda \in (0, 1]$ 均有 $1 + \lambda \operatorname{sgn}(A^Y)\delta_{i,t} > 0$，即便在 7:1 极端混合组中也绝不变号，且纯色组 $A^Y=0$ 自动归零；
+  - **严格保号定理**：因 $q_{j,k} > 0, g_{j,k} \in [0, 1)$，恒有 $\delta_{i,t} \in (-1, 1)$，故对任意 $\lambda \in (0, 1]$ 均有 $1 + \lambda \mathrm{sgn}(A^Y)\delta_{i,t} > 0$，即便在 7:1 极端混合组中也绝不变号，且纯色组 $A^Y=0$ 自动归零；
   - **探索、恢复与够看即停同式合一**：首次有效放大或补看缺失新区域得 $\delta_{i,t} > 0$；偏航错裁步 $g_{i,1}=0 \implies \delta_{i,1}<0$ 不搭便车，恢复命中步 $g_{i,2}>0 \implies \delta_{i,2}>0$ 独享正信用；证据集齐后的冗余重裁因 $g_{i,t}=0 \implies \delta_{i,t}<0$ 自动受抑，内生学会够看即停；
   - **`<think>` 与 `<answer>` token**：保留纯正原版 $A_i^Y$，在 `loss_type="default"` 下错误答案的直接辅助梯度严格为 `0`。
 

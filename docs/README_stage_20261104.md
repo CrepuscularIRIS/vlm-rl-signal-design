@@ -91,11 +91,11 @@ DAPO 累计生成到 4,096 组是在第 18 步，该步的权重没有保留。H
 #### GRPO（对照）
 
 $$
-A_i=\frac{r_i-\operatorname{mean}_{g}(r)}{\operatorname{std}_{g}(r)+10^{-6}},\qquad r_i=V_iY_i
+A_i=\frac{r_i-\mathrm{mean}_{g}(r)}{\mathrm{std}_{g}(r)+10^{-6}},\qquad r_i=V_iY_i
 $$
 
 $$
-\mathcal{L}=-\frac{1}{T}\sum_{i,t}\min\Big(\rho_{i,t}A_i,\ \operatorname{clip}(\rho_{i,t},\,1-0.2,\,1+0.3)\,A_i\Big)
+\mathcal{L}=-\frac{1}{T}\sum_{i,t}\min\Big(\rho_{i,t}A_i,\ \mathrm{clip}(\rho_{i,t},\,1-0.2,\,1+0.3)\,A_i\Big)
 $$
 
 $A_i$ 铺到该轨迹的全部 assistant token；8 条全对或全错时 $A_i=0$。$A<0$ 时另有 dual clip $3.0$。
@@ -105,7 +105,7 @@ $A_i$ 铺到该轨迹的全部 assistant token；8 条全对或全错时 $A_i=0$
 advantage 与 GRPO 相同，差别在进入更新的题组：
 
 $$
-\text{keep group } g \iff 0.01<\operatorname{mean}_g(Y)<0.99
+\text{keep group } g \iff 0.01<\mathrm{mean}_g(Y)<0.99
 $$
 
 保留的组不足 128 个时继续补采（最多 100 次）。本 run 共生成 7,872 个题组，进入更新 4,096 组。clip high 为 0.28。
@@ -114,7 +114,7 @@ $$
 
 $$
 s_i=\frac{1}{\lvert y_i\rvert}\sum_t\big(\log\pi_\theta(y_{i,t})-\log\pi_{\text{old}}(y_{i,t})\big),\qquad
-\mathcal{L}_i=-\min\Big(e^{s_i}A_i,\ \operatorname{clip}(e^{s_i},\,1-3\times10^{-4},\,1+4\times10^{-4})\,A_i\Big)
+\mathcal{L}_i=-\min\Big(e^{s_i}A_i,\ \mathrm{clip}(e^{s_i},\,1-3\times10^{-4},\,1+4\times10^{-4})\,A_i\Big)
 $$
 
 同一序列的所有 token 共用 $e^{s_i}$；loss 先在序列内平均，再跨序列平均。
@@ -122,7 +122,7 @@ $$
 #### GiGPO
 
 $$
-A_{i,k}=A^{\text{episode}}_i+1.0\cdot\frac{r_i-\operatorname{mean}_{a}(r)}{\operatorname{std}_{a}(r)+10^{-6}}
+A_{i,k}=A^{\text{episode}}_i+1.0\cdot\frac{r_i-\mathrm{mean}_{a}(r)}{\mathrm{std}_{a}(r)+10^{-6}}
 $$
 
 $a$ 是第 $k$ 个回合的锚点组。同一题中“已收视图、已执行裁图框、已用裁图数、步序号”都相同的回合属于同一个锚点组；单成员组的 step 项为 0。step 项只加在该回合的生成 token 上。
@@ -136,12 +136,12 @@ $$
 分叉监督：在首个动作之前的前缀 $h$ 处，强制 answer 续写 4 条、强制 crop 续写 4 条，各自续到终止。
 
 $$
-D=\operatorname{sg}\big(\bar R_{\text{answer}}-\bar R_{\text{crop}}\big),\qquad
+D=\mathrm{sg}\big(\bar R_{\text{answer}}-\bar R_{\text{crop}}\big),\qquad
 z=\log\pi(\text{answer tag}\mid h)-\log\pi(\text{grounding tag}\mid h)
 $$
 
 $$
-\ell=\operatorname{relu}(D)\,\operatorname{softplus}(-z)+\operatorname{relu}(-D)\,\operatorname{softplus}(z),\qquad
+\ell=\mathrm{relu}(D)\,\mathrm{softplus}(-z)+\mathrm{relu}(-D)\,\mathrm{softplus}(z),\qquad
 \mathcal{L}=\mathcal{L}_{\text{RLOO}}+\frac{\beta}{H_0}\sum_q\ell_q,\quad \beta=\tfrac{1}{256},\ H_0=32
 $$
 
@@ -151,7 +151,7 @@ advantage 同 GRPO。把非最终回合的 assistant token 合并为中间段 $I
 
 $$
 \mathcal{L}=0.5\cdot\frac{1}{\lvert I\rvert}\sum_{t\in I}\ell_t+\frac{1}{\lvert F\rvert}\sum_{t\in F}\ell_t,\qquad
-\ell_t=-\min\big(\rho_tA,\ \operatorname{clip}(\rho_t,0.8,1.24)\,A\big)
+\ell_t=-\min\big(\rho_tA,\ \mathrm{clip}(\rho_t,0.8,1.24)\,A\big)
 $$
 
 #### SAPO
@@ -168,7 +168,7 @@ $\hat A_k$ 在有效 turn 之间做方差归一，再广播到该轮生成 token
 
 $$
 r_i=V_i\Big(Y_i+0.25\,m_q\,\Phi_\tau\Big),\qquad
-\Phi_\tau=\frac{1}{J}\sum_{j=1}^{J}\min\Big(1,\ \tfrac12\big(\max_{v\in\mathcal{C}_j}\operatorname{IoU}(b_j,v)+\operatorname{cover}(b_j,\textstyle\bigcup\mathcal{C}_j)\big)\Big)
+\Phi_\tau=\frac{1}{J}\sum_{j=1}^{J}\min\Big(1,\ \tfrac12\big(\max_{v\in\mathcal{C}_j}\,\mathrm{IoU}(b_j,v)+\mathrm{cover}(b_j,\textstyle\bigcup\mathcal{C}_j)\big)\Big)
 $$
 
 $b_j$ 为第 $j$ 个 L1 证据框。$\mathcal{C}_j=\{v:\lvert b_j\cap v\rvert/\lvert v\rvert\ge\tau\}$，$\tau=0.005$，即只计入目标框在裁图中占比足够的裁图。原图不计入。
@@ -222,7 +222,7 @@ $$
 
 $$
 y_i=\mathbb{1}[r_i\ge1],\qquad s'_i=r_i-y_i,\qquad
-A_i=\frac{(y_i-\bar y)+(s'_i-\bar s')}{\max\big(\operatorname{std}(y),\ 1/\sqrt{G}\big)}
+A_i=\frac{(y_i-\bar y)+(s'_i-\bar s')}{\max\big(\mathrm{std}(y),\ 1/\sqrt{G}\big)}
 $$
 
 因为 $\lambda S\le0.1<1$，$r$ 可以精确拆成 $y$ 和 $s'$。全错或全对组中 $\lvert A_i\rvert\le\lambda\sqrt{G}=0.28$；混合组里，过程项不会翻转任务项的符号（$\lambda<1/(G-1)$）。

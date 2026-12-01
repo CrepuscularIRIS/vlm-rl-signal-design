@@ -242,7 +242,7 @@ Joseph Y. Halpern、Judea Pearl，2005：
 V_j=f_j(\mathrm{Pa}_j,U_j).
 ```
 
-干预 $`\operatorname{do}(X=x')`$ 替换 $`X`$ 的生成方程。实际因果定义要求：事实成立；在规定的 contingency 下出现依赖并满足恢复稳定性；候选原因满足最小性。无环模型在给定外生背景下具有唯一解。
+干预 $`\mathrm{do}(X=x')`$ 替换 $`X`$ 的生成方程。实际因果定义要求：事实成立；在规定的 contingency 下出现依赖并满足恢复稳定性；候选原因满足最小性。无环模型在给定外生背景下具有唯一解。
 
 ### 映射到当前 Agent
 
@@ -254,7 +254,7 @@ O_t=g(x,A_t,\xi_t),
 ```
 
 ```math
-H_{t+1}=\operatorname{Append}(H_t,A_t,O_t),
+H_{t+1}=\mathrm{Append}(H_t,A_t,O_t),
 \qquad
 R=\mathbf1\{D=y\}.
 ```
@@ -490,11 +490,11 @@ h=g+h_1(Z)+h_1(Z')+h_2(Z,Z'),
 
 ```math
 \boxed{
-\operatorname{Var}(\widehat g_U)
+\mathrm{Var}(\widehat g_U)
 =
-\frac4G\operatorname{Var}(h_1)
+\frac4G\,\mathrm{Var}(h_1)
 +
-\frac2{G(G-1)}\operatorname{Var}(h_2).
+\frac2{G(G-1)}\,\mathrm{Var}(h_2).
 }
 ```
 
@@ -535,8 +535,8 @@ c=\mathbb E[R_jS_i],\qquad i\ne j,
 取一个 Bernoulli 答案动作：
 
 ```math
-A\sim\operatorname{Bernoulli}(p),\qquad R=A,
-\qquad \theta=\operatorname{logit}(p).
+A\sim\,\mathrm{Bernoulli}(p),\qquad R=A,
+\qquad \theta=\mathrm{logit}(p).
 ```
 
 正确答案编码为 1，score 为
@@ -1040,7 +1040,7 @@ $`U`$ 是决定异或结果的必要输入，但先揭示 $`U`$ 的预测增量�
 动作前误差因可测性消失；动作后误差不能自动消失。一个粗界是
 
 ```math
-\|\operatorname{Bias}\|
+\|\mathrm{Bias}\|
 \le
 \sum_t
 \sqrt{\mathbb E\|s_t\|^2}
@@ -1076,12 +1076,12 @@ Y=s(V^+-b)=\mathbb E[X\mid\mathcal F^+],
 则
 
 ```math
-\operatorname{Var}((1-\lambda)X+\lambda Y)
+\mathrm{Var}((1-\lambda)X+\lambda Y)
 =
-\operatorname{Var}(Y)
+\mathrm{Var}(Y)
 +
 (1-\lambda)^2
-\mathbb E[\operatorname{Var}(X\mid\mathcal F^+)].
+\mathbb E[\mathrm{Var}(X\mid\mathcal F^+)].
 ```
 
 这是**单步、精确投影**的方差性质。近似误差和跨时协方差存在时，不能推出总梯度必然降方差。
