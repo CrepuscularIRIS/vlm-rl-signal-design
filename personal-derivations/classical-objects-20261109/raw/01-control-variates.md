@@ -58,7 +58,7 @@ Hammersley 与 Handscomb 的《Monte Carlo Methods》（1964）§5.5 正是把�
 因此，系数为 $`1`$ 时，减方差需要
 
 ```math
-2\,\mathrm{Cov}(X,q)>\mathrm{Var}(q).
+2\,\mathrm{Cov}(X,q)\gt \mathrm{Var}(q).
 ```
 
 这里讨论的是**精确补偿版本**。用无偏的随机估计替代补偿，也可能保持均值，但会引入另一层随机性；未知偏差的近似补偿则没有这个保证。

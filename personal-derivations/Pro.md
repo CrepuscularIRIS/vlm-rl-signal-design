@@ -252,7 +252,7 @@ Mini-o3 本身就通过调整单图像素预算容纳更多交互，并报告了
 \log \pi_\theta
 \left(
 y_j^{\ast}
-\mid h_t,a_{\mathrm{final}},y_{<j}^{\ast}
+\mid h_t,a_{\mathrm{final}},y_{\lt j}^{\ast}
 \right)
 \right].
 ```

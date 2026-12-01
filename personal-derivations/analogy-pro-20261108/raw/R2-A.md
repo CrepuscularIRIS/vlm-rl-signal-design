@@ -27,7 +27,7 @@ LOO 与成对比较逐样本等价：
 \widehat g_{\mathrm{LOO}}
 =\frac1G\sum_iS_i(R_i-\bar R_{-i})
 =\frac1{G(G-1)}
-\sum_{i<j}(S_i-S_j)(R_i-R_j).
+\sum_{i\lt j}(S_i-S_j)(R_i-R_j).
 ```
 
 普通组均值中心化只是
@@ -308,7 +308,7 @@ w_0=w_1=\tfrac12,\quad w_2=w_3=1,
 设段边界为有界停止时刻 $`\sigma_k`$，段持续时间为 $`d_k=\sigma_k-\sigma_{k-1}`$。由经典停止 score 鞅，
 
 ```math
-S_k=\sum_{\sigma_{k-1}<t\le\sigma_k}s_t,
+S_k=\sum_{\sigma_{k-1}\lt t\le\sigma_k}s_t,
 \qquad
 \mathbb E[S_k\mid\mathcal F_{\sigma_{k-1}}]=0.
 ```

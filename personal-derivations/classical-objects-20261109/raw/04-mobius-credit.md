@@ -36,7 +36,7 @@ N(y)=\sum_{\substack{x\in P\\x\mid y}}f(x).
 
 ```math
 \mu(x,x)=1,\qquad
-\mu(x,y)=-\sum_{x\le z<y}\mu(x,z).
+\mu(x,y)=-\sum_{x\le z\lt y}\mu(x,z).
 ```
 
 于是

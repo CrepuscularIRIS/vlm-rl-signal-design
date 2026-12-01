@@ -56,9 +56,9 @@
       "source_bytes": 24095,
       "source_sha256": "630d4e40b40778f02c36d76771156e8e443e6782386c38c44ec50e0581ceb5ac",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); MathJax syntax correction or literal currency escaping; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 24167,
-      "published_sha256": "3961d50b568d6e08bd698bddd62f6e4dcb50a77f4e50b1c04372cf84bd616bcd"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); MathJax syntax correction or literal currency escaping; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 24170,
+      "published_sha256": "1f96523ba4969add74ae84e3616af56b311926c822980d5bf2ae517b087c7b7f"
     },
     {
       "path": "Questions.md",
@@ -587,63 +587,63 @@
       "source_bytes": 12779,
       "source_sha256": "6e2689776edd2677ff13ebc15e1a1c8e75bc2f94d0de15a6a8cf1301ebe57270",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 12859,
-      "published_sha256": "3492a61d9229356f5bbc271547ac9f55c380ff775a5a87ac930d8a634277cb94"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 12871,
+      "published_sha256": "de4bda6b5be1e8e91f17886cd31e796578def65e5039547ffebfb4778750cad3"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-A.md",
       "source_bytes": 40356,
       "source_sha256": "f4d814cdedff4756a3eafd8a27037124455bc53625092e480087984fb3b945f1",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
-      "published_bytes": 40935,
-      "published_sha256": "dd993a4393767e7f1efbea50f3b89a7c31152a48cb32e5d918589e4c2cfa2cb6"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer; explicit comparison macros also in display equations",
+      "published_bytes": 40941,
+      "published_sha256": "aa3cbabfe8632e00ce2a142d4e265e22d892be6575a03e77ca64e8bb2062818e"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-A.report.md",
       "source_bytes": 34085,
       "source_sha256": "4f0be9d72bde6f08384d0bd3c2bcf0aae00b8c63d513a0fa060abc9dfb2a1bb2",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
-      "published_bytes": 34396,
-      "published_sha256": "8165755fc98b4ebf54f3cebc6aee59480c05743bd1091fb5fddee4626edf87b1"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer; explicit comparison macros also in display equations",
+      "published_bytes": 34402,
+      "published_sha256": "7033a17513a17bae18c1125c2970cb89de101382388cb8fa347b6a72d6760261"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-B.md",
       "source_bytes": 19259,
       "source_sha256": "9540eccb67cdae09cf22e80c18d0e8ba64cc84e678d7f7cad83c856551ada873",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 19414,
-      "published_sha256": "41eae195030468e895364fe05ca1612619b0c60a0ff5a66516446e4f3084d2d2"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 19417,
+      "published_sha256": "5c458cabbf1e9bf11b6faa985ada697b690a155a94c391dd85a6cf9d8437ba34"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-C.md",
       "source_bytes": 18105,
       "source_sha256": "a877e208325075f9cf3848e130d7f198e5082e65f256fc0f97287105e70691c9",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 18324,
-      "published_sha256": "828625f7adeb3c35e04e3feb746d69ee7ba9022813af46fd9f5ec4b1e81d3afa"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 18342,
+      "published_sha256": "0d67e58d24db4532756be265be957d240c6133bda767677cf969857dd621838d"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-D.md",
       "source_bytes": 18132,
       "source_sha256": "b5aa3cc724ef6d911112ca26403d044ac5177a84279d9705854cb2f4cc98e14e",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 18315,
-      "published_sha256": "3fa8f9268aec6e7cde2382580599ec72078e6550dd1d208d0c3b2c476f7781c7"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 18318,
+      "published_sha256": "230dc4812407ccc058cffedba5a7b4afac33d4873cfa58b2525827931ffa7fac"
     },
     {
       "path": "analogy-pro-20261108/raw/R2-A.md",
       "source_bytes": 21223,
       "source_sha256": "46c8fc3521cfa10e75205ee20dd84ccfeeddfee4d6db13c9b574a12890846b5b",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 21503,
-      "published_sha256": "73ac3ea15a85ad62a9de635dda96ee6aac3bf5e1f53ad8ebc4602e134a6eaa27"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 21509,
+      "published_sha256": "9b78f6df00b977bde9f28680df935d1465aa4304461c0ff8cb9dc234b0212207"
     },
     {
       "path": "analogy-pro-20261108/raw/R2-B.md",
@@ -659,18 +659,18 @@
       "source_bytes": 28756,
       "source_sha256": "c438a166c8f8e7a86eaaf0593e3a69182cf2c2a3eaae7974ecfc68fa87eba40e",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 29239,
-      "published_sha256": "af027a42af520175f210922648d249d36f1b4432c951271dd2e74264e5f62f7a"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 29263,
+      "published_sha256": "3e1be4e08125da69ffa659971599d17818d4d03b42e34c9106f0ef9510eb822b"
     },
     {
       "path": "analogy-pro-20261108/raw/R2-D.md",
       "source_bytes": 18721,
       "source_sha256": "7270d7cf26e415ff9a660b07e4e199c4ced6f4f53a30013e3487ee675c79040e",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 19111,
-      "published_sha256": "093c97a5e1dcba4c91cb4d138b9b6f90568217706621c3022ffabd7d0ff6d925"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 19114,
+      "published_sha256": "39a875084f3645d97b16be1d363b44d67b471521f465ee29017c805c5cbb5f88"
     },
     {
       "path": "analogy-pro-20261108/reports/Q01.zh.md",
@@ -695,9 +695,9 @@
       "source_bytes": 6410,
       "source_sha256": "7a6ee9283d1c76aeaf3b76ec92e6cc53f08620bb05e67dbce24af5fd835635eb",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 6415,
-      "published_sha256": "edb38a0dcb379220cb8ad6a4cd6b456385793578769a1c532419b22db66c1c66"
+      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved); explicit comparison macros also in display equations",
+      "published_bytes": 6418,
+      "published_sha256": "f87224ea3e5b9bd35463443c21038ae9b24d884b1b4d35e259a9183c10f1f54e"
     },
     {
       "path": "analogy-pro-20261108/reports/R1-B.zh.md",
@@ -749,9 +749,9 @@
       "source_bytes": 21288,
       "source_sha256": "c1b2387698324dd5a4e87d1e509b75be6c2d0e6fae4932dabe29ca4ed4dde101",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 21630,
-      "published_sha256": "c6bfc6ea829bac04e761839fbcf685b5a274a87d74735c7b1e62fa00fa9ed4da"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 21645,
+      "published_sha256": "2773c41e4b8c0870bb2495e1b3bbc8b1ae13cef0ccff3b0c8137f61c0863cf71"
     },
     {
       "path": "analogy-pro-20261108/reports/R2-C.zh.md",
@@ -1216,9 +1216,9 @@
       "source_bytes": 24921,
       "source_sha256": "121eee818b55fffe0fb1f1fe99197e52cb2b42492839cdffcf7094a99a5e2312",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 25087,
-      "published_sha256": "e56deca9b5c1bf357101d571087cb2f2dd4dad583a1415bfe6401878e56cf8c6"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 25090,
+      "published_sha256": "390570af052f1b0a8442c82c9b1b135e79442f25128d3c24ea14deb20c3e5597"
     },
     {
       "path": "classical-objects-20261109/raw/02-potential-shaping.md",
@@ -1234,18 +1234,18 @@
       "source_bytes": 17912,
       "source_sha256": "bf08c22bd142e63e5cf2f7f443d75bad25c4fbc222d080481837148363200135",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 18050,
-      "published_sha256": "c56a72d32f60b0d3b91f8d19e911552c8c33454d94c0b24a5c8de53430ecf4a9"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 18053,
+      "published_sha256": "05e7473f1ea09425a09e664f7660adbf967e9c0516bea54bf18ccc0b4a5526a6"
     },
     {
       "path": "classical-objects-20261109/raw/04-mobius-credit.md",
       "source_bytes": 18407,
       "source_sha256": "8a74974397007429464783ead3a408fcb16953c5ea994923b2673c4dd976a08c",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 18589,
-      "published_sha256": "5ce56d0194e4ba25a0b66b836fd728ac2e823d275f3d129f7134c55b7b367a32"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 18592,
+      "published_sha256": "4d0a580838b56e1f0b79cbc40f63d4e87093bea4a110a8e8444ec067af38dfb5"
     },
     {
       "path": "classical-objects-20261109/raw/05-atms-consistency.md",
@@ -1836,18 +1836,18 @@
       "source_bytes": 12947,
       "source_sha256": "5bf672418c6a209c5876adf9e95357dd7ed3517b1e824b5e666fce94a2df1b48",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 12965,
-      "published_sha256": "2523162deeb5349d79cdd963aebca9e32f9b4f23889fc6a92907a217bdacc664"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); explicit comparison macros also in display equations",
+      "published_bytes": 12968,
+      "published_sha256": "a9998c0755c7487911d37d93fa0ef1435fe51be75782524e05bce565f47180db"
     },
     {
       "path": "distilled/2026-11-08_theory-to-estimator-identifiability.md",
       "source_bytes": 14750,
       "source_sha256": "07a10008e615b64c1fa900e183ca553ec50327c843d787b2b44c6a4147026fbe",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
-      "published_bytes": 14826,
-      "published_sha256": "2df04fd90445c75feac9c5fede4c9159cfc7acfc549aa653b613d63d633710f1"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer; explicit comparison macros also in display equations",
+      "published_bytes": 14829,
+      "published_sha256": "3757d8055bd1138ecc1badbfab5d4087a9bbc33a67442ea2808007180a5b1449"
     },
     {
       "path": "distilled/README.md",
@@ -3995,9 +3995,9 @@
       "source_bytes": 31539,
       "source_sha256": "cb0555d54a5449a89272cb3e76af8102aecc2a8a12a1e1c00e9bc54359d348c7",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 32056,
-      "published_sha256": "ef12f928deed45f9c454c0f254f24bd49161102ca6ac3ba47eb38ed044fcaea3"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 32065,
+      "published_sha256": "8d0f3dd98f357b0c396b4638c60793d27e5714f76ea5e396e061bacf8208f6aa"
     },
     {
       "path": "matched-prefix-pro-20261109/02-restart.math.json",
@@ -4043,9 +4043,9 @@
       "source_bytes": 35528,
       "source_sha256": "522c601f1053b830e3daae818a1377a8c225597f53b626e2f458d17419b6b1fd",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 36324,
-      "published_sha256": "d68baa86602ac71d8324eb454063286a7382508c1efeb0588f4d5fadd2eced13"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit comparison macros also in display equations",
+      "published_bytes": 36348,
+      "published_sha256": "c0662a38a359a6c6c5658b5c40ecdc61bb5490e1fdc27f2910ff9cd916a2316b"
     },
     {
       "path": "matched-prefix-pro-20261109/03-nested-credit.math.json",
@@ -4091,9 +4091,9 @@
       "source_bytes": 29915,
       "source_sha256": "c06d4e380068ea50654923147106751730da01fc797bb62f98e83c465d5273dc",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
-      "published_bytes": 30662,
-      "published_sha256": "e3be28161921ddb77b6777f70f63f3742aa5de6312f0a21d7f999625640a0e80"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer; explicit comparison macros also in display equations",
+      "published_bytes": 30665,
+      "published_sha256": "0b52d149062c5fa3724d5b2d42ac93cda7a08aa60f94f0fc0e779a55622e6e58"
     },
     {
       "path": "matched-prefix-pro-20261109/EXTRACTION.json",

@@ -23,7 +23,7 @@
 令 $`S_i=\nabla\log p_\theta(\tau_i)`$。Pro 给出的对称估计量是
 
 ```math
-\hat g_U=\frac1{G(G-1)}\sum_{i<j}(R_i-R_j)(S_i-S_j)
+\hat g_U=\frac1{G(G-1)}\sum_{i\lt j}(R_i-R_j)(S_i-S_j)
 =\frac1G\sum_i(R_i-\bar R_{-i})S_i.
 ```
 

@@ -81,7 +81,7 @@ Wassily Hoeffding，1948：
 重构为对称核的平均。对独立同分布的 $`Z_1,\ldots,Z_G`$，定义
 
 ```math
-U_G=\binom{G}{2}^{-1}\sum_{i<j}h(Z_i,Z_j).
+U_G=\binom{G}{2}^{-1}\sum_{i\lt j}h(Z_i,Z_j).
 ```
 
 若 $`h`$ 对称、可积，则它无偏估计
@@ -398,7 +398,7 @@ h(Z_i,Z_j)=\frac12(R_i-R_j)(S_i-S_j),
 \widehat g_U
 =
 \frac1{G(G-1)}
-\sum_{i<j}(R_i-R_j)(S_i-S_j).
+\sum_{i\lt j}(R_i-R_j)(S_i-S_j).
 ```
 
 ### 性质一：无偏性，以及它与组均值的精确关系

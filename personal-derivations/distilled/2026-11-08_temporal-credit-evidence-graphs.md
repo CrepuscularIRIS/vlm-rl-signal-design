@@ -36,7 +36,7 @@
 
 ```math
 \pi_\theta(a_t\mid h_t)
-=\prod_{k=1}^{L_t}\pi_\theta(w_{t,k}\mid h_t,w_{t,<k}).
+=\prod_{k=1}^{L_t}\pi_\theta(w_{t,k}\mid h_t,w_{t,\lt k}).
 ```
 
 **整理补充：**该式要求这些 token 确实组成已定义动作，并计入动作结束的规则；工具返回的 observation 是环境输出，不能作为策略生成的 token 计入动作似然。若宏动作还包含读取结果后的后续决策，应进一步明确其边界与内部闭环策略。

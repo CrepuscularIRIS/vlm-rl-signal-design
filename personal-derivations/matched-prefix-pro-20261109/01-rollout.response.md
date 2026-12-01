@@ -686,8 +686,8 @@ n_L=6.88,\qquad n_S=25.62.
 第一例取同一 $`U\sim{\mathrm{Unif}}(0,1)`$：
 
 ```math
-R_L=\mathbf1\{U<0.9\},\qquad
-R_S=\mathbf1\{U<0.5\},
+R_L=\mathbf1\{U\lt 0.9\},\qquad
+R_S=\mathbf1\{U\lt 0.5\},
 ```
 
 则差值方差为 $`0.24`$，低于独立时的 $`0.34`$。
@@ -695,7 +695,7 @@ R_S=\mathbf1\{U<0.5\},
 但若改成
 
 ```math
-R_S=\mathbf1\{U>0.5\},
+R_S=\mathbf1\{U\gt 0.5\},
 ```
 
 两臂边缘分布仍正确，差值方差却变成 $`0.44`$。

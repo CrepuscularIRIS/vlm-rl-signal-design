@@ -33,7 +33,7 @@ Shapley 的官方原始报告与出版章节也作了书目核对：[Lloyd S. Sh
 **重构与最少对象。** 对独立同分布的 Z₁,…,Z_G，以及对称可积核 h，定义：
 
 ```math
-U_G={\binom{G}{2}}^{-1}\sum_{i<j}h(Z_i,Z_j).
+U_G={\binom{G}{2}}^{-1}\sum_{i\lt j}h(Z_i,Z_j).
 ```
 
 **原理论性质。** 核平均无偏估计 E[h(Z,Z′)]；有限二阶矩使方差分析可行。关键不是有多少 pair，而是 pair 共享哪些随机样本。
@@ -177,7 +177,7 @@ h(Z_i,Z_j)=\tfrac12(R_i-R_j)(S_i-S_j),
 
 ```math
 \widehat g_U=
-\frac1{G(G-1)}\sum_{i<j}(R_i-R_j)(S_i-S_j).
+\frac1{G(G-1)}\sum_{i\lt j}(R_i-R_j)(S_i-S_j).
 ```
 
 **本场景推导。** 展开并使用 E[Sᵢ|x]=0、独立性：

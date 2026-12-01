@@ -182,7 +182,7 @@ A^\pi(s_t,a_t)
 可得
 
 ```math
-\Delta\eta_\nu\ge\frac{\mathcal A^2}{8R_{\max}}>0.
+\Delta\eta_\nu\ge\frac{\mathcal A^2}{8R_{\max}}\gt 0.
 ```
 
 这重现了原 Theorem 4.1、Corollary 4.2 的核心机制。保证来自**具体的策略混合、优势信息和步长控制**。[people.eecs.berkeley.edu](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/KakadeLangford-icml2002.pdf?utm_source=chatgpt.com)
@@ -220,7 +220,7 @@ e_\pi(s)=\max_a A^\pi(s,a)\ge0.
 若
 
 ```math
-C=\left\|\frac{d_{\pi^*,D}}{d_{\pi,\nu}}\right\|_\infty<\infty,
+C=\left\|\frac{d_{\pi^*,D}}{d_{\pi,\nu}}\right\|_\infty\lt \infty,
 ```
 
 便有
@@ -322,8 +322,8 @@ C=\left\|\frac{d_{\pi^*,D}}{d_{\pi,\nu}}\right\|_\infty<\infty,
 却有
 
 ```math
-\mathbb E_\nu f=0.1>0,\qquad
-\mathbb E_d f=-0.30<0.
+\mathbb E_\nu f=0.1\gt 0,\qquad
+\mathbb E_d f=-0.30\lt 0.
 ```
 
 所以“旧分布下平均优势为正，覆盖常数至多 2，因此新分布也改善”是错误的。经典近优证明使用的是**非负贪心残差**；保守改善证明则另外控制占用漂移。
@@ -494,7 +494,7 @@ F_w=\mu_Lq(1-q),
 
 ```math
 \frac{\partial F_\ell}{\partial w}
-=p(1-p)q(1-q)>0,
+=p(1-p)q(1-q)\gt 0,
 \qquad
 \frac{\partial F_w}{\partial\ell}=0.
 ```
@@ -558,7 +558,7 @@ I,\frac{\mu_L}{p}I_L,\frac{\mu_S}{1-p}I_S
 
 ```math
 \nabla J^\top F
-=\nabla J^\top M\nabla J>0
+=\nabla J^\top M\nabla J\gt 0
 ```
 
 对非驻点成立。
@@ -622,7 +622,7 @@ J'=-0.027,\qquad F=0.009,
 ```
 
 ```math
-\boxed{J'F=-0.000243<0.}
+\boxed{J'F=-0.000243\lt 0.}
 ```
 
 所以足够小的正步长也会降低原任务正确率。
@@ -818,7 +818,7 @@ B_\mu=\mu_LQ_L+\mu_SQ_S.
 那就使用完整原梯度的有界正定预条件：
 
 ```math
-d=M\nabla J,\qquad 0<mI\preceq M\preceq M_{\max}I,
+d=M\nabla J,\qquad 0\lt mI\preceq M\preceq M_{\max}I,
 ```
 
 并控制步长。

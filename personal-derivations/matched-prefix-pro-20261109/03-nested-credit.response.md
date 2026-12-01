@@ -440,7 +440,7 @@ E_0=M\sigma_w^2.
 ```math
 C=
 \binom{G}{2}^{-1}
-\sum_{i<j}
+\sum_{i\lt j}
 \frac12(S_i-S_j)(Y_i-Y_j).
 ```
 

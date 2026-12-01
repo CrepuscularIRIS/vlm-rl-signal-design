@@ -176,7 +176,7 @@ P=I-\frac{\lambda uu^\top}{1+\lambda\|u\|^2},
 
 ```math
 \boxed{mI\preceq P\preceq I,\qquad
-m=(1+\Lambda c^2)^{-1}>0.}
+m=(1+\Lambda c^2)^{-1}\gt 0.}
 ```
 
 沿 $`u`$ 的特征值为 $`1/(1+\lambda\|u\|^2)`$，其余方向为 $`1`$。

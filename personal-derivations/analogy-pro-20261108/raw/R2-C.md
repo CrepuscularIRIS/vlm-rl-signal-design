@@ -100,7 +100,7 @@ F(uv)-F(u)-F(v)+F(\varnothing)
 实际前缀链为
 
 ```math
-x_0=\varnothing<x_1=u<x_2=uv<x_3=uvr.
+x_0=\varnothing\lt x_1=u\lt x_2=uv\lt x_3=uvr.
 ```
 
 链上 Möbius 函数的对角项为 $`1`$，相邻项为 $`-1`$，间隔超过一步的项为零。因此
@@ -353,7 +353,7 @@ I_{uv}=F(uv)-F(u)-F(v)+F(\varnothing),
 实际路径为
 
 ```math
-\varnothing<u<uv<uvr.
+\varnothing\lt u\lt uv\lt uvr.
 ```
 
 链上的 Möbius 函数对角为 $`1`$、相邻为 $`-1`$、跨越两条及以上边为 $`0`$。所以
@@ -680,9 +680,9 @@ S(x),\
 已经改变纯 accuracy 目标。负分支继续要求 $`c\lt 0.4`$；根节点保留完整条件计划要求
 
 ```math
-0.972-1.18c>0.9
+0.972-1.18c\gt 0.9
 \quad\Longleftrightarrow\quad
-\boxed{c<0.072/1.18\approx0.0610.}
+\boxed{c\lt 0.072/1.18\approx0.0610.}
 ```
 
 取 $`c=0.05`$，计划净值为 $`0.913`$。第一正分支继续观察没有期望 accuracy 收益，正成本下应停止。
