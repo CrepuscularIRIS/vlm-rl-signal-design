@@ -173,7 +173,7 @@ A^\pi(s_t,a_t)
 }
 ```
 
-优势收益是一阶，分布变化损失是二阶。于是，当 $`\mathcal A>0`$ 时，取
+优势收益是一阶，分布变化损失是二阶。于是，当 $`\mathcal A\gt 0`$ 时，取
 
 ```math
 \alpha=\frac{(1-\gamma)\mathcal A}{4R_{\max}}
@@ -199,7 +199,7 @@ A^\pi(s_t,a_t)
 
 这里的 OPT 是对所有逐状态可选策略优化。若只在受限神经策略类中搜索，还要计入表达与优化误差。
 
-结合优势估计误差 $`\varepsilon/3`$、停止阈值 $`2\varepsilon/3`$ 和保守步长，原 Theorem 4.4 给出高概率的重启目标改善及有限次贪心器调用保证，停止时有 $`\operatorname{OPT}<2\varepsilon`$。原文给出的调用上界为 $`72R_{\max}^2/\varepsilon^2`$。**这不是总训练计算量，也没有免费提供大模型的近似贪心器。**[people.eecs.berkeley.edu+1](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/KakadeLangford-icml2002.pdf?utm_source=chatgpt.com)
+结合优势估计误差 $`\varepsilon/3`$、停止阈值 $`2\varepsilon/3`$ 和保守步长，原 Theorem 4.4 给出高概率的重启目标改善及有限次贪心器调用保证，停止时有 $`\operatorname{OPT}\lt 2\varepsilon`$。原文给出的调用上界为 $`72R_{\max}^2/\varepsilon^2`$。**这不是总训练计算量，也没有免费提供大模型的近似贪心器。**[people.eecs.berkeley.edu+1](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/KakadeLangford-icml2002.pdf?utm_source=chatgpt.com)
 
 ## 2.4 覆盖常数传递的究竟是什么
 
@@ -374,7 +374,7 @@ J=c+p(q-c),\qquad p=\sigma(\ell).
 =pq(1-q).
 ```
 
-当 $`q<c`$ 时，减少 LOOK 确实提高当前正确率；与此同时，阅读器梯度被 $`p`$ 缩小。
+当 $`q\lt c`$ 时，减少 LOOK 确实提高当前正确率；与此同时，阅读器梯度被 $`p`$ 缩小。
 
 取 $`p=q=0.1`$：
 
@@ -413,7 +413,7 @@ Level II 改变的是这个时钟。
 \dot q=pq^2(1-q)^2.
 ```
 
-在 $`q<c=0.5`$ 期间，
+在 $`q\lt c=0.5`$ 期间，
 
 ```math
 \dot p\ge-\frac12p^2,
@@ -427,7 +427,7 @@ p(t)\ge\frac{p_0}{1+p_0t/2},
 \int_0^\infty p(t)\,dt=\infty.
 ```
 
-若 $`q`$ 永远停在 $`[q_0,c]`$，其中 $`q_0>0`$，则 $`q^2(1-q)^2`$ 有正下界，结合上述积分发散会产生矛盾。
+若 $`q`$ 永远停在 $`[q_0,c]`$，其中 $`q_0\gt 0`$，则 $`q^2(1-q)^2`$ 有正下界，结合上述积分发散会产生矛盾。
 
 因此：
 
@@ -554,7 +554,7 @@ I,\frac{\mu_L}{p}I_L,\frac{\mu_S}{1-p}I_S
 \right).
 ```
 
-在 $`0<p<1`$、$`\mu_L,\mu_S>0`$ 时，$`M`$ 正定。因此
+在 $`0\lt p\lt 1`$、$`\mu_L,\mu_S\gt 0`$ 时，$`M`$ 正定。因此
 
 ```math
 \nabla J^\top F
@@ -578,7 +578,7 @@ J(\theta+\eta F)
 \ge J(\theta)+\eta\nabla J^\top F-\frac{L\eta^2}{2}\|F\|^2.
 ```
 
-例如 $`\eta<2/(LM_{\max})`$ 是一个充分的小步条件。当 $`p\to0`$ 时，$`\mu_L/p`$ 可能无界，固定学习率不能不加说明地继续使用。
+例如 $`\eta\lt 2/(LM_{\max})`$ 是一个充分的小步条件。当 $`p\to0`$ 时，$`\mu_L/p`$ 可能无界，固定学习率不能不加说明地继续使用。
 
 将分母截为 $`\max(p,\epsilon_0)`$ 可以得到有界预条件，但此时罕见分支的有效系数又变成
 
@@ -742,7 +742,7 @@ B_\mu=\mu_LQ_L+\mu_SQ_S.
 
 这里改变了训练协议及其分布，**没有添加工具使用奖励或成本奖励**。
 
-若存在一个参数同时最大化 $`J`$ 和 $`B_\mu`$，则对 $`\lambda>0`$：
+若存在一个参数同时最大化 $`J`$ 和 $`B_\mu`$，则对 $`\lambda\gt 0`$：
 
 ```math
 \arg\max S_\lambda

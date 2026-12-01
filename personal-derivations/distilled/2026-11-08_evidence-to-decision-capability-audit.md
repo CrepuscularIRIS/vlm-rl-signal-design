@@ -86,7 +86,7 @@ A_i'=\frac{G_i'-\overline{G'}}{\sigma(G')+\varepsilon}
 =\frac{G_i-\bar G}{\sigma(G)+\varepsilon}=A_i.
 ```
 
-这在给定同组 rollout 上成立；全组同分时需统一零方差处理，例如固定 $`\varepsilon>0`$。最终答案奖励若未按同一时钟折扣，或只是把未折扣的 shaping 求和加到末端标量，必须重新推导，不能直接代入。
+这在给定同组 rollout 上成立；全组同分时需统一零方差处理，例如固定 $`\varepsilon\gt 0`$。最终答案奖励若未按同一时钟折扣，或只是把未折扣的 shaping 求和加到末端标量，必须重新推导，不能直接代入。
 
 **可保留结论：**仅把满足这些条件的完整 PBRS 回报当最终 group score，不产生新的组内相对优势。在策略、rollout 和其余 loss 均固定时，也不能据此宣称 policy surrogate 得到了新信用信号。
 

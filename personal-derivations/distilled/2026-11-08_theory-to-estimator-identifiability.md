@@ -27,7 +27,7 @@ Game 视角关注效用与优化结构；U-statistics / control variates 视角�
 
 ### 一个明确范围的估计器复核
 
-**整理补充：**固定同一道题，$`G>1`$ 条完整轨迹由固定当前策略条件独立同分布采样。记整条策略动作序列的 score 为 $`S_i=\nabla_\theta\log p_\theta(\tau_i)`$，环境机制与奖励不额外依赖 $`\theta`$。假设可交换求导与期望，相关矩存在，$`\mathbb E[S_i]=0`$；不加入标准差、clipping、长度权重或 KL。
+**整理补充：**固定同一道题，$`G\gt 1`$ 条完整轨迹由固定当前策略条件独立同分布采样。记整条策略动作序列的 score 为 $`S_i=\nabla_\theta\log p_\theta(\tau_i)`$，环境机制与奖励不额外依赖 $`\theta`$。假设可交换求导与期望，相关矩存在，$`\mathbb E[S_i]=0`$；不加入标准差、clipping、长度权重或 KL。
 
 定义包含自身的组均值估计器与对称核：
 

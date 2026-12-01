@@ -172,14 +172,14 @@ s_t=\nabla_\theta\log\pi_\theta(A_t\mid H_t).
 =\mathbb E[M_0\mathbb E(s_t\mid\mathcal F_{t-1})]=0.
 ```
 
-- **过去项 $`j<t`$**：$`\Delta M_j`$ 在动作前已知，
+- **过去项 $`j\lt t`$**：$`\Delta M_j`$ 在动作前已知，
 
 ```math
 \mathbb E[s_t\Delta M_j]
 =\mathbb E[\Delta M_j\mathbb E(s_t\mid\mathcal F_{t-1})]=0.
 ```
 
-- **未来项 $`j>t`$**：当前 score 在未来创新发生前已知，
+- **未来项 $`j\gt t`$**：当前 score 在未来创新发生前已知，
 
 ```math
 \mathbb E[s_t\Delta M_j]
@@ -244,7 +244,7 @@ s=\mathbf1_{\{A=a\}}-p.
 
 ## 四、Group Advantage：参考基线不等于逐步创新
 
-给定同一实例 $`x`$，设 $`G>1`$ 条轨迹条件独立，记
+给定同一实例 $`x`$，设 $`G\gt 1`$ 条轨迹条件独立，记
 
 ```math
 S_i=\sum_t s_{it},\qquad

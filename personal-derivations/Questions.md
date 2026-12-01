@@ -67,8 +67,8 @@ Candidate 1: a correctly stated visual fact is followed by a different option
 
 Behaviour: on some sampled trajectories the policy writes the gold fact from a view ects another option letter.
 
-- Best trace: u39, mme_7235, sample 1, RLOO λ0.01 step 160. I opened the receipt imas $`100.00. Turn 2 writes "`$100.00 … This matches option (A)". The options (A $700.00, C $100.00) and gold C come from utilization_mining/questions.json.
-- Matched successes: samples 0, 2 and 3 of the same question state $100.00 and answeO rerun and RLOO λ0 files answer C.
+- Best trace: u39, mme_7235, sample 1, RLOO λ0.01 step 160. I opened the receipt imas $`100.00. Turn 2 writes "`$100.00 … This matches option (A)". The options (A <span>$</span>700.00, C <span>$</span>100.00) and gold C come from utilization_mining/questions.json.
+- Matched successes: samples 0, 2 and 3 of the same question state <span>$</span>100.00 and answeO rerun and RLOO λ0 files answer C.
 - Second trace: u17, mme_6105, SFT-A direct branch, no crop. It writes "EUR 50%" and answers A (10%); gold is B. The other three samples answer B.
 - Denominator (r1 step 160): 2,208 trajectories, 720 wrong, 399 checkable by the textes.
 - Review sample: 40 cases (20 SFT-A, 20 r1), model-assisted and not human gold. 11 were rule false positives; 13 were retained as segment cases (9 clear, 4 mixed).

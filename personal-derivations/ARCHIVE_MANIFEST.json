@@ -56,18 +56,18 @@
       "source_bytes": 24095,
       "source_sha256": "630d4e40b40778f02c36d76771156e8e443e6782386c38c44ec50e0581ceb5ac",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 24161,
-      "published_sha256": "535c1b96a3b033d14a69e57a4274c34ece5e1347aebed9c1d88633807e27d591"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); MathJax syntax correction or literal currency escaping",
+      "published_bytes": 24185,
+      "published_sha256": "8bb86e13ba0fac8f0e628e2c6624abb185b222738e51c5418873c4e0c58545ae"
     },
     {
       "path": "Questions.md",
       "source_bytes": 37049,
       "source_sha256": "c07247fd4b735a599af9611f2cf61a1df6ca08fa3f5dc35238b84fd3ea4a05f4",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 22492,
-      "published_sha256": "1dadfb990093d967f5fdd6c20c1abc8a3647dc620c207551abba64897b9fa1bf"
+      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved); MathJax syntax correction or literal currency escaping",
+      "published_bytes": 22531,
+      "published_sha256": "b5173b65245f7f73e90ea9bb801e8eb641d657e864d08e9b928ea73f72554633"
     },
     {
       "path": "README.md",
@@ -596,9 +596,9 @@
       "source_bytes": 40356,
       "source_sha256": "f4d814cdedff4756a3eafd8a27037124455bc53625092e480087984fb3b945f1",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 40986,
-      "published_sha256": "49ac4960abba7a446ca115ffecbaac38b4b245af928ec683866da09ff346526a"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 40989,
+      "published_sha256": "43a0365dd99459ee08a5af9344ab6d44c022e5158f9b98a33fa9a297779a0d0c"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-A.report.md",
@@ -623,18 +623,18 @@
       "source_bytes": 18105,
       "source_sha256": "a877e208325075f9cf3848e130d7f198e5082e65f256fc0f97287105e70691c9",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 18291,
-      "published_sha256": "b4f43e9f2b2ec1d1bedaed448f98cd908ac9f2acfee78175582c95a6ea50a5d8"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 18309,
+      "published_sha256": "171abc8929995ccc261dd98dfa8d576676698d9d21e431cff75412fe120ff7dc"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-D.md",
       "source_bytes": 18132,
       "source_sha256": "b5aa3cc724ef6d911112ca26403d044ac5177a84279d9705854cb2f4cc98e14e",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 18312,
-      "published_sha256": "516c7144ccda8642ae736f24abf5d3c1963a4542aef3c6dc0927b67fb6008724"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 18318,
+      "published_sha256": "994c53ab16fc8b085cb075e599fcd7d05cec889ab93a2831ed8604405274af97"
     },
     {
       "path": "analogy-pro-20261108/raw/R2-A.md",
@@ -659,18 +659,18 @@
       "source_bytes": 28756,
       "source_sha256": "c438a166c8f8e7a86eaaf0593e3a69182cf2c2a3eaae7974ecfc68fa87eba40e",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 29218,
-      "published_sha256": "2110fba37c28ae2b1a1daad720e3b9a59e1e9e35408b43e30f55fb1d7f6d23a0"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 29224,
+      "published_sha256": "2a6520384bda13a57c79616390f3971e8186b30c5a4f8957bb8d45785fe57018"
     },
     {
       "path": "analogy-pro-20261108/raw/R2-D.md",
       "source_bytes": 18721,
       "source_sha256": "7270d7cf26e415ff9a660b07e4e199c4ced6f4f53a30013e3487ee675c79040e",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 19068,
-      "published_sha256": "4b8d9c05cb8d24bde7a69e888be4489b6f5119a66ad22ff12ae79b19383282b1"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 19074,
+      "published_sha256": "541ac9b3a3baa4a433da4a4668249b2b6d023ebd5ccfad2da5fe973544968033"
     },
     {
       "path": "analogy-pro-20261108/reports/Q01.zh.md",
@@ -713,18 +713,18 @@
       "source_bytes": 5932,
       "source_sha256": "b2c5b36efc7bfe375f1e7b2a21f5300aef707de25773306afa109408d4844050",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 5935,
-      "published_sha256": "19029df81064735a5e4aca3f84d4499e36e9c7948ae725e37f64767bed9ea73f"
+      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 5941,
+      "published_sha256": "b89e7e78f930b0a864987fb10b92fec993d38e9168b31959086fddf5b94e2564"
     },
     {
       "path": "analogy-pro-20261108/reports/R1-D.zh.md",
       "source_bytes": 5970,
       "source_sha256": "d3e45710eee015696d9f70e79f8eec78c99c900e3932834a62f43341585f2274",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 6005,
-      "published_sha256": "bb2487f4773617d875f99472f705a7a13cd5fbe193e9438cb903107fad3403ab"
+      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 6029,
+      "published_sha256": "f74320a0596ee5f741e618d63b25b2d4899f83249f0f3b2c72620d89d71d1561"
     },
     {
       "path": "analogy-pro-20261108/reports/R2-A.zh.md",
@@ -749,9 +749,9 @@
       "source_bytes": 21288,
       "source_sha256": "c1b2387698324dd5a4e87d1e509b75be6c2d0e6fae4932dabe29ca4ed4dde101",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 21606,
-      "published_sha256": "87358afd5fa13ff8914b08713da8df5d943c508efccd54362983495dd2eeaf5d"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 21612,
+      "published_sha256": "fe8d0ef139c5a84610b11b4b8a1ad1cad5cef79b053a53788507748dd044d519"
     },
     {
       "path": "analogy-pro-20261108/reports/R2-C.zh.md",
@@ -821,9 +821,9 @@
       "source_bytes": 18697,
       "source_sha256": "740df53c0e81153885fda9f5fbf5e67bfdbe2073f4a45638d6490c181e3d688d",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 18607,
-      "published_sha256": "4fa9b88c136c387c54fff4290824a8116c2bc598b20f5341d8a05b036c144d0f"
+      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 18610,
+      "published_sha256": "6535d4da587bb615d54fa23ad40a303a583fc738255c01a25c64db449eb4e5a5"
     },
     {
       "path": "cave-credit-20261119/SHA256SUMS",
@@ -1225,9 +1225,9 @@
       "source_bytes": 18940,
       "source_sha256": "07173abdad3f5157f9200d5bd3b8a396c13347f082ebb5dc4bdc792a2f3d3068",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 19030,
-      "published_sha256": "3dab2bfbdb62eba9f608c2348675179b352c0dad3a95105cd1f6a4875a32f18b"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 19039,
+      "published_sha256": "7d55abebc42781d1fbfc735388c1f9097d620105cdd851c3745179e7f941c661"
     },
     {
       "path": "classical-objects-20261109/raw/03-metareasoning.md",
@@ -1261,9 +1261,9 @@
       "source_bytes": 17735,
       "source_sha256": "cdb11329d094530a0d51871229e2f76998dab65d906e97738c4fcd5d5106ea9b",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 17975,
-      "published_sha256": "af6257e040c6541039ffd5b89bed79f3725fec76bbe92720f510b829a3a40c8a"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 17984,
+      "published_sha256": "8f245820e042aaee956e5eb7c3b71859a5fd953de2952f6094070f3e99043c65"
     },
     {
       "path": "classical-objects-20261109/reports/01-control-variates.review.zh.md",
@@ -1710,9 +1710,9 @@
       "source_bytes": 33666,
       "source_sha256": "568a7efcb55a953e2f0e2227bb9f3dc75092cfa79a89e58379424f91b5851e35",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 33684,
-      "published_sha256": "87e2da3b2b11652cd4d68483e8ef5d02aebef49238a971cff3442d289387f0b5"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 33687,
+      "published_sha256": "6ddf42211a224f63fe09c8b70707778a2af9bc48c249267493b7a557aa00cb38"
     },
     {
       "path": "cross-domain-evidence-pro-20261109/raw/02-credit.md",
@@ -1809,18 +1809,18 @@
       "source_bytes": 14217,
       "source_sha256": "f8a5eea99d142e093f27d3d051c884e443c070f4674b9108f4e8d9517efeb03d",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 14253,
-      "published_sha256": "b71e06648b31174aa6cb3a14084ef49ac4a5feb15569b151a4e63b413deec520"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 14256,
+      "published_sha256": "b26ae7fc8212e863927f24dc4fb4dd0c795ec6bb3f677f23e9a25e5cb643220a"
     },
     {
       "path": "distilled/2026-11-08_group-game-state-transitions.md",
       "source_bytes": 9222,
       "source_sha256": "025a59f460886458ee8affb075050e8f08d5786b6f3444fe515fc5c4fda14b0b",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 9252,
-      "published_sha256": "f9c432fa64a901b0ed9ca6bd27462388c3a7bbc7e62df000e854e626ec7901c4"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 9255,
+      "published_sha256": "f7ed4c78292e086523b2287bd126fcc1466fa0a07586c389dcce609958569739"
     },
     {
       "path": "distilled/2026-11-08_reliable-belief-updates-evidence-dependence.md",
@@ -1845,9 +1845,9 @@
       "source_bytes": 14750,
       "source_sha256": "07a10008e615b64c1fa900e183ca553ec50327c843d787b2b44c6a4147026fbe",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 14810,
-      "published_sha256": "684c7411adcdb3d063e634e37c73b740dd5b2874329a084411f15df19fdeb418"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 14813,
+      "published_sha256": "29d34d9744e41ec60f72408caa9982e74d3e24965902dcbae2e79a127d97288e"
     },
     {
       "path": "distilled/README.md",
@@ -3995,9 +3995,9 @@
       "source_bytes": 31539,
       "source_sha256": "cb0555d54a5449a89272cb3e76af8102aecc2a8a12a1e1c00e9bc54359d348c7",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 32059,
-      "published_sha256": "fe8277ac4d6e054899db5c661c2e125a5416b9f1b086641824a73f55c6916692"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 32062,
+      "published_sha256": "f5aa88e89105da3d395a75f30fb87a66b261f79e107b9e1a21a74b1af31a7a55"
     },
     {
       "path": "matched-prefix-pro-20261109/02-restart.math.json",
@@ -4043,9 +4043,9 @@
       "source_bytes": 35528,
       "source_sha256": "522c601f1053b830e3daae818a1377a8c225597f53b626e2f458d17419b6b1fd",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 36334,
-      "published_sha256": "284e7ed83b540d02e640343cc721567989cea5ea1149a958ce09496e7e7df82a"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 36364,
+      "published_sha256": "9f8efd19a286578f1ee665af9bfbd0ec98b0f240b522487808ce2e78666c1d3e"
     },
     {
       "path": "matched-prefix-pro-20261109/03-nested-credit.math.json",
@@ -4091,9 +4091,9 @@
       "source_bytes": 29915,
       "source_sha256": "c06d4e380068ea50654923147106751730da01fc797bb62f98e83c465d5273dc",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 30647,
-      "published_sha256": "d504436e11621f85e887379b56ca5336d875ecb1837bd9b07b52b06a9dbc29ce"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 30650,
+      "published_sha256": "7b2655c338ccc1dc99d52a4d98702b9efc8e39092724adc56f2bda73f564eda6"
     },
     {
       "path": "matched-prefix-pro-20261109/EXTRACTION.json",
@@ -4323,9 +4323,9 @@
       "source_bytes": 34457,
       "source_sha256": "4db3c43763842f1a731ddd158c65cea4a02e46bfb91033dba4e8f1b08326c7b5",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved)",
-      "published_bytes": 34517,
-      "published_sha256": "9a9c0142dad034aa3c65e4f5b9764174352203eff56899a01c6d32f5cee2d4e6"
+      "reason": "substantive derivation, authored report, review or index; private communication excerpt/provenance, paths, private session details or missing local-only links normalized as needed; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX",
+      "published_bytes": 34520,
+      "published_sha256": "61b34a855d43644a70a13d443bf74ebfffefa5e2e6ada702fc55b81ac3c8b6e3"
     },
     {
       "path": "methodology/2026-11-09_single-classical-object-independent-modeling.md",

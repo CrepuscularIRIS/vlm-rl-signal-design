@@ -580,7 +580,7 @@ H\mathcal V(C_b)
 (c_1+c_2K)(A_b+B_c/K).
 ```
 
-在 $`A_b,B_c>0`$ 时，
+在 $`A_b,B_c\gt 0`$ 时，
 
 ```math
 \frac{d}{dK}

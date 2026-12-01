@@ -177,7 +177,7 @@ F_t=\gamma\Phi(h_{t+1})-\Phi(h_t),\qquad
 =\gamma^T\Phi(h_T)-\Phi(h_0).
 ```
 
-有限截断时必须处理末项。尤其在终止时间可变、$`\gamma<1`$ 时，所有终态取同一个**非零**势，也不自动消除策略依赖。[people.eecs.berkeley.edu](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf?utm_source=chatgpt.com)
+有限截断时必须处理末项。尤其在终止时间可变、$`\gamma\lt 1`$ 时，所有终态取同一个**非零**势，也不自动消除策略依赖。[people.eecs.berkeley.edu](https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf?utm_source=chatgpt.com)
 
 **用群组估计的状态势**则形如 $`\widehat{\Phi}(h;\mathcal G)`$：数据来源是多轨迹，函数评价对象仍是状态或历史。它不会因为用了 group 就自动成为联合博弈势。若估计又使用本样本的未来回报，需要另查统计依赖；**停止自动微分不等于消除这种依赖**。这是把群组统计接入保持性论证时必须单独处理的连接。
 

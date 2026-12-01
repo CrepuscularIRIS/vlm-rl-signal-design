@@ -757,7 +757,7 @@ R-M_0=\sum_{k=1}^KD_k.
 \mathbb E[D_k\mid\mathcal F_{k-1}]=0.
 ```
 
-当 $`j<k`$ 时，$`D_j`$ 已在 $`\mathcal F_{k-1}`$ 可测，所以
+当 $`j\lt k`$ 时，$`D_j`$ 已在 $`\mathcal F_{k-1}`$ 可测，所以
 
 ```math
 \mathbb E[D_jD_k]
