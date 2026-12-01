@@ -1,0 +1,30 @@
+{
+  "source_pool": 506,
+  "SEU": 43,
+  "SEU_flavors": {
+    "official_atomic_facts": 36,
+    "paired_original_qa": 4,
+    "paired_original_qa_tree": 3
+  },
+  "dual": 50,
+  "dual_flavors": {
+    "official_atomic_or_direct_fact": 38,
+    "tree_fine_detail_original_qa": 12
+  },
+  "fallback": 55,
+  "fallback_flavors": {
+    "wrong": 30,
+    "partial": 25
+  },
+  "total_unique": 148,
+  "reference_qualified": 0,
+  "formal_frozen": false,
+  "note": "CPU opportunities only; paired/atomic flavors require separate qualification; no formal freeze",
+  "official_specs_rejected_counts": {
+    "value_not_explicit_or_degenerate": 1,
+    "overlap_or_invalid": 6
+  },
+  "dual_atomic_source_check_rejections_counts": {
+    "source_check": 1
+  }
+}

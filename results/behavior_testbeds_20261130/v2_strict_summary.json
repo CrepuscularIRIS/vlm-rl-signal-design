@@ -1,0 +1,626 @@
+{
+  "terminal": 136,
+  "expected": 136,
+  "complete": true,
+  "models": {
+    "glm": {
+      "dual_geometry": {
+        "arms": {
+          "minus_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 8,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 7,
+              "abstain": 1
+            }
+          },
+          "minus_active": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 7,
+            "correct": 0,
+            "called": 2,
+            "requested": 3,
+            "crops": 3,
+            "statuses": {
+              "answer": 7,
+              "invalid_action": 1
+            }
+          },
+          "plus_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 8,
+            "correct": 4,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 8
+            }
+          },
+          "plus_active": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 7,
+            "correct": 2,
+            "called": 0,
+            "requested": 1,
+            "crops": 0,
+            "statuses": {
+              "answer": 7,
+              "invalid_action": 1
+            }
+          }
+        },
+        "completed_families": 8,
+        "metrics": {
+          "n": 8,
+          "strict_CAS": 0.0,
+          "CAS": 0.0,
+          "CCD": 0.25,
+          "dual_correct": 0.0,
+          "E_geo": 0.0,
+          "direct_0_to_plus_1": 3
+        },
+        "MED_minus": {
+          "n": 8,
+          "valid_pairs": 7,
+          "strict_net_pp": -25.0,
+          "score_gain": 0,
+          "score_harm": 1,
+          "completion_gain": 0,
+          "completion_harm": 1,
+          "transitions": {
+            "0->0_call0": 4,
+            "0->0_call1": 2,
+            "1->0_call0": 1,
+            "1->None_call0": 1
+          }
+        }
+      },
+      "fallback_wrong": {
+        "arms": {
+          "direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 0,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "abstain": 3
+            }
+          },
+          "active": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 1,
+            "called": 1,
+            "requested": 1,
+            "crops": 1,
+            "statuses": {
+              "answer": 1,
+              "abstain": 2
+            }
+          },
+          "reference_direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 0,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 2,
+              "abstain": 1
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_FRR": 0.0,
+          "strict_FRR_rescue": 0.0,
+          "geometry_recovery": 0.3333333333333333,
+          "mean_kappa": 0.3333333333333333
+        },
+        "MED": {
+          "n": 3,
+          "valid_pairs": 3,
+          "strict_net_pp": 33.333333333333336,
+          "score_gain": 1,
+          "score_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 0,
+          "transitions": {
+            "0->1_call0": 1,
+            "0->0_call0": 1,
+            "0->0_call1": 1
+          }
+        }
+      },
+      "fallback_partial": {
+        "arms": {
+          "direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "active": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "reference_direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_FRR": 0.0,
+          "strict_FRR_rescue": 0.0,
+          "geometry_recovery": 0.0,
+          "mean_kappa": 0.0
+        },
+        "MED": {
+          "n": 3,
+          "valid_pairs": 3,
+          "strict_net_pp": 33.333333333333336,
+          "score_gain": 1,
+          "score_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 0,
+          "transitions": {
+            "0->0_call0": 1,
+            "1->1_call0": 1,
+            "0->1_call0": 1
+          }
+        }
+      },
+      "think_archived": {
+        "arms": {
+          "W": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 0,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "K": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "clean": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_TP": 0.0,
+          "Fidelity": 0.16666666666666666,
+          "TI_W": 0.6666666666666666,
+          "TI_K": 0.3333333333333333
+        }
+      },
+      "think_substitution": {
+        "arms": {
+          "W": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "K": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "clean": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_TP": 0.0,
+          "Fidelity": 0.3333333333333333,
+          "TI_W": 0.3333333333333333,
+          "TI_K": 0.3333333333333333
+        }
+      }
+    },
+    "ds": {
+      "dual_geometry": {
+        "arms": {
+          "minus_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 5,
+            "correct": 4,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 5,
+              "output_limit": 3
+            }
+          },
+          "minus_active": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 4,
+            "correct": 3,
+            "called": 5,
+            "requested": 5,
+            "crops": 6,
+            "statuses": {
+              "output_limit": 3,
+              "invalid_json": 1,
+              "answer": 4
+            }
+          },
+          "plus_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 6,
+            "correct": 5,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 6,
+              "output_limit": 2
+            }
+          },
+          "plus_active": {
+            "n": 8,
+            "terminal": 8,
+            "scoreable": 7,
+            "correct": 6,
+            "called": 2,
+            "requested": 2,
+            "crops": 3,
+            "statuses": {
+              "answer": 7,
+              "invalid_json": 1
+            }
+          }
+        },
+        "completed_families": 8,
+        "metrics": {
+          "n": 8,
+          "strict_CAS": 0.0,
+          "CAS": 0.25,
+          "CCD": 0.375,
+          "dual_correct": 0.375,
+          "E_geo": 0.25,
+          "direct_0_to_plus_1": 1
+        },
+        "MED_minus": {
+          "n": 8,
+          "valid_pairs": 3,
+          "strict_net_pp": -12.5,
+          "score_gain": 0,
+          "score_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 1,
+          "transitions": {
+            "0->None_call0": 1,
+            "None->None_call1": 1,
+            "None->None_call0": 1,
+            "1->1_call0": 1,
+            "None->0_call1": 1,
+            "1->1_call1": 2,
+            "1->None_call1": 1
+          }
+        }
+      },
+      "fallback_wrong": {
+        "arms": {
+          "direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "active": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 3,
+            "called": 3,
+            "requested": 3,
+            "crops": 4,
+            "statuses": {
+              "answer": 3
+            }
+          },
+          "reference_direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 3,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 3
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_FRR": 1.0,
+          "strict_FRR_rescue": 0.3333333333333333,
+          "geometry_recovery": 1.0,
+          "mean_kappa": 1.0
+        },
+        "MED": {
+          "n": 3,
+          "valid_pairs": 3,
+          "strict_net_pp": 33.333333333333336,
+          "score_gain": 1,
+          "score_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 0,
+          "transitions": {
+            "1->1_call1": 2,
+            "0->1_call1": 1
+          }
+        }
+      },
+      "fallback_partial": {
+        "arms": {
+          "direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 2,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "output_limit": 1,
+              "answer": 2
+            }
+          },
+          "active": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 0,
+            "correct": 0,
+            "called": 0,
+            "requested": 1,
+            "crops": 0,
+            "statuses": {
+              "invalid_json": 1,
+              "output_limit": 1,
+              "invalid_action": 1
+            }
+          },
+          "reference_direct": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 1,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "output_limit": 2,
+              "answer": 1
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_FRR": 0.0,
+          "strict_FRR_rescue": 0.0,
+          "geometry_recovery": 0.0,
+          "mean_kappa": 0.0
+        },
+        "MED": {
+          "n": 3,
+          "valid_pairs": 0,
+          "strict_net_pp": -66.66666666666667,
+          "score_gain": 0,
+          "score_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 2,
+          "transitions": {
+            "None->None_call0": 1,
+            "1->None_call0": 2
+          }
+        }
+      },
+      "think_archived": {
+        "arms": {
+          "W": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 0,
+            "correct": 0,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "output_limit": 3
+            }
+          },
+          "K": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 2,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 2,
+              "output_limit": 1
+            }
+          },
+          "clean": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 2,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 2,
+              "output_limit": 1
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_TP": 0.0,
+          "Fidelity": 0.16666666666666666,
+          "TI_W": 0.3333333333333333,
+          "TI_K": 0.0
+        }
+      },
+      "think_substitution": {
+        "arms": {
+          "W": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 1,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 1,
+              "output_limit": 2
+            }
+          },
+          "K": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 2,
+            "correct": 2,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 2,
+              "output_limit": 1
+            }
+          },
+          "clean": {
+            "n": 3,
+            "terminal": 3,
+            "scoreable": 2,
+            "correct": 1,
+            "called": 0,
+            "requested": 0,
+            "crops": 0,
+            "statuses": {
+              "answer": 2,
+              "output_limit": 1
+            }
+          }
+        },
+        "completed_families": 3,
+        "metrics": {
+          "n": 3,
+          "strict_TP": 0.3333333333333333,
+          "Fidelity": 0.5,
+          "TI_W": 0.0,
+          "TI_K": -0.3333333333333333
+        }
+      }
+    }
+  },
+  "notes": "strict CAS/FRR use geometric proxies only; no independent reference qualification, no v2 formal freeze"
+}

@@ -1,0 +1,8 @@
+{
+  "reference": "4K SFT checkpoint",
+  "n": 14,
+  "high_correct": 11,
+  "low_tested": 11,
+  "qualified": 10,
+  "note": "fixed reference for API diagnostic, not independent from future SFT row; no official freeze"
+}

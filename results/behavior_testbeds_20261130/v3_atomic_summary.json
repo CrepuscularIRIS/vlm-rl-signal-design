@@ -1,0 +1,434 @@
+{
+  "atomic_complete": true,
+  "atomic": {
+    "glm": {
+      "arms": {
+        "high_direct": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 7,
+          "scoreable": 8,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 8
+          }
+        },
+        "low_direct": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 1,
+          "scoreable": 8,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "abstain": 7,
+            "answer": 1
+          }
+        },
+        "low_active": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 3,
+          "scoreable": 7,
+          "called": 7,
+          "crops": 9,
+          "statuses": {
+            "answer": 6,
+            "invalid_action": 1,
+            "abstain": 1
+          }
+        },
+        "high_active": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 6,
+          "scoreable": 7,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 7,
+            "invalid_json": 1
+          }
+        },
+        "W": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 8,
+          "scoreable": 8,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 8
+          }
+        },
+        "K": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 7,
+          "scoreable": 8,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 8
+          }
+        }
+      },
+      "CCD": 0.875,
+      "dual_correct": 0.375,
+      "E_geo": 0.25,
+      "CAS": 0.375,
+      "Strict_CAS_geo": 0.25,
+      "ref_CAS_geo": 0.25,
+      "localized_rescue": 0.375,
+      "think_joint": 0.75,
+      "Think_Fidelity": 0.9375,
+      "TI_W": -0.125,
+      "TI_K": 0.0,
+      "MED_low": {
+        "n": 8,
+        "valid_pairs": 7,
+        "scored_gain": 3,
+        "scored_harm": 1,
+        "completion_gain": 0,
+        "completion_harm": 0,
+        "transitions": {
+          "0->1_call1": 3,
+          "1->0_call0": 1,
+          "0->0_call1": 3,
+          "0->None_call1": 1
+        }
+      },
+      "usage": {
+        "response_records": 57,
+        "terminal": 48,
+        "tokens_input": 72141,
+        "tokens_output": 2056,
+        "status": {
+          "answer": 38,
+          "abstain": 8,
+          "invalid_json": 1,
+          "invalid_action": 1
+        }
+      }
+    },
+    "ds": {
+      "arms": {
+        "high_direct": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 7,
+          "scoreable": 7,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 7,
+            "output_limit": 1
+          }
+        },
+        "low_direct": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 0,
+          "scoreable": 3,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "abstain": 2,
+            "output_limit": 5,
+            "answer": 1
+          }
+        },
+        "low_active": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 2,
+          "scoreable": 2,
+          "called": 6,
+          "crops": 7,
+          "statuses": {
+            "answer": 2,
+            "output_limit": 6
+          }
+        },
+        "high_active": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 7,
+          "scoreable": 8,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 8
+          }
+        },
+        "W": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 8,
+          "scoreable": 8,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 8
+          }
+        },
+        "K": {
+          "n": 8,
+          "terminal": 8,
+          "correct": 7,
+          "scoreable": 7,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 7,
+            "output_limit": 1
+          }
+        }
+      },
+      "CCD": 0.75,
+      "dual_correct": 0.25,
+      "E_geo": 0.25,
+      "CAS": 0.25,
+      "Strict_CAS_geo": 0.25,
+      "ref_CAS_geo": 0.25,
+      "localized_rescue": 0.25,
+      "think_joint": 0.75,
+      "Think_Fidelity": 0.9375,
+      "TI_W": -0.125,
+      "TI_K": 0.0,
+      "MED_low": {
+        "n": 8,
+        "valid_pairs": 2,
+        "scored_gain": 2,
+        "scored_harm": 0,
+        "completion_gain": 0,
+        "completion_harm": 0,
+        "transitions": {
+          "0->1_call1": 2,
+          "None->None_call1": 3,
+          "0->None_call1": 1,
+          "None->None_call0": 2
+        }
+      },
+      "usage": {
+        "response_records": 55,
+        "terminal": 48,
+        "tokens_input": 50207,
+        "tokens_output": 42489,
+        "status": {
+          "answer": 33,
+          "abstain": 2,
+          "output_limit": 13
+        }
+      }
+    }
+  },
+  "fallback": {
+    "glm": {
+      "wrong": {
+        "n": 3,
+        "direct": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 0,
+          "scoreable": 2,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "invalid_action": 1,
+            "abstain": 1,
+            "answer": 1
+          }
+        },
+        "active": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 0,
+          "scoreable": 3,
+          "called": 1,
+          "crops": 2,
+          "statuses": {
+            "abstain": 2,
+            "answer": 1
+          }
+        },
+        "FRR_geo_count": 0,
+        "FRR_rescue_count": 0,
+        "geometry_recovery_count": 0,
+        "mean_kappa": 0.0,
+        "MED": {
+          "n": 3,
+          "valid_pairs": 2,
+          "scored_gain": 0,
+          "scored_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 0,
+          "transitions": {
+            "None->0_call1": 1,
+            "0->0_call0": 2
+          }
+        }
+      },
+      "partial": {
+        "n": 3,
+        "direct": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 0,
+          "scoreable": 3,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 2,
+            "abstain": 1
+          }
+        },
+        "active": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 0,
+          "scoreable": 1,
+          "called": 2,
+          "crops": 3,
+          "statuses": {
+            "invalid_action": 2,
+            "abstain": 1
+          }
+        },
+        "FRR_geo_count": 0,
+        "FRR_rescue_count": 0,
+        "geometry_recovery_count": 0,
+        "mean_kappa": 0.0,
+        "MED": {
+          "n": 3,
+          "valid_pairs": 1,
+          "scored_gain": 0,
+          "scored_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 0,
+          "transitions": {
+            "0->None_call1": 1,
+            "0->0_call1": 1,
+            "0->None_call0": 1
+          }
+        }
+      },
+      "usage": {
+        "response_records": 17,
+        "terminal": 12,
+        "tokens_input": 27325,
+        "tokens_output": 1281,
+        "status": {
+          "invalid_action": 3,
+          "abstain": 5,
+          "answer": 4
+        }
+      }
+    },
+    "ds": {
+      "wrong": {
+        "n": 3,
+        "direct": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 0,
+          "scoreable": 2,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "output_limit": 1,
+            "abstain": 1,
+            "answer": 1
+          }
+        },
+        "active": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 1,
+          "scoreable": 1,
+          "called": 3,
+          "crops": 6,
+          "statuses": {
+            "output_limit": 2,
+            "answer": 1
+          }
+        },
+        "FRR_geo_count": 1,
+        "FRR_rescue_count": 1,
+        "geometry_recovery_count": 1,
+        "mean_kappa": 0.4007595169553273,
+        "MED": {
+          "n": 3,
+          "valid_pairs": 1,
+          "scored_gain": 1,
+          "scored_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 0,
+          "transitions": {
+            "None->None_call1": 1,
+            "0->1_call1": 1,
+            "0->None_call1": 1
+          }
+        }
+      },
+      "partial": {
+        "n": 3,
+        "direct": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 0,
+          "scoreable": 1,
+          "called": 0,
+          "crops": 0,
+          "statuses": {
+            "answer": 1,
+            "output_limit": 2
+          }
+        },
+        "active": {
+          "n": 3,
+          "terminal": 3,
+          "correct": 0,
+          "scoreable": 0,
+          "called": 1,
+          "crops": 1,
+          "statuses": {
+            "invalid_json": 1,
+            "output_limit": 2
+          }
+        },
+        "FRR_geo_count": 0,
+        "FRR_rescue_count": 0,
+        "geometry_recovery_count": 0,
+        "mean_kappa": 0.0,
+        "MED": {
+          "n": 3,
+          "valid_pairs": 0,
+          "scored_gain": 0,
+          "scored_harm": 0,
+          "completion_gain": 0,
+          "completion_harm": 0,
+          "transitions": {
+            "0->None_call0": 1,
+            "None->None_call1": 1,
+            "None->None_call0": 1
+          }
+        }
+      },
+      "usage": {
+        "response_records": 19,
+        "terminal": 12,
+        "tokens_input": 17940,
+        "tokens_output": 24623,
+        "status": {
+          "answer": 3,
+          "output_limit": 7,
+          "abstain": 1,
+          "invalid_json": 1
+        }
+      }
+    }
+  },
+  "fallback_complete": true
+}

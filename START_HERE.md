@@ -1,5 +1,8 @@
 # 从这里开始
 
+**2026-11-30 · Behavior Testbeds：** [v1–v5 设计、实测与冻结状态](results/behavior_testbeds_20261130/REPORT.zh.md)。v5 148候选（SEU43、Dual50、Fallback55），Dual/Fallback固定参考151次读数已结算，分别18/50、4/55符合本轮数值资格；SEU待核、正式面板未冻结。
+
+
 **2026-11-30 · Condition Continue 双实验总况：** [统一 B11 结果及正在训练的 Exp2](results/condition_continue_two_experiments_20261130/REPORT.zh.md) · [两实验公式与实现](results/condition_continue_two_experiments_20261130/EXPERIMENTS.zh.md) · [LOO 51步复算](results/condition_continue_two_experiments_20261130/LOO_AUDIT.zh.md)。Exp1 B11 Macro 56.64% vs 标准GRPO 57.80%；仅 LOO 相比同一 Δ 普通中心化的绝对优势量 +15.00%，0 符号变化。Exp2 已完成第1步 warmup，B11 未测。
 
 

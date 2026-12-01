@@ -80,3 +80,5 @@ Exp1 B11：4408/8296 vs GRPO 4469/8296，同题 825 改对、886 改错，净 �
 第一步实际 LR=0，4 rank finite grad、视觉权重 unchanged、训练参数探针 delta=0；这不是已发生的非零学习率更新。所有数据是当前 snapshot，未声称实验2已提高任何 B11 成绩。两个训练的机制差异、额外生成预算和信号覆盖不能作为等 FLOPs 性能比较。
 
 [实验2状态与聚合快照](paired_snapshot.json) · [公式和实际运行代码](EXPERIMENTS.zh.md)。未新启动训练、未新增推理、未改服务器正在执行的作业，不公开逐题记录或图像。
+
+[Behavior Testbeds 设计、现有实测、最新候选与冻结状态](../behavior_testbeds_20261130/REPORT.zh.md)。

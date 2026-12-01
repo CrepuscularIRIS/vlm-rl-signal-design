@@ -1,0 +1,36 @@
+{
+  "families": 82,
+  "reference_leaf_slots": 178,
+  "re_only": 10,
+  "fb_only": 20,
+  "tied": 148,
+  "source_pair_order": {
+    "observation_1 / original_image": {
+      "all_execution_pairs": 34,
+      "distinct_execution_pairs": 28,
+      "tie": 49,
+      "re_only": 3,
+      "fb_only": 4
+    },
+    "original_image / original_image": {
+      "all_execution_pairs": 65,
+      "distinct_execution_pairs": 57,
+      "re_only": 7,
+      "tie": 92,
+      "fb_only": 15
+    },
+    "observation_1 / observation_1": {
+      "all_execution_pairs": 2,
+      "distinct_execution_pairs": 2,
+      "tie": 4
+    },
+    "original_image / observation_1": {
+      "all_execution_pairs": 2,
+      "distinct_execution_pairs": 2,
+      "tie": 3,
+      "fb_only": 1
+    }
+  },
+  "source_sha256": "f54e81c3c91f86ab4699ff7e888953df37fdc9086f40c68c15d52b8aff9d67f7",
+  "exp2_step8_measured": false
+}

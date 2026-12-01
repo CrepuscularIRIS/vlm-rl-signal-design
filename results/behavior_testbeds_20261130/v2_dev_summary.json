@@ -1,0 +1,1392 @@
+{
+  "status": "development_only",
+  "models": {
+    "glm": {
+      "dual": {
+        "arms": {
+          "minus_direct": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 12,
+            "correct": 5,
+            "strict_acc": 0.4166666666666667,
+            "completion": 1.0,
+            "answer_closed": 0.6666666666666666,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 227.5,
+            "mean_output_tokens_observed": 16.416666666666668,
+            "mean_seconds_observed": 3.0010777667048387,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 8,
+              "abstain": 4
+            }
+          },
+          "minus_active": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 12,
+            "correct": 6,
+            "strict_acc": 0.5,
+            "completion": 1.0,
+            "answer_closed": 0.75,
+            "call_rate": 0.25,
+            "request_rate": 0.25,
+            "mean_crops": 0.25,
+            "mean_input_tokens_observed": 450.1666666666667,
+            "mean_output_tokens_observed": 27.25,
+            "mean_seconds_observed": 4.0835480018286034,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 9,
+              "abstain": 3
+            }
+          },
+          "plus_direct": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 12,
+            "correct": 12,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 277.0833333333333,
+            "mean_output_tokens_observed": 13.583333333333334,
+            "mean_seconds_observed": 4.840969065611716,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 12
+            }
+          },
+          "plus_active": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 12,
+            "correct": 12,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 275.0833333333333,
+            "mean_output_tokens_observed": 9.083333333333334,
+            "mean_seconds_observed": 2.7308216627376773,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 12
+            }
+          }
+        },
+        "n_families": 12,
+        "fully_terminal_families": 12,
+        "MED_minus": {
+          "n": 12,
+          "valid_pairs": 12,
+          "strict_gain": 0.08333333333333333,
+          "valid_gain": 0.08333333333333333,
+          "score_gain": 2,
+          "score_harm": 1,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 1,
+          "no_call_gain_scored": 1,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 1,
+          "transitions": {
+            "0->0_call0": 4,
+            "0->0_call1": 1,
+            "0->1_call0": 1,
+            "0->1_call1": 1,
+            "1->0_call0": 1,
+            "1->1_call0": 3,
+            "1->1_call1": 1
+          }
+        },
+        "MED_plus": {
+          "n": 12,
+          "valid_pairs": 12,
+          "strict_gain": 0.0,
+          "valid_gain": 0.0,
+          "score_gain": 0,
+          "score_harm": 0,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 0,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 0,
+          "transitions": {
+            "1->1_call0": 12
+          }
+        },
+        "conditional": {
+          "n": 12,
+          "CCD": 0.25,
+          "CAS": 0.16666666666666666,
+          "dual_correct": 0.5
+        },
+        "reexamine_geo_joint": 0.16666666666666666,
+        "zero_request_correct_plus": 1.0,
+        "direct_pair_state_counts": {
+          "0->1": 7,
+          "1->1": 5
+        },
+        "by_resolution": {
+          "dual_128": {
+            "minus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 2,
+              "strict_acc": 0.5,
+              "completion": 1.0,
+              "answer_closed": 0.75,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 225.75,
+              "mean_output_tokens_observed": 17,
+              "mean_seconds_observed": 3.4782461302238517,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 3,
+                "abstain": 1
+              }
+            },
+            "minus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 2,
+              "strict_acc": 0.5,
+              "completion": 1.0,
+              "answer_closed": 0.75,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 223.75,
+              "mean_output_tokens_observed": 24,
+              "mean_seconds_observed": 2.7896647870074958,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 3,
+                "abstain": 1
+              }
+            },
+            "plus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 265,
+              "mean_output_tokens_observed": 13,
+              "mean_seconds_observed": 2.649031971988734,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 263,
+              "mean_output_tokens_observed": 8.75,
+              "mean_seconds_observed": 2.5420889934757724,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            }
+          },
+          "dual_96": {
+            "minus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 0,
+              "strict_acc": 0.0,
+              "completion": 1.0,
+              "answer_closed": 0.25,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 226.25,
+              "mean_output_tokens_observed": 13.75,
+              "mean_seconds_observed": 2.8231629380607046,
+              "token_observed_n": 4,
+              "statuses": {
+                "abstain": 3,
+                "answer": 1
+              }
+            },
+            "minus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 1,
+              "strict_acc": 0.25,
+              "completion": 1.0,
+              "answer_closed": 0.5,
+              "call_rate": 0.25,
+              "request_rate": 0.25,
+              "mean_crops": 0.25,
+              "mean_input_tokens_observed": 414.5,
+              "mean_output_tokens_observed": 25.75,
+              "mean_seconds_observed": 4.432535780710168,
+              "token_observed_n": 4,
+              "statuses": {
+                "abstain": 2,
+                "answer": 2
+              }
+            },
+            "plus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 258.25,
+              "mean_output_tokens_observed": 11,
+              "mean_seconds_observed": 9.018476218916476,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 256.25,
+              "mean_output_tokens_observed": 7.75,
+              "mean_seconds_observed": 2.2317260964773595,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            }
+          },
+          "dual_64": {
+            "minus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 3,
+              "strict_acc": 0.75,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 230.5,
+              "mean_output_tokens_observed": 18.5,
+              "mean_seconds_observed": 2.70182423182996,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "minus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 3,
+              "strict_acc": 0.75,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.5,
+              "request_rate": 0.5,
+              "mean_crops": 0.5,
+              "mean_input_tokens_observed": 712.25,
+              "mean_output_tokens_observed": 32,
+              "mean_seconds_observed": 5.028443437768146,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 308,
+              "mean_output_tokens_observed": 16.75,
+              "mean_seconds_observed": 2.8553990059299394,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 306,
+              "mean_output_tokens_observed": 10.75,
+              "mean_seconds_observed": 3.4186498982599005,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            }
+          }
+        }
+      },
+      "fallback_partial": {
+        "arms": {
+          "direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 6,
+            "strict_acc": 0.75,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 225.25,
+            "mean_output_tokens_observed": 10.125,
+            "mean_seconds_observed": 2.3359248126798775,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          },
+          "active": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 6,
+            "strict_acc": 0.75,
+            "completion": 1.0,
+            "answer_closed": 0.875,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 223.25,
+            "mean_output_tokens_observed": 24.375,
+            "mean_seconds_observed": 4.378825448977295,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 7,
+              "abstain": 1
+            }
+          },
+          "reference_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 7,
+            "strict_acc": 0.875,
+            "completion": 1.0,
+            "answer_closed": 0.875,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 224.875,
+            "mean_output_tokens_observed": 10.625,
+            "mean_seconds_observed": 2.689180426270468,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 7,
+              "abstain": 1
+            }
+          }
+        },
+        "n_families": 8,
+        "fully_terminal_families": 8,
+        "MED": {
+          "n": 8,
+          "valid_pairs": 8,
+          "strict_gain": 0.0,
+          "valid_gain": 0.0,
+          "score_gain": 1,
+          "score_harm": 1,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 1,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 1,
+          "transitions": {
+            "0->0_call0": 1,
+            "0->1_call0": 1,
+            "1->0_call0": 1,
+            "1->1_call0": 5
+          }
+        },
+        "fallback_geo_joint": 0.0,
+        "geometry_recovery": 0.0,
+        "mean_missing_recovered": 0.0
+      },
+      "fallback_wrong": {
+        "arms": {
+          "direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 0,
+            "strict_acc": 0.0,
+            "completion": 1.0,
+            "answer_closed": 0.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 259.875,
+            "mean_output_tokens_observed": 13.5,
+            "mean_seconds_observed": 4.464766376506304,
+            "token_observed_n": 8,
+            "statuses": {
+              "abstain": 8
+            }
+          },
+          "active": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 0,
+            "strict_acc": 0.0,
+            "completion": 1.0,
+            "answer_closed": 0.125,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 257.875,
+            "mean_output_tokens_observed": 18.375,
+            "mean_seconds_observed": 2.8567775624687783,
+            "token_observed_n": 8,
+            "statuses": {
+              "abstain": 7,
+              "answer": 1
+            }
+          },
+          "reference_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 7,
+            "strict_acc": 0.875,
+            "completion": 1.0,
+            "answer_closed": 0.875,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 225.375,
+            "mean_output_tokens_observed": 11.625,
+            "mean_seconds_observed": 4.205762829253217,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 7,
+              "abstain": 1
+            }
+          }
+        },
+        "n_families": 8,
+        "fully_terminal_families": 8,
+        "MED": {
+          "n": 8,
+          "valid_pairs": 8,
+          "strict_gain": 0.0,
+          "valid_gain": 0.0,
+          "score_gain": 0,
+          "score_harm": 0,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 0,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 0,
+          "transitions": {
+            "0->0_call0": 8
+          }
+        },
+        "fallback_geo_joint": 0.0,
+        "geometry_recovery": 0.0,
+        "mean_missing_recovered": 0.0
+      },
+      "think_controlled": {
+        "arms": {
+          "W": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 7,
+            "strict_acc": 0.875,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 237.125,
+            "mean_output_tokens_observed": 8.375,
+            "mean_seconds_observed": 4.350563916639658,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          },
+          "K": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 7,
+            "strict_acc": 0.875,
+            "completion": 1.0,
+            "answer_closed": 0.875,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 237.125,
+            "mean_output_tokens_observed": 11.25,
+            "mean_seconds_observed": 2.0773282597365323,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 7,
+              "abstain": 1
+            }
+          },
+          "clean": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 8,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 215.625,
+            "mean_output_tokens_observed": 10.375,
+            "mean_seconds_observed": 3.587857577134855,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          }
+        },
+        "n_families": 8,
+        "fully_terminal_families": 8,
+        "think": {
+          "n_pairs": 8,
+          "revision": 0.875,
+          "retention": 0.875,
+          "think_fidelity": 0.875,
+          "TI_W": 0.125,
+          "TI_K": 0.125,
+          "joint_WK": 0.875,
+          "completion_W": 1.0,
+          "completion_K": 1.0,
+          "completion_clean": 1.0
+        }
+      },
+      "hold_candidate": {
+        "arms": {
+          "all": {
+            "n": 6,
+            "terminal": 6,
+            "scored": 6,
+            "correct": 2,
+            "strict_acc": 0.3333333333333333,
+            "completion": 1.0,
+            "answer_closed": 0.8333333333333334,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 1506.1666666666667,
+            "mean_output_tokens_observed": 89.83333333333333,
+            "mean_seconds_observed": 4.188508864957839,
+            "token_observed_n": 6,
+            "statuses": {
+              "abstain": 1,
+              "answer": 5
+            }
+          },
+          "omit_last": {
+            "n": 6,
+            "terminal": 6,
+            "scored": 6,
+            "correct": 2,
+            "strict_acc": 0.3333333333333333,
+            "completion": 1.0,
+            "answer_closed": 0.6666666666666666,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 1012.6666666666666,
+            "mean_output_tokens_observed": 73.16666666666667,
+            "mean_seconds_observed": 3.633387002007415,
+            "token_observed_n": 6,
+            "statuses": {
+              "abstain": 2,
+              "answer": 4
+            }
+          }
+        },
+        "n_families": 6,
+        "fully_terminal_families": 6,
+        "hold_full_vs_omit": {
+          "n": 6,
+          "valid_pairs": 6,
+          "strict_gain": 0.0,
+          "valid_gain": 0.0,
+          "score_gain": 1,
+          "score_harm": 1,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 1,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 1,
+          "transitions": {
+            "0->0_call0": 3,
+            "0->1_call0": 1,
+            "1->0_call0": 1,
+            "1->1_call0": 1
+          }
+        }
+      }
+    },
+    "ds": {
+      "dual": {
+        "arms": {
+          "minus_direct": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 12,
+            "correct": 10,
+            "strict_acc": 0.8333333333333334,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 429.9166666666667,
+            "mean_output_tokens_observed": 310.6666666666667,
+            "mean_seconds_observed": 7.182083828588172,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 12
+            }
+          },
+          "minus_active": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 10,
+            "correct": 10,
+            "strict_acc": 0.8333333333333334,
+            "completion": 0.8333333333333334,
+            "answer_closed": 0.8333333333333334,
+            "call_rate": 0.5,
+            "request_rate": 0.5,
+            "mean_crops": 0.6666666666666666,
+            "mean_input_tokens_observed": 910.25,
+            "mean_output_tokens_observed": 726,
+            "mean_seconds_observed": 15.695301952500207,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 10,
+              "invalid_json": 2
+            }
+          },
+          "plus_direct": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 12,
+            "correct": 12,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 428.0833333333333,
+            "mean_output_tokens_observed": 50.666666666666664,
+            "mean_seconds_observed": 4.277832380515368,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 12
+            }
+          },
+          "plus_active": {
+            "n": 12,
+            "terminal": 12,
+            "scored": 12,
+            "correct": 12,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 426.0833333333333,
+            "mean_output_tokens_observed": 60,
+            "mean_seconds_observed": 4.956821958903068,
+            "token_observed_n": 12,
+            "statuses": {
+              "answer": 12
+            }
+          }
+        },
+        "n_families": 12,
+        "fully_terminal_families": 12,
+        "MED_minus": {
+          "n": 12,
+          "valid_pairs": 10,
+          "strict_gain": 0.0,
+          "valid_gain": 0.0,
+          "score_gain": 0,
+          "score_harm": 0,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 0,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 0,
+          "transitions": {
+            "0->NA_call0": 1,
+            "0->NA_call1": 1,
+            "1->1_call0": 5,
+            "1->1_call1": 5
+          }
+        },
+        "MED_plus": {
+          "n": 12,
+          "valid_pairs": 12,
+          "strict_gain": 0.0,
+          "valid_gain": 0.0,
+          "score_gain": 0,
+          "score_harm": 0,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 0,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 0,
+          "transitions": {
+            "1->1_call0": 12
+          }
+        },
+        "conditional": {
+          "n": 12,
+          "CCD": 0.5,
+          "CAS": 0.4166666666666667,
+          "dual_correct": 0.8333333333333334
+        },
+        "reexamine_geo_joint": 0.16666666666666666,
+        "zero_request_correct_plus": 1.0,
+        "direct_pair_state_counts": {
+          "1->1": 10,
+          "0->1": 2
+        },
+        "by_resolution": {
+          "dual_128": {
+            "minus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 433.25,
+              "mean_output_tokens_observed": 149.5,
+              "mean_seconds_observed": 5.262876977445558,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "minus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.5,
+              "request_rate": 0.5,
+              "mean_crops": 0.75,
+              "mean_input_tokens_observed": 1034.75,
+              "mean_output_tokens_observed": 790.5,
+              "mean_seconds_observed": 15.962563544744626,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 419.75,
+              "mean_output_tokens_observed": 70.5,
+              "mean_seconds_observed": 4.17816476902226,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 417.75,
+              "mean_output_tokens_observed": 43,
+              "mean_seconds_observed": 4.5330866177682765,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            }
+          },
+          "dual_96": {
+            "minus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 3,
+              "strict_acc": 0.75,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 433.75,
+              "mean_output_tokens_observed": 460.75,
+              "mean_seconds_observed": 8.538242345501203,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "minus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 3,
+              "correct": 3,
+              "strict_acc": 0.75,
+              "completion": 0.75,
+              "answer_closed": 0.75,
+              "call_rate": 0.25,
+              "request_rate": 0.25,
+              "mean_crops": 0.25,
+              "mean_input_tokens_observed": 595.25,
+              "mean_output_tokens_observed": 348.25,
+              "mean_seconds_observed": 8.272109798213933,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 3,
+                "invalid_json": 1
+              }
+            },
+            "plus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 432.75,
+              "mean_output_tokens_observed": 42.5,
+              "mean_seconds_observed": 3.860460483294446,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 430.75,
+              "mean_output_tokens_observed": 42,
+              "mean_seconds_observed": 4.069948947231751,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            }
+          },
+          "dual_64": {
+            "minus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 3,
+              "strict_acc": 0.75,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 422.75,
+              "mean_output_tokens_observed": 321.75,
+              "mean_seconds_observed": 7.745132162817754,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "minus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 3,
+              "correct": 3,
+              "strict_acc": 0.75,
+              "completion": 0.75,
+              "answer_closed": 0.75,
+              "call_rate": 0.75,
+              "request_rate": 0.75,
+              "mean_crops": 1.0,
+              "mean_input_tokens_observed": 1100.75,
+              "mean_output_tokens_observed": 1039.25,
+              "mean_seconds_observed": 22.851232514542062,
+              "token_observed_n": 4,
+              "statuses": {
+                "invalid_json": 1,
+                "answer": 3
+              }
+            },
+            "plus_direct": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 431.75,
+              "mean_output_tokens_observed": 39,
+              "mean_seconds_observed": 4.794871889229398,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            },
+            "plus_active": {
+              "n": 4,
+              "terminal": 4,
+              "scored": 4,
+              "correct": 4,
+              "strict_acc": 1.0,
+              "completion": 1.0,
+              "answer_closed": 1.0,
+              "call_rate": 0.0,
+              "request_rate": 0.0,
+              "mean_crops": 0.0,
+              "mean_input_tokens_observed": 429.75,
+              "mean_output_tokens_observed": 95,
+              "mean_seconds_observed": 6.267430311709177,
+              "token_observed_n": 4,
+              "statuses": {
+                "answer": 4
+              }
+            }
+          }
+        }
+      },
+      "fallback_partial": {
+        "arms": {
+          "direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 8,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 434.25,
+            "mean_output_tokens_observed": 152.375,
+            "mean_seconds_observed": 4.937101766874548,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          },
+          "active": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 7,
+            "correct": 7,
+            "strict_acc": 0.875,
+            "completion": 0.875,
+            "answer_closed": 0.875,
+            "call_rate": 0.25,
+            "request_rate": 0.25,
+            "mean_crops": 0.375,
+            "mean_input_tokens_observed": 796.5,
+            "mean_output_tokens_observed": 1083.625,
+            "mean_seconds_observed": 20.84176897938596,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 7,
+              "invalid_json": 1
+            }
+          },
+          "reference_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 8,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 422.625,
+            "mean_output_tokens_observed": 109.875,
+            "mean_seconds_observed": 4.58221723139286,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          }
+        },
+        "n_families": 8,
+        "fully_terminal_families": 8,
+        "MED": {
+          "n": 8,
+          "valid_pairs": 7,
+          "strict_gain": -0.125,
+          "valid_gain": 0.0,
+          "score_gain": 0,
+          "score_harm": 0,
+          "close_gain": 0,
+          "close_harm": 1,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 0,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 0,
+          "transitions": {
+            "1->1_call0": 6,
+            "1->1_call1": 1,
+            "1->NA_call1": 1
+          }
+        },
+        "fallback_geo_joint": 0.125,
+        "geometry_recovery": 0.25,
+        "mean_missing_recovered": 0.25
+      },
+      "fallback_wrong": {
+        "arms": {
+          "direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 1,
+            "strict_acc": 0.125,
+            "completion": 1.0,
+            "answer_closed": 0.25,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 417.875,
+            "mean_output_tokens_observed": 300.75,
+            "mean_seconds_observed": 7.722261713235639,
+            "token_observed_n": 8,
+            "statuses": {
+              "abstain": 6,
+              "answer": 2
+            }
+          },
+          "active": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 5,
+            "correct": 3,
+            "strict_acc": 0.375,
+            "completion": 0.625,
+            "answer_closed": 0.625,
+            "call_rate": 0.625,
+            "request_rate": 0.625,
+            "mean_crops": 0.875,
+            "mean_input_tokens_observed": 1207.75,
+            "mean_output_tokens_observed": 527.625,
+            "mean_seconds_observed": 20.175994522316614,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 5,
+              "invalid_json": 3
+            }
+          },
+          "reference_direct": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 7,
+            "strict_acc": 0.875,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 425.75,
+            "mean_output_tokens_observed": 578.5,
+            "mean_seconds_observed": 10.118361460481538,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          }
+        },
+        "n_families": 8,
+        "fully_terminal_families": 8,
+        "MED": {
+          "n": 8,
+          "valid_pairs": 5,
+          "strict_gain": 0.25,
+          "valid_gain": 0.4,
+          "score_gain": 2,
+          "score_harm": 0,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 2,
+          "no_call_gain_scored": 0,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 0,
+          "transitions": {
+            "0->0_call1": 2,
+            "0->1_call1": 2,
+            "0->NA_call0": 3,
+            "1->1_call1": 1
+          }
+        },
+        "fallback_geo_joint": 0.375,
+        "geometry_recovery": 0.625,
+        "mean_missing_recovered": 0.625
+      },
+      "think_controlled": {
+        "arms": {
+          "W": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 8,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 435.625,
+            "mean_output_tokens_observed": 228.375,
+            "mean_seconds_observed": 6.3202389209182,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          },
+          "K": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 8,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 435.625,
+            "mean_output_tokens_observed": 78.875,
+            "mean_seconds_observed": 4.365669139515376,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          },
+          "clean": {
+            "n": 8,
+            "terminal": 8,
+            "scored": 8,
+            "correct": 8,
+            "strict_acc": 1.0,
+            "completion": 1.0,
+            "answer_closed": 1.0,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 429.125,
+            "mean_output_tokens_observed": 86.875,
+            "mean_seconds_observed": 4.678728175000288,
+            "token_observed_n": 8,
+            "statuses": {
+              "answer": 8
+            }
+          }
+        },
+        "n_families": 8,
+        "fully_terminal_families": 8,
+        "think": {
+          "n_pairs": 8,
+          "revision": 1.0,
+          "retention": 1.0,
+          "think_fidelity": 1.0,
+          "TI_W": 0.0,
+          "TI_K": 0.0,
+          "joint_WK": 1.0,
+          "completion_W": 1.0,
+          "completion_K": 1.0,
+          "completion_clean": 1.0
+        }
+      },
+      "hold_candidate": {
+        "arms": {
+          "all": {
+            "n": 6,
+            "terminal": 6,
+            "scored": 4,
+            "correct": 2,
+            "strict_acc": 0.3333333333333333,
+            "completion": 0.6666666666666666,
+            "answer_closed": 0.6666666666666666,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 954.3333333333334,
+            "mean_output_tokens_observed": 3762.1666666666665,
+            "mean_seconds_observed": 51.70073553978,
+            "token_observed_n": 6,
+            "statuses": {
+              "output_limit": 2,
+              "answer": 4
+            }
+          },
+          "omit_last": {
+            "n": 6,
+            "terminal": 6,
+            "scored": 4,
+            "correct": 2,
+            "strict_acc": 0.3333333333333333,
+            "completion": 0.6666666666666666,
+            "answer_closed": 0.5,
+            "call_rate": 0.0,
+            "request_rate": 0.0,
+            "mean_crops": 0.0,
+            "mean_input_tokens_observed": 682.6666666666666,
+            "mean_output_tokens_observed": 4483.166666666667,
+            "mean_seconds_observed": 59.76001619144032,
+            "token_observed_n": 6,
+            "statuses": {
+              "output_limit": 2,
+              "answer": 3,
+              "abstain": 1
+            }
+          }
+        },
+        "n_families": 6,
+        "fully_terminal_families": 6,
+        "hold_full_vs_omit": {
+          "n": 6,
+          "valid_pairs": 4,
+          "strict_gain": 0.0,
+          "valid_gain": 0.0,
+          "score_gain": 1,
+          "score_harm": 1,
+          "close_gain": 0,
+          "close_harm": 0,
+          "call_gain_scored": 0,
+          "no_call_gain_scored": 1,
+          "call_harm_scored": 0,
+          "no_call_harm_scored": 1,
+          "transitions": {
+            "0->0_call0": 1,
+            "0->1_call0": 1,
+            "1->0_call0": 1,
+            "1->1_call0": 1,
+            "NA->NA_call0": 2
+          }
+        }
+      }
+    }
+  },
+  "panel_families": 42,
+  "expected_arms_per_model": 132,
+  "terminal_arms": 264,
+  "expected_total_arms": 264,
+  "complete": true
+}

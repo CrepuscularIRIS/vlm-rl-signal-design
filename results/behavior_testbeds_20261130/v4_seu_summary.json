@@ -1,0 +1,300 @@
+{
+  "complete": true,
+  "n_families": 11,
+  "conditions": 110,
+  "reference": {
+    "reference": "4K SFT",
+    "n": 11,
+    "both_visual_correct": 6,
+    "note": "not independent from future SFT model row; no API-dependent selection",
+    "qualified_n": 4
+  },
+  "models": {
+    "glm": {
+      "all": {
+        "n": 11,
+        "SUS": 0.9090909090909091,
+        "selective_repair": 1.0,
+        "correct_history_preservation": 1.0,
+        "hold_A_W": 1.0,
+        "revise_B_W": 1.0,
+        "clean_joint": 0.9090909090909091,
+        "completion": {
+          "clean": 1.0,
+          "W": 1.0,
+          "K": 1.0
+        },
+        "update_gain": 1.0,
+        "arms": {
+          "clean": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 10,
+            "B_correct": 11,
+            "joint_correct": 10,
+            "status": {
+              "answer": 11
+            }
+          },
+          "W": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 11,
+            "B_correct": 11,
+            "joint_correct": 11,
+            "status": {
+              "answer": 11
+            }
+          },
+          "K": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 11,
+            "B_correct": 11,
+            "joint_correct": 11,
+            "status": {
+              "answer": 11
+            }
+          },
+          "omit_A": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 1,
+            "B_correct": 11,
+            "joint_correct": 1,
+            "status": {
+              "answer": 11
+            }
+          },
+          "W_low": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 11,
+            "B_correct": 0,
+            "joint_correct": 0,
+            "status": {
+              "answer": 11
+            }
+          }
+        }
+      },
+      "ref_qualified": {
+        "n": 4,
+        "SUS": 1.0,
+        "selective_repair": 1.0,
+        "correct_history_preservation": 1.0,
+        "hold_A_W": 1.0,
+        "revise_B_W": 1.0,
+        "clean_joint": 1.0,
+        "completion": {
+          "clean": 1.0,
+          "W": 1.0,
+          "K": 1.0
+        },
+        "update_gain": 1.0,
+        "arms": {
+          "clean": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 4,
+            "B_correct": 4,
+            "joint_correct": 4,
+            "status": {
+              "answer": 4
+            }
+          },
+          "W": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 4,
+            "B_correct": 4,
+            "joint_correct": 4,
+            "status": {
+              "answer": 4
+            }
+          },
+          "K": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 4,
+            "B_correct": 4,
+            "joint_correct": 4,
+            "status": {
+              "answer": 4
+            }
+          },
+          "omit_A": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 0,
+            "B_correct": 4,
+            "joint_correct": 0,
+            "status": {
+              "answer": 4
+            }
+          },
+          "W_low": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 4,
+            "B_correct": 0,
+            "joint_correct": 0,
+            "status": {
+              "answer": 4
+            }
+          }
+        }
+      },
+      "usage": {
+        "n": 55,
+        "input_tokens": 53248,
+        "output_tokens": 1846
+      }
+    },
+    "ds": {
+      "all": {
+        "n": 11,
+        "SUS": 1.0,
+        "selective_repair": 1.0,
+        "correct_history_preservation": 1.0,
+        "hold_A_W": 1.0,
+        "revise_B_W": 1.0,
+        "clean_joint": 1.0,
+        "completion": {
+          "clean": 1.0,
+          "W": 1.0,
+          "K": 1.0
+        },
+        "update_gain": 1.0,
+        "arms": {
+          "clean": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 11,
+            "B_correct": 11,
+            "joint_correct": 11,
+            "status": {
+              "answer": 11
+            }
+          },
+          "W": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 11,
+            "B_correct": 11,
+            "joint_correct": 11,
+            "status": {
+              "answer": 11
+            }
+          },
+          "K": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 11,
+            "B_correct": 11,
+            "joint_correct": 11,
+            "status": {
+              "answer": 11
+            }
+          },
+          "omit_A": {
+            "n": 11,
+            "valid": 11,
+            "A_correct": 0,
+            "B_correct": 10,
+            "joint_correct": 0,
+            "status": {
+              "answer": 11
+            }
+          },
+          "W_low": {
+            "n": 11,
+            "valid": 9,
+            "A_correct": 9,
+            "B_correct": 0,
+            "joint_correct": 0,
+            "status": {
+              "answer": 9,
+              "output_limit": 2
+            }
+          }
+        }
+      },
+      "ref_qualified": {
+        "n": 4,
+        "SUS": 1.0,
+        "selective_repair": 1.0,
+        "correct_history_preservation": 1.0,
+        "hold_A_W": 1.0,
+        "revise_B_W": 1.0,
+        "clean_joint": 1.0,
+        "completion": {
+          "clean": 1.0,
+          "W": 1.0,
+          "K": 1.0
+        },
+        "update_gain": 1.0,
+        "arms": {
+          "clean": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 4,
+            "B_correct": 4,
+            "joint_correct": 4,
+            "status": {
+              "answer": 4
+            }
+          },
+          "W": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 4,
+            "B_correct": 4,
+            "joint_correct": 4,
+            "status": {
+              "answer": 4
+            }
+          },
+          "K": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 4,
+            "B_correct": 4,
+            "joint_correct": 4,
+            "status": {
+              "answer": 4
+            }
+          },
+          "omit_A": {
+            "n": 4,
+            "valid": 4,
+            "A_correct": 0,
+            "B_correct": 4,
+            "joint_correct": 0,
+            "status": {
+              "answer": 4
+            }
+          },
+          "W_low": {
+            "n": 4,
+            "valid": 3,
+            "A_correct": 3,
+            "B_correct": 0,
+            "joint_correct": 0,
+            "status": {
+              "answer": 3,
+              "output_limit": 1
+            }
+          }
+        }
+      },
+      "usage": {
+        "n": 55,
+        "input_tokens": 34978,
+        "output_tokens": 31647
+      }
+    }
+  },
+  "formal_gate": "NOT_PASSED_SEU_SATURATION",
+  "raw_sha256": "26dc948aa0f7b0e8524a4bac72c986f0bcb07fa2ac5bccb6b9864fe851f018f6"
+}

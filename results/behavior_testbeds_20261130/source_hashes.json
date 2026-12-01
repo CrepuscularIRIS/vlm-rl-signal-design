@@ -1,0 +1,14 @@
+{
+  "formal_20261130/summary.json": "0612763ef1837ed83326422c1ea7f6f93a4716adddd6c80041ac15b460b174c1",
+  "hardzoom_20261130/summary.json": "41e8aa0a3cbc8b4bc99730dd539a933735926ab6ccc9d56852e68437c44480e4",
+  "v2_screen_20261130/api_run_20261130/summary.json": "8194008874ed0b472f5388553a3d4959ccaf9bc212ab09757c60c3d6cd806348",
+  "v2_strict_20261130/api_run_20261130/summary.json": "3395e0c989772460c847370641507f1cbc4d31d4cb09d683080f4511107881a8",
+  "v3_atomic_20261130/summary.json": "c5803eceaae3e1f026bb8818bcac453edb55b074f9808417836de443b7c54339",
+  "v4_selective_update_20261130/api_seu/summary.json": "e619963be402d1151ce011b20d2e7f2e9e3872efd9999863d5099d26d5f21f89",
+  "v3_atomic_20261130/reference_receipt.json": "5d17e6f6260f23768495baf6388e23522650b35efb09bbf763c761702982e526",
+  "v5_formal_candidate_20261130/candidate_receipt.json": "c64f8b4c80276f1c188d29a49295a3c5a71dd6ab6b06e74fa5c5dd2d08fd85d3",
+  "v5_formal_candidate_20261130/render_receipt.json": "895db563b2b7e4b31252ffb8566e3e028c9bb223a33606e5998de934c7a4cf42",
+  "v5_formal_candidate_20261130/freeze_status.json": "7f2f795c674feb9172aef7a432bce7e78c165de5f66479cce3a575b959071fa2",
+  "v5_formal_candidate_20261130/reference_dual_fallback_receipt.json": "bfcc048a9a44160c7e3b4c512342dd63afb6973c048a5d78b39e09a1cbfcdef6",
+  "v5_formal_candidate_20261130/reference_dual_fallback.jsonl": "0da935f462b09f376582f96d2e52687b71df6ce477ffb678d231a0500db43916"
+}

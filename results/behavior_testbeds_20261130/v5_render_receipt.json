@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "SEU": 43,
+    "dual": 50,
+    "fallback": 55
+  },
+  "unique_image_assets": 545,
+  "view_references": 694,
+  "panel_sha256": "c694738fa5920140c65b8be8cfbaf9aa573d3df7f258eab93295c49666b5af7e",
+  "reference_qualified": 0,
+  "formal_frozen": false,
+  "gpu_calls": 0,
+  "api_calls": 0
+}
