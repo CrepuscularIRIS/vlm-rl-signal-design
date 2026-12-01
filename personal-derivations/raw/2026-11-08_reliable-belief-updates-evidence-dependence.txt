@@ -1,0 +1,387 @@
+## 一、主线判断：观察一致性应该先被重构为“状态更新的可靠性问题”
+
+对于 DeepEyes、Mini-o3 这样的视觉 Agent，最值得研究的不是如何让连续几次回答保持一致，而是：Agent 每次获得新的视觉观察后，能否可靠地更新自己的信息状态，既保留已有的有效证据，又允许新证据推翻原来的错误判断。
+
+这比直接引入 LLM-as-Judge 更接近经典理论研究的思路。
+
+我们之前讨论的三个问题，现在可以明确各自的作用：
+
+- Credit Assignment： 哪一次状态转移应该获得多少信用？
+- Exploration： 下一次状态转移是否值得发生，应该获取什么信息？
+- Observation Consistency： 这次状态转移产生的新判断，是否受到实际视觉证据的支持？
+
+第三个问题很重要，因为前两个机制都隐含了一个假设：Agent 在新的 Observation 之后形成的状态，能够正确反映它已经获取的信息。
+
+如果这个假设不成立，模型可能探索得越来越多、局部 Advantage 越来越高，却逐渐偏离真实图像。
+
+### 先区分三个概念
+
+| 概念                              | 直观例子                  | 我们真正需要什么       |
+| ------------------------------- | --------------------- | -------------- |
+| 输出一致性（Consistency）              | 模型连续三次都说“数字是 8”       | 不能保证三次都正确      |
+| 视觉真实性（Grounding）                | 图像实际显示的是 3            | 判断需要受到图像约束     |
+| 状态更新可靠性（Reliable Belief Update） | 最初判断 8，放大后发现是 3，并修正答案 | 能依据新增证据改变原来的判断 |
+
+观察一致性不能被定义成“新旧答案越相同越好”。 否则，模型越坚持最初的幻觉，反而可能得到越高的一致性奖励。
+
+这一点也有新的实证提醒：ICML 2026 的 The Consistency Dilemma in LLMs 发现，模型生成与自我评价的一致性并不等于可靠性；在其研究的一个错误案例场景中，更高的一致性甚至与更容易受到错误影响相关。
+
+[image](https://www.google.com/s2/favicons?domain=https://proceedings.mlr.press\&sz=32)
+
+proceedings.mlr.press
+
+
+
+因此，我建议本阶段把研究对象明确为：
+
+\\[ \boxed{ \text{可靠的观察一致性} = \text{基于证据的状态更新与修正} } \\]
+
+这里的等号是研究定义，不是已经被证明的数学等价。
+
+下一步就可以逆向经典理论：哪些理论曾经解决过“如何根据不完美的新信息，可靠地修正已有认知”这个问题？
+
+## 二、第一条经典理论：POMDP / Bayesian Filtering——可靠性首先是状态估计问题
+
+最直接的理论祖先是 Kaelbling、Littman、Cassandra 的 Planning and Acting in Partially Observable Stochastic Domains（1998）。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+sciencedirect.com
+
+
+
+POMDP 最重要的思想不是“世界有很多状态”，而是：
+
+真实世界状态与 Agent 对世界的认识不是同一个东西。
+
+在静态视觉问答里，设 \\(z\\) 是真实场景，\\(o_t\\) 是第 \\(t\\) 次 Crop 得到的观察，\\(b_t(z)\\) 是 Agent 对场景的信念。
+
+理想情况下，其更新可以写成：
+
+\\[ b\_{t+1}(z) = \frac{P(o\_{t+1}\mid z,a_t,h_t)b_t(z)} {\sum\_{z'}P(o\_{t+1}\mid z',a_t,h_t)b_t(z')} \\]
+
+这里特别保留了历史 \\(h_t\\)，因为多次 Crop 可能高度相关。
+
+这一公式提供了一个重要的研究视角：
+
+每次 State Update 不应该是任意的文本生成，而应当能够解释为对已有信念的一次有证据依据的更新。
+
+但这不是说 VLM 内部真的维护了标准贝叶斯分布。它只是一个可以用于分析的规范模型。
+
+如果模型在三次观察后由“可能是 8”变成“应该是 3”，我们真正应该检查的是新证据是否支持这个变化，而不是变化本身是否违反了一致性。
+
+## 三、第二条经典理论：AGM Belief Revision——可靠的系统必须允许推翻自己
+
+这条线与 LLM Hallucination 的关系非常强。
+
+Alchourrón、Gärdenfors、Makinson 1985 年的 On the Logic of Theory Change: Partial Meet Contraction and Revision Functions，研究的是当新信息与已有信念冲突时，怎样合理地收缩、修正原有知识体系。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cambridge.org\&sz=32)
+
+cambridge.org
+
+
+
+它提出的研究思路可以概括为：不是要求知识永远不变，而是要求在接受新信息时，尽可能保留不需要改变的旧知识。
+
+这对应视觉 Agent 的一个理想行为：
+
+Observation 1
+
+看到模糊数字
+
+假设：8
+
+Observation 2
+
+局部放大后
+
+证据：3
+
+Revised State
+
+撤销旧假设
+
+判断：3
+
+这里的“修改答案”是正确行为。错误的是在没有足够证据的情况下任意修改，或者面对有效反证仍固守旧答案。
+
+AGM 因而提供了非常适合你们的一个区分：
+
+\\[ \text{Consistency}\neq\text{Unchanging Beliefs} \\]
+
+相反，可靠性应该同时包含“稳定”和“可修正”。
+
+不过，AGM 原本处理的是逻辑信念集合，不是带概率和噪声的图像观察。因此它适合帮助定义原则，不宜直接当成完整的视觉状态更新算法。
+
+## 四、第三条经典理论：Sensor Fusion / Data Incest——反复看到同一证据会造成虚假置信度
+
+这是我认为目前最值得深入的一条理论联系。
+
+你们的视觉 Agent 很容易出现这样的情形：
+
+第一次裁图看到某个数字，第二次在相同区域放大，第三次从历史文字中引用第一次的判断，第四次又对相同区域进行观察。
+
+Agent 可能感觉自己获得了四次支持，但其中很多信息具有相同来源。
+
+在传感器融合领域，这类信息被重复利用、导致估计过度自信的问题叫作 Data Incest 或 Double Counting。
+
+Krishnamurthy、Hoiles 等关于社交学习与信息融合的工作，以及更早的分布式贝叶斯估计研究，都专门讨论了如何根据依赖图避免重复计算信息。
+
+[image](https://www.google.com/s2/favicons?domain=https://bpb-us-w2.wpmucdn.com\&sz=32)
+
+bpb-us-w2.wpmucdn.com+1
+
+
+
+### 一个最简单的数学例子
+
+设模型在判断两个候选答案 \\(H_1,H_0\\)。
+
+如果一条证据 \\(o\\) 的似然比为：
+
+\\[ \Lambda(o)=\frac{P(o\mid H_1)}{P(o\mid H_0)} \\]
+
+假设它提供了 \\(\Lambda(o)=3\\) 的支持，那么正确使用一次时，后验赔率是先验赔率的 3 倍。
+
+但如果 Agent 把同一份证据错误地当作三条条件独立的证据，就会得到：
+
+\\[ \Lambda\_{\mathrm{wrong}}=3^3=27 \\]
+
+信息没有真正增加，置信度却被人为放大了。
+
+这意味着多轮视觉 Agent 中可能存在一种非常具体的幻觉形成机制：
+
+观察与历史文本反复引用同一信息，让模型将“重复确认”误认为“新的独立证据”。
+
+对真正重叠但不完全相同的 Crop，信息增益可以表示为：
+
+\\[ I(z;o\_{t+1}\mid o_1,\ldots,o_t) \\]
+
+而不是仅看：
+
+\\[ I(z;o\_{t+1}) \\]
+
+前者关心的是：在已经知道过去观察的情况下，新观察还能额外提供多少信息。
+
+这也能解释你之前的依赖图为什么可能具有价值：它不仅可以服务于 Credit Assignment，还能帮助识别不同 Observation 之间的证据依赖，避免重复累计。
+
+有一个重要边界：若 Agent 已拥有完整高分辨率原图，且 Crop 是该原图的确定性变换，那么 Crop 不会给理想观察者增加新的 Shannon 信息；但实际 VLM 可能只访问过降采样图像或有损视觉表示，所以高分辨率 Crop 仍然可能增加模型实际可利用的信息。
+
+因此，不能把“来自同一张图”简单等同于“没有任何新信息”。
+
+## 五、第四条经典理论：SLAM / Factor Graph——怎样不用 Judge 检查部分观察一致性？
+
+机器人领域的 SLAM 很值得参考。
+
+它长期研究如何把不同时间、不同位置获取的局部观察组合成同一个可信的环境表示。
+
+推荐 Factor Graphs for Robot Perception（Dellaert & Kaess，2017）。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.cs.cmu.edu\&sz=32)
+
+cs.cmu.edu
+
+
+
+在 SLAM 中，核心问题之一是 Data Association：不同时间观察到的对象是否是同一个现实对象？它们之间的几何关系能否相互满足？
+
+对视觉 Agent 来说，你们已经拥有一些天然的结构化信息：
+
+| 可获取信息                | 可以检查什么        | 是否需要 LLM Judge     |
+| -------------------- | ------------- | ------------------ |
+| 原图 ID、Observation ID | 是否引用了正确的观察来源  | 不需要                |
+| Crop 归一化坐标           | 是否指向原图中的有效区域  | 不需要                |
+| Crop 之间的空间变换         | 不同视图是否覆盖同一个区域 | 不需要                |
+| 文本中的对象与关系描述          | 声称的事实是否与像素吻合  | 通常需要感知模型或标注支持      |
+| 最终答案引用的 Observation  | 引用链是否存在、是否可追溯 | 结构可验证，语义支持不能仅靠引用验证 |
+
+这对应一条非常实用的理论边界：
+
+结构与几何的一致性，可能通过确定性约束检查；视觉语义的真实性，则仍然需要可靠的感知证据。
+
+例如，工具协议里明明记录了 Crop 来自左上角，但模型在文本中称它是右下角，这种错误并不需要再调用一个大型 Judge 才能发现。
+
+但如果模型说 Crop 中有三只鸟，而实际只有两只，坐标正确并不能证明语义正确。
+
+最近的 PerceptRL（2026 年 10 月）已经报告了视觉工具使用中的 coordinate drift，并采用空间操作纠正与 grounding-aware process reward 进行缓解。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+&#x20;因此坐标一致性不是尚未被探索的全新问题，不过它是一类能够相对明确验证的失效模式。
+
+
+
+## 六、第五条经典理论：Sequential Testing / Selective Prediction——可靠性还包括知道何时不能下结论
+
+这条线把 Observation Consistency 与前面的 Exploration 连接起来。
+
+Wald 的 Sequential Probability Ratio Test（SPRT，1945）研究如何在逐步获得信息时，根据证据积累决定继续观察还是停止。
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+pmc.ncbi.nlm.nih.gov
+
+
+
+它的基本想法是：
+
+\\[ L_t = \log \frac{P(o\_{1:t}\mid H_1)} {P(o\_{1:t}\mid H_0)} \\]
+
+当证据足够支持某个假设时停止；否则继续获取信息。
+
+这和你之前讨论的“模型应该有一定猜测能力，但不能一直探索”直接相关。
+
+不过，SPRT 的经典最优性结论依赖其观测模型与统计条件。VLM 主动选择的 Crop 高度相关，不能简单把每次工具调用当作独立样本，再直接套用原始阈值保证。
+
+另外，选择性预测（Selective Prediction）提供了一个补充视角：当证据不足时，系统可以选择继续获取信息或承认不确定，而不是必须猜一个答案。Chow 1970 年的 Reject Option 理论就是其经典源头。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.jmlr.org\&sz=32)
+
+jmlr.org
+
+
+
+这一点尤其值得重视，因为 2026 年发表于 Nature 的 Evaluating large language models for accuracy incentivizes hallucinations 明确分析了准确率式评价为何会激励缺乏根据的猜测。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+nature.com
+
+
+
+但它也有边界：如果原任务强制输出答案，新增弃答选项或弃答奖励就可能改变优化目标。不能把这一改变说成经典 PBRS 自动保证的策略不变性。
+
+## 七、将这些理论串联：从可信证据到状态，再到探索和信用
+
+现在可以尝试一个更统一的抽象，但还不需要提出新算法。
+
+定义 Agent 在第 \\(t\\) 步维护的概念性状态：
+
+\\[ M_t=(E_t,B_t,C_t) \\]
+
+其中：
+
+- \\(E_t\\)：已获取的视觉证据及其来源、坐标和依赖关系。
+- \\(B_t\\)：模型对任务相关事实的当前信念。
+- \\(C_t\\)：由这些证据产生的声明、假设及其修正历史。
+
+这里不是要求实现一个新的神经网络架构，而是在分析层明确每次工具观察究竟改变了什么。
+
+Exploration
+
+选择值得获取的新证据
+
+Value of Information / Metareasoning
+
+Observation
+
+获得 Crop，并明确它的来源与依赖
+
+Provenance / Factor Graph / Data Fusion
+
+Reliable State Update
+
+保留有效信息，修正不再成立的判断
+
+POMDP / Bayesian Filtering / Belief Revision
+
+Credit Assignment
+
+估计这次状态更新是否改善了最终决策
+
+GAE / Return Decomposition / Counterfactual Credit
+
+这里出现了一个值得记录的关系：
+
+\\[ \text{工具动作} \rightarrow \text{新证据} \rightarrow \text{信念更新} \rightarrow \text{决策改进} \\]
+
+Credit Assignment 可以研究最后一步的贡献；Exploration 决定第一步；Observation Consistency 则约束中间两步。
+
+这也让我们理解到，如果 Credit Assignment 只根据模型自己声称的信念变化来计算奖励，却不区分真实的新证据和重复引用的旧证据，那么错误的状态更新可能被当作有效进展。
+
+但这仍然是一个待验证的因果假设，不是说所有 GAE 或 Group Advantage 都存在这个问题。
+
+## 八、再回到 PBRS：这个角度究竟提供什么？
+
+PBRS 在这里仍然很有意义，但不应该过早把 Observation Consistency 写成一个附加奖励。
+
+假设将可靠性、决策价值等信息压缩成一个历史状态势函数 \\(\Phi(M_t)\\)，那么可以讨论：
+
+\\[ F_t = \gamma\Phi(M\_{t+1})-\Phi(M_t) \\]
+
+这给了我们一个熟悉的数学形式。但有两个不能跳过的条件。
+
+第一，势函数的定义要与状态、时间和终止边界一致；只有满足相应条件，才能继承经典 policy invariance 结论。
+
+第二，PBRS 的策略不变性并不证明 \\(\Phi\\) 对视觉证据的判断正确。 即便势函数错误，也可能保持原任务的最优策略集合；它无法单独保证观察可靠性。
+
+尤其当原始任务 Reward 只评价最终答案时，严格保持这一最优策略集合，并不能自动使“证据更可靠但最终答案相同”的轨迹在真实回报上更优。
+
+所以我们应该先区分两个研究目标：
+
+| 目标                             | 是否属于当前 PBRS 的自然范围        |
+| ------------------------------ | ------------------------ |
+| 在不改变最终答案目标的前提下，使训练更容易利用可靠的状态信息 | 可以探索 PBRS、价值估计和信用分配      |
+| 让模型即使最终答案正确，也必须因为中间观察不可靠而受到惩罚  | 通常意味着引入新的任务偏好，不能直接声称策略不变 |
+
+这是后续能否建立一个漂亮理论结果的关键分界线。
+
+## 九、你提到的 ResearchStudio 类比，可以怎样理解？
+
+我认为这里的关联不是“创新就是幻觉”，而是：
+
+创新允许提出尚未被证实的假设；可靠性来自假设与证据之间可检查、可修正、可证伪的关系。
+
+ResearchStudio 式 ideation 工作流可以视为“生成候选想法 → 检索外部证据 → 检查碰撞与反例 → 修正或否定”的过程。
+
+视觉 Agent 也可以进行类似的区分：
+
+| Research Ideation | Visual Agent     |
+| ----------------- | ---------------- |
+| 提出一个尚未证明的想法       | 猜测某个物体或答案        |
+| 查找支持和反对的文献        | 选择视觉区域获取新证据      |
+| 识别重复、相关或不可靠来源     | 区分重复 Crop、引用和新观察 |
+| 发现反例，修正假设         | 新图像证据推翻旧判断       |
+| 没有充分证据时保留不确定性     | 继续观察，或在允许时承认不确定  |
+
+关键在于：允许 Hypothesis 存在，但不要自动把 Hypothesis 当成 Observation Fact。
+
+这个区分可能比直接训练一个 Judge 判断“是否幻觉”更容易形成清晰的理论问题。
+
+## 十、下一阶段最能改变判断的证据
+
+我建议先不讨论网络架构、Reward 或新算法，而是设计四种诊断情形。它们能够帮助判断究竟哪种可靠性失败最突出。
+
+| 诊断                      | 要观察什么            | 对应理论                       |
+| ----------------------- | ---------------- | -------------------------- |
+| 重复同一个 Crop，不增加新像素       | 模型的置信度是否不断提高？    | Data Incest / 信息依赖         |
+| 对同一区域使用不同的合法裁图参数        | 相同视觉事实是否得到相容的解释？ | Factor Graph / 观察变换        |
+| 提供足以推翻旧判断的清晰新证据         | 模型能否修正答案？        | AGM / Bayesian Update      |
+| 移除模型声称使用的历史 Observation | 答案是否确实依赖该证据？     | Provenance / Causal Credit |
+
+其中最有力的反例是：一个模型完全不维护显式状态图，却已经能够在多轮 crop 中正确保留、修正和使用历史证据。如果这种模型在控制实验下没有明显的重复计数或状态漂移问题，那么复杂的状态一致性机制可能并不值得引入。
+
+反过来，如果重复视觉证据会系统性制造虚假自信，或者旧的错误文本会覆盖新的清晰像素，那么可靠状态更新就可能是一个真正限制 Agentic RL 的问题。
+
+## 最后：目前可以固定的理论路线
+
+在我们已讨论的三个问题中，我会把 Observation Consistency 的理论联系按重要程度这样排序：
+
+| 优先级 | 经典理论                                      | 它提供的核心理解                |
+| --- | ----------------------------------------- | ----------------------- |
+| 1   | POMDP + Bayesian Filtering                | 观察是一种信息输入，状态应通过证据更新     |
+| 2   | AGM Belief Revision                       | 可靠性既要求稳定，也要求能根据反证修正     |
+| 3   | Sensor Fusion / Data Incest               | 重复或相关证据不能当成独立信息反复累计     |
+| 4   | Factor Graph / SLAM                       | 跨观察关系可以部分由结构、来源与几何约束验证  |
+| 5   | Sequential Testing / Selective Prediction | 应在证据、错误风险与观察成本之间选择继续或停止 |
+
+其中最值得优先沿着论文式推导深入的，是 POMDP + Data Incest + Belief Revision 这一组。
+
+因为它们共同提出了一个比“让模型不要幻觉”更具体的问题：
+
+在连续视觉观察中，如何区分真正新增的信息、重复使用的证据，以及需要撤销的旧判断，使 Agent 的状态更新具有可信的依据？
+
+这只是问题抽象阶段，但已经有可能把 Observation Consistency 从泛泛的 LLM Hallucination，转化为一个可以分析假设、构造反例、寻找数学不变性和设计可验证实验的强化学习研究问题。

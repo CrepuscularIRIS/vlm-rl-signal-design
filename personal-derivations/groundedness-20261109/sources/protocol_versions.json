@@ -1,0 +1,22 @@
+[
+  {
+    "path": "[private-home]/Supermimic/repos/_gh/open-scientist/skills/soundness-gate/SKILL.md",
+    "sha256": "1b889a12629b4fc25d9bfc8011f5d84e3c429d99a5b21416755caa911237da07",
+    "bytes": 6677
+  },
+  {
+    "path": "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "sha256": "1ff3e6e043bfc0ebf0df54c55d202caadf15ff11ccde25ab0db5e3acd92caa15",
+    "bytes": 8393
+  },
+  {
+    "path": "[private-home]/Supermimic/.open-scientist/model_routing.md",
+    "sha256": "e2adbf7781866123a3675dde50aae243dd4e09a640c2efb44e02b78596461e9a",
+    "bytes": 2041
+  },
+  {
+    "path": "[private-home]/Supermimic/repos/_gh/open-scientist/skills/idea-spark/SKILL.md",
+    "sha256": "0ef61ee487fcb66f58ce7d25d2c713fe9cd30d5d48610ca3b46e3fdfb0f1b040",
+    "bytes": 12132
+  }
+]

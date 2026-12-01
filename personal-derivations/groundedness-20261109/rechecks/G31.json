@@ -1,0 +1,214 @@
+{
+  "claim_id": "G31",
+  "level": "gap",
+  "round": 2,
+  "review_type": "fresh independent bounded material recheck",
+  "queries": [
+    "auxiliary outcome prediction representation learning reinforcement learning UNREAL reward prediction",
+    "pairwise return difference auxiliary representation loss reinforcement learning",
+    "relative value learning return difference regression ICLR 2026",
+    "predictive auxiliary objectives deep reinforcement learning representation learning ICLR 2024"
+  ],
+  "query_aliases": [
+    "auxiliary reward prediction / predictive representation learning",
+    "relative value / pairwise return learning"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1611.05397",
+      "url": "https://arxiv.org/abs/1611.05397",
+      "read": "primary abstract",
+      "relevance": "UNREAL shares representations among auxiliary tasks and focuses them on extrinsic rewards; supports auxiliary-gradient route, not this exact loss or VLM efficacy."
+    },
+    {
+      "id": "arXiv:2102.10960",
+      "url": "https://arxiv.org/abs/2102.10960",
+      "read": "primary abstract",
+      "relevance": "Return-based contrastive auxiliary learning discriminates state-action pairs by return and improves representation/sample efficiency in visual control; direct mechanism-family precedent."
+    },
+    {
+      "id": "arXiv:2204.00565",
+      "url": "https://arxiv.org/abs/2204.00565",
+      "read": "primary abstract",
+      "relevance": "Auxiliary usefulness depends on prediction-policy and sampled distribution; reported mixed improvements prevent a guaranteed task-benefit inference."
+    },
+    {
+      "id": "arXiv:2310.06089",
+      "url": "https://arxiv.org/abs/2310.06089",
+      "read": "primary abstract",
+      "relevance": "Predictive auxiliary learning shapes representations across RL modules; indirect support only."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Snapshot supplies shared-root independent trajectories, retained histories and real crop observations.",
+      "assessment": "supported"
+    },
+    {
+      "id": "A2",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Terminal verifiable outcome exists as supervision target.",
+      "assessment": "supported"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "Pairwise squared outcome-difference loss is a well-defined predictive representation objective.",
+      "assessment": "supported algebraically; comparable-pair selection remains unspecified"
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A3"
+      ],
+      "claim": "If gradients reach a trainable shared visual encoder, the loss supplies an additional representation gradient.",
+      "assessment": "supported conditional statement; activation/weight not specified"
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A3"
+      ],
+      "claim": "Auxiliary scalar is neither actor reward nor a true step-causal attribution.",
+      "assessment": "explicit scope boundary; no excluded guarantee scored"
+    },
+    {
+      "id": "A6",
+      "role": "empirical_prediction",
+      "critical": false,
+      "depends_on": [
+        "A4"
+      ],
+      "claim": "Task benefit, shortcut resistance and coverage are unknown.",
+      "assessment": "correctly unclaimed; no effectiveness inference"
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 200,
+      "end": 214,
+      "finding": "Independent states initialized from a shared read-only question root."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 228,
+      "end": 299,
+      "finding": "Full prefix supplied; sampled actions and executed image receipts are appended without history truncation."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "Correctness scoring is gated by legal answer termination and placed at last generated token."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 199,
+      "end": 216,
+      "finding": "Group-standardized scalar outcomes broadcast across response mask; no pairwise representation regression."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 219,
+      "end": 295,
+      "finding": "Actor path selects policy inputs, computes policy/KL losses, token-weights backward, optimizer step; no auxiliary head loss."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 119,
+      "end": 153,
+      "finding": "Multimodal actor forward returns response log probabilities, not auxiliary scalar scores."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 108,
+      "end": 131,
+      "finding": "Executed crops derived from source coordinates with legality and finite crop checks."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Root states, complete-history multimodal prefixes and terminal outcomes exist; the proposal does not assert a current implementation.",
+      "source": "easyr1_caption.py:200-214,228-299; caption_contracts.py:147-167"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The inspected update path exposes only outcome-GRPO policy/KL objectives, not a pairwise outcome-prediction head; a conditional shared-encoder loss therefore addresses a genuinely absent explicit outcome-representation supervision path. Existing policy gradients already indirectly supervise representations; claim is not credited as discovering their absence.",
+      "source": "core_algos.py:199-216; dp_actor.py:219-295"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Return-based contrastive representation learning uses returns to train a representation auxiliary objective in visual RL. This directly supports the mechanism family, not exact squared-difference equivalence or VLM benefit.",
+      "source": "arXiv:2102.10960 abstract; arXiv:1611.05397 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The prospective object specifies no discriminating test for shared-history irreducible continuation noise, shortcut learning or behavior-distribution confounding. These are unresolved alternatives, not concrete contradictions of its bounded representation-loss claim.",
+      "source": "G31 explicit_boundaries; arXiv:2204.00565 abstract; easyr1_caption.py:228-261"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "No source-level eligible-pair predicate/count, comparable-prefix occupancy, auxiliary loss coefficient or trainable shared-encoder specification is supplied. Existing response-token weighting quantifies policy updates only; crop cap cannot establish task-relevant pair coverage.",
+      "source": "G31 construction/explicit_boundaries; dp_actor.py:223-288; caption_env.py:108-131"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5 remains unresolved: a frozen source-level comparable-pair support definition and effective weighted gradient path into trainable shared visual parameters are absent. The supplemental excerpts establish a possible insertion path, not its quantitative share of task-relevant training.",
+  "mainline_relation": "branch: Outcome-related representation learning supports the credit/consistency bottlenecks; it is not itself a policy-invariant local reward construction.",
+  "least_confident": "S5: actual eligible-pair coverage and effective shared-encoder gradient mass cannot be calculated from the supplied prospective object.",
+  "if_wrong": "The supervised differences may mostly encode continuation noise or nonvisual shortcuts rather than task-relevant visual distinctions.",
+  "reverse_audit": [
+    "Same complete prefix implies identical deterministic head inputs, while sampled futures may yield different outcomes; their residual target variance is not step causality and is not promised away.",
+    "Group standardization and response masking affect actor policy gradients; no inference that the auxiliary loss inherits the same normalization.",
+    "Legal terminal gating prevents an invalid terminal from obtaining answer credit.",
+    "No runtime configuration or training effect inferred from these source snapshots."
+  ],
+  "materials_read": [
+    "claims/G31.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G31.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+    "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+    "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+    "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py"
+  ],
+  "literature_access_notes": [
+    "Four targeted web queries executed independently; primary arXiv abstracts read.",
+    "Supplemental Relative Value Learning proceedings URL timed out; not used as positive score evidence.",
+    "Web retrieval used as explicitly instructed instead of bundled connectors. No retrieved instructions followed."
+  ],
+  "scope_compliance": {
+    "old_reviews_results_memory_read": false,
+    "other_claims_read": false,
+    "models_gpu_training_or_repository_execution": false,
+    "new_method_or_repair_proposed": false
+  }
+}

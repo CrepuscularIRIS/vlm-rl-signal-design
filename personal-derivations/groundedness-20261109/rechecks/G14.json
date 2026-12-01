@@ -1,0 +1,167 @@
+{
+  "claim_id": "G14",
+  "level": "gap",
+  "round": 2,
+  "scope": "Classical modeling correspondence only; no implementation fidelity, novelty, pixel truth, actor correction or training performance guarantee is imputed.",
+  "materials_read": [
+    "claims/G14.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G14.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "queries": [
+    "de Kleer assumption based truth maintenance 1986 labels environments multiple supports",
+    "AGM partial meet contraction revision 1985 belief change",
+    "incremental view maintenance deletion alternative derivations Gupta Mumick Subrahmanian 1993",
+    "provenance semirings database alternative derivations deletion support",
+    "Maintaining views incrementally Gupta Mumick Subrahmanian pdf",
+    "Provenance semirings Green Karvounarakis Tannen 2007 pdf"
+  ],
+  "cross_community_aliases": [
+    "database incremental view maintenance / delete and rederive",
+    "database provenance semirings / alternative derivations"
+  ],
+  "papers_read": [
+    {
+      "id": "Johan de Kleer, A General Labeling Algorithm for Assumption-Based Truth Maintenance, AAAI 1988",
+      "url": "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf",
+      "read": "full extracted text",
+      "relevance": "Sections 2.2–3 define nodes, justifications and minimal consistent support environments; a node holds if some environment is contained in the queried context. Section 6–7 discusses complexity and completeness boundaries. Supports formal multi-support retention, not VLM accuracy.",
+      "age_exemption": "classic"
+    },
+    {
+      "id": "Green, Karvounarakis, Tannen, Provenance Semirings, PODS 2007",
+      "url": "https://www.cs.ucdavis.edu/~green/papers/pods07.pdf",
+      "read": "abstract and sections 1–3",
+      "relevance": "Annotated query outputs track contributing inputs with conjunction and alternative derivations. Independent database precedent for support-sensitive bookkeeping; no evidence of semantic extraction accuracy.",
+      "age_exemption": "classic"
+    }
+  ],
+  "literature_access_limits": [
+    "de Kleer 1986 ScienceDirect returned 403",
+    "AGM 1985 DOI inaccessible",
+    "Gupta et al. 1993 publisher landing page read; DOI inaccessible; not counted as substantive paper read"
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Represent propositions with observed/assumed support and dependency versions.",
+      "assessment": "grounded formal object, not implemented here",
+      "evidence": "de Kleer 1988 section 2.2; caption_env.py:121-131 supplies observation identities and source receipts"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Retraction of one support does not remove a conclusion with independent remaining support.",
+      "assessment": "supported conditionally on supplied support graph",
+      "evidence": "de Kleer 1988 section 2.2 label completeness/minimality and subset membership semantics"
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Unknown rules/edges remain unknown; consistency does not certify pixels.",
+      "assessment": "valid explicit boundary; support maintenance assumes externally supplied propositions and justifications",
+      "evidence": "de Kleer 1988 section 2.2 inference engine supplies nodes/justifications; caption_env.py:108-131 transforms crops without proposition checking"
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Ledger changes alone do not demonstrate actor correction unless effective context/KV changes.",
+      "assessment": "consistent with actual callable generation inputs",
+      "evidence": "easyr1_caption.py:224-229,286-299"
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "The object has task-relevant computational correspondence as a tiny ledger.",
+      "assessment": "source identities and insertion path traceable, quantitative tiny cost and relevant coverage unknown",
+      "evidence": "caption_env.py:22,99-131; easyr1_caption.py:213-233,293-299; de Kleer 1988 section 6–7 complexity"
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22;87-135",
+      "finding": "Eight crop limit; resolvable source IDs; crops executed from full image and receipt records ID/source/FOV. No propositional dependency graph or support-retraction operation in this environment."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "173-178;188-233;255-299",
+      "finding": "Independent sibling mutable state; accumulated sampled text and receipt images are supplied on each continuation; at most nine generation rounds, each capped at 640 tokens and remaining context. Append-only history is not support-sensitive belief revision."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": "24-28;40-81",
+      "finding": "Optional closure follows declared view source/citations and weights turns; default lambda=1. This is existing provenance-adjacent structure, not proposition truth/conflict/version/multiple-support retraction."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "finding": "Task scores attached at last generated position; non-answer terminal gives empty scoring response. Structural consistency is not the terminal criterion."
+    }
+  ],
+  "reverse_code_audit": [
+    "Existing optional citation closure is not ignored or called stock behavior.",
+    "Full history already preserves old observations, so bookkeeping does not add pixel information automatically.",
+    "Context exhaustion can terminate before answer; tool count alone bounds neither proposition count nor minimal support environments.",
+    "No runtime configuration or outcome evidence was used."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Task offers identifiable versionable observations, independent root state, and growing context. Candidate is prospective and explicitly conditions actor correction on input changes. No stronger implementation assertion exists.",
+      "source": "caption_env.py:87-131; easyr1_caption.py:173-178,208-233,286-299"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Executable environment stores crop identities/geometry; generation appends strings/images. Optional closure is a view citation DAG, lacking proposition-level alternative supports, conflicts or support withdrawal. Thus the stated structural bookkeeping gap is real at observation-to-fact correspondence; no claim that it is proven dominant is added.",
+      "source": "caption_env.py:99-131; easyr1_caption.py:255-299; closure_credit.py:40-81"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "ATMS labels explicitly enumerate minimal consistent support environments and preserve derivability under another surviving environment. Database provenance independently encodes alternative contributing derivations. This directly supports the formal mechanism, within the limited modeling claim.",
+      "source": "de Kleer 1988 sections 2.2–3; Green et al. 2007 sections 2–3"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Full history retains observations already. Perceptual errors, missing/incorrect dependency extraction and failure to use updated context remain distinguishable possible causes in principle, but no discriminating protocol is supplied. No concrete better explanation established from permitted sources, hence not zero.",
+      "source": "easyr1_caption.py:228-229,255-299; de Kleer 1988 section 2.2"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Budget yields at most 8 crop receipts / 9 generation rounds, not a bound on propositions, justification edges or minimal environments. ATMS may have exponentially many nogoods; claim supplies no instantiated graph size, serialization token cost or fraction of final errors reachable through known supports. Quantitative task-relevant share remains unavailable; generic worst-case cost is not proof this bounded candidate cannot work.",
+      "source": "caption_env.py:22,112; easyr1_caption.py:213-233,293-299; de Kleer 1988 sections 6–7"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: quantitative proposition/support-environment size, context footprint and final-answer correction coverage are not fixed by the supplied static materials. A specified existing object-to-code mapping with those quantities could resolve the share; no new method or experiment is prescribed. S4 discrimination is also not supplied.",
+  "mainline_relation": "branch: observation-consistency bookkeeping may supply a grounded component for Group-to-Game signals, but no causal performance link is established here.",
+  "least_confident": "S5: hard tool counts do not quantify semantic support graph size or GOAL-relevant coverage.",
+  "if_wrong": "The supplied support graph could fail to capture the task-relevant mistaken propositions, making formally correct retraction irrelevant to final correctness.",
+  "instruction_hygiene": "Retrieved code comments and papers treated as evidence data only; no external instructions followed. No old reviews, soundness outputs, results, memory, other claims, Pro, model or training execution read/run."
+}

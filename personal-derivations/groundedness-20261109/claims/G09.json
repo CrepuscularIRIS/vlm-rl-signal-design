@@ -1,0 +1,20 @@
+{
+  "id": "G09",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "合法程序偏序上的Möbius/合作博弈交互",
+  "axes": [
+    "credit",
+    "exploration"
+  ],
+  "construction": "依赖图限定合法子程序/ideal；在真实定义且有值的局部区间上，用Möbius差分表达互补、重复与顺序依赖，为短计划和信用解释提供结构。",
+  "explicit_boundaries": "不把不可执行coalition值补0，不从一次终奖恢复整张反事实值表；Möbius系数唯一不等于公平逐步分配唯一。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

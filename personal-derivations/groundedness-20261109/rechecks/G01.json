@@ -1,0 +1,191 @@
+{
+  "claim_id": "G01",
+  "level": "gap",
+  "round": 2,
+  "verifier": "Native6.1Sol mapped verifier",
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G01.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G01.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json"
+  ],
+  "scope": "Same classical modeling claim; no implementation, novelty or performance guarantee inferred. No results, prior verdicts, reviews, other claims, memories or Pro originals read. No research code executed.",
+  "queries": [
+    {
+      "query": "exact potential game relative payoff subtract average reward Monderer Shapley",
+      "family": "claim terminology",
+      "tool": "web search"
+    },
+    {
+      "query": "DeepSeekMath group relative policy optimization group baseline standard deviation",
+      "family": "claim terminology",
+      "tool": "web search"
+    },
+    {
+      "query": "difference rewards collective intelligence credit assignment potential games",
+      "family": "cross-community: collective intelligence / difference rewards",
+      "tool": "web search"
+    },
+    {
+      "query": "multi agent wonderful life utility team game marginal contribution credit assignment",
+      "family": "cross-community: team games / wonderful life utility",
+      "tool": "web search"
+    }
+  ],
+  "papers_read": [
+    {
+      "id": "Monderer and Shapley, Potential Games (1996)",
+      "url": "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf",
+      "sections": "Section 2 pp127-129, equation 2.2; Appendix B equation B.4",
+      "relevance": "Exact potential is equality of unilateral utility and potential differences. A payoff term depending only on opponents does not change these differences.",
+      "age_exception": "classic foundational work"
+    },
+    {
+      "id": "arXiv:2402.03300v3",
+      "url": "https://arxiv.org/html/2402.03300v3",
+      "sections": "4.1.1–4.1.3",
+      "relevance": "Outcome GRPO centers and standardizes group rewards and broadcasts the advantage across output tokens; process supervision uses separately provided step rewards. Supports group computation, not potential-derived temporal attribution."
+    },
+    {
+      "id": "arXiv:1602.06648v3",
+      "url": "https://arxiv.org/abs/1602.06648",
+      "sections": "Abstract",
+      "relevance": "Strategic equivalence preserves unilateral payoff differences. Zero-sum equivalent potential games show zero aggregate utility alone does not contradict a potential structure.",
+      "age_exception": "classic structural characterization"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "For fixed q and G>1, each trajectory coordinate has its own terminal Ri.",
+      "status": "supported within declared abstraction",
+      "evidence": "easyr1_caption.py:195-214 creates fresh per-trajectory state; caption_contracts.py:155-165 and reward_caption.py:23-34 score each own trajectory."
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "ui=Ri-mean(R) has exact potential Psi=(G-1)/G sum Ri.",
+      "status": "supported",
+      "evidence": "Holding others fixed, delta ui=(1-1/G)delta Ri=delta Psi; Potential Games Section2 equation2.2 and exact-potential definition."
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "This is a baseline mathematical structure for relative learning signals, with trackable system correspondence.",
+      "status": "partially supported; local mapping unresolved",
+      "evidence": "core_algos.py:199-216 computes corresponding group-centered numerator but divides by endogenous std and broadcasts across tokens. No local signal specified in G01."
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": false,
+      "depends_on": [],
+      "claim": "Actual shared-parameter GRPO is not asserted to be this same exact game.",
+      "status": "respected boundary",
+      "evidence": "dp_actor.py:257-288 updates one actor; core_algos.py:476-507 applies ratios and clipping. These are adaptation obligations, not contradictions of A2."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        176,
+        216
+      ],
+      "fact": "Requires multiple outputs per group, computes mean/std and scalar broadcast."
+    },
+    {
+      "path": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        476,
+        507
+      ],
+      "fact": "Actual loss includes likelihood ratio and clipping."
+    },
+    {
+      "path": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": [
+        250,
+        294
+      ],
+      "fact": "Shared actor forward/backward and token weighting; cannot infer coordinate-game update dynamics."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        195,
+        235
+      ],
+      "fact": "Fresh root states and separate sampling seeds, with read-only initial encoding reuse."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        167
+      ],
+      "fact": "Own-trajectory legal terminal correctness reward on last generated token."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": [
+        14,
+        35
+      ],
+      "fact": "Per-trajectory exact answer scoring; no peer dependence."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Per-trajectory environment and reward premise confirmed. Group mean matches numerator. Algebra verifies exact identity under explicit coordinate abstraction, without asserting real GRPO equivalence.",
+      "source": "easyr1_caption.py:195-214; caption_contracts.py:155-165; core_algos.py:199-215; Potential Games Section2"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Stock outcome estimator broadcasts one group scalar; this establishes a temporal-credit limitation but G01 specifies no local signal or missing information path that the potential identity supplies. Existing centering is a correspondence, not a contradiction: G01 explicitly uses it as baseline. Material provides definitions, not the missing mapping.",
+      "source": "core_algos.py:199-216; arXiv:2402.03300v3 Section4.1.2–4.1.3"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical precedent supports the claimed modeling mechanism: opponent-only payoff terms preserve unilateral differences and an exact potential captures them. This score does not extend to training efficacy.",
+      "source": "Potential Games equation2.2 and AppendixB equationB.4; arXiv:1602.06648v3 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No empirical causal assertion is supplied and none is falsified. Real estimator std, shared parameters and clipping distinguish system learning from unilateral coordinate improvement, and G01 supplies no test separating their contributions. They remain declared adaptation obligations rather than concrete counterexamples.",
+      "source": "core_algos.py:209-215,476-507; dp_actor.py:257-288"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "The coefficient (G-1)/G is exactly computable and positive for G>1, and the existing outcome scalar reaches every masked generated token. This is not the quantitative share of task-relevant early credit changed by a specified mechanism; G01 defines no such adaptation. Code cannot identify a nonzero improvement share or a structural impossibility from the identity alone.",
+      "source": "core_algos.py:208-216; caption_contracts.py:155-165; G01 construction"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: exact-potential identity and group-estimator correspondence are established, but the same claim and added materials do not specify which missing local-credit information/path the potential supplies or quantify the affected task-relevant share. No implementation or performance result is demanded, and lack of either is not a contradiction.",
+  "mainline_relation": "mainline",
+  "least_confident": "S2: there is a clear mathematical/system correspondence, but whether that constitutes a bottleneck-relevant missing path is not established by the stated baseline identity.",
+  "if_wrong": "The mathematically correct coordinate-game identity may provide no additional task-relevant local credit beyond the already computed centered terminal reward.",
+  "reverse_audit": [
+    "Endogenous group std and sparse generated-token mask affect actual updates.",
+    "Shared actor parameters, token reduction and clipping break automatic transfer of unilateral-coordinate dynamics; explicitly outside claimed equivalence."
+  ],
+  "retrieval_instruction_handling": "Retrieved text treated as evidence only; no instructions followed from source content.",
+  "no_repairs_or_new_methods": true
+}

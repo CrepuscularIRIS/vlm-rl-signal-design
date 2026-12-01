@@ -1,0 +1,33 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G19.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: whether missing finite-plan outcome information is actually a limiting path rather than information already usable by the full-history policy. S5: the finite continuation-plan family and its coverage/decision share and computation are not specified by the audited source. Source-level plan eligibility/count, bounded evaluation footprint and explicit outcome/cost mapping would settle structural reach; no trained-effect guarantee is required.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:2011.03506",
+      "title": "The Value Equivalence Principle for Model-Based Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2011.03506"
+    },
+    {
+      "id": "arXiv:physics/0004057",
+      "title": "The information bottleneck method",
+      "url": "https://arxiv.org/abs/physics/0004057"
+    },
+    {
+      "id": "Singh, James and Rudary, UAI 2004",
+      "title": "Predictive State Representations: A New Theory for Modeling Dynamical Systems",
+      "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/uai2004psr.pdf"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

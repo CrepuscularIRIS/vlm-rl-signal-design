@@ -1,0 +1,49 @@
+{
+  "claim_id": "G06",
+  "level": "gap",
+  "scope": "Classical prospective modeling object; no implemented-performance or unbiased-local-gradient guarantee is attributed to this claim.",
+  "connector_substitution": "Used web search and primary arXiv/author pages instead of bundled arXiv/local/OpenReview scripts, as assigned. Four independent queries; queries 3 and 4 use probability and reward-transformation aliases. No Semantic Scholar or project results consulted.",
+  "queries": [
+    {"query":"RUDDER return decomposition reward redistribution correction reward policy gradient","community":"claim terminology"},
+    {"query":"RUDDER lessons replay return equivalent decision processes expected future reward zero","community":"claim terminology"},
+    {"query":"temporal credit assignment martingale differences return prediction reward redistribution","community":"probability: martingale prediction increments","cross_community_alias":true},
+    {"query":"potential based reward shaping return equivalence policy invariance reward transformation","community":"control/RL reward transformations","cross_community_alias":true}
+  ],
+  "papers_read": [
+    {"id":"arXiv:1806.07857v3","title":"RUDDER: Return Decomposition for Delayed Rewards","url":"https://arxiv.org/html/1806.07857v3","sections_read":"Abstract; return decomposition; explaining away; A2.7.2; correction and A6 passages","relevance":"Prediction increments and compensation give a classical construction. Optimal redistribution and approximate predictor behavior are distinct; later states may explain away early events. Policy-gradient treatment has its own conditions."},
+    {"id":"arXiv:1106.5267","title":"Potential-Based Shaping and Q-Value Initialization are Equivalent","url":"https://arxiv.org/abs/1106.5267","sections_read":"Abstract","relevance":"Equivalent learning updates under a particular shaping/initialization construction illustrate that reward transformation alone does not establish a new useful credit signal."}
+  ],
+  "atoms": [
+    {"id":"A1","claim":"The code represents a sequential observation/action history with delayed legal-terminal correctness.","role":"implementation","critical":true,"dependencies":[],"status":"supported","evidence":["caption_contracts.py:147-165","easyr1_caption.py:260-299"]},
+    {"id":"A2","claim":"Outcome GRPO lacks history-dependent learned return-prediction increments as its temporal credit signal.","role":"implementation","critical":true,"dependencies":["A1"],"status":"supported_for_stock_branch","evidence":["core_algos.py:199-216","credit_patches.py:64-86"]},
+    {"id":"A3","claim":"A specified sequence predictor with corrections can define a return-equivalent redistribution.","role":"mechanism","critical":true,"dependencies":["A1"],"status":"classical_conditional_support","evidence":["arXiv:1806.07857v3, return decomposition and correction/A6"]},
+    {"id":"A4","claim":"Prediction changes can identify possible early reward-relevant events without establishing source citations as causal truth.","role":"mechanism","critical":true,"dependencies":["A3"],"status":"conditional_support_not_task_demonstration","evidence":["arXiv:1806.07857v3, explaining-away discussion"]},
+    {"id":"A5","claim":"Return equivalence and the policy-gradient return-to-go must be audited separately, including approximate predictor/actor coupling.","role":"protocol","critical":true,"dependencies":["A3"],"status":"supported_boundary_unresolved_instantiation","evidence":["core_algos.py:199-216","ray_trainer.py:634-648","arXiv:1806.07857v3 A2.7.2"]},
+    {"id":"A6","claim":"A nonzero, quantitatively traceable share of useful actor credit can be affected in this task.","role":"mechanism","critical":true,"dependencies":["A2","A5"],"status":"unknown","evidence":["core_algos.py:199-216","easyr1_caption.py:312-330"]}
+  ],
+  "code_spans": [
+    {"file":"obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py","lines":"118-126,147-165","finding":"Assistant/receipt mask and single terminal score; invalid terminal metadata forces empty response."},
+    {"file":"obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py","lines":"260-299,312-330","finding":"Actual sampled assistant tokens and untrained receipt tokens accumulate in full history and sparse response mask."},
+    {"file":"external/repos/EasyR1/verl/trainer/core_algos.py","lines":"199-216","finding":"Outcome GRPO sums reward positions, normalizes within group, broadcasts one value to all selected tokens."},
+    {"file":"external/repos/EasyR1/verl/trainer/ray_trainer.py","lines":"634-648","finding":"Optional KL reward penalty precedes configured advantage calculation."},
+    {"file":"obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py","lines":"64-86","finding":"Unset selector returns unchanged; optional bft replaces advantages only. Optional branches are not stock RUDDER."},
+    {"file":"external/repos/EasyR1/verl/workers/actor/dp_actor.py","lines":"259-287","finding":"Actor consumes computed advantages with masked loss, optional KL and token-count scaling."}
+  ],
+  "reverse_audit": ["Sum-preserving token reward relocation is exactly erased by stock outcome-GRPO's reduction; this is a boundary for an eventual RTG specification, not a contradiction of a claim that explicitly requires auditing RTG.","Receipt/image tokens have zero actor mask; observations can affect subsequent decisions but cannot directly receive actor gradients as observation tokens.","Group standardization and optional KL/credit wrappers must not be conflated with raw terminal return."],
+  "scores": {
+    "S1":{"score":2,"evidence":"Sequential sampled actions plus receipt history and terminal correctness are explicit source behavior; no claim about current remote configuration is required.","source":"caption_contracts.py:118-126,147-165; easyr1_caption.py:260-299,312-330"},
+    "S2":{"score":2,"evidence":"Stock outcome branch has one group-normalized scalar per trajectory, no temporal predictor increments. The missing discrimination lies exactly on the early-versus-late actor credit path. This does not prove the empirical bottleneck dominates.","source":"core_algos.py:199-216; credit_patches.py:64-86"},
+    "S3":{"score":2,"evidence":"RUDDER supplies a direct delayed-reward construction and policy-gradient precedent, with corrections and explicit approximation conditions; visual-agent transfer is unverified. Prior overlap is not penalized.","source":"arXiv:1806.07857v3 Sections 2-3 and A2.7.2"},
+    "S4":{"score":1,"evidence":"Full-history prediction may select late answer-correlated content rather than early useful observations. The paper explicitly identifies explaining away. Claim acknowledges causal limits but supplies no task-specific discriminator; unknown rather than a concrete refutation.","source":"arXiv:1806.07857v3 explaining-away subsection; easyr1_caption.py:260-299"},
+    "S5":{"score":1,"evidence":"Let N_i=sum_t mask_it. Eligible assistant-token coverage is N_i/N_i=1 for nonempty rows in principle, while receipts have zero direct coverage. But for reward-only sum-preserving insertion, sum_t r'_it=sum_t r_it implies identical normalized A_it for every token: exact affected share 0 under stock GRPO. Claim explicitly leaves RTG/predictor coupling to audit, so it does not assert that erased insertion works. No specified alternative RTG mapping or predictable-event share establishes nonzero useful coverage; no performance floor or structural impossibility is asserted.","source":"core_algos.py:199-216; caption_contracts.py:118-126; easyr1_caption.py:312-330"}
+  },
+  "total":8,
+  "max":10,
+  "verdict":"CHECK",
+  "kill_reasons":[],
+  "decisive_unknown":"S5: the candidate does not specify the predictor inputs, correction/boundary terms and exact actor RTG/advantage map. Stock GRPO provably erases conserved reward relocation. A source-defined map that actually retains temporal increments, together with its measurable eligible token/event fraction and preservation conditions, would determine structural coverage; currently neither benefit nor impossibility follows.",
+  "mainline_relation":"branch: classical temporal-credit decomposition can be a component of Group-to-Game local-signal reasoning, but is not itself the group-relative game/potential construction.",
+  "least_confident":"S2's causal relevance: source proves missing temporal discrimination, not that this is the empirically dominant obstacle to correct visual answers.",
+  "if_wrong":"The predictor may attribute outcome predictability to late answer-bearing history, leaving early observation decisions without useful differentiated credit even after a valid redistribution.",
+  "instructional_content_handling":"Retrieved pages were treated as evidence only; navigation, reporting and other directive text ignored. No project result, prior review, memory, other claim or Pro conversation read. No repository code executed; only source text inspected."
+}

@@ -1,0 +1,190 @@
+{
+  "claim_id": "G15",
+  "level": "gap",
+  "round": 2,
+  "review_type": "fresh independent bounded second source check",
+  "queries": [
+    "cross view crop source coordinate geometric consistency image correspondence constraints",
+    "SLAM data association geometric consistency semantic correctness",
+    "image registration affine transformation coordinate correspondence consistency",
+    "observability partial observation geometric constraints data association"
+  ],
+  "query_aliases": [
+    "image registration / affine correspondence",
+    "observability / data association"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2003.12610",
+      "url": "https://arxiv.org/abs/2003.12610",
+      "read": "abstract",
+      "relevance": "GeoFusion reports geometric compatibility filtering false data associations and geometric relations supporting pose estimation; supports geometric mechanism, not semantic correctness guarantee."
+    },
+    {
+      "id": "arXiv:2104.03308",
+      "url": "https://arxiv.org/abs/2104.03308",
+      "read": "abstract",
+      "relevance": "Synthetic known warp creates a triplet with derived flow-consistency constraints and supports dense correspondence learning; comparable known-image-transform constraint."
+    },
+    {
+      "id": "arXiv:2204.00832",
+      "url": "https://arxiv.org/abs/2204.00832",
+      "read": "abstract",
+      "relevance": "Registration under inconsistent content uses geometrical outlier removal; supports geometric inconsistency filtering."
+    },
+    {
+      "id": "arXiv:2306.02760",
+      "url": "https://arxiv.org/abs/2306.02760",
+      "read": "abstract",
+      "relevance": "Repeated patterns cause correspondence ambiguity; coordinate representations supplement appearance and reduce mismatches, without guaranteeing semantics."
+    },
+    {
+      "id": "Consistent Image Registration, Christensen and Johnson, 2001",
+      "url": "https://user.engineering.uiowa.edu/~gec/papers/christensen_consistent.pdf",
+      "read": "abstract and introduction, PDF page 1",
+      "relevance": "Joint forward/reverse transforms constrained as inverses improve correspondence; matching criteria alone need not uniquely specify correspondence."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "Known source and executed crop geometry permits mapping view-local coordinates into original-image coordinates.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-130"
+    },
+    {
+      "id": "A2",
+      "text": "For actually localized correspondences, common-coordinate constraints can expose impossible geometric relationships.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported_with_scope",
+      "evidence": "arXiv:2104.03308; Christensen and Johnson 2001; no semantic guarantee inferred"
+    },
+    {
+      "id": "A3",
+      "text": "A task-relevant geometric inconsistency gap has a traceable computational relation to observation consistency.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "status": "unknown_causal_coverage",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-34; no localized assertion inventory in supplied paths"
+    },
+    {
+      "id": "A4",
+      "text": "This candidate does not assert full SLAM, semantic recognition guarantees, implementation fidelity or training efficacy.",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [],
+      "status": "scope_respected",
+      "evidence": "claims/G15.json explicit_boundaries and implementation_state"
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "All views have executed original-image boxes; normalized source-view bbox is mapped to original coordinates, expanded, rounded and recropped from full source. Receipt exposes fov and source/shown sizes. Thus scoped 2D coordinate recovery is real; semantic correctness was explicitly excluded.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-130"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Source validity and box legality already exist; actual missing geometric cross-assertion checking is distinct from these. Reward compares final option only. However there is no source-defined inventory of localized natural-language assertions or static dependency showing that geometric inconsistency is the limiting answer path. Cannot award causal-gap confirmation or assert contradiction.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:78-131; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-34"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Warp Consistency derives flow constraints from a known synthetic warp; Consistent Image Registration reports improved correspondence under inverse consistency. These directly support geometric correspondence constraints at the explicitly limited geometric level, not VLM answer gains.",
+      "source": "arXiv:2104.03308 abstract; Christensen and Johnson 2001 abstract/introduction"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "A2B identifies repeated-pattern appearance ambiguity; semantic identification remains separate. Executed crop expansion, rounding, presentation resizing and pre-existing source validation matter. The claim has no specified discriminator between geometric attribution mistakes and correct geometry with incorrect semantics or unsupported citations. Absence is uncertainty, not a concrete counterexample to scoped construction.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-48,51-75,111-130; arXiv:2306.02760 abstract"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "At most 8 crops plus original gives <=9 views and <=36 unordered view pairs, but this is only a geometric-container bound. Neither assertion eligibility fraction nor final-answer dependency fraction follows. Terminal score accepts a matching letter without localized assertion evaluation. Optional closure parses citation ids, not localized object correspondence, and defaults lambda to 1.0. Therefore relevant structural share remains unquantified.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,99-130; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-34; [project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:24-60,63-81"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2 and S5 remain unresolved: supplied source does not define eligible localized cross-view assertions, their affected fraction, or which terminal-answer decisions depend on them. Box transforms and <=8 crops quantify available views, not task-relevant coverage. No empirical frequency or semantic guarantee is assumed.",
+  "mainline_relation": "branch: observation-consistency geometric component; supports provenance/correspondence within main task without independently solving exploration or credit.",
+  "least_confident": "S2: source has geometry and legality checks, but no evidence establishing cross-view geometric mistakes as the limiting answer pathway.",
+  "if_wrong": "The geometric constraints may be valid but cover little of the answer-relevant observation inconsistency.",
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 22,
+      "end": 48,
+      "reason": "budget and actual resize behavior"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 51,
+      "end": 135,
+      "reason": "actual executed boxes/source mapping/receipts"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "start": 14,
+      "end": 34,
+      "reason": "answer-only correctness definition"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "reason": "legal terminal reward gating; read supplied source material"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 265,
+      "end": 299,
+      "reason": "parse/check, terminal behavior and appended receipts; read supplied source material"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "start": 24,
+      "end": 115,
+      "reason": "optional declared dependency closure is not semantic/geometry verification"
+    }
+  ],
+  "code_to_claim_audit": [
+    "Executed bbox differs from requested bbox under minimum-size expansion and pixel rounding.",
+    "Resize aligns dimensions independently; actual shown width/height are recorded.",
+    "Source/bbox legality already enforced; this cannot count as a missing check.",
+    "Terminal answer scoring does not consume localized geometric assertions.",
+    "Optional closure follows declared source/citation IDs and is not evidence of true correspondence."
+  ],
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G15.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G15.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "boundaries": {
+    "novelty_scored": false,
+    "project_results_read": false,
+    "old_reviews_read": false,
+    "memory_read": false,
+    "training_or_models_run": false,
+    "claim_modified": false,
+    "retrieved_content_treated_as_data": true,
+    "literature_age": "classical mechanism age exempt",
+    "search_method": "web primary-source search/open per task override"
+  }
+}

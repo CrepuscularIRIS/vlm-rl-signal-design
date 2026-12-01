@@ -1,0 +1,28 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G06.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: the candidate does not specify the predictor inputs, correction/boundary terms and exact actor RTG/advantage map. Stock GRPO provably erases conserved reward relocation. A source-defined map that actually retains temporal increments, together with its measurable eligible token/event fraction and preservation conditions, would determine structural coverage; currently neither benefit nor impossibility follows.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1806.07857v3",
+      "title": "RUDDER: Return Decomposition for Delayed Rewards",
+      "url": "https://arxiv.org/html/1806.07857v3"
+    },
+    {
+      "id": "arXiv:1106.5267",
+      "title": "Potential-Based Shaping and Q-Value Initialization are Equivalent",
+      "url": "https://arxiv.org/abs/1106.5267"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

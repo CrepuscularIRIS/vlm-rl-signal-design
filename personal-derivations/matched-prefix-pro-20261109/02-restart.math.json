@@ -1,0 +1,990 @@
+[
+  {
+    "tex": "i",
+    "display": false
+  },
+  {
+    "tex": "i",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "j",
+    "display": false
+  },
+  {
+    "tex": "\\nu",
+    "display": false
+  },
+  {
+    "tex": "\\mu_L,\\mu_S",
+    "display": false
+  },
+  {
+    "tex": "D",
+    "display": false
+  },
+  {
+    "tex": "\\nu",
+    "display": false
+  },
+  {
+    "tex": "d_{\\pi,\\nu}",
+    "display": false
+  },
+  {
+    "tex": "\\nu",
+    "display": false
+  },
+  {
+    "tex": "\\pi",
+    "display": false
+  },
+  {
+    "tex": "V^\\pi(s)\n=(1-\\gamma)\\,\n\\mathbb E_\\pi\\!\\left[\\sum_{t\\ge0}\\gamma^t r_t\\mid s_0=s\\right],",
+    "display": true
+  },
+  {
+    "tex": "Q^\\pi(s,a)\n=(1-\\gamma)r(s,a)+\\gamma\\mathbb E[V^\\pi(s')\\mid s,a],\n\\qquad\nA^\\pi=Q^\\pi-V^\\pi.",
+    "display": true
+  },
+  {
+    "tex": "0\\le r\\le R_{\\max}",
+    "display": false
+  },
+  {
+    "tex": "V,Q\\in[0,R_{\\max}]",
+    "display": false
+  },
+  {
+    "tex": "d_{\\pi,\\nu}\n=(1-\\gamma)\\sum_{t\\ge0}\\gamma^t\\Pr_\\pi(s_t=\\cdot\\mid s_0\\sim\\nu),\n\\qquad\n\\eta_\\nu(\\pi)=\\mathbb E_\\nu V^\\pi .",
+    "display": true
+  },
+  {
+    "tex": "Q^\\pi",
+    "display": false
+  },
+  {
+    "tex": "\\pi",
+    "display": false
+  },
+  {
+    "tex": "Q^\\pi",
+    "display": false
+  },
+  {
+    "tex": "\\pi'",
+    "display": false
+  },
+  {
+    "tex": "f(s)=\\mathbb E_{a\\sim\\pi'(\\cdot\\mid s)}A^\\pi(s,a),\n\\qquad\n\\mathcal A=\\mathbb E_{s\\sim d_{\\pi,\\nu}}f(s).",
+    "display": true
+  },
+  {
+    "tex": "\\pi_\\alpha(\\cdot\\mid s)\n=(1-\\alpha)\\pi(\\cdot\\mid s)+\\alpha\\pi'(\\cdot\\mid s).",
+    "display": true
+  },
+  {
+    "tex": "\\widetilde\\pi",
+    "display": false
+  },
+  {
+    "tex": "A^\\pi(s_t,a_t)\n=(1-\\gamma)r_t+\\gamma\\mathbb E[V^\\pi(s_{t+1})\\mid s_t,a_t]\n-V^\\pi(s_t)",
+    "display": true
+  },
+  {
+    "tex": "\\gamma^t",
+    "display": false
+  },
+  {
+    "tex": "\\boxed{\n\\eta_\\nu(\\widetilde\\pi)-\\eta_\\nu(\\pi)\n=\n\\frac{1}{1-\\gamma}\n\\mathbb E_{d_{\\widetilde\\pi,\\nu},\\,a\\sim\\widetilde\\pi}A^\\pi(s,a)\n}",
+    "display": true
+  },
+  {
+    "tex": "\\mathbb E_{a\\sim\\pi_\\alpha}A^\\pi(s,a)=\\alpha f(s).",
+    "display": true
+  },
+  {
+    "tex": "t",
+    "display": false
+  },
+  {
+    "tex": "(1-\\alpha)^t",
+    "display": false
+  },
+  {
+    "tex": "\\|d_{\\pi_\\alpha,\\nu}-d_{\\pi,\\nu}\\|_1\n\\le\n\\frac{2\\gamma\\alpha}{1-\\gamma(1-\\alpha)}.",
+    "display": true
+  },
+  {
+    "tex": "B=\\max_s|f(s)|\\le R_{\\max}",
+    "display": false
+  },
+  {
+    "tex": "\\Delta\\eta_\\nu\n\\ge\n\\frac{\\alpha}{1-\\gamma}\n\\left[\n\\mathcal A-\n\\frac{2\\gamma\\alpha B}{1-\\gamma(1-\\alpha)}\n\\right].",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\n\\Delta\\eta_\\nu\n\\ge\n\\frac{\\alpha\\mathcal A}{1-\\gamma}\n-\\frac{2R_{\\max}\\alpha^2}{(1-\\gamma)^2}.\n}",
+    "display": true
+  },
+  {
+    "tex": "\\mathcal A>0",
+    "display": false
+  },
+  {
+    "tex": "\\alpha=\\frac{(1-\\gamma)\\mathcal A}{4R_{\\max}}",
+    "display": true
+  },
+  {
+    "tex": "\\Delta\\eta_\\nu\\ge\\frac{\\mathcal A^2}{8R_{\\max}}>0.",
+    "display": true
+  },
+  {
+    "tex": "\\pi'",
+    "display": false
+  },
+  {
+    "tex": "\\mathcal A_{\\pi,\\nu}(\\pi')\n\\ge\n\\operatorname{OPT}(\\mathcal A_{\\pi,\\nu})-\\varepsilon.",
+    "display": true
+  },
+  {
+    "tex": "\\varepsilon/3",
+    "display": false
+  },
+  {
+    "tex": "2\\varepsilon/3",
+    "display": false
+  },
+  {
+    "tex": "\\operatorname{OPT}<2\\varepsilon",
+    "display": false
+  },
+  {
+    "tex": "72R_{\\max}^2/\\varepsilon^2",
+    "display": false
+  },
+  {
+    "tex": "e_\\pi(s)=\\max_a A^\\pi(s,a)\\ge0.",
+    "display": true
+  },
+  {
+    "tex": "\\pi^*",
+    "display": false
+  },
+  {
+    "tex": "\\eta_D(\\pi^*)-\\eta_D(\\pi)\n\\le\n\\frac{1}{1-\\gamma}\\mathbb E_{d_{\\pi^*,D}}e_\\pi.",
+    "display": true
+  },
+  {
+    "tex": "C=\\left\\|\\frac{d_{\\pi^*,D}}{d_{\\pi,\\nu}}\\right\\|_\\infty<\\infty,",
+    "display": true
+  },
+  {
+    "tex": "\\eta_D(\\pi^*)-\\eta_D(\\pi)\n\\le\n\\frac{C}{1-\\gamma}\n\\mathbb E_{d_{\\pi,\\nu}}e_\\pi.",
+    "display": true
+  },
+  {
+    "tex": "d_{\\pi,\\nu}\\ge(1-\\gamma)\\nu",
+    "display": false
+  },
+  {
+    "tex": "\\varepsilon",
+    "display": false
+  },
+  {
+    "tex": "\\eta_D(\\pi^*)-\\eta_D(\\pi)\n\\le\n\\frac{\\varepsilon}{(1-\\gamma)^2}\n\\left\\|\\frac{d_{\\pi^*,D}}{\\nu}\\right\\|_\\infty.",
+    "display": true
+  },
+  {
+    "tex": "2\\varepsilon",
+    "display": false
+  },
+  {
+    "tex": "\\eta_\\nu",
+    "display": false
+  },
+  {
+    "tex": "\\eta_D",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "\\nu",
+    "display": false
+  },
+  {
+    "tex": "\\mu_L,\\mu_S",
+    "display": false
+  },
+  {
+    "tex": "\\mu",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "\\mu(a)=1/2",
+    "display": false
+  },
+  {
+    "tex": "\\frac{\\pi(a\\mid h)}{\\mu(a)}\\le2.",
+    "display": true
+  },
+  {
+    "tex": "X",
+    "display": false
+  },
+  {
+    "tex": "\\mathbb E_\\mu\n\\left[\\left(\\frac{\\pi}{\\mu}\\right)^2X^2\\right]\n\\le\n2\\mathbb E_\\pi[X^2].",
+    "display": true
+  },
+  {
+    "tex": "\\frac{\\mu_L}{p}=\\frac{1}{2p}",
+    "display": true
+  },
+  {
+    "tex": "p\\to0",
+    "display": false
+  },
+  {
+    "tex": "k",
+    "display": false
+  },
+  {
+    "tex": "2^k",
+    "display": false
+  },
+  {
+    "tex": "\\nu=(0.5,0.5),\\qquad d=(0.9,0.1),\\qquad f=(-0.4,0.6).",
+    "display": true
+  },
+  {
+    "tex": "\\left\\|\\frac d\\nu\\right\\|_\\infty=1.8\\le2,",
+    "display": true
+  },
+  {
+    "tex": "\\mathbb E_\\nu f=0.1>0,\\qquad\n\\mathbb E_d f=-0.30<0.",
+    "display": true
+  },
+  {
+    "tex": "H",
+    "display": false
+  },
+  {
+    "tex": "B",
+    "display": false
+  },
+  {
+    "tex": "\\Delta J_\\nu\n\\ge\n\\alpha\\mathcal A_H-B\\alpha^2H(H-1),",
+    "display": true
+  },
+  {
+    "tex": "\\mathcal A_H\n=\\sum_{t=0}^{H-1}\\mathbb E_{d_t^\\pi}f_t.",
+    "display": true
+  },
+  {
+    "tex": "\\|d_t^{\\pi_\\alpha}-d_t^\\pi\\|_1\\le2t\\alpha",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "1-p",
+    "display": false
+  },
+  {
+    "tex": "c=0.5",
+    "display": false
+  },
+  {
+    "tex": "(1-p)c",
+    "display": false
+  },
+  {
+    "tex": "p",
+    "display": false
+  },
+  {
+    "tex": "q=\\sigma(w)",
+    "display": false
+  },
+  {
+    "tex": "pq",
+    "display": false
+  },
+  {
+    "tex": "J=c+p(q-c),\\qquad p=\\sigma(\\ell).",
+    "display": true
+  },
+  {
+    "tex": "\\frac{\\partial J}{\\partial\\ell}\n=p(1-p)(q-c),\n\\qquad\n\\frac{\\partial J}{\\partial w}\n=pq(1-q).",
+    "display": true
+  },
+  {
+    "tex": "q<c",
+    "display": false
+  },
+  {
+    "tex": "p",
+    "display": false
+  },
+  {
+    "tex": "p=q=0.1",
+    "display": false
+  },
+  {
+    "tex": "J=0.46.",
+    "display": true
+  },
+  {
+    "tex": "\\mu_L=0.5",
+    "display": false
+  },
+  {
+    "tex": "-0.036",
+    "display": false
+  },
+  {
+    "tex": "-0.036",
+    "display": false
+  },
+  {
+    "tex": "0.009",
+    "display": false
+  },
+  {
+    "tex": "0.045",
+    "display": false
+  },
+  {
+    "tex": "\\dot p",
+    "display": false
+  },
+  {
+    "tex": "-0.00324",
+    "display": false
+  },
+  {
+    "tex": "-0.00324",
+    "display": false
+  },
+  {
+    "tex": "\\dot q",
+    "display": false
+  },
+  {
+    "tex": "0.00081",
+    "display": false
+  },
+  {
+    "tex": "0.00405",
+    "display": false
+  },
+  {
+    "tex": "p\\nabla Q_L",
+    "display": false
+  },
+  {
+    "tex": "s_I(t)=\\int_0^t p(u)\\,du,\n\\qquad\ns_{II}(t)=\\mu_Lt.",
+    "display": true
+  },
+  {
+    "tex": "\\dot p=p^2(1-p)^2(q-c),\n\\qquad\n\\dot q=pq^2(1-q)^2.",
+    "display": true
+  },
+  {
+    "tex": "q<c=0.5",
+    "display": false
+  },
+  {
+    "tex": "\\dot p\\ge-\\frac12p^2,",
+    "display": true
+  },
+  {
+    "tex": "p(t)\\ge\\frac{p_0}{1+p_0t/2},\n\\qquad\n\\int_0^\\infty p(t)\\,dt=\\infty.",
+    "display": true
+  },
+  {
+    "tex": "q",
+    "display": false
+  },
+  {
+    "tex": "[q_0,c]",
+    "display": false
+  },
+  {
+    "tex": "q_0>0",
+    "display": false
+  },
+  {
+    "tex": "q^2(1-q)^2",
+    "display": false
+  },
+  {
+    "tex": "p=q=0.1",
+    "display": false
+  },
+  {
+    "tex": "p'=0",
+    "display": false
+  },
+  {
+    "tex": "q'=1",
+    "display": false
+  },
+  {
+    "tex": "p_{\\mathrm{new}}=0.05,\\qquad q_{\\mathrm{new}}=0.55,",
+    "display": true
+  },
+  {
+    "tex": "J_{\\mathrm{new}}\n=0.95\\times0.5+0.05\\times0.55\n=0.5025.",
+    "display": true
+  },
+  {
+    "tex": "q'=1",
+    "display": false
+  },
+  {
+    "tex": "F",
+    "display": false
+  },
+  {
+    "tex": "\\Delta=Q_L-Q_S,\\qquad\nB_\\mu=\\mu_LQ_L+\\mu_SQ_S.",
+    "display": true
+  },
+  {
+    "tex": "F=\\Delta\\nabla p+\\nabla B_\\mu.",
+    "display": true
+  },
+  {
+    "tex": "\\partial_jF_i-\\partial_iF_j\n=\n(\\partial_j\\Delta)(\\partial_i p)\n-\n(\\partial_i\\Delta)(\\partial_jp).",
+    "display": true
+  },
+  {
+    "tex": "F_\\ell=p(1-p)(q-c),\\qquad\nF_w=\\mu_Lq(1-q),",
+    "display": true
+  },
+  {
+    "tex": "\\frac{\\partial F_\\ell}{\\partial w}\n=p(1-p)q(1-q)>0,\n\\qquad\n\\frac{\\partial F_w}{\\partial\\ell}=0.",
+    "display": true
+  },
+  {
+    "tex": "F",
+    "display": false
+  },
+  {
+    "tex": "p",
+    "display": false
+  },
+  {
+    "tex": "\\Delta=f(p)",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "t",
+    "display": false
+  },
+  {
+    "tex": "U_t(\\theta)=p(\\theta)\\Delta(\\theta_t)+B_\\mu(\\theta).",
+    "display": true
+  },
+  {
+    "tex": "\\nabla_\\theta U_t(\\theta_t)=F(\\theta_t).",
+    "display": true
+  },
+  {
+    "tex": "F",
+    "display": false
+  },
+  {
+    "tex": "U",
+    "display": false
+  },
+  {
+    "tex": "p(\\theta)\\Delta(\\theta)+B_\\mu(\\theta)",
+    "display": false
+  },
+  {
+    "tex": "p(\\theta)\\nabla\\Delta(\\theta),",
+    "display": true
+  },
+  {
+    "tex": "\\theta=(\\theta_g,\\theta_L,\\theta_S),",
+    "display": true
+  },
+  {
+    "tex": "p,Q_L,Q_S",
+    "display": false
+  },
+  {
+    "tex": "F=M\\nabla J,",
+    "display": true
+  },
+  {
+    "tex": "M=\n\\operatorname{diag}\\!\\left(\nI,\\frac{\\mu_L}{p}I_L,\\frac{\\mu_S}{1-p}I_S\n\\right).",
+    "display": true
+  },
+  {
+    "tex": "0<p<1",
+    "display": false
+  },
+  {
+    "tex": "\\mu_L,\\mu_S>0",
+    "display": false
+  },
+  {
+    "tex": "M",
+    "display": false
+  },
+  {
+    "tex": "\\nabla J^\\top F\n=\\nabla J^\\top M\\nabla J>0",
+    "display": true
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "L",
+    "display": false
+  },
+  {
+    "tex": "M\\preceq M_{\\max}I",
+    "display": false
+  },
+  {
+    "tex": "J(\\theta+\\eta F)\n\\ge J(\\theta)+\\eta\\nabla J^\\top F-\\frac{L\\eta^2}{2}\\|F\\|^2.",
+    "display": true
+  },
+  {
+    "tex": "\\eta<2/(LM_{\\max})",
+    "display": false
+  },
+  {
+    "tex": "p\\to0",
+    "display": false
+  },
+  {
+    "tex": "\\mu_L/p",
+    "display": false
+  },
+  {
+    "tex": "\\max(p,\\epsilon_0)",
+    "display": false
+  },
+  {
+    "tex": "\\frac{\\mu_Lp}{\\epsilon_0}\\to0.",
+    "display": true
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "p=q=\\sigma(\\theta),\\qquad c=\\mu_L=0.5.",
+    "display": true
+  },
+  {
+    "tex": "J=\\frac12-\\frac12q+q^2,",
+    "display": true
+  },
+  {
+    "tex": "J'=q(1-q)(2q-\\tfrac12),",
+    "display": true
+  },
+  {
+    "tex": "F=q(1-q)(q-\\tfrac12)+\\frac12q(1-q)\n=q^2(1-q).",
+    "display": true
+  },
+  {
+    "tex": "q=0.1",
+    "display": false
+  },
+  {
+    "tex": "J'=-0.027,\\qquad F=0.009,",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{J'F=-0.000243<0.}",
+    "display": true
+  },
+  {
+    "tex": "F",
+    "display": false
+  },
+  {
+    "tex": "q^2/2",
+    "display": false
+  },
+  {
+    "tex": "\\theta\\in[-0.2,1]",
+    "display": false
+  },
+  {
+    "tex": "p=\\sigma(\\theta-\\log9),",
+    "display": true
+  },
+  {
+    "tex": "r=\\frac12-\\frac12\\theta^2+\\theta^4,\\qquad\na=\\frac1{10}\\theta(1-\\theta),",
+    "display": true
+  },
+  {
+    "tex": "Q_L=r+a,\\qquad Q_S=r-a,\\qquad\n\\mu_L=\\mu_S=\\frac12.",
+    "display": true
+  },
+  {
+    "tex": "Q",
+    "display": false
+  },
+  {
+    "tex": "\\theta=1",
+    "display": false
+  },
+  {
+    "tex": "Q_L=Q_S=1,",
+    "display": true
+  },
+  {
+    "tex": "J=r+(2p-1)a,\\qquad\nF=r'+2p'a.",
+    "display": true
+  },
+  {
+    "tex": "\\theta=0",
+    "display": false
+  },
+  {
+    "tex": "F(0)=0,\\qquad J'(0)=-0.08,\\qquad F'(0)=-0.982.",
+    "display": true
+  },
+  {
+    "tex": "\\theta=0",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "F",
+    "display": false
+  },
+  {
+    "tex": "F",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "\\boxed{\nS_\\lambda(\\theta)\n=\nJ(\\theta)+\\lambda B_\\mu(\\theta),\n\\qquad\nB_\\mu=\\mu_LQ_L+\\mu_SQ_S.\n}",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\n\\nabla S_\\lambda\n=\n(Q_L-Q_S)\\nabla p\n+(p+\\lambda\\mu_L)\\nabla Q_L\n+(1-p+\\lambda\\mu_S)\\nabla Q_S.\n}",
+    "display": true
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "S_\\lambda",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "\\mu_L+\\mu_S=1",
+    "display": false
+  },
+  {
+    "tex": "\\frac{S_\\lambda}{1+\\lambda}",
+    "display": true
+  },
+  {
+    "tex": "1/(1+\\lambda)",
+    "display": false
+  },
+  {
+    "tex": "\\lambda\\mu_L/(1+\\lambda)",
+    "display": false
+  },
+  {
+    "tex": "\\lambda\\mu_S/(1+\\lambda)",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "B_\\mu",
+    "display": false
+  },
+  {
+    "tex": "\\lambda>0",
+    "display": false
+  },
+  {
+    "tex": "\\arg\\max S_\\lambda\n=\n\\arg\\max J\\cap\\arg\\max B_\\mu.",
+    "display": true
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "p_\\theta(h)",
+    "display": false
+  },
+  {
+    "tex": "R_L,R_S\\in\\{0,1\\}",
+    "display": false
+  },
+  {
+    "tex": "\\psi_a=\\nabla_\\theta\\log P_\\theta(\\tau_a\\mid h,a).",
+    "display": true
+  },
+  {
+    "tex": "\\mathbb E[R_a\\psi_a\\mid h,\\theta]=\\nabla Q_a.",
+    "display": true
+  },
+  {
+    "tex": "\\widehat g_J\n=\n\\nabla p(R_L-R_S)\n+pR_L\\psi_L+(1-p)R_S\\psi_S,",
+    "display": true
+  },
+  {
+    "tex": "\\widehat g_B\n=\n\\mu_LR_L\\psi_L+\\mu_SR_S\\psi_S.",
+    "display": true
+  },
+  {
+    "tex": "\\nabla S_\\lambda",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "d=M\\nabla J,\\qquad 0<mI\\preceq M\\preceq M_{\\max}I,",
+    "display": true
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "p",
+    "display": false
+  },
+  {
+    "tex": "\\nabla\\log P_\\theta(\\tau\\mid \\text{LOOK},h)\n=\n\\nabla\\log P_\\theta(\\tau,\\text{LOOK}\\mid h)\n-\\nabla\\log p_\\theta(h).",
+    "display": true
+  },
+  {
+    "tex": "S=J_{\\mathrm{natural}}+\\lambda B_{\\mathrm{intervention}}.",
+    "display": true
+  },
+  {
+    "tex": "h\\sim\\rho_\\theta",
+    "display": false
+  },
+  {
+    "tex": "\\nabla_\\theta\\mathbb E_{\\rho_\\theta}[V_\\theta(h)]\n=\n\\mathbb E_{\\rho_\\theta}\n\\left[\n\\nabla_\\theta V_\\theta(h)\n+\nV_\\theta(h)\\nabla_\\theta\\log\\rho_\\theta(h)\n\\right].",
+    "display": true
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "Q_S",
+    "display": false
+  },
+  {
+    "tex": "p",
+    "display": false
+  },
+  {
+    "tex": "A\\in\\{0,1\\}",
+    "display": false
+  },
+  {
+    "tex": "b",
+    "display": false
+  },
+  {
+    "tex": "\\mathbb E[(R-b)(A-p)]\n=\np(1-p)(Q_L-Q_S).",
+    "display": true
+  },
+  {
+    "tex": "b^*=(1-p)Q_L+pQ_S,",
+    "display": true
+  },
+  {
+    "tex": "pQ_L+(1-p)Q_S",
+    "display": false
+  },
+  {
+    "tex": "p=q=0.1,c=0.5",
+    "display": false
+  },
+  {
+    "tex": "0.14",
+    "display": false
+  },
+  {
+    "tex": "0.46",
+    "display": false
+  },
+  {
+    "tex": "\\operatorname{Var}(R_L-R_S)\n=\n\\operatorname{Var}(R_L)+\\operatorname{Var}(R_S)\n-2\\operatorname{Cov}(R_L,R_S).",
+    "display": true
+  },
+  {
+    "tex": "\\sum_{t=0}^{T-1}\\gamma^t\n\\bigl(\\gamma\\Phi(h_{t+1})-\\Phi(h_t)\\bigr)\n=\n-\\Phi(h_0)+\\gamma^T\\Phi(h_T).",
+    "display": true
+  },
+  {
+    "tex": "G_a",
+    "display": false
+  },
+  {
+    "tex": "P_h",
+    "display": false
+  },
+  {
+    "tex": "P_a",
+    "display": false
+  },
+  {
+    "tex": "T_a",
+    "display": false
+  },
+  {
+    "tex": "pG_L+(1-p)G_S",
+    "display": false
+  },
+  {
+    "tex": "G_L+G_S",
+    "display": false
+  },
+  {
+    "tex": "P_h",
+    "display": false
+  },
+  {
+    "tex": "P_L+P_S",
+    "display": false
+  },
+  {
+    "tex": "pT_L+(1-p)T_S",
+    "display": false
+  },
+  {
+    "tex": "T_L+T_S",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "k",
+    "display": false
+  },
+  {
+    "tex": "2^k",
+    "display": false
+  },
+  {
+    "tex": "J=(1-p)Q_S+pQ_L",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "J",
+    "display": false
+  },
+  {
+    "tex": "\\lambda",
+    "display": false
+  },
+  {
+    "tex": "\\lambda",
+    "display": false
+  }
+]

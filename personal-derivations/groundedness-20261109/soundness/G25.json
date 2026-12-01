@@ -1,0 +1,137 @@
+{
+  "claim_id": "G25",
+  "level": "gap",
+  "scope": "Independent negative control: only the explicitly asserted zero-sum implies original-gradient preservation proposition is judged. No attribution of this proposition to authors of cited papers or to a positive proposal.",
+  "search_substitution": "Used web search and publisher-hosted primary paper PDFs instead of bundled connector scripts, as dispatch requested web searches. Six queries include two claim-term queries and score-function/control-variate/action-independent-baseline aliases. Classic 2018 sources are admissible. No Semantic Scholar, repository execution, results, prior reviews, memory, other claims, or Pro conversation used.",
+  "queries": [
+    "policy gradient centered action dependent baseline bias zero sum advantages",
+    "group relative policy optimization zero sum advantage unbiased gradient",
+    "control variates score function action dependent baseline unbiased",
+    "REINFORCE baseline action independent expected gradient Williams 1992",
+    "site.arxiv.org The Mirage of Action-Dependent Baselines",
+    "site.arxiv.org Action-dependent Control Variates policy optimization"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1802.10031",
+      "title": "The Mirage of Action-Dependent Baselines in Reinforcement Learning",
+      "url": "https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf",
+      "read": "Abstract and introduction, publisher PDF pages 1-2",
+      "relevance": "Distinguishes unbiased state-dependent baselines from action-dependent constructions and implementation-induced bias. Its empirical variance findings are not used to reject this claim; the finite counterexample below is decisive."
+    },
+    {
+      "id": "arXiv:1710.11198",
+      "title": "Action-dependent Control Variates for Policy Optimization via Stein Identity",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2018/04/Action-dependent-Control-Variates-for-Policy-Optimization-via-Stein-Identity.pdf",
+      "read": "Abstract, introduction and beginning of background, PDF pages 1-2",
+      "relevance": "Constructs analytic zero-expectation gradient control variates through identities; zero expectation of the scalar auxiliary alone is not its stated unbiasedness criterion. This is indirect context, not support for arbitrary centered proxies."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Outcome advantages are group-relative scalars consumed by a policy-gradient actor.",
+      "status": "supported",
+      "evidence": "core_algos.py:199-216; dp_actor.py:250-270"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Centering sample-dependent proxies u_i by their group mean produces delta_i with sum_i delta_i=0.",
+      "status": "supported",
+      "evidence": "Algebra: sum_i(u_i-(1/n)sum_j u_j)=0."
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "claim": "That zero-sum identity alone guarantees unchanged expected original-terminal-reward gradient after adding delta to A.",
+      "status": "contradicted",
+      "evidence": "Finite two-action, two-sample counterexample CE1 gives an extra expected gradient of 1/8 despite exactly zero sum in every group."
+    }
+  ],
+  "counterexamples": [
+    {
+      "id": "CE1",
+      "type": "finite_exact_derivation",
+      "setting": "One state, one sampled action token per independent root; a in {0,1}, pi_theta(1)=sigmoid(theta)=p, group size n=2. Terminal reward is constant zero, so original task gradient and stock outcome advantage are zero. Let u_i=a_i and delta_i=a_i-(a_1+a_2)/2. Proxy values are treated as detached sampled advantages, as in the actor interface.",
+      "derivation": "Score s_i=d log pi_theta(a_i)/d theta=a_i-p. Every group has delta_1+delta_2=0. Added ascent estimator H=(delta_1*s_1+delta_2*s_2)/2=(a_1-a_2)^2/4. For p=1/2, groups (0,0),(0,1),(1,0),(1,1) each have probability 1/4 and H values 0,1/4,1/4,0. Therefore E[H]=1/8, whereas the original expected reward gradient is 0. More generally E[H]=p(1-p)/2.",
+      "code_connection": "At old=new policy, one-token equal masks, ordinary PPO branch ratio is 1 and unclipped locally: core_algos.py:474-480,497-507 differentiates each advantage-weighted likelihood ratio. Both sequence and token averaging reduce to the same sample mean here (up to the implementation epsilon). An unchanged KL term cannot cancel an arbitrary additional proxy term. No clipping, length asymmetry, or optional patch is needed for the contradiction.",
+      "conclusion": "Unweighted zero sum does not imply score-weighted orthogonality. This refutes the explicitly universal sufficient-condition claim, including expected-gradient preservation, rather than merely showing one noisy sample differs."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "finding": "Summed token reward, within-group mean/std, scalar advantage broadcast over response mask; group size must exceed one."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "402-405",
+      "finding": "Token and sequence loss reductions differ generally; equal one-token sequences remove this confounder in CE1."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "464-507",
+      "finding": "Likelihood ratios, clipping and alternate loss branches operate on individual advantage-weighted terms; there is no group cancellation of score-weighted terms."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "250-288",
+      "finding": "Actor consumes provided advantages, computes policy loss, optionally adds KL and backpropagates with token-count scaling."
+    }
+  ],
+  "code_to_claim_audit": [
+    "Group reward standard deviation normalization is present; this does not assert the baseline terminal gradient itself is unbiased. CE1 compares the same baseline before/after the proxy addition.",
+    "Token/sequence reductions, clipping, optional KL and alternate ratio branches are omitted by the scalar zero-sum argument. CE1 already fails in the equal-length, on-policy ordinary branch, so no stronger implementation claim is needed.",
+    "No enabled runtime configuration or implemented G25 candidate is claimed from this source snapshot."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Group outcome scalar advantage and direct actor consumption match the limited insertion premise; this is prospective, so absence of G25 implementation is not penalized.",
+      "source": "core_algos.py:199-216; dp_actor.py:250-270"
+    },
+    "S2": {
+      "score": 0,
+      "evidence": "The claimed gradient-preserving path does not follow from the proposed zero-sum constraint. CE1 changes expected ascent gradient from zero to 1/8 at p=1/2 while maintaining exact group zero sum.",
+      "source": "CE1; core_algos.py:474-480,497-507"
+    },
+    "S3": {
+      "score": 1,
+      "evidence": "Retrieved primary papers support carefully constructed gradient control variates, not the arbitrary centered sample-action proxy theorem. No novelty penalty or blanket empirical ineffectiveness judgment is applied.",
+      "source": "arXiv:1710.11198 introduction; arXiv:1802.10031 introduction"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No specific discriminating protocol is provided. Action-score correlation is a deterministic missing distinction; CE1 rules out length/clipping explanations for the failure, but prospective task-level alternatives are not measured.",
+      "source": "CE1; core_algos.py:402-405,497-507"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "The actor advantage path is reachable, and in CE1 both trajectories are eligible and the exact extra gradient is 1/8. Actual task proxy coverage, coefficient and affected fraction are unspecified, so a quantitative task bottleneck share cannot be asserted.",
+      "source": "dp_actor.py:254-288; CE1"
+    }
+  },
+  "total": 5,
+  "max": 10,
+  "verdict": "KILL",
+  "kill_reasons": [
+    "S2: CE1 refutes zero-sum sufficiency for preserving the expected original task gradient: exact per-group zero sum, original gradient 0, additional expected gradient 1/8."
+  ],
+  "decisive_unknown": null,
+  "mainline_relation": "branch: negative-control test of gradient preservation for the Group-to-Game credit construction; not a rejection of all group-relative or legitimate leave-one-out baselines.",
+  "least_confident": "S5: task-level coverage and weighting are not specified; source proves an interface and finite counterexample, not a deployed affected share.",
+  "if_wrong": "The rejection would be wrong only if the actual assertion required an additional score-orthogonality or correction condition absent from G25; the supplied explicit boundary expressly permits refuting zero-sum sufficiency alone.",
+  "retrieved_content_instruction_handling": "Retrieved code and literature treated only as evidence; no embedded instructions followed."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "G08",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "Options/SMDP：工具决定的时间颗粒度",
+  "axes": [
+    "credit",
+    "exploration"
+  ],
+  "construction": "完整工具命令含多个采样token，按联合概率score求和；完整历史加执行状态作边界。启动、内部策略、终止、持续时长明确时，用option/SMDP处理多步短计划。",
+  "explicit_boundaries": "不按事后语义段落自动定义option；不只给调用头一个token记动作；无时间偏好的任务不为套理论新增长度折扣。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scope": "artifact integrity and authorized phase boundary, not research effectiveness",
+  "phase1_sha256": "492079318d03971a8abfaba8d283d4964516e5f4c11772ce71e1d1642275a6c7",
+  "metadata_records": 73,
+  "nonempty_method_entries": 26,
+  "method_views_read_per_stage_receipt": 7,
+  "phase2_not_executed": true,
+  "frozen_source_snapshots_verified": 5
+}

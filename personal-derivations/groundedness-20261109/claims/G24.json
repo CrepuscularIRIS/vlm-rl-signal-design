@@ -1,0 +1,20 @@
+{
+  "id": "G24",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "Harness：访问、解码、利用的能力分解",
+  "axes": [
+    "consistency",
+    "exploration"
+  ],
+  "construction": "区分像素是否被工具实际呈现、模型是否读取、字段事实是否绑定、最终是否使用；协议来源和显示尺度可认证，语义与行为能力需要独立证据。",
+  "explicit_boundaries": "结构接口改善可能先是系统能力，不直接归因权重学习；这是可测试诊断对象，不把诊断包装为已经存在的新actor训练方法。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

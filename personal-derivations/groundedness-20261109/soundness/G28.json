@@ -1,0 +1,178 @@
+{
+  "claim_id": "G28",
+  "level": "gap",
+  "evaluation_scope": "Classical modeling object, not implementation fidelity or promised learning effect. Conditional graph criterion is not interpreted as a free causal oracle.",
+  "queries": [
+    "Pearl structural causal model directed path intervention counterfactual causation",
+    "Halpern Pearl actual causality necessary cause structural equations",
+    "program slicing dynamic dependence control dependence data dependence causal inference",
+    "reinforcement learning causal credit assignment counterfactual structural causal model"
+  ],
+  "search_substitution": {
+    "method": "web search and primary author-hosted PDF / formal proof archive substituted for bundled retrieval scripts as explicitly dispatched",
+    "cross_community_aliases": [
+      "program slicing / control and data dependence",
+      "reinforcement-learning causal credit assignment"
+    ],
+    "window": "Classical sources older than 72 months retained as authorized; no time-sensitive effect claim."
+  },
+  "papers_read": [
+    {
+      "id": "Halpern and Pearl (2005), Causes and Explanations: A Structural-Model Approach. Part I: Causes",
+      "url": "https://www.cs.cornell.edu/home/halpern/papers/actcaus.pdf",
+      "relevance": "Sections 2-3 define equations, interventions, DAGs and contingent actual causation; pp1,10 distinguish simple necessity from actual cause. Supports the narrow intervention-relative claim, not identification from traces."
+    },
+    {
+      "id": "Wasserrab (2008), Towards Certified Slicing",
+      "url": "https://isa-afp.org/entries/Slicing.html",
+      "relevance": "Primary formalization abstract separates control flow and program-dependence graphs and conditions correctness on structural well-formedness. Indirect precedent only."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "claim": "Temporal order and source-coordinate ancestry are explicit in the audited system.",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-129; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-300"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "claim": "Source ancestry is distinct from policy-history dependence and control triggering.",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-245,267-300; obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:115-119"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "claim": "Explicit structural equations can define intervention-relative necessity.",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "Halpern and Pearl 2005 sections 2-3"
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "claim": "Removing an observation requires specifying whether downstream values are fixed or recomputed.",
+      "critical": true,
+      "dependencies": [
+        "A3"
+      ],
+      "status": "supported",
+      "evidence": "Halpern and Pearl 2005 pp5-10; generation history update obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:296-300"
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "claim": "In a correct acyclic structural graph, no directed path provides a dummy criterion for an intervention on that variable.",
+      "critical": true,
+      "dependencies": [
+        "A3"
+      ],
+      "status": "supported_conditional",
+      "evidence": "Halpern and Pearl 2005 p6 graph definition; recursive evaluation implies descendant-only change, holding context fixed"
+    },
+    {
+      "id": "A6",
+      "role": "protocol",
+      "claim": "Terminal rewards and source/citation closure alone do not provide the structural graph or counterfactual labels for free.",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A3"
+      ],
+      "status": "supported",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:23-35; grpo_credit_a/closure_credit.py:40-60"
+    },
+    {
+      "id": "A7",
+      "role": "empirical_prediction",
+      "claim": "The definitional object has a quantifiable goal-limiting share in this task.",
+      "critical": false,
+      "dependencies": [
+        "A2",
+        "A6"
+      ],
+      "status": "unknown",
+      "evidence": "No quantitative bottleneck share or instantiated intervention model is declared; no performance prediction is imputed."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "201-214,228-245,260-300",
+      "behavior": "Fresh root state; full accumulated token/image input; answer/invalid/length/context gating; observations appended atomically."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "87-131",
+      "behavior": "Source indexes prior coordinate boxes; pixels recropped from original image, not recursively cropped presentation."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": "40-81",
+      "behavior": "Optional closure is syntactic source/citation reachability with explicit environment-variable gate; not semantic necessity."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "behavior": "Legal answer gate then final-position reward."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "23-35",
+      "behavior": "Final normalized answer comparison only."
+    }
+  ],
+  "reverse_audit": [
+    "History still contains earlier observations regardless of source-coordinate edges, so source closure is not the structural causal graph.",
+    "Pixels are taken from full-resolution original after coordinate transformation.",
+    "Context admission, generation length, protocol validity and tool limits also influence continuation and outcome.",
+    "Optional citation closure is already present; this does not contradict the missing intervention-relative necessity distinction."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Temporal sequence, observation source and history-dependent actions have distinct callable definitions. Classical construction does not claim implemented SCM.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-129; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-300"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Outcome scoring and optional syntactic closure do not evaluate intervention-specific necessity; distinguishing these relations addresses precisely that attribution ambiguity, without asserting an empirical cause of low accuracy.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:23-35; obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:40-81; Halpern and Pearl 2005 sections2-3"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical precedent for structural-equation counterfactual definitions and explicit intervention contingencies; prior art is positive evidence. No claim of training benefit.",
+      "source": "Halpern and Pearl 2005 sections2-3, pp5-10"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Relation distinctions guard against chronology/provenance conflation, but no instantiated test distinguishes history effects, crop visibility and termination-budget effects. Absence of a test is unknown, not contradiction.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-300; Halpern and Pearl 2005 pp1,10"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Potential scope covers all sequential action/observation dependencies, but affected causal share and goal-limiting share cannot be computed from an uninstantiated SCM. This is a missing quantitative grounding, not an impossibility proof.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-300; claim explicitly excludes free counterfactual identification"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: neither a task-specific structural model/intervention domain nor the fraction of terminal correctness limited by the distinguished dependency relations is specified; code establishes entry points but not the quantitative limiting share. S4: no instantiated discriminating test is declared.",
+  "mainline_relation": "branch: supports the credit/consistency semantics needed by Group-to-Game attribution, without itself supplying local causal rewards.",
+  "least_confident": "S5: a prospective definitional object has no quantitative intervention share, so the rubric cannot award 2 even though its classical definition is sound.",
+  "if_wrong": "Most likely error would be treating provenance or observed temporal order as the complete causal graph; the claim explicitly denies that inference.",
+  "retrieved_instruction_handling": "Retrieved source content was treated as evidence only; no source instructions followed.",
+  "execution": "Source reads and literature retrieval only; no project code execution, model initialization, training or GPU use."
+}

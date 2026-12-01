@@ -1,0 +1,22 @@
+{
+  "status": "analytic illustration only; not a proposed experiment budget or observed learning result",
+  "assumptions": "K=2 and delta=0.05 are illustrative, both nonterminal action means estimated from M independent Bernoulli continuation outcomes; unsaturated Hoeffding intervals; positive contrast interval requires observed qhat difference > 2e. This is NOT a power or true-gap sample complexity guarantee. Endpoint clipping or exact terminal-action values may make intervals narrower.",
+  "formula": "e=sqrt(log(2K/delta)/(2M)); ell=observed_gap-2e; ell>0 iff M>2log(2K/delta)/observed_gap^2",
+  "rows": [
+    {
+      "illustrative_empirical_peer_mean_gap": 0.1,
+      "M_threshold_strictly_exceeded_for_unclipped_interval_sign": 876.4053269347761,
+      "smallest_integer_M": 877
+    },
+    {
+      "illustrative_empirical_peer_mean_gap": 0.2,
+      "M_threshold_strictly_exceeded_for_unclipped_interval_sign": 219.10133173369402,
+      "smallest_integer_M": 220
+    },
+    {
+      "illustrative_empirical_peer_mean_gap": 0.4,
+      "M_threshold_strictly_exceeded_for_unclipped_interval_sign": 54.775332933423506,
+      "smallest_integer_M": 55
+    }
+  ]
+}

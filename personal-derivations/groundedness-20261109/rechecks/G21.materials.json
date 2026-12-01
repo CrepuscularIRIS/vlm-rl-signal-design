@@ -1,0 +1,28 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G21.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: whether a specified Fisher/noise block corresponds to missing task-relevant credit rather than merely existing optimizer geometry. S5: block coverage, spectrum, estimator cost and affected task-gradient share are not quantified. Source-only material identifying these objects could settle structural correspondence; runtime benefit is outside this review.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1503.05671",
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+      "url": "https://arxiv.org/abs/1503.05671"
+    },
+    {
+      "id": "doi:10.24963/ijcai.2017/267",
+      "title": "Adaptive Learning Rate via Covariance Matrix Based Preconditioning for Deep Neural Networks",
+      "url": "https://ijcai.org/proceedings/2017/267"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

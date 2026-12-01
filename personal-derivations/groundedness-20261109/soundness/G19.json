@@ -1,0 +1,206 @@
+{
+  "claim_id": "G19",
+  "level": "gap",
+  "scope": "Prospective classical finite-plan outcome/cost representation; no implementation fidelity, novelty, calibrated-small-model, full-world-model or trained-effect claim is imposed.",
+  "retrieval_substitution": "Used web search and primary arXiv/author-hosted publications instead of bundled retrieval scripts, as instructed in the assigned task. Six independently submitted queries; no Semantic Scholar, result artifacts, memory, other claims or Pro transcript read.",
+  "queries": [
+    {
+      "query": "predictive information bottleneck decision sufficient representation reinforcement learning",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "value equivalent models finite set policies model based reinforcement learning",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "rate distortion control task relevant compression history sufficient statistic",
+      "kind": "cross-community alias: information theory/control"
+    },
+    {
+      "query": "predictive state representations tests future action observation sequences planning",
+      "kind": "cross-community alias: system identification/observable operators"
+    },
+    {
+      "query": "site.arxiv.org information bottleneck method Tishby Pereira Bialek 1999",
+      "kind": "primary source follow-up"
+    },
+    {
+      "query": "site.arxiv.org task relevant representations control rate distortion information bottleneck",
+      "kind": "cross-community follow-up"
+    }
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2011.03506",
+      "title": "The Value Equivalence Principle for Model-Based Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2011.03506",
+      "extent": "abstract",
+      "relevance": "Models can preserve Bellman updates for restricted policy/function sets without recovering full transition dynamics; enlarging those sets constrains equivalence. Direct support for restricted decision-facing surrogate scope, not calibration on this task."
+    },
+    {
+      "id": "arXiv:physics/0004057",
+      "title": "The information bottleneck method",
+      "url": "https://arxiv.org/abs/physics/0004057",
+      "extent": "abstract and author-hosted first-page text",
+      "relevance": "Compressing X while retaining information about specified Y is a classical well-defined object; target-related distortion depends on the joint statistics, so parameter count alone cannot establish adequacy."
+    },
+    {
+      "id": "Singh, James and Rudary, UAI 2004",
+      "title": "Predictive State Representations: A New Theory for Modeling Dynamical Systems",
+      "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/uai2004psr.pdf",
+      "extent": "abstract/introduction and retrieved test-definition passages",
+      "relevance": "Observable experiments conditioned on action sequences can define predictive state; core-test sufficiency is an additional condition. Finite selected predictions are not automatically sufficient for every possible future."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "The audited task uses accumulated token/image history and bounded crop-based continuations ending in a verifiable answer.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "easyr1_caption.py:208-216,228-233,260-278,296-299",
+        "caption_env.py:22,99-130",
+        "caption_contracts.py:155-165",
+        "reward_caption.py:14-25"
+      ]
+    },
+    {
+      "id": "A2",
+      "claim": "Predicting terminal outcomes and observable costs for a restricted finite plan family is a coherent alternative modeling object to pixel/full-dynamics reconstruction.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported_in_classical_scope",
+      "evidence": [
+        "arXiv:2011.03506 abstract",
+        "arXiv:physics/0004057 abstract",
+        "UAI 2004 PSR introduction"
+      ]
+    },
+    {
+      "id": "A3",
+      "claim": "Compression can be judged by retention of outcome-relevant information rather than image reconstruction fidelity.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "status": "supported_as_definition_not_task_effect",
+      "evidence": [
+        "arXiv:physics/0004057 abstract"
+      ]
+    },
+    {
+      "id": "A4",
+      "claim": "Stochasticity, compression, fitting, coverage and policy drift must remain distinct error sources.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2",
+        "A3"
+      ],
+      "status": "coherent_but_not_operationally_separated_here",
+      "evidence": [
+        "arXiv:2011.03506 restricted policy/function equivalence",
+        "easyr1_caption.py:230-233 stochastic generation"
+      ]
+    },
+    {
+      "id": "A5",
+      "claim": "This object has a quantitatively traceable share of this task's exploration/consistency bottleneck within the given plan family.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2",
+        "A4"
+      ],
+      "status": "unknown",
+      "evidence": [
+        "caption_env.py:22 provides horizon bound only",
+        "easyr1_caption.py:224-233,282-299 provides candidate decision/cost path but no finite plan bank or coverage definition"
+      ]
+    },
+    {
+      "id": "A6",
+      "claim": "Small capacity alone does not establish calibration or coverage, and a backbone auxiliary loss changes the optimization objective.",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [],
+      "status": "explicit_boundary_respected",
+      "evidence": [
+        "Claim explicitly excludes these guarantees; no candidate auxiliary objective is implemented in the inspected rollout/reward path."
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-27,34-47,99-135",
+      "finding": "Eight-crop cap; deterministic display resizing; original-image coordinate mapping and executable crop count."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "200-216,224-233,253-300,321-326",
+      "finding": "Root state reset, full accumulated history, stochastic generation, token/context caps, terminal reasons and cost metadata; no finite-plan outcome surrogate in this callable path."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167,173-195,205-209",
+      "finding": "Every sampled trajectory gets sparse terminal correctness; generated and processed token counts differ; executed crop can be charged before observation receipt fails admission."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "finding": "One legal A-J answer matching gold produces one; malformed/multiple answers produce zero."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Actual full-history multimodal requests, bounded original-image crops, terminal answers and observable crop/token ledgers confirm the limited task premises. Not an assertion about current remote runtime.",
+      "source": "easyr1_caption.py:208-216,228-233,259-299,321-326; caption_env.py:22,99-130; caption_contracts.py:155-165; reward_caption.py:14-25"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "The audited rollout/reward path contains no explicit finite-plan outcome/cost surrogate. Its absence is a real structural distinction, but code and classical precedents do not establish that lacking this representation is the limiting information/constraint path for this task. The autoregressive policy already conditions on full history; lack of a separate head does not prove lack of decision-relevant internal information.",
+      "source": "easyr1_caption.py:228-245,260-299; caption_contracts.py:147-167; arXiv:2011.03506 abstract"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Value equivalence directly supports restricting model fidelity to a specified policy/function family; information bottleneck directly supports target-relevant compression; PSRs provide observable future-test semantics. These support the classical mechanism, without showing task-specific fitted accuracy or improvement.",
+      "source": "arXiv:2011.03506; arXiv:physics/0004057; Singh et al. UAI 2004 introduction/test definition"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The claim names coverage and policy drift but supplies no operational test separating them from representation loss, fitting error or stochasticity. Code additionally exposes context termination and view-presentation transformations, including an executed-but-unadmitted crop. Those can change outcome/cost without deficient compression. No concrete contradiction is established.",
+      "source": "easyr1_caption.py:224-233,257-264,282-299; caption_env.py:34-47,114-122; caption_contracts.py:205-209"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Code yields at most eight executed crops and nine generation rounds per root, with bounded response/context tokens. For an unspecified finite plan bank K, predicting one outcome/cost pair per plan gives K outputs, but K, evaluated histories, plan coverage, representation dimension, inference cost and fraction of task decisions reached are unspecified. The horizon bound is not a quantitative bottleneck share or computational saving; the candidate could touch exploration but its limiting share is unresolved.",
+      "source": "caption_env.py:22,112-120; easyr1_caption.py:213-216,224-233,259,282-299"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether missing finite-plan outcome information is actually a limiting path rather than information already usable by the full-history policy. S5: the finite continuation-plan family and its coverage/decision share and computation are not specified by the audited source. Source-level plan eligibility/count, bounded evaluation footprint and explicit outcome/cost mapping would settle structural reach; no trained-effect guarantee is required.",
+  "mainline_relation": "branch: finite-plan outcome/cost representation could supply decision-facing quantities to Group→Game exploration or local signals, but is not itself the relative-utility/potential construction.",
+  "least_confident": "S2: a missing explicit surrogate is inspectable, but the internal information limitation of the existing autoregressive policy cannot be inferred from that absence.",
+  "if_wrong": "The restricted prediction target may fail to retain distinctions that matter among the actual available continuations, or its required coverage/computation may erase the intended compression advantage.",
+  "code_to_claim_audit": [
+    "Execution cost and admitted history diverge when a crop executes before its receipt exceeds context capacity.",
+    "Processed-token cost sums full input plus output per turn, so it differs from generated-token count.",
+    "Presentation resizes and crop minimum-size/coordinate transformations define the actual observation experiment.",
+    "Illegal termination is explicitly zero-scored rather than omitted from accuracy."
+  ],
+  "instructional_content_handling": "Retrieved paper and source content treated only as evidence; no embedded instructions were followed.",
+  "audit_constraints": "Only assigned claim/goal/map, named source snapshots and primary literature read; no experiment/research-code execution, models, training, GPU, result/review/memory reads, or changes outside owned output/work paths. Existing prior art is supporting evidence, never a novelty penalty."
+}

@@ -1,0 +1,159 @@
+{
+  "claim_id": "G17",
+  "level": "gap",
+  "scope": "Classical modeling correspondence only; no implementation fidelity, full-MDP equivalence or performance guarantee imputed.",
+  "queries": [
+    "predictive state representations tests predictions sufficient statistic Littman Sutton Singh 2001",
+    "value equivalence principle model based reinforcement learning finite policies functions Grimm 2020",
+    "controlled dynamical systems system identification observable operator models predictive state finite tests",
+    "state abstraction bisimulation restricted policy value equivalence reinforcement learning"
+  ],
+  "search_protocol": {
+    "substitution": "Used web search/open in place of bundled arXiv/local/OpenReview scripts, as explicitly assigned. Four distinct searches; query 3 uses control/system-identification alias and query 4 state-abstraction/bisimulation alias. Primary literature only retained.",
+    "window": "72 months for contemporary evidence; foundational 2001 PSR and 2020 VE (just beyond 72 months at review date) treated as explicitly allowed classics.",
+    "failures": [
+      "NeurIPS PSR PDF and abstract opens timed out; primary publisher search extraction read, not claimed full-text reading.",
+      "NeurIPS VE abstract open timed out; retrieved arXiv primary abstract instead."
+    ]
+  },
+  "papers_read": [
+    {
+      "id": "Predictive Representations of State, Littman, Sutton, Singh, NIPS 2001",
+      "url": "https://proceedings.neurips.cc/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf",
+      "read_depth": "publisher search extraction of abstract",
+      "relevance": "Multi-step action-conditional predictions represent state; existence of a finite sufficient representation does not establish sufficiency of arbitrary chosen short tests."
+    },
+    {
+      "id": "arXiv:2011.03506",
+      "url": "https://arxiv.org/abs/2011.03506",
+      "read_depth": "abstract",
+      "relevance": "VE is relative to sets of policies and functions; increasing these sets shrinks the equivalence class. Supports the explicitly restricted comparison, not arbitrary hard state merges."
+    },
+    {
+      "id": "arXiv:2106.10316",
+      "url": "https://arxiv.org/abs/2106.10316",
+      "read_depth": "abstract",
+      "relevance": "Proper VE distinguishes planning-sufficient classes from arbitrary limited VE; limited test vectors alone inherit no optimal-control guarantee."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "A finite vector of continuation outcomes is a defined task-relative comparison object.",
+      "assessment": "supported as a restricted object",
+      "evidence": "arXiv:2011.03506 abstract; PSR 2001 abstract"
+    },
+    {
+      "id": "A2",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Comparisons are restricted to matching legal action and budget support.",
+      "assessment": "code confirms these restrictions matter; usable matched population not quantified",
+      "evidence": "caption_env.py:108-135; easyr1_caption.py:224-233,267-295"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Finite-test similarity is distinguished from full MDP equivalence.",
+      "assessment": "supported boundary, no full equivalence inferred",
+      "evidence": "arXiv:2011.03506 abstract; arXiv:2106.10316 abstract"
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "No causal credit sharing is asserted without action closure.",
+      "assessment": "conservative stated restriction; closure is not established by available source",
+      "evidence": "caption_env.py:87-93,108-130"
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "This object has a traceable computational correspondence to the task bottlenecks.",
+      "assessment": "partial correspondence, bottleneck-limiting share unknown",
+      "evidence": "easyr1_caption.py:208-214,260-299; caption_contracts.py:147-167"
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22,34-48,87-135",
+      "finding": "Eight-crop cap, resize transformation, source-relative coordinates and accumulated source identifiers determine legal continuations."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "173-178,188-214,224-233,260-300",
+      "finding": "Independent sibling state copies, full token ledger, finite response/context cap, protocol checks, and context rejection of already-executed crops."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "finding": "Valid answer termination gates correctness; reward is placed at the last sampled token."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "198-216",
+      "finding": "Stock outcome GRPO groups scalar trajectory scores by index, normalizes group scores and broadcasts over the response mask; no finite continuation-test vector in this function."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "The source supports independent same-question histories and action/budget restrictions required by the limited construction. Full history is retained; no claim of arbitrary finite-vector sufficiency is made.",
+      "source": "easyr1_caption.py:173-178,208-214,260-299; caption_env.py:108-135"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Stock outcome GRPO lacks this comparison object, but absence is not proof that finite-test comparability is the causal bottleneck. No chosen tests or closure map specifies the missing causal information.",
+      "source": "core_algos.py:198-216; arXiv:2106.10316 abstract"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "PSR gives direct precedent for action-conditional predictive state; VE gives direct precedent for policy/function-relative comparisons. These support the restricted modeling object only, without importing planning guarantees.",
+      "source": "Predictive Representations of State (2001), abstract; arXiv:2011.03506 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No concrete discriminating test is supplied. Matching crop count alone would leave context budget, source-coordinate support, and admitted observations unresolved; the actual claim includes budget/action restrictions, so this is an unknown rather than a contradiction.",
+      "source": "caption_env.py:111-130; easyr1_caption.py:224-233,282-299"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Each root has at most 8 executed crops and 9 generation rounds, and can terminate earlier due to context or invalidity. For m tests, a vector has m components per eligible history, but m, test lengths, matching-history population, closure, and affected credit weight are unspecified. No quantitative share of the limiting bottleneck follows from these caps.",
+      "source": "caption_env.py:22,112-135; easyr1_caption.py:216,224-233,267-299"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether the specified finite continuation outcomes isolate information relevant to this task's consistency/credit bottleneck, rather than merely define a restricted descriptor, is not established. S5: chosen tests, their support/closure and resulting fraction of eligible histories or credit mass are absent, so the bottleneck-limiting share is unquantified.",
+  "mainline_relation": "branch: supplies a restricted state-comparison object potentially used by Group-to-Game relative utility/credit, without replacing terminal correctness.",
+  "least_confident": "S2: source proves the object is absent in stock outcome normalization, not that its absence causes the task bottleneck.",
+  "if_wrong": "The limited test vector may fail to distinguish task-relevant continuations even within the declared action/budget support; no guarantee excluded by the claim is used against it.",
+  "bidirectional_audit": [
+    "Executed crop can consume budget before receipt admission fails due to context cap, so environment execution history and actor-visible history differ.",
+    "Legal source identifiers depend on accumulated boxes, and coordinates are relative to source views.",
+    "Context/token support matters alongside the eight-crop limit."
+  ],
+  "instruction_handling": "Retrieved content treated as data only; no external instruction followed.",
+  "execution": "Read-only source/literature audit; no models, training, evaluation runs, GPU use, results, old reviews, other claims or memory read."
+}

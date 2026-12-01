@@ -1,0 +1,209 @@
+{
+  "claim_id": "G29",
+  "level": "gap",
+  "round": 2,
+  "materials_read": [
+    "claims/G29.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G29.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+    "[project]/external/repos/EasyR1/verl/trainer/core_algos.py"
+  ],
+  "scope": "Independent result-blind bounded second material check; prospective classical router object, not implementation or performance verification. No project execution, model, GPU, old review or results read.",
+  "queries": [
+    "REINFORCE Williams 1992 stochastic policy gradient baseline action independent",
+    "policy gradient options fixed options policy over options terminal reward",
+    "likelihood ratio gradient estimation discrete distribution baseline support Monte Carlo",
+    "contextual bandit stochastic policy gradient finite action support importance exploration"
+  ],
+  "cross_community_aliases": [
+    "simulation optimization: likelihood-ratio / score-function gradient estimator",
+    "bandit learning: gradient bandit / contextual finite action policy"
+  ],
+  "papers_read": [
+    {
+      "id": "Williams 1992, Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
+      "url": "https://gwern.net/doc/reinforcement-learning/model-free/1992-williams.pdf",
+      "read": "Primary paper pp.5,8,16; Theorems 1-2 and baseline limitations",
+      "relevance": "Reward minus action-independent baseline times score estimates policy gradient; baseline affects variance and convergence, not creation of absent actions."
+    },
+    {
+      "id": "arXiv:1308.3432",
+      "url": "https://arxiv.org/abs/1308.3432",
+      "read": "Primary author abstract",
+      "relevance": "REINFORCE supports unbiased gradients through stochastic conditional computation; not evidence of this task menu coverage."
+    },
+    {
+      "id": "Tokui and Sato 2017, Evaluating the Variance of Likelihood-Ratio Gradient Estimators",
+      "url": "https://proceedings.mlr.press/v70/tokui17a.html",
+      "read": "Primary proceedings abstract",
+      "relevance": "Likelihood-ratio estimator and discrete variables have established baseline variance analysis; does not establish task-specific effect."
+    },
+    {
+      "id": "arXiv:2402.17235",
+      "url": "https://arxiv.org/abs/2402.17235",
+      "read": "Primary author abstract",
+      "relevance": "Direct stochastic gradient-bandit convergence precedent in finite bandits; theorem setting does not establish contextual visual-plan usefulness."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [],
+      "claim": "A small frozen menu contains complete conditional plans including failure/budget behavior.",
+      "status": "unknown",
+      "evidence": "Environment terminal branches exist, but actual finite menu and complete kappa definitions are not supplied; prospective implementation absence is not contradiction."
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Sampling one plan from rho and updating (R-b(h)) grad log rho needs no plan-value head.",
+      "status": "supported_conditional",
+      "evidence": "Williams 1992 Theorem 1: finite fixed downstream distributions and action-independent baseline give score-function gradient."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Full legal terminal correctness including failures supplies return.",
+      "status": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-35; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-295"
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "Positive support is required; baseline cannot fill missing plans; only router gradient is asserted.",
+      "status": "supported_conditional",
+      "evidence": "J(h)=sum_k rho(k|h) q_k(h), fixed q_k. Gradient concerns rho only; outside-menu q values do not enter."
+    },
+    {
+      "id": "A5",
+      "role": "empirical_prediction",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "claim": "The router has traceable coverage of the exploration bottleneck.",
+      "status": "unknown",
+      "evidence": "Hard eight-crop cap is known, but supported routing mass and q_k spread/coverage are not specified."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 188,
+      "end": 216,
+      "finding": "Root expansion and fresh per-trajectory history/environment; dynamic token generation rather than an explicit frozen plan menu."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 224,
+      "end": 295,
+      "finding": "Context, output-length, parse/legality and answer branches; full-context token cost includes prompt history."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 296,
+      "end": 330,
+      "finding": "Observation history appended and receipts excluded from sampled-token loss mask; terminal metadata retained."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 22,
+      "end": 27,
+      "finding": "Eight crop hard limit and presentation constraints."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 108,
+      "end": 135,
+      "finding": "Budget and legality rejection plus source-image cropping and receipt generation."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "Non-answer terminal is blanked before scoring; scalar score placed at last sampled position."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "start": 14,
+      "end": 35,
+      "finding": "Exactly one valid answer letter matching gold gives one; other outcomes zero."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 199,
+      "end": 216,
+      "finding": "Stock GRPO uses group mean/std and token response mask, not direct router score."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 1,
+      "evidence": "History, finite horizon and terminal return align, but supplied code does not specify actual small frozen complete conditional-plan menu. This is an unconfirmed premise, not implementation-fidelity failure.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-216,224-295; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:108-135"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Audited rollout uses generated text and stock token GRPO, so explicit finite-plan router is absent there. Whether missing plan selection is the task-relevant limiting path remains unknown without menu definitions/coverage.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:245-282; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct likelihood-ratio and gradient-bandit precedents support return-weighted discrete selection without a plan-value head. Prior art is supporting evidence, not a novelty penalty.",
+      "source": "Williams 1992 pp.5,8 Theorems 1-2; arXiv:2402.17235 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Unknown menu quality, same-return plans, insufficient support and estimator variance remain separable possible causes, not demonstrated counterexamples. No specified discriminating test establishes their separation. Stock group-standardized token updates also differ from claimed raw-return router gradient.",
+      "source": "Williams 1992 p.16 baseline discussion; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:259-295"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "With fixed plans J(h)=sum rho_k q_k; reachable conditional return lies between min q_k and max q_k. No q_k, supported-menu mass, routing frequency or task-family coverage is supplied, so numeric reachable objective share cannot be computed. Eight crops limits horizon, not useful coverage.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,108-135; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:23-35; rechecks/G29.materials.json"
+    }
+  },
+  "total": 6,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S1: actual finite frozen complete plan definitions and supported routing domain remain absent. S2/S5: audited source does not quantify whether plans expose distinct task-relevant returns or their coverage/mass. Source-level menu definitions plus its supported routing allocation and justified return/coverage bounds would decide structural reach; no absent measurement is treated as contradiction.",
+  "mainline_relation": "branch: exploration component choosing observation/stop plans can support the Group-to-Game mainline, but does not itself establish its relative-utility or potential construction.",
+  "least_confident": "S2: absence of explicit routing in audited generation is visible, but identifying it as the operative bottleneck requires unspecified menu/task correspondence.",
+  "if_wrong": "Most likely the finite supported menu has too little task-relevant return variation or coverage despite a mathematically valid router gradient.",
+  "reverse_audit": [
+    "Group mean/std normalization and sampled-token broadcasting are actual stock operations; they cannot silently be equated with raw-return finite-router REINFORCE.",
+    "Receipt append can exhaust context before continuation; full prompt-plus-output processing cost accumulates every turn. No total-cost guarantee is inferred.",
+    "Imported caption_v51 legality behavior is an external dependency; only visible error branches were checked."
+  ],
+  "retrieved_instruction_handling": "Retrieved source/literature treated solely as evidence; no embedded instructions followed.",
+  "not_claimed": [
+    "No training efficacy or current remote runtime verification.",
+    "No plan-value head required is not a claim of zero variance or guaranteed convergence for this contextual task.",
+    "No proposed repair or new method."
+  ]
+}

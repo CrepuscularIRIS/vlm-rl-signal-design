@@ -1,0 +1,32 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G11.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: eight-crop reach is known, but the share of executed/admitted observations or root trajectories affected by hypothesis-guided candidate generation is not defined. A source-level mapping of its declared candidate selection/admission to the bounded callable loop would settle quantitative reach; no efficacy or calibration guarantee is requested.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1205.0858",
+      "title": "Controlled Sensing for Multihypothesis Testing",
+      "url": "https://arxiv.org/html/1205.0858"
+    },
+    {
+      "id": "arXiv:1110.2053",
+      "title": "Steps Towards a Theory of Visual Information: Active Perception, Signal-to-Symbol Conversion and the Interplay Between Sensing and Control",
+      "url": "https://arxiv.org/abs/1110.2053"
+    },
+    {
+      "id": "Chernoff, Sequential Design of Experiments, Stanford SOL ONR 42",
+      "url": "https://statistics.stanford.edu/technical-reports/sequential-design-experiments"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

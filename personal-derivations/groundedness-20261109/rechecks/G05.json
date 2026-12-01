@@ -1,0 +1,255 @@
+{
+  "claim_id": "G05",
+  "level": "gap",
+  "round": 2,
+  "round2": true,
+  "review_mode": "fresh_result_blind_material_recheck",
+  "materials_read": [
+    "claims/G05.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G05.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "queries": [
+    "policy gradient history conditional baseline Monte Carlo terminal reward generalized advantage estimation",
+    "Doob martingale terminal reward action observation filtration policy gradient",
+    "stochastic computation graphs non descendant baseline variance reduction conditional expectation",
+    "control variates Rao Blackwell policy gradient history baseline action dependent mirage"
+  ],
+  "cross_community_aliases": [
+    "Doob martingale / innovations / filtration (probability and filtering)",
+    "non-descendant control variates / Rao-Blackwellization (stochastic computation and simulation estimation)"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1506.05254",
+      "url": "https://arxiv.org/html/1506.05254v3",
+      "sections": "Theorem 2; appendix C.2 Eq30",
+      "relevance": "History baselines are legal when outside the scored action descendant set; no need to differentiate unknown environment. Conditional value is not provided for free."
+    },
+    {
+      "id": "arXiv:1506.02438",
+      "url": "https://arxiv.org/html/1506.02438v6",
+      "sections": "Section 2 Eqs1-8, Proposition1; section3; appendix A.2",
+      "relevance": "MC return minus pre-action baseline preserves score expectation; arbitrary approximate one-step TD need not. Supports mechanism, not this visual task effect."
+    },
+    {
+      "id": "Hajek2015",
+      "url": "https://hajek.ece.illinois.edu/Papers/randomprocJuly14.pdf",
+      "sections": "Printed p331 Examples10.6/10.7 and Definition10.6",
+      "relevance": "Conditional expectations of fixed integrable terminal variable form Doob martingale; innovation requires conditional-mean subtraction."
+    },
+    {
+      "id": "PMLR80:tucker18a",
+      "url": "https://proceedings.mlr.press/v80/tucker18a.html",
+      "sections": "Abstract",
+      "relevance": "Action-dependent baseline benchmark gains can reflect implementation differences; does not refute pre-action history baseline or retained MC residual."
+    },
+    {
+      "id": "JMLR23:21-0947",
+      "url": "https://www.jmlr.org/papers/v23/21-0947.html",
+      "sections": "Abstract",
+      "relevance": "Martingale characterization supports policy evaluation; minimizing squared TD error is not universally valid, in the distinct continuous-time setting."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Frozen-policy integrable terminal reward admits true V(h)=E[R|h].",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "Hajek Example10.6; terminal code defines bounded answer event."
+    },
+    {
+      "id": "A2",
+      "claim": "Action-before/action-after and observation-after histories are distinguishable in this code.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "history/mask spans"
+    },
+    {
+      "id": "A3",
+      "claim": "Q−V at appropriate action filtration is aligned to action score; observation W−Q is not claimed as direct action advantage.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "status": "supported",
+      "evidence": "GAE Eqs1-3; SCG Theorem2; claim explicit boundary excludes misalignment."
+    },
+    {
+      "id": "A4",
+      "claim": "Approximate history baseline retains actual MC reward/residual instead of arbitrary prediction-difference replacement.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "status": "supported_conditionally",
+      "evidence": "SCG Eq30 / GAE Proposition1; baseline must be pre-action and treated constant in score estimator; no implementation fidelity judged."
+    },
+    {
+      "id": "A5",
+      "claim": "Stock GRPO outcome branch lacks this history-dependent per-action conditioning.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "status": "supported",
+      "evidence": "grpo span; separate GAE branch is recorded, not confused with stock GRPO."
+    },
+    {
+      "id": "A6",
+      "claim": "Missing conditional credit is an actual limiting path for this task.",
+      "role": "empirical_prediction",
+      "critical": true,
+      "dependencies": [
+        "A5"
+      ],
+      "status": "unknown",
+      "evidence": "MC outcome already reaches all sampled action tokens; code cannot establish conditional variance as dominant bottleneck."
+    },
+    {
+      "id": "A7",
+      "claim": "Classical object has quantitatively usable support and computation correspondence here.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A5"
+      ],
+      "status": "unknown",
+      "evidence": "Token support is addressable but no conditional-value estimator/support/cost specification supplied."
+    }
+  ],
+  "code_spans": [
+    {
+      "label": "grpo",
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 176,
+      "end": 216,
+      "evidence": "Scalar outcome is standardized within uid then broadcast to all sampled response positions."
+    },
+    {
+      "label": "gae",
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 125,
+      "end": 172,
+      "evidence": "Separate value-based branch exists; not proof GRPO already has conditional credit."
+    },
+    {
+      "label": "history",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 215,
+      "end": 300,
+      "evidence": "History is passed into generation; sampled actions append before environment receipt; observations append with False mask."
+    },
+    {
+      "label": "mask",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 118,
+      "end": 126,
+      "evidence": "Only assistant segments receive mask 1."
+    },
+    {
+      "label": "terminal",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "evidence": "Terminal correctness score is placed on final sampled token; non-answer terminal text cleared."
+    },
+    {
+      "label": "dispatch",
+      "path": "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py",
+      "start": 137,
+      "end": 154,
+      "evidence": "Advantage inputs include values only if present."
+    },
+    {
+      "label": "critic",
+      "path": "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py",
+      "start": 203,
+      "end": 206,
+      "evidence": "Critic enabled for GAE, disabled otherwise."
+    },
+    {
+      "label": "reward transform",
+      "path": "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py",
+      "start": 620,
+      "end": 648,
+      "evidence": "Reward may include KL penalty before advantage dispatch; configurations not assumed enabled."
+    },
+    {
+      "label": "reduction",
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 250,
+      "end": 288,
+      "evidence": "Advantages pass to clipped loss; token count scales microbatch loss."
+    },
+    {
+      "label": "budget",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 108,
+      "end": 135,
+      "evidence": "Crop validity and eight-crop cap limit reachable histories, not usable conditional-value support."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Full histories, ordered sampled actions/observations and terminal score are explicit. Prospective frozen-policy object is consistent; no free-Q or arbitrary-difference premise added.",
+      "source": "history/mask/terminal code spans; Hajek Example10.6; SCG Eq30"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "GRPO broadcasts one standardized outcome to all sampled tokens and has no conditional history baseline. But this is not absence of terminal gradient: all sampled actions already receive outcome signal. Supplement establishes mathematical legality, not whether conditional variance/history credit limits GOAL relative to exploration, representation or illegal termination.",
+      "source": "core_algos.py:199-216; easyr1_caption.py:262-295; SCG Eq30"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct policy-gradient/POMDP baseline identities and GAE value-based credit precedent support this bounded classical mechanism. Doob and innovations identities support exact construction. No novelty penalty; continuous-control results not imported as visual-agent performance.",
+      "source": "arXiv:1506.05254 Theorem2 and Eq30; arXiv:1506.02438 Section2; Hajek p331"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Explicit MC residual and action/observation boundaries exclude two concrete bias explanations. No bounded test/estimator separates conditional-credit difficulty from exploration/representation, clipping, group scaling or terminal legality effects. This absence is uncertainty, not contradiction.",
+      "source": "core_algos.py:207-216,410-470; dp_actor.py:259-288; easyr1_caption.py:262-295; PMLR80:tucker18a abstract"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Let M=sum response_mask. The existing scalar advantage reaches M/M=100% of sampled-token positions when M>0, and 0 observation-token positions. This is addressability only. No specified conditional estimator, usable prefix/branch fraction, estimation cost or task-relevant variance share permits a quantitative GOAL-limiting coverage claim. Eight crop cap is not such coverage.",
+      "source": "caption_contracts.py:118-126; core_algos.py:215-216; caption_env.py:108-135; dp_actor.py:287-288"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: source defines outcome-to-action path but does not establish conditional-history variance/credit as task limiting. S5: supplement supplies no bounded conditional-value computation, usable-support fraction or cost share. A source-grounded estimator/support specification or directly comparable literature conclusion would settle structural coverage; task effects remain untested. No experiment requested or run.",
+  "mainline_relation": "branch: credit component of Group-to-Game mainline; conditional values can align local action credit to terminal utility while preserving original terminal objective, without solving all three bottlenecks.",
+  "least_confident": "S5: token addressability is fully visible but task-relevant conditional-value support and cost are unknown.",
+  "if_wrong": "Most likely the mathematically valid history baseline has insufficient usable conditioning support or variance benefit for this task; no concrete contradiction currently establishes that.",
+  "code_to_claim_audit": [
+    "Outcome group mean/std already changes scalar scale; classical unbiased-score identities do not automatically certify the complete standardized/clipped PPO update. Claim does not promise that extension.",
+    "GAE is an existing alternative branch with critic and masked whitening; its existence is not evidence the GRPO branch computes the proposed conditional quantity.",
+    "Observations have zero sampled loss mask; history effects enter later action scores, not gradients of environment receipts.",
+    "Legal answer, length/context limits and invalid-step exits can independently limit terminal reward.",
+    "KL reward transformation and actor reduction are configuration-dependent; source snapshot does not establish runtime selection."
+  ],
+  "protocol_audit": "Gap level: S6 not scored; no invented implementation or experimental protocol required.",
+  "instructional_content_in_sources": "Ignored webpage report-issue/build-log UI instructions; no source directives followed.",
+  "restrictions_observed": [
+    "No old reviews/verdict files, own experiment outputs, memory, other claims or Pro conversations read.",
+    "Only designated JSON/work output written; no code imports, model initialization, training, GPU or repository execution.",
+    "Primary literature self-searched with four targeted queries and two cross-community aliases."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "claim_id": "G07",
+  "level": "gap",
+  "review_scope": "Classical conditional estimator only; no implementation fidelity, novelty, variance reduction for arbitrary q, or unbiased std/clip/optimizer update guarantee is attributed to this claim.",
+  "atoms": [
+    {"id":"A1","claim":"For on-policy finite-support A, legally frozen q and exact compensation, the displayed estimator preserves the mean of s(A)(R-b).","role":"mechanism","critical":true,"dependencies":[],"status":"supported","evidence":"Tucker et al. 2018 section 2.2 Eq.2; direct cancellation E[sq]=sum pi s q."},
+    {"id":"A2","claim":"The exact correction can be evaluated by summation when a small finite action support and its probabilities/scores are available.","role":"mechanism","critical":true,"dependencies":["A1"],"status":"supported_conditionally","evidence":"Tucker et al. 2018 section 2.2 explicitly treats small discrete action sets; this is not proof that the current wrapper exposes such a policy."},
+    {"id":"A3","claim":"An existing small menu or action-category object in this task supplies a tractable correspondence for this construction.","role":"implementation","critical":true,"dependencies":["A2"],"status":"unknown_prospective_mapping","evidence":"reward_caption.py:10-25 defines ten legal answer labels, but easyr1_caption.py:245-282 samples and parses unrestricted completion token sequences; neither gives normalized marginal policy probabilities of parsed categories."},
+    {"id":"A4","claim":"The candidate has a traceable structural relationship to the task's credit bottleneck.","role":"mechanism","critical":true,"dependencies":["A1","A3"],"status":"partial","evidence":"core_algos.py:199-216 broadcasts an outcome-derived scalar across response-mask tokens; a route exists, but reducible variance share and relevance to early decisions are unknown."}
+  ],
+  "queries": [
+    "action dependent baseline unbiased policy gradient correction control variate finite action",
+    "Q Prop action dependent control variate policy gradient unbiased",
+    "Monte Carlo score function estimator control variates exact expectation discrete finite sum",
+    "REBAR unbiased low variance gradient estimator discrete random variables control variate",
+    "Monte Carlo control variates known expectation zero mean estimator Owen chapter control variates",
+    "stochastic computation graphs score function estimator control variate exact expectation discrete variational inference"
+  ],
+  "search_audit": {
+    "connector_substitution":"Used web.run self-retrieval in place of bundled arXiv/local/OpenReview scripts, as dispatched. No Semantic Scholar, memories, project results, old reviews, other claims, or Pro conversations read.",
+    "cross_community_aliases":["Monte Carlo simulation/statistics: known-expectation zero-mean control variate and difference estimator","Variational inference: discrete score-function gradients and local expectation/Rao-Blackwellization"],
+    "window":"Classical foundational sources exempt from 72 months; no recency claim made.",
+    "retrieved_content_instructions":"Ignored all instruction-like source text; only mathematical and code behavior evidence used.",
+    "fetch_failure":"Owen chapter full PDF timed out; search excerpt only, not used to award a score."
+  },
+  "papers_read": [
+    {"id":"The Mirage of Action-Dependent Baselines in Reinforcement Learning, Tucker et al., ICML 2018","url":"https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf","read":"Full-text sections 2.2, 3, 4.1-4.3 and discussion","relevance":"Eq.2 gives action-dependent subtraction plus expectation-gradient compensation. Small discrete sets permit exact summation. Variance decomposition separates action, future-trajectory and state components; only action component depends on the control variate. Sections 4.1-4.3 identify asymmetric normalization and same-batch baseline fitting as biases. Its negative empirical findings do not contradict G07's explicitly limited mean-preservation claim."},
+    {"id":"arXiv:1611.02247","title":"Q-Prop: Sample-Efficient Policy Gradient with An Off-Policy Critic","url":"https://arxiv.org/abs/1611.02247","read":"Abstract","relevance":"Action-dependent critic control variate precedent in continuous control; supporting background, not proof of this VLM mapping or effect."},
+    {"id":"arXiv:1803.07246","title":"Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines","url":"https://arxiv.org/abs/1803.07246","read":"Abstract","relevance":"Bias-free action-dependent baseline precedent exploits policy factorization. Does not establish a factorized parsed-action policy here."},
+    {"id":"arXiv:1703.07370","title":"REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models","url":"https://arxiv.org/abs/1703.07370","read":"Abstract","relevance":"Discrete-latent inference community precedent for unbiased score-function control variates, not a variance guarantee for arbitrary q."},
+    {"id":"arXiv:1503.01494","title":"Local Expectation Gradients for Doubly Stochastic Variational Inference","url":"https://arxiv.org/abs/1503.01494","read":"Abstract retrieved through search and primary abstract page","relevance":"Exact expectation over a selected random variable provides a distinct variational-inference enumeration precedent; no claim that language category probabilities are enumerable."}
+  ],
+  "code_spans": [
+    {"path":"obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py","lines":"245-282,303-330","finding":"Actual sampled object is completion token sequence, then protocol parsing; assistant segments define sparse response_mask."},
+    {"path":"obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py","lines":"118-126,147-167","finding":"Only assistant tokens carry mask; legal terminal gate applied before sparse final-token reward placement."},
+    {"path":"obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py","lines":"10-25","finding":"A-J answer acceptance is finite syntax, not an explicit ten-action policy distribution."},
+    {"path":"obs/src/_archive_probe_20261108/grpo_credit/caption_env.py","lines":"78-84,108-130","finding":"Grounding includes floating-point box coordinates, source choice and crop budget; no small enumerated crop menu exposed here."},
+    {"path":"external/repos/EasyR1/verl/trainer/core_algos.py","lines":"199-216,464-507","finding":"Outcome scalar is group centered/std normalized, then broadcast; policy loss has importance ratios and clipping branches, no exact q expectation correction in this stock path."},
+    {"path":"external/repos/EasyR1/verl/workers/actor/dp_actor.py","lines":"157-168,251-294","finding":"Actual actor consumes token advantages, optional KL, token-count scaling, backward and gradient norm clipping. These operations are outside the claimed linear identity."}
+  ],
+  "bidirectional_audit": [
+    "Parsed A-J label finiteness does not equate to tractable category probability: many completion token sequences can map to one semantic category, and invalid outputs also have mass.",
+    "Full sampled completion may end for length or invalid protocol; the legal-terminal reward gate preserves failures in the task outcome.",
+    "Group sample mean/std, clipping, KL and gradient clipping exist; G07 explicitly excludes carrying the mean identity through them, so they are mapping limits rather than contradictions.",
+    "Legally frozen q is interpreted as fixed conditional on pre-sampling information, not merely detach after fitting to the same sampled A/R. Baseline b likewise needs the usual action-independent legal baseline condition if claiming equality to E[sR]; the displayed cancellation to E[s(R-b)] does not require strengthening that target."
+  ],
+  "scores": {
+    "S1":{"score":1,"evidence":"The conditional estimator identity is sound, and source has a score-function token actor and outcome reward. However, the proposed existing small-menu/category correspondence is not established: ten accepted answer labels are not a normalized ten-category actor distribution. This is a prospective unknown, not an implementation contradiction.","source":"easyr1_caption.py:245-282; reward_caption.py:10-25; dp_actor.py:251-270; Tucker et al. 2018 section 2.2 Eq.2"},
+    "S2":{"score":1,"evidence":"Stock outcome GRPO has no exact action-dependent expectation correction in the inspected path. It is unknown whether this missing object addresses the limiting credit component rather than variance caused by future trajectories or visited histories. No project result was consulted.","source":"core_algos.py:199-216,464-507; Tucker et al. 2018 Eq.3 and section 3"},
+    "S3":{"score":2,"evidence":"Direct classical precedent states the same subtraction-plus-compensation estimator and exact evaluation for small discrete supports. This supports the actual mean-preserving mechanism; empirical failure of variance reduction in other tasks does not contradict a variance guarantee that G07 explicitly disclaims.","source":"Tucker et al. 2018 section 2.2 Eq.2 and small-discrete-action paragraph, https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf"},
+    "S4":{"score":1,"evidence":"The claim states no distinguishing protocol or variance decomposition for this task. Known alternatives include future-trajectory/state variance, poor q approximation and batch-dependent baseline effects. They remain alternatives, without proof that one explains this task better, so no zero.","source":"Tucker et al. 2018 sections 3 and 4.1-4.3; core_algos.py:209-215"},
+    "S5":{"score":1,"evidence":"Conditional arithmetic is a sum of K action-score/q products per conditioned state. K=10 is only the answer-label alphabet, not a verified sampled-action support; crop budget 8 limits number of tools, not menu cardinality. No configured intervention share, category probability computation, or reducible variance fraction is established. Thus connection to terminal correctness exists but quantitative bottleneck share cannot be computed.","source":"reward_caption.py:10-25; caption_env.py:22,78-84,108-130; easyr1_caption.py:245-282; core_algos.py:215; Tucker et al. 2018 Eq.3"}
+  },
+  "total":6,
+  "max":10,
+  "verdict":"CHECK",
+  "kill_reasons":[],
+  "decisive_unknown":"S1: exact finite sampled-action object and computable pi/s correspondence for the proposed existing menu/category are unspecified. S2/S5: code defines no affected decision subset or weight and no task-specific share of variance attributable to that action component. Source-level definitions of those quantities, or a directly comparable literature conclusion establishing them, would decide these gaps; the classical mean identity itself is already supported.",
+  "mainline_relation":"branch:credit estimator component of Group-to-Game local-signal construction; preserves the linear policy-gradient mean conditionally while changing its noise, without establishing earlier-observation credit gains or terminal-accuracy effect.",
+  "least_confident":"S1 is least confident because 'existing small action menu or categories' may denote a conditional modeling object rather than an asserted current source interface; the mathematical identity is unaffected either way.",
+  "if_wrong":"The task-specific correspondence may fail because probabilities/scores of parsed categories require aggregating many token sequences, or because action-conditioned variance is not the limiting credit component."
+}

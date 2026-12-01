@@ -1,0 +1,30 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G29.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S1: actual finite menu and complete frozen conditional-plan definitions, including failure/budget behavior, are not supplied. S5: source does not specify supported routing mass or menu-induced return variation/coverage, so its reachable share of the exploration objective cannot be quantified. These missing facts cannot be promoted to a zero.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Williams 1992, Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
+      "url": "https://gwern.net/doc/reinforcement-learning/model-free/1992-williams.pdf"
+    },
+    {
+      "id": "Sutton, Precup, Singh 1999, Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0004370299000521"
+    },
+    {
+      "id": "arXiv:1308.3432",
+      "url": "https://arxiv.org/abs/1308.3432"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

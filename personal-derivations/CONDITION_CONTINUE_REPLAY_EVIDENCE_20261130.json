@@ -1,0 +1,88 @@
+{
+  "paired_first_actor_tensor_replay": {
+    "run": "paired_continue_gate8_20261201T022834Z",
+    "hashes_ok": 8,
+    "first_batch_counts": {
+      "candidates": 173,
+      "prefix_checked": 170,
+      "grid_longer_than_two": 170,
+      "eligible": 110,
+      "natural_win": 21,
+      "alt_win": 15
+    },
+    "source_nat_alt": {
+      "observation_1/original_image": 11,
+      "original_image/original_image": 20,
+      "original_image/observation_1": 5
+    },
+    "groups": 256,
+    "policy_tokens": 869436,
+    "changed_tokens": 3805,
+    "unexpected_mask_differences": 0,
+    "nonpolicy_changed": 0,
+    "max_abs_tensor_error": 0.0
+  },
+  "shadow_51_step_row_replay": {
+    "run": "shadow_commit_gate_loo_warmup1_20261130T050936Z",
+    "hashes_ok": 8,
+    "steps": 51,
+    "counts": {
+      "ledger_spans": 493657,
+      "above_1e-6": 0,
+      "actor_rank_steps": 204,
+      "actor_failed": 0
+    },
+    "root_group_sizes": {
+      "8": 7537,
+      "6": 62,
+      "7": 277,
+      "4": 7,
+      "5": 19
+    },
+    "max_abs_error": 2.985420426426799e-07,
+    "stock_max_abs_error": 2.9014589397746704e-07
+  },
+  "review_findings": {
+    "shadow_probe_index": "Before natural action t, using prompt IDs before that span; root S=0. No explicit </answer> string stop in production SamplingParams.",
+    "paired_prefix_grid": "paired_rollout.py:49 and :52 share a list, and :95 extends it in place. First two rows are the original fork grid; saved grid includes later receipts. Initial position SHA and view hashes are computed before extending.",
+    "paired_tail_batch": "paired_audit.py assumes exactly 256 groups / 2048 rows. Pass manifest has 12992 questions (50*256 + 192). Current launch stops by step 8.",
+    "vp25_scope": "Exact input signatures matched across readers within each stack/condition. Flip-selected sample of 25 questions."
+  },
+  "vp25_response_check": {
+    "unique_cells": 200,
+    "questions": 25,
+    "correct": {
+      "standard/standard/full": 15,
+      "shadow/standard/full": 14,
+      "standard/standard/clean": 14,
+      "shadow/standard/clean": 12,
+      "standard/shadow/full": 11,
+      "shadow/shadow/full": 11,
+      "standard/shadow/clean": 8,
+      "shadow/shadow/clean": 7
+    }
+  },
+  "vp_hard_B11_second_crop_readout": [
+    {
+      "n": 106,
+      "total_crops": 672,
+      "second_crop": 104,
+      "second_from_first": 50,
+      "second_strictly_inside_first": 56,
+      "correct": 46
+    },
+    {
+      "n": 106,
+      "total_crops": 816,
+      "second_crop": 104,
+      "second_from_first": 30,
+      "second_strictly_inside_first": 58,
+      "correct": 39
+    }
+  ],
+  "source_sha256": {
+    "SERVER_FORMULA_REPLAY_20261201.json": "2833368f8260fcbe665e52354d28f9d316b80729bba2040fb033cf4d85d9d610",
+    "SHADOW_LOO_COMMIT_AND_SECOND_CROP_AUDIT.json": "5fe20c8fdf905198ea41e52851e6d9698edec43d5de5a5bcb330e146a0e5e32c"
+  },
+  "source_scope": "local replay receipts; 51-step Shadow and Paired first batch; VP-Hard true B11; no new training or evaluation"
+}

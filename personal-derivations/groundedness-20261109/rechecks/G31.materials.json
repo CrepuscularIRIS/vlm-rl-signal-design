@@ -1,0 +1,31 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G31.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: eligible comparable-pair share and trainable shared-encoder/auxiliary-loss weighting are not specified in this prospective object. A frozen source-level definition of those quantities could establish the structural share; no runtime effectiveness conclusion follows from it.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1611.05397",
+      "title": "Reinforcement Learning with Unsupervised Auxiliary Tasks",
+      "url": "https://arxiv.org/abs/1611.05397"
+    },
+    {
+      "id": "Predictive auxiliary objectives in deep RL mimic learning in the brain",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/0b5eb45a22ff33956c043dd271f244ea-Abstract-Conference.html"
+    },
+    {
+      "id": "Relative Value Learning, ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/42e8c1906c534770b5330aaf39db0d84-Abstract-Conference.html"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

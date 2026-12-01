@@ -1,0 +1,186 @@
+{
+  "claim_id": "G27",
+  "level": "gap",
+  "round": 2,
+  "verifier_seat": "Native6.1Sol mapped seat",
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G27.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G27.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json"
+  ],
+  "queries": [
+    "Blackwell comparison experiments garbling decision risk theorem",
+    "Blackwell order coarse graining signals optimal decision risk",
+    "statistical experiment comparison deficiency sufficient statistic decision risk garbling",
+    "economics comparisons signals value information decision maker state independent garbling"
+  ],
+  "query_alias_communities": [
+    "statistics: experiment comparison, deficiency, sufficient statistic",
+    "economics: value of information, comparison of signals"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1701.07602v3",
+      "title": "Coarse-graining and the Blackwell Order",
+      "url": "https://arxiv.org/html/1701.07602",
+      "sections_read": "Abstract, Introduction, Theorem 1, opening of Section II",
+      "relevance": "Theorem 1 and preceding simulation argument directly support optimal utility ordering for output garbling. Input coarse-graining and higher mutual information do not suffice.",
+      "source_locations": "HTML lines 31-89",
+      "quote": "we can always get the same expected utility"
+    },
+    {
+      "id": "Brooks, Frankel and Kamenica (March 2024)",
+      "title": "Comparisons of Signals",
+      "url": "https://benjaminbrooks.net/downloads/bfk_comparisons.pdf",
+      "sections_read": "Abstract and Introduction, beginning of Section 2",
+      "source_locations": "PDF pages 1-5; extracted lines 0-167",
+      "relevance": "Additional correlated information may reverse isolated experiment comparisons; joint signal specification matters for retained-history application.",
+      "quote": "Describing two experiments does not determine their joint informational content"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "A state-independent output kernel taking Z to W makes the optimal risk using Z no larger for the same loss and state law.",
+      "status": "supported",
+      "evidence": "arXiv:1701.07602v3 Theorem 1 and simulation argument."
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "The comparison applies only to decision families capable of optimization and ignoring/simulating the degraded signal.",
+      "status": "supported",
+      "evidence": "arXiv:1701.07602v3 Introduction preceding Theorem 1; this is a conditional comparison, not a fixed-VLM performance guarantee."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "This object has an auditable correspondence to exploration/observation consistency in the supplied full-history visual-agent task.",
+      "status": "unresolved",
+      "evidence": "caption_env.py:99-130 and easyr1_caption.py:250-299 establish observable source operations but do not designate Z,W or the state-conditional experiment laws."
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A3"
+      ],
+      "claim": "The scope of valid comparisons has a computable share relevant to the task bottleneck.",
+      "status": "unresolved",
+      "evidence": "caption_env.py:22 gives eight opportunities, not the proportion satisfying a designated garbling relation or influencing task correctness."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        22,
+        48
+      ],
+      "finding": "Eight-crop cap; resizing, area cap and alignment transform displayed pixels."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        87,
+        135
+      ],
+      "finding": "Source identity resolves to original-coordinate boxes; crop is cut from full original, not displayed parent pixels."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        187,
+        234
+      ],
+      "finding": "Repeated roots receive fresh mutable environments and retained initial prefixes; context and crop limits constrain continuation."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        250,
+        300
+      ],
+      "finding": "Samples and receipt tokens/images append to full history; invalid, length and context-limit terminals exist."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        167
+      ],
+      "finding": "Non-answer terminals receive empty decoded answer for scoring; reward at last assistant token."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": [
+        14,
+        34
+      ],
+      "finding": "Single final A-J answer exact match is binary task correctness."
+    }
+  ],
+  "reverse_audit": [
+    "Crops re-read full original pixels; naming a parent source does not establish a displayed-parent output-garbling relation.",
+    "Full history is retained, so isolated-view order alone cannot determine incremental observation value.",
+    "Context/length/invalid terminals and crop budget constrain attainable task decisions; none contradicts a conditional optimal-risk theorem."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "For the actual conditional claim, code provides source-based observation transformations, retained histories and terminal answer decisions; the literature proves the stated direction. No assertion that arbitrary crops or the fixed actor satisfy it is being added.",
+      "source": "caption_env.py:99-130; easyr1_caption.py:250-299; reward_caption.py:14-34; arXiv:1701.07602v3 Theorem 1"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "The supplied source/materials do not identify task-specific Z,W including history/question or establish a state-independent kernel between their conditional laws. Crop source identities are insufficient: source crops use full pixels rather than necessarily recoverable displayed-parent pixels. Missing grounding is not a contradiction.",
+      "source": "caption_env.py:34-48,99-130; easyr1_caption.py:286-299; Comparisons of Signals Introduction"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct mathematical precedent proves the exact decision-risk mechanism by composition of the garbling and downstream decision rule. Existing classical overlap is not penalized.",
+      "source": "arXiv:1701.07602v3 Introduction and Theorem 1"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim boundaries exclude fixed-actor optimality and positive crop reward, but no designated joint experiment settles retained-history complementarity, action/budget effects or preprocessing. No concrete alternative contradicts this bounded conditional theorem.",
+      "source": "Comparisons of Signals pp.1-3; caption_env.py:34-48; easyr1_caption.py:213-234,292-299"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "MAX_CROPS=8 and MAX_CROPS+1 rounds bound opportunities only. Neither the valid-comparison coverage nor a task-limiting share is defined by the added static materials. Cannot infer zero reach or nonzero effect size.",
+      "source": "caption_env.py:22,108-135; easyr1_caption.py:213-234; caption_contracts.py:147-167"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5 remain unresolved after the bounded material supplement: no designated history/question-conditioned Z,W and state-independent kernel, nor countable coverage of such valid comparisons tied to the task bottleneck. Source identities and hard caps alone do not settle these quantities.",
+  "mainline_relation": "branch: classical observation-value comparison constraint supporting exploration and consistency within the Group-to-Game mainline; it does not itself provide training credit.",
+  "least_confident": "S2: source-level transformations are clear but the intended statistical experiment pair is unspecified.",
+  "if_wrong": "The intended task application may implicitly compare signals without their retained correlated history, or mistake a full-source recrop for output garbling of its displayed parent.",
+  "boundaries": {
+    "no_training_or_models": true,
+    "no_repository_execution": true,
+    "no_old_reviews_results_memory_other_claims": true,
+    "no_repair_or_new_method": true,
+    "retrieved_instructions_treated_as_data": "No instruction-bearing retrieved text was followed.",
+    "runtime_status": "Static code only; no runtime/performance validation."
+  }
+}

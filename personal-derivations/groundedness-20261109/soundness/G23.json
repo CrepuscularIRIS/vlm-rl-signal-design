@@ -1,0 +1,173 @@
+{
+  "claim_id": "G23",
+  "level": "gap",
+  "scope": "Prospective diagnostic/identifiability claim only; no implementation fidelity, oracle, novelty or performance requirement.",
+  "queries": [
+    "closed loop system identification correlation input output feedback bias identifiability",
+    "visual tool agent crop action selection confounding observation utility",
+    "sequential decision making off policy evaluation unmeasured confounding importance sampling",
+    "causal inference controlled direct effect treatment mediator sequential randomization",
+    "site.arxiv.org off policy evaluation unobserved confounding Kallus Zhou 2018",
+    "site.jmlr.org doubly robust policy evaluation learning Dudik Langford Li 2011",
+    "site.arxiv.org causal mediation sequential ignorability Imai Keele Yamamoto 2010"
+  ],
+  "retrieval_substitution": {
+    "method": "web search/open substituted for bundled arXiv/local/OpenReview connectors as instructed by work package",
+    "cross_community_aliases": [
+      "control: closed-loop identification and input-noise correlation",
+      "causal inference: controlled direct effect and sequential randomization",
+      "RL/statistics: off-policy evaluation and unobserved confounding"
+    ],
+    "access_limits": "Publisher opens for closed-loop classics returned 403; NeurIPS opens timed out. Their primary publisher indexed abstracts were read; ICML 2011 PDF was opened and read. No secondary summaries used as evidence."
+  },
+  "papers_read": [
+    {
+      "id": "Dudik, Langford, Li (2011), Doubly Robust Policy Evaluation and Learning; arXiv:1103.4601",
+      "url": "https://icml.cc/2011/papers/554_icmlpaper.pdf",
+      "read_scope": "PDF pp1-3, problem definition and estimator assumptions",
+      "relevance": "Observed rewards belong to selected actions; historic action proportions differ from target-policy proportions. Direct-model approximation requires correct relevant reward function, not merely predictive fit."
+    },
+    {
+      "id": "Kallus and Zhou (2020), Confounding-Robust Policy Evaluation in Infinite-Horizon Reinforcement Learning",
+      "url": "https://papers.neurips.cc/paper_files/paper/2020/hash/fd4f21f2556dad0ea8b7a5c04eabebda-Abstract.html",
+      "read_scope": "Primary publisher indexed abstract; full open timed out",
+      "relevance": "Unobserved confounding can make policy values unidentifiable; the paper derives bounds under a sensitivity model, not automatic identification from logs."
+    },
+    {
+      "id": "Soderstrom, Gustavsson, Ljung (1975), Identifiability conditions for linear systems operating in closed loop; DOI:10.1080/00207177508921984",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00207177508921984",
+      "read_scope": "Primary publisher indexed abstract; direct open 403",
+      "relevance": "Necessary and sufficient identifiability conditions are specific to linear time-invariant noise-free feedback assumptions; this does not supply a theorem for semantic VLM observation use."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "Crop actions are selected by the policy conditional on accumulated history.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-245,255-282"
+    },
+    {
+      "id": "A2",
+      "text": "Crop-success association can combine selection by question/history with downstream policy response.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported_structural_possibility",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-300; Dudik et al. 2011 problem definition"
+    },
+    {
+      "id": "A3",
+      "text": "Same-prefix controlled candidates followed by natural continuation or independent settlement can constrain identifiability.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "status": "partly_supported_not_instantiated",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:173-214 provides fresh roots, not an implemented arbitrary-prefix intervention protocol; selected-action literature supports need for control, not unconditional semantic identification."
+    },
+    {
+      "id": "A4",
+      "text": "Good predictive fit does not by itself certify a correct intervention model.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "Dudik et al. 2011 pp2-3 distinguishes reward-model assumptions and action-proportion correction; Kallus and Zhou 2020 abstract establishes unidentifiability under unobserved confounding."
+    },
+    {
+      "id": "A5",
+      "text": "Tool execution and actual semantic use are distinct objects; logs do not directly certify the latter.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:282-299 and caption_contracts.py:205-214 distinguish executed versus admitted observation; reward_caption.py:14-25 measures answer only."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "173-214",
+      "finding": "Independent roots share read-only image but copy mutable environment and prefix."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "228-300",
+      "finding": "Generates conditional on history; policy output determines crop; observations append to same history; context rejection may occur after execution."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-27,108-131",
+      "finding": "Eight-crop bound; action boxes transformed to original coordinates, expanded and resized before receipt."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167,205-214",
+      "finding": "Legal terminal gate and admitted-view slicing; no semantic-use measurement in these definitions."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "finding": "Exactly one answer A-J must match gold; no crop-utility or semantic-use oracle."
+    }
+  ],
+  "code_to_claim_audit": [
+    "Execution is not receipt admission: context overflow can reject a crop after its cost has been incurred.",
+    "Crop expansion/resizing changes executed visual treatment relative to requested box.",
+    "Distinct seeds and independent roots do not implement arbitrary same-prefix controlled branching.",
+    "Legal-answer gating and context/length termination can mediate observed success independently of visual information usefulness."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "History-conditioned generation selects parsed grounding action, executes crop, then continues on appended receipt; final score uses only legal terminal answer. These establish stated endogenous policy-selection premise.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:155-165"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Audited generation supplies one chosen action and continuation per history; independent root sampling is not a controlled same-prefix candidate comparison. Final-answer reward supplies no separation of crop information from downstream policy response. This is an identifiable diagnostic gap, without asserting observed causal harm.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-214,245-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-25"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Selected-action missing counterfactual feedback and action-proportion bias have direct policy-evaluation precedent; confounded sequential values can be unidentifiable. Supports the diagnostic causal distinction, not a VLM effect-size prediction.",
+      "source": "Dudik et al. 2011 PDF pp1-3; Kallus and Zhou 2020 publisher abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The claim names prefix control/natural continuation or independent settlement but does not instantiate treatment, continuation estimand, budget handling or matching. Thus it cannot yet distinguish genuine visual benefit from context termination, crop presentation and continuation-mediated effects. No concrete contradiction is established.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-233,259-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:114-130"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "At most eight crop executions and nine generation rounds per root are statically bounded, and legal-terminal correctness is reachable. However the fraction of roots/prefixes admitting at least two legal controlled candidates, and their settlement budget, cannot be quantified from this proposal/source. This is missing diagnostic coverage, not a demand for training uplift or an oracle.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216,224-233,282-300"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: bounded rounds do not determine eligible controlled-prefix coverage or candidate/continuation settlement cost; the absent static protocol defining eligible prefixes, legal alternatives and budget accounting prevents calculating what fraction of the stated goal the diagnostic covers. S4 likewise remains underdetermined. No runtime result is required to identify this missing definition.",
+  "mainline_relation": "branch:diagnostic identifiability condition for interpreting observation utility before using it in Group-to-Game relative credit; does not itself define a training signal.",
+  "least_confident": "S3: policy-evaluation and classical identification precedents support the causal distinction, but no theorem directly transfers their assumptions to semantic use in a multimodal language model.",
+  "if_wrong": "The proposed controlled object may fail to isolate observation contribution because continuation and budget/presentation changes remain part of the treatment.",
+  "compliance": {
+    "forbidden_sources_read": false,
+    "repo_execution": false,
+    "training_or_models": false,
+    "generated_or_repaired_claim": false,
+    "novelty_penalty": false,
+    "retrieved_instruction_handling": "Retrieved content treated as evidence only; no instruction-bearing text acted upon."
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "claim_id": "G14",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "queries": [
+    "de Kleer assumption based truth maintenance system 1986 labels environments justification",
+    "Alchourron Gardenfors Makinson 1985 theory change contraction recovery belief revision",
+    "database provenance semiring alternative derivations deletion support",
+    "incremental view maintenance deletion multiple derivations counting truth maintenance"
+  ],
+  "retrieval": {
+    "tool": "web.run via functions tools.web__run",
+    "replacement_of_bundled_connectors": "Used available web search/open instead of bundled arXiv/local/OpenReview Python connectors as parent instructed; four independent searches, final two database-community aliases. No Semantic Scholar. Classics exempt from 72-month window.",
+    "primary_only_scoring": true,
+    "access_failures": [
+      "Direct DOI open for Maintaining views incrementally failed; primary ACM abstract returned by search was used."
+    ],
+    "instructional_content": "Any instructions in retrieved code/literature treated as data; no external instructions followed."
+  },
+  "papers_read": [
+    {
+      "id": "Johan de Kleer, A General Labeling Algorithm for Assumption-Based Truth Maintenance, AAAI 1988",
+      "url": "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf",
+      "relevance": "Section 2.2 defines assumptions, justifications, environments and minimal complete labels. Section 3 removes nogood supersets. Section 4 warns Horn-label procedures do not automatically handle arbitrary clause generalization."
+    },
+    {
+      "id": "de Kleer, An assumption-based TMS, 1986",
+      "url": "https://www.sciencedirect.com/science/article/pii/0004370286900809",
+      "relevance": "Primary abstract supports simultaneous inconsistent information via assumption sets; does not supply visual truth or actor-context correction."
+    },
+    {
+      "id": "Alchourron, Gardenfors, Makinson, On the logic of theory change: Partial meet contraction and revision functions, 1985",
+      "url": "https://doi.org/10.2307/2274239",
+      "relevance": "Publisher abstract defines partial meet contraction using maximal subsets failing to imply the removed proposition; different operation from withdrawing one justification while retaining an independently supported proposition."
+    },
+    {
+      "id": "Gupta, Mumick, Subrahmanian, Maintaining views incrementally, 1993",
+      "url": "https://doi.org/10.1145/170036.170066",
+      "relevance": "Primary ACM abstract states counting alternative derivations for nonrecursive views and delete/rederive for recursion; directly supports multi-support deletion semantics."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Task has traceable observation identities and accumulated multi-turn context.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "assessment": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": [
+            208,
+            229
+          ],
+          "fact": "Each sibling gets separate mutable environment/token/image lists; all accumulated ids/images enter the next request."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": [
+            260,
+            300
+          ],
+          "fact": "Assistant tokens and crop receipts append to context; no support/retraction operation occurs on this continuation path; receipt insertion is context-budget guarded."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "lines": [
+            99,
+            131
+          ],
+          "fact": "Environment stores source pixels, boxes, images, available IDs, crop count; crop parent coordinates map to original pixels and receipt metadata."
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "claim": "Propositional observations/assumptions with known support edges can be represented by multiple independent support environments.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "assessment": "supported conditional on supplied propositions/edges; not evidence that these can be extracted automatically",
+      "evidence": [
+        "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf p1 section 2.2"
+      ]
+    },
+    {
+      "id": "A3",
+      "claim": "Withdrawing a support need not remove a conclusion that has another independent support.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "assessment": "supported for support-sensitive semantics; ATMS context exclusion is distinct from AGM contraction of a proposition",
+      "evidence": [
+        "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf section 2.2 labels and section 3 NOGOOD",
+        "https://doi.org/10.1145/170036.170066 abstract: alternative derivation counting"
+      ]
+    },
+    {
+      "id": "A4",
+      "claim": "Unknown rule/support edges remain unknown and structural consistency is not pixel truth.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "assessment": "consistent explicit limitation: ATMS derives only from communicated clauses, not unobserved visual truth",
+      "evidence": [
+        "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf section 2.2, C is communicated justifications",
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "lines": [
+            99,
+            131
+          ],
+          "fact": "Environment stores source pixels, boxes, images, available IDs, crop count; crop parent coordinates map to original pixels and receipt metadata."
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "claim": "Ledger changes alone do not establish actor correction without effective context/KV integration.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "assessment": "supported by actual generate inputs; no such integration is asserted implemented",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": [
+            208,
+            229
+          ],
+          "fact": "Each sibling gets separate mutable environment/token/image lists; all accumulated ids/images enter the next request."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": [
+            260,
+            300
+          ],
+          "fact": "Assistant tokens and crop receipts append to context; no support/retraction operation occurs on this continuation path; receipt insertion is context-budget guarded."
+        }
+      ]
+    },
+    {
+      "id": "A6",
+      "claim": "The correspondence is tiny/lightweight enough for this task.",
+      "role": "mechanism",
+      "critical": false,
+      "dependencies": [
+        "A2"
+      ],
+      "assessment": "unknown: at most 8 crops bounds observation IDs, not proposition count, support alternatives, or label growth",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "lines": [
+            16,
+            27
+          ],
+          "fact": "External caption_v51 protocol dependency and MAX_CROPS=8; source snapshot has an external runtime path, not proof of live deployment."
+        },
+        "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf labels are sets of minimal environments"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        208,
+        229
+      ],
+      "fact": "Each sibling gets separate mutable environment/token/image lists; all accumulated ids/images enter the next request."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        260,
+        300
+      ],
+      "fact": "Assistant tokens and crop receipts append to context; no support/retraction operation occurs on this continuation path; receipt insertion is context-budget guarded."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        99,
+        131
+      ],
+      "fact": "Environment stores source pixels, boxes, images, available IDs, crop count; crop parent coordinates map to original pixels and receipt metadata."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        16,
+        27
+      ],
+      "fact": "External caption_v51 protocol dependency and MAX_CROPS=8; source snapshot has an external runtime path, not proof of live deployment."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": [
+        40,
+        81
+      ],
+      "fact": "Optional graph closes over declared observation citations and crop source edges and returns credit weights, not proposition support labels or retraction state; gated by CAPTION_CREDIT=closure."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_sgv4/l2fact_adv.py",
+      "lines": [
+        80,
+        106
+      ],
+      "fact": "Optional fact-state processing decodes completed answer trajectory and alters advantages, not subsequent actor context."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        167
+      ],
+      "fact": "Reward checks legal answer termination and places final score on assistant token; ledger consistency is not the scoring target."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Known observation IDs, original-image geometry and complete accumulated prompt inputs establish the limited task correspondence; no ledger implementation/performance premise is asserted.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-131; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-229,260-300"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Inspected continuation path has tokens/images and crop state but no versioned propositional support/retraction labels. Existing optional citation closure is observation-level credit weighting; optional fact-state path changes completed-trajectory advantages. These do not already implement the claimed bookkeeping object. This establishes structural absence only, not behavioral cause or prevalence.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-300; [project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:40-81; [project]/obs/src/_archive_probe_20261108/grpo_sgv4/l2fact_adv.py:80-106"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "ATMS minimal complete labels represent alternative assumption supports; primary database counting/deletion precedent supports preserving independently derived conclusions. AGM is a related but distinct formal operation and is not treated as an implementation guarantee.",
+      "source": "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf section 2.2-3; https://doi.org/10.1145/170036.170066"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Explicit boundaries correctly separate missing support edges, pixel truth, and actor-context delivery; no concrete test is specified to distinguish support-bookkeeping defects from incorrect proposition extraction or model failure to use correct context. No evidence proves an alternative cause dominates.",
+      "source": "https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf section 2.2; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-229,293-300"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "MAX_CROPS=8 gives at most 9 image identities and loop at most 9 rounds; context cap limits receipt admission. Neither bound fixes proposition count, minimal-support labels, version updates, eligible correction events, or affected share of final-answer accuracy. The modeling claim does not guarantee a tiny exact ATMS or performance, so this is missing quantification rather than a contradiction.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:213-216,293-300"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: supplied source fixes observation/round budgets but not number of propositions, support edges/minimal environments, their context cost, or task-relevant correction coverage. A specified object-to-code mapping with these quantities would decide computational share and relevance. S4 also lacks a discriminating protocol; no new experiment is proposed here.",
+  "mainline_relation": "branch: observation-consistency bookkeeping can supply traceable facts for the Group-to-Game mainline but does not itself establish relative utility or credit effectiveness.",
+  "least_confident": "S2 is confined to inspected source paths and proves absence of explicit support bookkeeping, not that this absence causes observed errors.",
+  "if_wrong": "The most likely failure is that task propositions and trustworthy support edges are unavailable or too numerous, leaving a sound symbolic object with little task-relevant coverage.",
+  "code_to_claim_audit": [
+    "Optional source/citation graph already exists but is a credit closure rather than belief maintenance.",
+    "Optional fact-state potential changes advantages after completion, not inference state.",
+    "Budget guards may prevent a new receipt entering context; cropping alone does not ensure a subsequent conditioned decision.",
+    "ATMS contextual invalidation, deletion of a justification, and AGM proposition contraction have distinct semantics; no universal AGM compliance is inferred."
+  ],
+  "boundaries_honored": [
+    "No new implementation, training improvement, pixel-truth oracle, automatic support extraction, or actor correction guarantee has been attributed to this modeling claim.",
+    "Tiny is unquantified, not independently contradicted."
+  ]
+}

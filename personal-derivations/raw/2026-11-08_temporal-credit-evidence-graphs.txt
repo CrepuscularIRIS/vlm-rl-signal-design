@@ -1,0 +1,341 @@
+## 一、主线判断：你的“时间步 + 依赖图 + 引用图”可以对应到一整条经典 RL 理论路线
+
+最值得沿着追溯的，是 Temporal Credit Assignment（时间信用分配）与 Temporal Abstraction（时间抽象）：前者解决如何把最终结果分配到历史动作，后者解决怎样把 Token 级动作重新组织为有意义的工具观察步骤。
+
+这不是一个全新的问题。在经典强化学习中，至少有四套非常相关的理论：
+
+| 经典理论                          | 核心问题                            | 对视觉 Agent 的对应                  |
+| ----------------------------- | ------------------------------- | ------------------------------ |
+| TD(λ) / GAE                   | 最终奖励如何沿时间序列向前传播？                | 给不同观察步骤计算 Advantage            |
+| Options / Semi-MDP            | 一个动作能否由多个原子动作组成？                | 把生成裁图命令、执行工具、读取结果视为一个决策单元      |
+| RUDDER / Return Decomposition | 如果关键贡献发生在很早之前，如何直接分配信用？         | 通过历史 observation、引用和依赖关系定位关键步骤 |
+| POMDP / Belief State          | 如果 Agent 无法完整观察或保留环境信息，该如何定义状态？ | 对连续 crop、历史图像和文本记录建立信息状态       |
+
+这四条线与 PPO 并不冲突。PPO 本身主要约束策略更新，而不是规定只能使用 Token 级状态，也不是一个专门解决长时间依赖的算法。
+
+其中我最建议先看 GAE → RUDDER → Options。这条路线与你提出的想法关系最直接。
+
+## 二、第一条经典路线：从 PPO 逆推到 GAE，再逆推到 TD(λ)
+
+### 1. PPO 并没有规定 Credit Assignment 必须发生在 Token 层
+
+对于普通 RL，我们有：
+
+\\[ s_0\xrightarrow{a_0}s_1 \xrightarrow{a_1}s_2 \xrightarrow{a_2}\cdots s_T \\]
+
+PPO 更新策略时，核心会利用：
+
+\\[ \nabla\_\theta J \approx \mathbb E\left[ \nabla\_\theta\log\pi\_\theta(a_t\mid s_t) \widehat A_t \right] \\]
+
+这里的 \\(a_t\\) 不一定是一个 Token。它可以是一次工具选择、一次导航决策，也可以是一个由多个 Token 构成的动作序列。
+
+LLM 在生成时使用自回归 Token 概率：
+
+\\[ \pi\_\theta(a_t\mid h_t) = \prod\_{k=1}^{L_t} \pi\_\theta(w\_{t,k}\mid h_t,w\_{t,\<k}) \\]
+
+但这只说明动作概率如何分解，不说明信用分配必须停留在 Token 级别。
+
+所以你提出的“挑战 Token 级信用传播的假设”，需要稍微改写成：
+
+是否应该让训练中的 Decision Step 与 Agent 实际执行的 Tool Step 对齐，而不是仅按自回归 Token 位置定义学习信号？
+
+这已经是一个非常明确的经典 RL 问题。
+
+### 2. GAE 正是为时间步信用分配构造的
+
+Schulman 等人 2015 年的论文：
+
+High-Dimensional Continuous Control Using Generalized Advantage Estimation。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+它的核心从 Temporal Difference 开始：
+
+\\[ \delta_t = r_t+\gamma V(s\_{t+1})-V(s_t) \\]
+
+然后把多个时间步的 TD Residual 组合起来：
+
+\\[ \boxed{ \widehat A_t^{GAE(\gamma,\lambda)} = \sum\_{l=0}^{T-t-1} (\gamma\lambda)^l\delta\_{t+l} } \\]
+
+这里最值得注意的是：
+
+\\[ \underbrace{\gamma V(s\_{t+1})-V(s_t)}\_{\text{势函数差分形式}} \\]
+
+它与 PBRS 的形式完全对应。如果选择 \\(\Phi=V\\)，TD Residual 就可以看作原始奖励加上一个 value-potential difference。
+
+这不是说 GAE 等同于 PBRS，而是说明两者共享一个重要数学结构：利用状态之间的价值差分，把长时间的结果转换成局部可处理的信号。
+
+这可能是你们从 Credit Assignment 走到 PBRS 最自然的一条理论路线。
+
+还有一个重要细节：\\(\lambda\\) 决定多长的未来 TD 信息会进入当前步骤估计。它控制的是估计中的偏差—方差折中，不等于真实贡献的因果强度。
+
+## 三、第二条路线：Options / Semi-MDP——为什么一个 Tool Call 可以是一个时间步？
+
+这篇论文与你对“State 更新”的理解非常匹配：
+
+Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning，Sutton、Precup、Singh，1999。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+sciencedirect.com
+
+
+
+它当年面对的问题是：传统 RL 把动作定义得太细，但很多真正有意义的决策实际上持续多个时间步。
+
+例如机器人导航，“走到门口”不是单次底层控制指令，而是由多个动作构成的过程。
+
+于是作者提出 Option：
+
+\\[ \omega=(I\_\omega,\pi\_\omega,\beta\_\omega) \\]
+
+分别表示 Option 的启动条件、内部策略和终止条件。
+
+对应到视觉 Agent，我们就可以把：
+
+\\[ \underbrace{ \text{生成裁图参数} \to\text{执行 Crop} \to\text{读取 Observation} }\_{\text{一次高层视觉决策}} \\]
+
+抽象为一个 Macro-action。
+
+即使它内部涉及多个 Token 和工具执行事件，在高层 RL 中仍可以看作一次状态转移：
+
+\\[ h_t\xrightarrow{\omega_t}h\_{t+1} \\]
+
+更重要的是，这个理论允许动作具有不同持续时间。
+
+假设一次 Option 持续 \\(\Delta_t\\) 个底层时间单位，那么 TD Residual 可写为：
+
+\\[ \delta_t^{\mathrm{SMDP}} = r_t^{(\Delta_t)} +\gamma^{\Delta_t}V(h\_{t+1}) -V(h_t) \\]
+
+这里 \\(r_t^{(\Delta_t)}\\) 是 Option 内部的折扣累计奖励。
+
+这为你们提供了一个非常自然的抽象：
+
+不是先改变 PPO，而是先重新定义 RL 应该在哪个时间尺度上理解 Agent 的动作与状态。
+
+如果以后要在宏观工具步骤上使用 PBRS，对应的势差也应匹配时间单位：
+
+\\[ F_t=\gamma^{\Delta_t}\Phi(h\_{t+1})-\Phi(h_t) \\]
+
+如果每次工具调用都定义为一个等长决策步，则可继续使用普通的 \\(\gamma\\)。
+
+需要注意，这不意味着把 PPO 的 Token Ratio 换成 Macro-action Ratio 后两者的裁剪目标完全等价。时间抽象与优化目标还需要分别讨论。
+
+## 四、第三条路线：RUDDER——从时间顺序转向真正的历史贡献
+
+这是我认为与你提出的依赖图、引用图最接近的一篇经典论文。
+
+RUDDER: Return Decomposition for Delayed Rewards，NeurIPS 2019。
+
+[image](https://www.google.com/s2/favicons?domain=https://papers.nips.cc\&sz=32)
+
+papers.nips.cc
+
+
+
+### RUDDER 当时如何重新理解问题？
+
+传统 TD / GAE 的想法是：奖励发生在未来，通过时间步不断回传。
+
+但有些任务存在很长的延迟。
+
+例如：
+
+- 第 2 步拿到了关键证据。
+- 第 3～15 步进行了大量与答案无关的操作。
+- 第 16 步完成任务，获得奖励。
+
+GAE 依靠时间衰减和价值估计传递信号，未必能有效定位第 2 步。
+
+RUDDER 于是改变问题表述：
+
+不要只问奖励应如何沿时间传播，而要问最终回报应该归功于哪些过去的状态—动作对。
+
+它通过 Return Prediction 与 Contribution Analysis 重新分配延迟奖励，在保持轨迹回报等价的构造下，让关键历史事件更直接地得到信号。
+
+为了说明其思想，设 \\(g(h_t)\\) 表示根据已有历史预测最终回报的函数，可以考虑：
+
+\\[ \widetilde r_t=g(h\_{t+1})-g(h_t) \\]
+
+如果边界经过适当校正，所有差分可以望远镜求和回到原始轨迹回报。
+
+注意，RUDDER 是重新分配原始奖励，而不只是像 PBRS 那样增加一个辅助 shaping reward。两者有关联，但理论构造不同。
+
+[image](https://www.google.com/s2/favicons?domain=https://ml-jku.github.io\&sz=32)
+
+rudder
+
+
+
+### 这与你的引用图有什么联系？
+
+假设一个视觉 Agent 的交互记录是：
+
+这里存在三种不同关系：
+
+| 图的关系                        | 含义                                     | 可靠性                  |
+| --------------------------- | -------------------------------------- | -------------------- |
+| Temporal Edge               | 哪个事件先发生，哪个后发生                          | 可以从轨迹精确获得            |
+| Provenance / Reference Edge | 哪个 crop 来源于哪个图像区域、文本声明引用哪个 Observation | 工具来源关系可验证；模型自报引用未必可靠 |
+| Causal Credit Edge          | 哪次观察真正影响了最终正确率                         | 不能仅从引用图直接得出          |
+
+你提出的 Observation k、归一化 crop 坐标，在这里很有价值，因为它们能够为图提供显式的 Provenance。
+
+但是，必须区分：文本引用了 Observation 1，不代表最终答案真的依赖 Observation 1。
+
+如果要研究因果贡献，需要比较有无该观察时的结果，或者通过其他有效的反事实估计方法进行识别。
+
+### 还有一篇非常接近的工作
+
+Optimizing Agent Behavior over Long Time Scales by Transporting Value，2019。
+
+这篇论文的 Temporal Value Transport（TVT）使用注意力记忆机制，将未来得到的奖励信息传递给时间上相隔很远、但对结果相关的历史事件。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+nature.com
+
+
+
+它与你们的“引用关系”联想尤其接近：
+
+Credit 不一定只沿相邻时间步传播，还可以根据有意义的跨步关联来分配。
+
+不过，TVT 使用的是学习到的记忆关联，并不意味着任何引用边都具有因果效力。
+
+## 五、第四条路线：POMDP——多次 Observation 究竟怎样构成 State？
+
+你提到的一个关键事实是，视觉 Agent 可能无法在每一步直接重新看到之前的所有图像，而只能通过历史文本或某种上下文表示保留信息。
+
+这自然对应：
+
+Planning and Acting in Partially Observable Stochastic Domains，1998。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+sciencedirect.com
+
+
+
+经典 POMDP 区分三个对象：
+
+\\[ \text{Latent State }z \longrightarrow \text{Observation }o_t \longrightarrow \text{Belief }b_t \\]
+
+对于静态视觉问答，真实场景 \\(z\\) 可以保持不变，但 Agent 对它的认识不断变化。
+
+例如：
+
+\\[ b\_{t+1}(z) \propto P(o\_{t+1}\mid z,a_t)b_t(z) \\]
+
+这是理想贝叶斯更新的形式。真实 VLM 是否能正确执行这种更新，是另一个问题。
+
+它帮助我们把两个容易混淆的概念分开：
+
+- State Transition：每个 Tool Call 后，Agent 的信息状态发生更新。
+- State Representation：Agent 使用什么形式保存、压缩和利用历史观察。
+
+如果完整历史 \\(h_t\\) 能保留全部决策相关信息，我们可以在历史空间中定义价值函数 \\(V(h_t)\\) 和策略 \\(\pi(a_t\mid h_t)\\)。
+
+但如果 Agent 实际只保留一个压缩状态 \\(\hat s_t=f(h_t)\\)，而其中丢失了关键图像证据，那么两个不同历史可能被压缩成同一个表示。
+
+这时单纯把 \\(\hat s_t\\) 当作 Markov State，就可能带来错误的价值估计。
+
+因此，依赖图可能首先是解决 State Representation 的工具，随后才可能改善 Credit Assignment。
+
+这与你希望从经典问题结构出发，而不是立刻设计图神经网络，是一致的。
+
+## 六、你的 Group Advantage → 博弈论重构，还有一个相关经典算法
+
+除了 Potential Games，我建议补充：
+
+Counterfactual Multi-Agent Policy Gradients（COMA），AAAI 2018。
+
+[image](https://www.google.com/s2/favicons?domain=https://ojs.aaai.org\&sz=32)
+
+ojs.aaai.org
+
+
+
+COMA 解决合作多智能体系统中的一个问题：多个参与者共享团队奖励时，如何判断某个参与者的贡献？
+
+它通过保持其他参与者的动作固定，对当前参与者的不同动作计算反事实 baseline。
+
+这和 Group Advantage 的思路有一个共同点：使用相对比较，降低与具体决策无关的奖励变化对梯度估计的影响。
+
+但它们的比较对象不同。
+
+| Group Advantage         | COMA                        |
+| ----------------------- | --------------------------- |
+| 同一道题的不同完整 Rollout       | 给定其他参与者动作时，当前参与者的不同动作       |
+| 主要比较 trajectory outcome | 主要比较参与者的条件动作贡献              |
+| 标准组内归一化不直接给出步骤因果贡献      | 用 Critic 构造参与者级反事实 baseline |
+
+如果把同一条轨迹的多个 Tool Step 视为“参与者”，也必须小心：第 \\(t\\) 步 Crop 改变后，后续 Observation 和动作都可能改变，不能简单固定后续步骤而认为得到了有效反事实。
+
+这正是顺序决策与静态博弈不同的地方。
+
+从理论联想上看，Group Advantage → Potential Games，Step Credit → COMA / Counterfactual Credit，是两条互补而不是等价的路径。
+
+## 七、把经典理论连成一条阶段性推导
+
+现在我们已经可以形成一条相对清晰的研究演进路线，而不需要立刻提出新算法。
+
+阶段 A：最初的问题
+
+最终 Reward 很稀疏，但 Agent 的决策分布在多个 Token、工具调用和 Observation 中。
+
+阶段 B：时间分解 — TD(λ) / GAE
+
+将最终回报转化为每个决策步的价值差分和 Advantage。
+
+阶段 C：时间抽象 — Options / Semi-MDP
+
+明确“一个步骤”究竟是 Token、工具调用，还是完整的观察—推理单元。
+
+阶段 D：非局部信用 — RUDDER / TVT
+
+识别哪些早期 Observation 对最终结果有重要贡献，而非只依赖相邻时间步。
+
+阶段 E：状态有效性 — POMDP / Belief State
+
+判断多次观察得到的信息能否构成可靠、可用于价值估计的状态。
+
+阶段 F：回到 PBRS 与 Group Advantage
+
+在状态、步骤和贡献关系已经定义之后，再判断势函数差分或博弈论结构能保留什么性质。
+
+这条线索中，最值得注意的是 RUDDER 与 PBRS 的关系。
+
+它们都使用了与预测值差分有关的数学结构，但目标不同。PBRS 强调通过附加势差保持原始决策目标；RUDDER 强调重新分配延迟回报，使学习更容易。两者的联系很深，但不应直接混为同一套算法。
+
+## 八、我建议优先阅读的五篇论文
+
+按你们当前的研究问题，而不是一般 RL 教材顺序：
+
+| 优先级 | 论文                                                                                                                 | 要复刻的思维转变                          |
+| --- | ------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
+| 1   | [RUDDER — NeurIPS 2019](https://arxiv.org/abs/1806.07857?utm_source=chatgpt.com)                                   | 从“奖励按时间传播”转向“奖励按历史贡献分解”           |
+| 2   | [GAE — Schulman et al., 2015](https://arxiv.org/abs/1506.02438?utm_source=chatgpt.com)                             | 从最终回报转向 TD Residual 与多步 Advantage |
+| 3   | [Options / Semi-MDP — Sutton et al., 1999](https://doi.org/10.1016/S0004-3702\(99\)00052-1?utm_source=chatgpt.com) | 从原子动作转向多时间尺度的决策                   |
+| 4   | [Temporal Value Transport — 2019](https://www.nature.com/articles/s41467-019-13073-w?utm_source=chatgpt.com)       | 从相邻时间依赖转向跨时间的相关事件                 |
+| 5   | [Hindsight Credit Assignment — NeurIPS 2019](https://arxiv.org/abs/1912.02503?utm_source=chatgpt.com)              | 从预测未来价值转向利用已观察结果反推过去动作的贡献         |
+
+我尤其建议先精读 RUDDER 的问题定义、Return Decomposition 和 PBRS 对比部分，因为它直接对应你们正在讨论的“怎样把最终反馈合理归到历史视觉步骤”。
+
+### 最终需要保留的一个判断
+
+现在你们有三个不同的抽象：
+
+\\[ \begin{aligned} \text{Group} &\rightarrow \text{Potential Game / Relative Utility}\\\ \text{Time Steps} &\rightarrow \text{GAE / Options / Return Decomposition}\\\ \text{Observations} &\rightarrow \text{POMDP / Evidence Dependency} \end{aligned} \\]
+
+这三个抽象已经足够构成一套研究问题的骨架。
+
+其中，Credit Assignment 与你提出的依赖图最接近的经典理论是 RUDDER + Temporal Value Transport；而多 State、不同时间尺度下运行 PPO 的经典理论基础是 GAE + Options / Semi-MDP。
+
+后续真正关键的问题，并不是能否把这些算法拼接起来，而是：在视觉 Agent 的实际轨迹中，时间先后、文本引用和真实决策贡献是否会系统性地不一致？
+
+如果不会，GAE 和常规 Step Advantage 可能已经足够；如果会，才有必要进一步研究跨时间依赖与奖励重分配。这正是你希望复刻的经典论文式推导：由一个可检验的失败现象，逼出一个更合适的数学抽象。

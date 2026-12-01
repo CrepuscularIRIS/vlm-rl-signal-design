@@ -1,0 +1,155 @@
+{
+  "claim_id": "G26",
+  "level": "gap",
+  "scope": "Teaching metaphors assessed for an independently specified computational credit mechanism; no biological literalism, novelty, implementation-fidelity or performance requirement added.",
+  "connector_substitution": "Parent explicitly requested web retrieval instead of bundled arXiv/local/OpenReview scripts. Used web search and primary arXiv/JMLR sources; no Semantic Scholar, project results, memory, other claims or original Pro conversations read.",
+  "queries": [
+    "group relative policy optimization advantage credit assignment outcome reward",
+    "rank based fitness evolutionary strategy selection utility",
+    "multiagent difference rewards counterfactual credit assignment",
+    "reward redistribution temporal credit assignment RUDDER",
+    "site.jmlr.org natural evolution strategies fitness shaping rank utilities Wierstra 2014"
+  ],
+  "cross_community_aliases": [
+    "evolutionary optimization: rank-based fitness shaping/selection utility",
+    "multi-agent systems: difference rewards/counterfactual credit",
+    "temporal reinforcement learning: return decomposition/reward redistribution"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2402.03300",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "url": "https://arxiv.org/html/2402.03300v3",
+      "extent": "abstract and outcome-supervision formulation",
+      "relevance": "Group outcome normalization is a defined computational baseline, rather than a mechanism obtained merely by renaming comparison."
+    },
+    {
+      "id": "Natural Evolution Strategies, JMLR 15(27):949-980, 2014",
+      "url": "https://jmlr.org/papers/volume15/wierstra14a/wierstra14a.pdf",
+      "extent": "abstract, Algorithm 3 and section 3.1",
+      "relevance": "Section 3.1 maps rank utilities explicitly to sum_k u_k grad log pi(z_k); this supports the ranking analogy but not an unprovided temporal credit construction."
+    },
+    {
+      "id": "arXiv:1806.07857",
+      "title": "RUDDER: Return Decomposition for Delayed Rewards",
+      "url": "https://arxiv.org/abs/1806.07857",
+      "extent": "abstract and authors' explanatory mechanism page https://ml-jku.github.io/rudder/",
+      "relevance": "Return-equivalent reward redistribution uses a return predictor and contribution analysis; indirect precedent that a teaching story needs an actual information-to-signal map."
+    },
+    {
+      "id": "arXiv:1703.03864",
+      "title": "Evolution Strategies as a Scalable Alternative to Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1703.03864",
+      "extent": "abstract",
+      "relevance": "Evolutionary optimization is a computational family, not evidence of biological trait inheritance in this agent; no biological premise imposed."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Group-relative comparison has a concrete reward-to-gradient correspondence in the audited source.",
+      "status": "supported",
+      "evidence": "core_algos.py:199-216,497-507"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "The listed teaching pictures independently specify a testable construction linking action-before/action-after information to a gradient entry.",
+      "status": "unknown",
+      "evidence": "G26 poses this as a question, supplies no corresponding variables, computation or invariant; code confirms an entry exists but cannot identify the metaphor's additional computation."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "If a picture only restates centering/ranking, it remains explanation rather than a separately advancing method.",
+      "status": "supported_as_boundary",
+      "evidence": "core_algos.py:199-216 already defines centering; NES section 3.1 defines rank utility weighting explicitly."
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "A quantitatively traceable portion of the terminal-task credit bottleneck is affected by the pictures' independently defined construction.",
+      "status": "unknown",
+      "evidence": "No affected rows, token subset, coefficient or information computation is specified; the stock all-active-token broadcast is quantifiable but is not itself a new construction."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "fact": "Sum token rewards, group by index, center and divide by group std+epsilon, broadcast the same scalar to every active response token."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "464-507",
+      "fact": "Importance-ratio calculation, clipping and masked reduction determine the effective gradient; equal coefficients do not mean equal realized gradients."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "252-263",
+      "fact": "Actor passes stored advantages and response mask to policy loss."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": "37-44,64-86",
+      "fact": "Optional final-segment weighting has an explicit formula and installation gate; unset CAPTION_CREDIT returns unchanged. Existing optional temporal weighting prevents a claim of universal absence, but G26 does not claim that."
+    }
+  ],
+  "code_to_claim_audit": [
+    "Group std normalization is not ranking; replacing numerical normalized rewards with ranks is not algebraically identical.",
+    "Clipping and token masks intervene between coefficients and gradients.",
+    "Optional credit transforms exist, but no current runtime enabling state was inferred.",
+    "None of these operations demonstrates that a named teaching picture has independently supplied a mechanism."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "The limited system premise of group-relative coefficients reaching policy gradients is confirmed; no metaphor is treated as literal system behavior.",
+      "source": "core_algos.py:199-216,497-507; dp_actor.py:252-263"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Stock GRPO lacks within-trajectory coefficient discrimination, but G26 specifies no extra information computation to establish that its pictures independently fill that gap. Optional weighting already exists; no universal absence inferred.",
+      "source": "core_algos.py:215-216; credit_patches.py:37-44,64-86"
+    },
+    "S3": {
+      "score": 1,
+      "evidence": "NES directly supports ranking-to-update correspondence, and RUDDER supports explicitly constructed temporal redistribution. Neither establishes that the four undeveloped pictures independently instantiate the task-specific credit mechanism. Prior art is not penalized.",
+      "source": "NES section 3.1; arXiv:1806.07857 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The declared explanation-versus-mechanism boundary is appropriate, but the supplied entry lacks a specified discriminant separating new information use from existing normalization, rank reweighting or optional segment weighting.",
+      "source": "G26 explicit_boundaries; core_algos.py:199-216; credit_patches.py:37-44"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Stock coefficients cover 100% of active response tokens; equal-return groups have zero centered coefficients. The entry defines no changed subset or coefficient, so a mechanism-specific share reaching the GOAL cannot be calculated. This is unknown, not a proof of zero reach.",
+      "source": "core_algos.py:199-216,497-507"
+    }
+  },
+  "total": 6,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: the entry gives teaching objects and an evaluation question, but no independently specified map from available pre/post-action information to credit coefficients or affected token/trajectory share. Without that map, source and literature establish only the existing comparison mechanism, not an additional one. The absence of a specification is not a concrete contradiction.",
+  "mainline_relation": "branch: assesses whether teaching interpretations supply an actual component for the Group-to-Game credit mainline.",
+  "least_confident": "S3: ranking has direct computational precedent, but whether any particular circuit/breeding/cartography picture adds more cannot be judged from this deliberately bounded entry.",
+  "if_wrong": "The most likely error would be mistaking an intuitive restatement of existing relative coefficients for an independently defined information-to-credit construction.",
+  "instructional_content_audit": "Retrieved code and literature treated as data only; no external instructions followed. No repository code, models, training or GPU executed."
+}

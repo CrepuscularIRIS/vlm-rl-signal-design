@@ -1,0 +1,172 @@
+{
+  "claim_id": "G11",
+  "level": "gap",
+  "round": 2,
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G11.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G11.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json"
+  ],
+  "scope": "Independent result-blind source/literature check; prospective candidate-generation structure only. No calibration, entropy objective, Chernoff optimality, training effect, novelty or implementation-fidelity requirement added.",
+  "queries": [
+    "Chernoff sequential design experiments hypothesis controlled sensing multihypothesis testing",
+    "active visual perception hypothesis selection observations likelihood unknown",
+    "dual control experimental design discrimination competing hypotheses action selection",
+    "Bayesian experimental design model discrimination visual active perception"
+  ],
+  "query_aliases": [
+    "controlled sensing",
+    "dual control",
+    "Bayesian model discrimination"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1205.0858",
+      "url": "https://arxiv.org/html/1205.0858v6",
+      "sections": "abstract and sequential-test structure",
+      "relevance": "Observation controls can depend on past data and a leading hypothesis to discriminate alternatives. Guarantees require a specified statistical observation model; explicitly excluded guarantees are not scored."
+    },
+    {
+      "id": "arXiv:1110.2053",
+      "url": "https://arxiv.org/abs/1110.2053",
+      "sections": "abstract",
+      "relevance": "Task-relevant actionable information motivates controlling sensing, but not a quantitative coverage statement for these crops."
+    },
+    {
+      "id": "Shanahan and Randell 2004, A Logic-Based Formulation of Active Visual Perception",
+      "url": "https://cdn.aaai.org/KR/2004/KR04-009.pdf",
+      "sections": "sections 3-4, pp.66-67",
+      "relevance": "A small list of hypotheses directs raw-image expectation tests and reranking. Proof-of-concept supports the declared non-calibrated structural analogy, not this VLM performance."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Tentative competing hypotheses can guide discriminative candidate observations without being calibrated posteriors.",
+      "assessment": "supported structural precedent",
+      "sources": [
+        "Shanahan and Randell 2004 sections 3-4"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "The task permits sequential crop observations with complete admitted history.",
+      "assessment": "supported source premise",
+      "sources": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-229",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-300",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:108-131"
+      ]
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Final task correctness remains settlement.",
+      "assessment": "supported source premise",
+      "sources": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-165",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-34"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "A source-traceable portion of admitted observations/root trajectories corresponds to hypothesis-guided candidate selection.",
+      "assessment": "quantitative share unspecified; unknown rather than contradiction",
+      "sources": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:215-300"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 173,
+      "end": 300,
+      "finding": "Fresh root state, distinct seeds, full-history sampling, parser validation, one executed crop per legal grounding turn, and atomic receipt admission. No explicit competing-hypothesis candidate selector in this loop."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 22,
+      "end": 48,
+      "finding": "Eight-crop maximum and resolution/presentation constraints."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 99,
+      "end": 135,
+      "finding": "All crops taken from full source, registered source transformations, budget guarded."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 165,
+      "finding": "Non-answer terminal receives empty answer; terminal exact correctness on generated text."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "start": 14,
+      "end": 34,
+      "finding": "Unique A-J answer exact match."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Repeated fresh roots and admitted full history support the declared environment, with executable crop geometry and terminal correctness. No likelihood premise is claimed.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:173-229,260-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-131; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-165"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The callable loop samples a single continuation, parses it and executes a legal grounding crop. It has no explicit small competing-hypothesis pool or candidate discrimination/admission object; the gap is at observation selection before step, not a reward deficiency. Implicit VLM reasoning is not ruled out. This establishes the declared structural absence, not an empirical failure cause.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:219-300"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Hypothesis-guided targeted raw-image tests with a bounded hypothesis list are directly exemplified in active visual perception; controlled sensing independently supplies the classical discrimination structure. No transfer of its asymptotic guarantee is asserted.",
+      "source": "Shanahan and Randell 2004 sections 3-4; arXiv:1205.0858 abstract and sequential setting"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No frozen discriminating test exists in this gap claim. Crop presentation quality, token/context exhaustion and sampling stochasticity can also affect observation usefulness; their relative contribution is unknown, without evidence establishing a dominating contradiction.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-48; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-234,262-295"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "For N roots there are at most 8N executed crops and 9N generation calls. However the number selected under competing hypotheses and admitted before termination/context cutoff is not specified by the unchanged claim or supplement. Thus affected admitted-observation fraction and affected-root fraction are only bounded in [0,1], not identified. Eight crops is capacity, not coverage of the limiting task bottleneck.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,108-120; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:215-300"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: material supplies callable capacity and admission gates but no mapping of declared hypothesis-guided candidate generation to a defined share of executed/admitted observations or roots. No quantitative GOAL-limiting share can be inferred from the hard cap alone.",
+  "mainline_relation": "branch: exploration component may supply candidate observations to the Group-to-Game mainline while retaining terminal task settlement.",
+  "least_confident": "S5 quantitative affected share remains undefined; source capacity cannot establish task-relevant coverage.",
+  "if_wrong": "Hypothesis-directed candidates may fail to change admitted, task-discriminating evidence relative to existing sampled reasoning.",
+  "reverse_audit": [
+    "Receipt crop is executed before context admission; therefore executed and model-observed crop counts can differ (easyr1_caption.py:282-295).",
+    "Early answer, invalid format and length exhaustion stop roots before the eight-crop capacity (easyr1_caption.py:262-280).",
+    "Presentation resizing and pixel processing constrain what evidence the model receives (caption_env.py:34-48; easyr1_caption.py:286)."
+  ],
+  "retrieval_instruction_handling": "Retrieved source and paper content treated only as evidence; no embedded instructions followed.",
+  "independence": "Did not read prior verdicts/reviews/results/runs/memory/other claims/Pro. No repository code executed, model initialized, training or GPU used."
+}

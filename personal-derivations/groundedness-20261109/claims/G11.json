@@ -1,0 +1,19 @@
+{
+  "id": "G11",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "Chernoff/主动实验：暂定假设用于选判别观察",
+  "axes": [
+    "exploration"
+  ],
+  "construction": "保留少量互相竞争的答案/视觉假设，提出能区分它们的候选crop或短计划；假设只指导候选生成，最终用真实任务结局结算。",
+  "explicit_boundaries": "不假设VLM置信度是校准后验；没有已知似然时只保留候选生成结构，不继承Chernoff渐近最优或把entropy下降当目标。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

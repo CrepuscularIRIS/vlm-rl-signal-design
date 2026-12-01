@@ -1,0 +1,172 @@
+{
+  "claim_id": "G21",
+  "level": "gap",
+  "round": 2,
+  "materials_read": [
+    "claims/G21.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G21.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "scope": "Independent source/literature-only review of the bounded frozen common Fisher/noise metric construction. No implementation or performance guarantee is imputed. No previous verdicts or project results read; no repository code executed.",
+  "queries": [
+    "natural gradient Fisher preconditioning policy gradient credit assignment frozen preconditioner",
+    "gradient noise covariance matrix preconditioning neural networks IJCAI 2017",
+    "K FAC Kronecker factored approximate curvature Fisher block diagonal computational cost",
+    "stochastic approximation fixed positive definite preconditioner gradient covariance signal noise"
+  ],
+  "query_aliases": [
+    "natural-gradient information geometry / trust-region optimization",
+    "stochastic approximation / covariance whitening"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1503.05671",
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+      "url": "https://arxiv.org/abs/1503.05671",
+      "read": "primary abstract",
+      "relevance": "Layerwise Kronecker Fisher approximations provide direct optimizer-geometry precedent, with additional computation; neither VLM credit coverage nor a frozen metric benefit is established."
+    },
+    {
+      "id": "doi:10.24963/ijcai.2017/267",
+      "title": "Adaptive Learning Rate via Covariance Matrix Based Preconditioning for Deep Neural Networks",
+      "url": "https://ijcai.org/proceedings/2017/267",
+      "read": "primary abstract and introduction sections 1-2",
+      "relevance": "SDProp distinguishes noisy first-order gradients from curvature and uses covariance preconditioning; supports the noise mechanism while warning against identifying arbitrary gradient second moments with curvature."
+    },
+    {
+      "id": "arXiv:1708.05144",
+      "title": "Scalable trust-region method for deep reinforcement learning using Kronecker-factored approximation",
+      "url": "https://arxiv.org/abs/1708.05144",
+      "read": "primary abstract",
+      "relevance": "ACKTR supplies on-policy RL and pixel-input precedent for Fisher geometry; its trust-region actor-critic algorithm is not evidence that this unspecified frozen GRPO block fixes task credit."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "fact": "Outcome score is group standardized and broadcast across the response mask."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "383-405,464-474",
+      "fact": "Token/sequence loss reductions and configurable importance-ratio geometry already change the effective gradient."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "250-295",
+      "fact": "Policy loss, optional KL loss, token-count scaling, backward and optimizer step are explicit insertion boundaries."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "157-168",
+      "fact": "Global gradient clipping and nonfinite-step skipping precede optimizer updates."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/workers/fsdp_workers.py",
+      "lines": "325-343",
+      "fact": "Available optimizer branches instantiate AdamW variants, already providing adaptive geometry and weight decay."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "118-126,147-167",
+      "fact": "Assistant-token mask and sparse legal-terminal answer reward connect the task objective to the actor gradient."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "A common frozen bounded SPD P transforms the original gradient into Pg without replacing task reward.",
+      "assessment": "Supported as a prospective algebraic construction: E[Pg]=P E[g] for fixed P, and v^T Pv>0 for nonzero v. This is geometry, not a universal finite-step improvement or Euclidean unbiasedness guarantee.",
+      "evidence": "dp_actor.py:259-288; arXiv:1503.05671"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Fisher/KL and task-noise based blocks have classical grounding.",
+      "assessment": "Supported in comparable neural optimization and RL, but the particular block is unspecified.",
+      "evidence": "arXiv:1503.05671; arXiv:1708.05144; doi:10.24963/ijcai.2017/267"
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Correlated per-item P, arbitrary auxiliary outer products, and SPD alone do not entail the desired benefit.",
+      "assessment": "Consistent boundaries; E[Pg] includes dependence when P is random and correlated. No withdrawn universal benefit claim is scored.",
+      "evidence": "G21 explicit_boundaries; covariance versus curvature distinction in SDProp introduction"
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "This geometry can correspond to the task-relevant credit bottleneck.",
+      "assessment": "Undetermined: outcome broadcasting is confirmed, but no chosen Fisher/noise block or task-relevant covariance establishes the limiting path.",
+      "evidence": "core_algos.py:199-216; dp_actor.py:259-295"
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2",
+        "A4"
+      ],
+      "claim": "Affected gradient share and estimator overhead can be traced to this task.",
+      "assessment": "No quantitative coverage, block dimension, spectral bounds or derivative-estimation overhead supplied. The existence of a backward hook does not quantify the GOAL-relevant share.",
+      "evidence": "dp_actor.py:287-294; G21.materials.json question_to_resolve"
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Legal-terminal task reward, masked GRPO gradient, and backward/update boundary all exist. Frozen P is explicitly prospective; unchanged reward is structurally compatible without claiming AdamW already implements Pg.",
+      "source": "caption_contracts.py:147-167; core_algos.py:199-216; dp_actor.py:259-294"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "The supplied actor path does not construct a task Fisher/noise block, but adaptive optimizer geometry already exists. Absence of a Fisher estimator does not establish that its missing information is the task-credit limitation. No specified block resolves that distinction.",
+      "source": "fsdp_workers.py:325-343; dp_actor.py:259-295; core_algos.py:199-216"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "K-FAC supports Fisher preconditioning, ACKTR extends it to on-policy pixel-based RL, and SDProp supports covariance-noise handling. These support the bounded classical mechanism, not a guarantee for the current task.",
+      "source": "arXiv:1503.05671; arXiv:1708.05144; doi:10.24963/ijcai.2017/267"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim acknowledges noise reduction versus signal loss and finite-step limitations, but does not specify a test distinguishing reward group standardization, token reduction, optional KL, clipping and existing AdamW geometry from block-specific credit improvement. This is uncertainty, not a concrete contradiction.",
+      "source": "core_algos.py:199-216,383-405; dp_actor.py:157-168,272-288; fsdp_workers.py:325-343"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "All masked actor gradients pass the update boundary, but the selected block and its dimensions, spectrum, projection of task signal/noise, and per-trajectory derivative cost remain unquantified. Tool-budget constants cannot provide parameter-gradient coverage. No demonstrated impossibility warrants zero.",
+      "source": "dp_actor.py:250-295; G21.materials.json question_to_resolve and boundaries"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: no concrete Fisher/noise block ties the absent metric to the task-relevant credit limitation beyond existing AdamW geometry. S5: no block coverage, spectral bounds, affected task-gradient share or estimator-cost accounting is specified. Such source-level object definitions/accounting would settle structural correspondence; runtime benefit remains outside this check.",
+  "mainline_relation": "branch: optimizer-geometry component of the credit axis; preserves terminal task objective but does not by itself establish Group-to-Game local utility or temporal credit information.",
+  "least_confident": "S3 transfer from trust-region actor-critic and supervised covariance preconditioning to a frozen block in clipped GRPO remains indirect at the task level.",
+  "if_wrong": "The proposed metric could mostly rescale geometry already handled by AdamW or suppress task signal together with noise, leaving the task credit bottleneck unchanged.",
+  "bidirectional_audit": "Actual code includes group standardization, optional KL, token-count microbatch scaling, global clipping, nonfinite update skips, AdamW adaptation and weight decay. Therefore Pg cannot be identified with the entire realized parameter step without specifying its relationship to these operations; this is not an implementation-fidelity failure for an unimplemented gap.",
+  "retrieval_instruction_handling": "Retrieved source content treated solely as evidence; no external instructions followed. Source comments referring to old runs were not followed. No novelty penalty applied."
+}

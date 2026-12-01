@@ -1,0 +1,47 @@
+{
+  "date_client": "2026-11-10",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "input_unchanged",
+      "path": "personal-derivations/fable-review-20261109/REPORT.fable.en.md",
+      "passed": true
+    },
+    {
+      "check": "input_unchanged",
+      "path": "personal-derivations/fable-review-20261109/Agentic VLM RL Modeling Independent Reassessment.md",
+      "passed": true
+    },
+    {
+      "check": "input_unchanged",
+      "path": "personal-derivations/fable-review-20261109/COMPARISON.zh.md",
+      "passed": true
+    },
+    {
+      "check": "completed_reply_and_artifacts",
+      "id": "01-rollout",
+      "passed": true,
+      "markdown_chars": 17525,
+      "canonical_math": 148
+    },
+    {
+      "check": "completed_reply_and_artifacts",
+      "id": "02-restart",
+      "passed": true,
+      "markdown_chars": 20675,
+      "canonical_math": 247
+    },
+    {
+      "check": "completed_reply_and_artifacts",
+      "id": "03-nested-credit",
+      "passed": true,
+      "markdown_chars": 17372,
+      "canonical_math": 220
+    },
+    {
+      "check": "local_document_links_and_fences",
+      "passed": true
+    }
+  ],
+  "limits": "Structural/extraction consistency and source integrity only; not scientific validation or complete theorem/novelty review."
+}

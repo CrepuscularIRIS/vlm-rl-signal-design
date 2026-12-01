@@ -1,0 +1,20 @@
+{
+  "id": "G02",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "PBRS：沿历史势差的保持性构造",
+  "axes": [
+    "credit",
+    "exploration"
+  ],
+  "construction": "完整历史h作状态；F_t=γΦ(h_{t+1})−Φ(h_t)，匹配折扣、时间与终端边界，作为将局部辅助量接到原任务的构造约束。考察RTG/history baseline或局部估计入口。",
+  "explicit_boundaries": "不主张同起点终端势0时完整shaped return经组中心化会新增差异；不把状态势Φ与跨轨迹势Ψ直接等同。经典构造可保留，即使某一实现被抵消。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

@@ -1,0 +1,882 @@
+[
+  {
+    "tex": "i",
+    "display": false
+  },
+  {
+    "tex": "y\\sim\\nu(i)",
+    "display": false
+  },
+  {
+    "tex": "u\\sim\\mu_\\theta(\\cdot\\mid y)",
+    "display": false
+  },
+  {
+    "tex": "j\\sim P_i(u)",
+    "display": false
+  },
+  {
+    "tex": "J_\\beta(j)",
+    "display": false
+  },
+  {
+    "tex": "Z[J_\\beta(j)-b(y)],\n\\qquad\nZ=\\nabla_\\theta\\log\\mu_\\theta(u\\mid y).",
+    "display": true
+  },
+  {
+    "tex": "E[ZJ_\\beta]",
+    "display": false
+  },
+  {
+    "tex": "E[Z\\mid y]=0.",
+    "display": true
+  },
+  {
+    "tex": "b(y)",
+    "display": false
+  },
+  {
+    "tex": "E[Zb(y)]=0.",
+    "display": true
+  },
+  {
+    "tex": "\\mathcal V(X)\n=\n\\operatorname{tr}\\operatorname{Cov}(X)\n=\nE\\|X-EX\\|^2.",
+    "display": true
+  },
+  {
+    "tex": "y",
+    "display": false
+  },
+  {
+    "tex": "b",
+    "display": false
+  },
+  {
+    "tex": "b^*(y)\n=\n\\frac{E[\\|Z\\|^2J_\\beta\\mid y]}\n     {E[\\|Z\\|^2\\mid y]},",
+    "display": true
+  },
+  {
+    "tex": "\\mathcal V\\!\\left(Z[J_\\beta-b]\\right)\n=\n\\mathcal V\\!\\left(Z[J_\\beta-b^*]\\right)\n+\nE\\!\\left[\\|Z\\|^2(b-b^*)^2\\right].",
+    "display": true
+  },
+  {
+    "tex": "y",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h_i",
+    "display": false
+  },
+  {
+    "tex": "u",
+    "display": false
+  },
+  {
+    "tex": "c",
+    "display": false
+  },
+  {
+    "tex": "a",
+    "display": false
+  },
+  {
+    "tex": "q_\\theta(c)=E[R\\mid h,c]",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "0.8,0.2",
+    "display": false
+  },
+  {
+    "tex": "1,0",
+    "display": false
+  },
+  {
+    "tex": "0.2,-0.8",
+    "display": false
+  },
+  {
+    "tex": "0.16",
+    "display": false
+  },
+  {
+    "tex": "b=0",
+    "display": false
+  },
+  {
+    "tex": "b=0.8",
+    "display": false
+  },
+  {
+    "tex": "b^*=0.2",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "c_i",
+    "display": false
+  },
+  {
+    "tex": "h_i=\\mathcal T(h,c_i)",
+    "display": false
+  },
+  {
+    "tex": "a_{ik}",
+    "display": false
+  },
+  {
+    "tex": "R_{ik}",
+    "display": false
+  },
+  {
+    "tex": "c",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "a",
+    "display": false
+  },
+  {
+    "tex": "0.8,0.2",
+    "display": false
+  },
+  {
+    "tex": "q",
+    "display": false
+  },
+  {
+    "tex": "+1,-1",
+    "display": false
+  },
+  {
+    "tex": "\\widehat g_c\n=\n\\frac12[1(0-1)+(-1)(1-0)]\n=-1.",
+    "display": true
+  },
+  {
+    "tex": "\\widehat g_c\n=\n\\frac12[1(0.8-0.2)+(-1)(0.2-0.8)]\n=0.6.",
+    "display": true
+  },
+  {
+    "tex": "g_c=\\frac12(0.8-0.2)=0.3.",
+    "display": true
+  },
+  {
+    "tex": "1/2",
+    "display": false
+  },
+  {
+    "tex": "0.3",
+    "display": false
+  },
+  {
+    "tex": "\\operatorname{Var}(\\widehat q_i\\mid c_i)\n=\\frac{0.16}{K}.",
+    "display": true
+  },
+  {
+    "tex": "0.32",
+    "display": false
+  },
+  {
+    "tex": "0.064",
+    "display": false
+  },
+  {
+    "tex": "-1",
+    "display": false
+  },
+  {
+    "tex": "1/4",
+    "display": false
+  },
+  {
+    "tex": "1",
+    "display": false
+  },
+  {
+    "tex": "-1/4",
+    "display": false
+  },
+  {
+    "tex": "T=R-q",
+    "display": false
+  },
+  {
+    "tex": "\\frac15[(-0.8)(-1)+4(0.2)(1/4)]\n=0.2.",
+    "display": true
+  },
+  {
+    "tex": "0.2",
+    "display": false
+  },
+  {
+    "tex": "q(1-q)=0.16",
+    "display": false
+  },
+  {
+    "tex": "K",
+    "display": false
+  },
+  {
+    "tex": "h,\\theta",
+    "display": false
+  },
+  {
+    "tex": "S(c)=\\nabla_\\theta\\log\\pi_\\theta(c\\mid h),\n\\qquad\nT(c,a)=\\nabla_\\theta\\log\\pi_\\theta(a\\mid h_c),",
+    "display": true
+  },
+  {
+    "tex": "q(c)=E[R\\mid h,c],\n\\qquad\nv(c)=\\operatorname{Var}(R\\mid h,c),\n\\qquad\n\\mu=E_cq(c).",
+    "display": true
+  },
+  {
+    "tex": "J_h(\\theta)=E_{c,a\\mid h}[R].",
+    "display": true
+  },
+  {
+    "tex": "\\nabla J_h\n=\nE[(S+T)R]\n=\ng_c+g_a,",
+    "display": true
+  },
+  {
+    "tex": "g_c=E_c[S q(c)],\n\\quad\nm(c)=E[T R\\mid c],\n\\quad\ng_a=E_cm(c).",
+    "display": true
+  },
+  {
+    "tex": "q",
+    "display": false
+  },
+  {
+    "tex": "g_a",
+    "display": false
+  },
+  {
+    "tex": "Y_i=\\frac1K\\sum_kR_{ik},",
+    "display": true
+  },
+  {
+    "tex": "C=\\frac1G\\sum_iS_i(Y_i-\\overline Y_{-i}),",
+    "display": true
+  },
+  {
+    "tex": "W=\\frac1G\\sum_iW_i,\n\\qquad\nW_i=\\frac1K\\sum_kT_{ik}(R_{ik}-\\overline R_{i,-k}).",
+    "display": true
+  },
+  {
+    "tex": "S_i",
+    "display": false
+  },
+  {
+    "tex": "c_i,h_i",
+    "display": false
+  },
+  {
+    "tex": "E[S_iY_i\\mid h]=E[S_iq_i\\mid h]=g_c.",
+    "display": true
+  },
+  {
+    "tex": "S_i",
+    "display": false
+  },
+  {
+    "tex": "E[S_i\\mid h]=0",
+    "display": false
+  },
+  {
+    "tex": "E[S_i\\overline Y_{-i}\\mid h]=0.",
+    "display": true
+  },
+  {
+    "tex": "T_{ik}",
+    "display": false
+  },
+  {
+    "tex": "h_i",
+    "display": false
+  },
+  {
+    "tex": "h_i",
+    "display": false
+  },
+  {
+    "tex": "E[T_{ik}\\overline R_{i,-k}\\mid h_i]\n=\nE[T_{ik}\\mid h_i]\\,\nE[\\overline R_{i,-k}\\mid h_i]\n=0.",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{E[C+W\\mid h]=\\nabla J_h.}",
+    "display": true
+  },
+  {
+    "tex": "G,K",
+    "display": false
+  },
+  {
+    "tex": "T",
+    "display": false
+  },
+  {
+    "tex": "K=1",
+    "display": false
+  },
+  {
+    "tex": "U_i=S_i+T_i,\n\\qquad\n\\widehat g_1\n=\n\\frac1G\\sum_iU_i(R_i-\\overline R_{-i}).",
+    "display": true
+  },
+  {
+    "tex": "(c_i,a_i)",
+    "display": false
+  },
+  {
+    "tex": "EU=0",
+    "display": false
+  },
+  {
+    "tex": "g_c+g_a",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h\\sim d_\\theta",
+    "display": false
+  },
+  {
+    "tex": "E[J_h\\nabla\\log d_\\theta(h)].",
+    "display": true
+  },
+  {
+    "tex": "\\mathcal V(\\widehat g)\n=\n\\operatorname{tr}\\operatorname{Cov}(\\widehat g)\n=\nE\\|\\widehat g-E\\widehat g\\|^2.",
+    "display": true
+  },
+  {
+    "tex": "C_b=\\frac1G\\sum_iS_i(Y_i-b).",
+    "display": true
+  },
+  {
+    "tex": "A_b=\\mathcal V_c(S(q-b)),\n\\qquad\nB_c=E[\\|S\\|^2v(c)].",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\n\\mathcal V(C_b)=\\frac{A_b+B_c/K}{G}.\n}",
+    "display": true
+  },
+  {
+    "tex": "A_b",
+    "display": false
+  },
+  {
+    "tex": "B_c/K",
+    "display": false
+  },
+  {
+    "tex": "R",
+    "display": false
+  },
+  {
+    "tex": "q(c)",
+    "display": false
+  },
+  {
+    "tex": "E[Tq(c)\\mid c]=0,",
+    "display": true
+  },
+  {
+    "tex": "M=E\\|S\\|^2,\\qquad\n\\sigma_b^2=\\operatorname{Var}_c q(c),\\qquad\n\\sigma_w^2=E_cv(c),",
+    "display": true
+  },
+  {
+    "tex": "A_c=\\mathcal V_c(S(q-\\mu)),\n\\qquad\nB_c=E[\\|S\\|^2v(c)],",
+    "display": true
+  },
+  {
+    "tex": "D_0=M\\sigma_b^2+\\|g_c\\|^2,\n\\qquad\nE_0=M\\sigma_w^2.",
+    "display": true
+  },
+  {
+    "tex": "G\\ge2,K\\ge1",
+    "display": false
+  },
+  {
+    "tex": "\\boxed{\n\\mathcal V(C)\n=\n\\frac{A_c+B_c/K}{G}\n+\n\\frac{D_0+E_0/K}{G(G-1)}.\n}\n\\tag{C}",
+    "display": true
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "C=\n\\binom G2^{-1}\n\\sum_{i<j}\n\\frac12(S_i-S_j)(Y_i-Y_j).",
+    "display": true
+  },
+  {
+    "tex": "\\binom G2",
+    "display": false
+  },
+  {
+    "tex": "H_1(Z)=\\frac12[S(Y-\\mu)-g_c],",
+    "display": true
+  },
+  {
+    "tex": "H_2(Z,Z')\n=-\\frac12[S(Y'-\\mu)+S'(Y-\\mu)].",
+    "display": true
+  },
+  {
+    "tex": "E[H_2\\mid Z]=E[H_2\\mid Z']=0",
+    "display": false
+  },
+  {
+    "tex": "N(c)=E[\\|T\\|^2\\mid c],",
+    "display": true
+  },
+  {
+    "tex": "F=E_c[N(c)v(c)+\\|m(c)\\|^2],",
+    "display": true
+  },
+  {
+    "tex": "A_{\\rm all}\n=\n\\mathcal V_c\\!\\left(S(q-\\mu)+m(c)\\right),",
+    "display": true
+  },
+  {
+    "tex": "B_{\\rm all}\n=\nE_{c,a}\\left\\|(S+T)(R-q)-m(c)\\right\\|^2.",
+    "display": true
+  },
+  {
+    "tex": "G,K\\ge2",
+    "display": false
+  },
+  {
+    "tex": "\\boxed{\n\\mathcal V(C+W)\n=\n\\frac{A_{\\rm all}}G\n+\n\\frac{B_{\\rm all}}{GK}\n+\n\\frac{F}{GK(K-1)}\n+\n\\frac{D_0+E_0/K}{G(G-1)}.\n}\n\\tag{J}",
+    "display": true
+  },
+  {
+    "tex": "\\xi=(S+T)(R-q)-m(c).",
+    "display": true
+  },
+  {
+    "tex": "B_{\\rm all}/K",
+    "display": false
+  },
+  {
+    "tex": "d(c)=E[T(R-q)^2\\mid c].",
+    "display": true
+  },
+  {
+    "tex": "\\operatorname{tr}\\operatorname{Cov}(C,W)\n=\n\\frac1G\n\\left[\n\\operatorname{tr}\\operatorname{Cov}_c(S(q-\\mu),m)\n+\n\\frac{E[S^\\top d]}K\n\\right].",
+    "display": true
+  },
+  {
+    "tex": "d(c)=(1-2q(c))m(c).",
+    "display": true
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "K",
+    "display": false
+  },
+  {
+    "tex": "G(c_1+Kc_2)=H",
+    "display": true
+  },
+  {
+    "tex": "\\frac{\\sigma_b^2+\\sigma_w^2/K}{G}.",
+    "display": true
+  },
+  {
+    "tex": "K^*_{\\rm mean}\n=\n\\sqrt{\\frac{c_1\\sigma_w^2}{c_2\\sigma_b^2}}.",
+    "display": true
+  },
+  {
+    "tex": "H\\mathcal V(C_b)\n=\n(c_1+c_2K)(A_b+B_c/K).",
+    "display": true
+  },
+  {
+    "tex": "A_b,B_c>0",
+    "display": false
+  },
+  {
+    "tex": "\\frac{d}{dK}\n=\nc_2A_b-\\frac{c_1B_c}{K^2},",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\nK^*_{\\rm grad,b}\n=\n\\sqrt{\\frac{c_1B_c}{c_2A_b}}.\n}",
+    "display": true
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "\\sqrt{\\frac{c_1B_c}{c_2A_c}}.",
+    "display": true
+  },
+  {
+    "tex": "A_c",
+    "display": false
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "(c_1+c_2K)\n\\left[\nA_{\\rm all}+\\frac{B_{\\rm all}}K+\\frac{F}{K(K-1)}\n\\right].",
+    "display": true
+  },
+  {
+    "tex": "G(K)=\\left\\lfloor\\frac{H}{c_1+Kc_2}\\right\\rfloor,\n\\qquad G(K)\\ge2,",
+    "display": true
+  },
+  {
+    "tex": "K",
+    "display": false
+  },
+  {
+    "tex": "K=1",
+    "display": false
+  },
+  {
+    "tex": "K-1",
+    "display": false
+  },
+  {
+    "tex": "S_+=1,\\quad S_-=-1,\n\\qquad\nq_+=0.9,\\quad q_-=0.1.",
+    "display": true
+  },
+  {
+    "tex": "\\mu=0.5,\\quad\n\\sigma_b^2=0.16,\\quad\n\\sigma_w^2=0.09,\\quad\ng_c=0.4.",
+    "display": true
+  },
+  {
+    "tex": "S(q-\\mu)\\equiv0.4,",
+    "display": true
+  },
+  {
+    "tex": "A_c=0",
+    "display": false
+  },
+  {
+    "tex": "c_1=c_2=1,H=600",
+    "display": false
+  },
+  {
+    "tex": "\\mathcal V(C)\n=\n\\frac{0.09}{GK}\n+\n\\frac{0.32+0.09/K}{G(G-1)}.",
+    "display": true
+  },
+  {
+    "tex": "K",
+    "display": false
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "K^*_{\\rm mean}=0.75",
+    "display": false
+  },
+  {
+    "tex": "K=1",
+    "display": false
+  },
+  {
+    "tex": "K=4",
+    "display": false
+  },
+  {
+    "tex": "K=2",
+    "display": false
+  },
+  {
+    "tex": "K=9",
+    "display": false
+  },
+  {
+    "tex": "\\pm1",
+    "display": false
+  },
+  {
+    "tex": "q_+=1,\\qquad q_-=0.",
+    "display": true
+  },
+  {
+    "tex": "v(c)=0",
+    "display": false
+  },
+  {
+    "tex": "\\mathcal V(C)=\\frac{0.5}{G(G-1)}.",
+    "display": true
+  },
+  {
+    "tex": "K=2,G=200",
+    "display": false
+  },
+  {
+    "tex": "0.00001256",
+    "display": false
+  },
+  {
+    "tex": "K=4,G=120",
+    "display": false
+  },
+  {
+    "tex": "0.00003501",
+    "display": false
+  },
+  {
+    "tex": "\\rho",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h_i",
+    "display": false
+  },
+  {
+    "tex": "v(c)\\longrightarrow v(c)/K.",
+    "display": true
+  },
+  {
+    "tex": "q(c)",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "\\rho",
+    "display": false
+  },
+  {
+    "tex": "\\rho=\\frac{\\sigma_b^2}{\\sigma_b^2+\\sigma_w^2}",
+    "display": true
+  },
+  {
+    "tex": "\\sigma_b^2=0",
+    "display": false
+  },
+  {
+    "tex": "g_c=0",
+    "display": false
+  },
+  {
+    "tex": "\\|g_c\\|^2\\le M\\sigma_b^2.",
+    "display": true
+  },
+  {
+    "tex": "q_A(\\phi)=\\operatorname{sigmoid}(\\phi),\\qquad\nq_B(\\phi)=\\operatorname{sigmoid}(2\\phi).",
+    "display": true
+  },
+  {
+    "tex": "\\phi=0",
+    "display": false
+  },
+  {
+    "tex": "1/2",
+    "display": false
+  },
+  {
+    "tex": "\\rho=0",
+    "display": false
+  },
+  {
+    "tex": "1/4,1/2",
+    "display": false
+  },
+  {
+    "tex": "3/8",
+    "display": false
+  },
+  {
+    "tex": "\\frac1G\\sum_iS_i(Y_i-\\overline Y)\n=\n\\frac{G-1}{G}C.",
+    "display": true
+  },
+  {
+    "tex": "(K-1)/K",
+    "display": false
+  },
+  {
+    "tex": "\\frac{G-1}{G}g_c+\\frac{K-1}{K}g_a.",
+    "display": true
+  },
+  {
+    "tex": "\\widehat q",
+    "display": false
+  },
+  {
+    "tex": "(q)",
+    "display": false
+  },
+  {
+    "tex": "E\\widehat q\n=\nq+\\frac{q(1-q)^2}{3}.",
+    "display": true
+  },
+  {
+    "tex": "q=1/2",
+    "display": false
+  },
+  {
+    "tex": "13/24",
+    "display": false
+  },
+  {
+    "tex": "1/2",
+    "display": false
+  },
+  {
+    "tex": "q",
+    "display": false
+  },
+  {
+    "tex": "G,K",
+    "display": false
+  },
+  {
+    "tex": "K_i",
+    "display": false
+  },
+  {
+    "tex": "K",
+    "display": false
+  },
+  {
+    "tex": "K",
+    "display": false
+  },
+  {
+    "tex": "1/(GK)",
+    "display": false
+  },
+  {
+    "tex": "1/G",
+    "display": false
+  },
+  {
+    "tex": "O(GK)",
+    "display": false
+  },
+  {
+    "tex": "K=2",
+    "display": false
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "K=1",
+    "display": false
+  },
+  {
+    "tex": "K\\in\\{1,2,4\\}",
+    "display": false
+  },
+  {
+    "tex": "P",
+    "display": false
+  },
+  {
+    "tex": "E[\\widehat g_{G(P),K(P)}\\mid P,h]\n=\n\\nabla J_h.",
+    "display": true
+  },
+  {
+    "tex": "\\widehat{\\mathcal V}\n=\n\\frac1{m-1}\\sum_r\n\\|\\widehat g_r-\\overline g\\|^2.",
+    "display": true
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "GK",
+    "display": false
+  },
+  {
+    "tex": "\\sum_iL_{c_i}+\\sum_{ik}L_{a_{ik}},",
+    "display": true
+  },
+  {
+    "tex": "c_2",
+    "display": false
+  },
+  {
+    "tex": "GK",
+    "display": false
+  },
+  {
+    "tex": "G\\times K",
+    "display": false
+  },
+  {
+    "tex": "D",
+    "display": false
+  },
+  {
+    "tex": "\\frac GD(C+KW)",
+    "display": true
+  },
+  {
+    "tex": "C+W",
+    "display": false
+  },
+  {
+    "tex": "h,\\theta",
+    "display": false
+  },
+  {
+    "tex": "\\nabla J_h",
+    "display": false
+  },
+  {
+    "tex": "G",
+    "display": false
+  },
+  {
+    "tex": "K",
+    "display": false
+  },
+  {
+    "tex": "J_h",
+    "display": false
+  },
+  {
+    "tex": "L",
+    "display": false
+  },
+  {
+    "tex": "E[J_h(\\theta+\\eta\\widehat g)]\n\\ge\nJ_h(\\theta)\n+\n\\left(\\eta-\\frac{L\\eta^2}{2}\\right)\\|\\nabla J_h\\|^2\n-\n\\frac{L\\eta^2}{2}\\mathcal V(\\widehat g).",
+    "display": true
+  }
+]

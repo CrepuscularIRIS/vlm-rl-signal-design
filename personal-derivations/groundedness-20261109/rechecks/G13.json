@@ -1,0 +1,161 @@
+{
+  "claim_id": "G13",
+  "level": "gap",
+  "round": 2,
+  "review_mode": "fresh independent material recheck; source-only; no runtime, model, GPU, training, old verdicts, results or memory accessed",
+  "materials_read": [
+    "claims/G13.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G13.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Origin, presented pixel payload, display scale and interpretation are distinct.",
+      "assessment": "supported by full-source crop and presentation pipeline"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "An exact evidence alias contributes evidence once at the aggregation layer.",
+      "assessment": "probabilistically supported: conditioning twice on the same random variable adds no information; not an actor-output invariance claim"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Overlapping provenance requires dependency-aware treatment rather than unconditional independent multiplication.",
+      "assessment": "direct classical support; common provenance alone does not specify the degree of dependence or eliminate new detail"
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2",
+        "A3"
+      ],
+      "claim": "This classical construction has a traceable structural correspondence to the task bottleneck.",
+      "assessment": "provenance and history entry points exist; causal aggregation path and GOAL-relevant affected share remain unknown"
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-48",
+      "finding": "Eight-crop cap; resize, area cap and alignment determine presented resolution."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "87-131",
+      "finding": "Source IDs resolve to original-coordinate boxes; each crop is cut from full image, independently admitted with a new ID, and receipt carries source/fov/source-size/shown-size. No alias equality or probabilistic fusion operation here."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "222-245,249-300",
+      "finding": "Generation uses accumulated IDs/images; sampled text and processed receipt are appended. Actor receives history, rather than an explicit independent-likelihood accumulator."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "finding": "Legal answer terminal gates correctness; score is placed at last generated token."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "176-216",
+      "finding": "GRPO sums terminal reward then group-normalizes; this is outcome aggregation, not fusion of observation likelihoods."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": "1-7,35-81",
+      "finding": "Optional source/citation closure routes turn credit; declared graph dependence is already present for credit, but is not pixel alias identity or epistemic likelihood fusion."
+    }
+  ],
+  "queries": [
+    "Bayesian evidence duplicate observations conditional dependence likelihood evidence evaluation Renooij 2016",
+    "visual agent repeated image evidence correlation multi turn history",
+    "decentralized estimation data incest common information covariance intersection",
+    "sensor fusion identical measurements double counting information idempotent fusion"
+  ],
+  "cross_community_aliases": [
+    "decentralized estimation: data incest / rumor propagation / common information",
+    "sensor fusion: unknown cross-correlation / covariance intersection"
+  ],
+  "search_method": "Independent web search, four queries; primary publisher, arXiv and institutional author sources. Classical age exempt. No Semantic Scholar used.",
+  "papers_read": [
+    {
+      "id": "Renooij 2016, Evidence Evaluation: a Study of Likelihoods and Independence",
+      "url": "https://proceedings.mlr.press/v52/renooij16.pdf",
+      "read": "abstract and full-text introduction, preliminary factorization and section 4",
+      "relevance": "Dependency-aware likelihood evaluation has direct mathematical precedent. Section 4 equation (2) requires conditional independence. Introduction explicitly separates likelihood accuracy from classification accuracy, which may remain high."
+    },
+    {
+      "id": "arXiv:2307.10594",
+      "url": "https://arxiv.org/abs/2307.10594",
+      "read": "abstract",
+      "relevance": "Decentralized fusion directly addresses recirculated information and exploits dependency structure; also documents conservative CI bounds. Does not establish that a VLM actor multiplies evidence likelihoods."
+    },
+    {
+      "id": "Uney, Julier, Maskell 2025, Generalising Covariance Intersection for multiple posterior densities in multi-sensor fusion",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10217482/",
+      "read": "author repository abstract",
+      "relevance": "Correlated-measurement fusion has concrete precedents; relative performance varies with correlation and clutter. Does not identify the affected VLM task population."
+    }
+  ],
+  "unread_materials": [
+    {
+      "id": "ICASSP2007 Optimal Data Incest Removal",
+      "reason": "Independent PDF fetch timed out; IEEE landing page blocked with JavaScript verification. Not used as scored evidence."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "The actual stated premises are supported: full-source provenance, separately transformed displayed views and persistent history. Same-source is not equated with identical pixel payload; no claim of actor invariance is imported.",
+      "source": "caption_env.py:34-48,87-131; easyr1_caption.py:222-245,286-299"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "No exact-pixel alias check appears in the inspected crop admission path. However the actual epistemic fusion is the actor over full history, not a demonstrated unconditional product of evidence likelihoods. The optional closure graph routes credit and does not establish the missing causal aggregation path. Classical correctness alone cannot identify that this is the path causing the bottleneck.",
+      "source": "caption_env.py:108-131; easyr1_caption.py:228-245,286-299; closure_credit.py:1-7,35-81; Renooij2016 section 4"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Dependency-aware treatment and prevention of double counting have direct precedent in probabilistic evidence evaluation and decentralized estimation. This supports the classical object at the claim's modeling scope, without claiming a demonstrated VLM accuracy benefit.",
+      "source": "Renooij2016 sections 1,2,4; arXiv:2307.10594 abstract; Uney2025 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The claim properly permits new detail from same-source crops and changed actor interpretation. Nevertheless it gives no concrete discriminator between repeated-evidence confidence error, newly readable detail, and additional stochastic/attentional computation over history. Renooij also explicitly distinguishes likelihood error from classification accuracy; neither correspondence is fixed by provenance alone.",
+      "source": "caption_env.py:34-48,115-129; easyr1_caption.py:228-245; Renooij2016 introduction"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Code bounds crop admissions to eight and allows repetitions: redundant admitted crops can range from zero to eight, with total displayed views at most nine. This is capacity, not a task-relevant population share. No code-defined fraction of exact aliases, actor evidence counts, or terminal errors attributable to them is supplied. Terminal scoring and group normalization do not provide this missing mapping. No impossibility or concrete zero is inferred.",
+      "source": "caption_env.py:22,99-130; caption_contracts.py:147-167; core_algos.py:199-216"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether a specified aggregation operation actually counts exact aliases or treats dependent observations independently on the task-relevant path. S5: the code-defined GOAL-relevant affected share remains unidentified; budget capacity and common source identity cannot supply it. Additional primary literature supports the classical mechanism but does not settle either project-specific correspondence.",
+  "code_to_claim_audit": "Decisive omitted operations: crop presentation changes resolution; full-source re-cropping can expose detail; history is accumulated and processed again; finite context can reject a receipt; terminal reward requires a legal answer; optional credit closure already tracks declared dependencies. These limit what can be inferred from provenance or duplicate admission alone.",
+  "mainline_relation": "branch: observation-consistency component can support evidence accounting within Group-to-Game, but no quantitative terminal-correctness contribution is established.",
+  "least_confident": "S2: source control identifies no explicit independent-evidence accumulator, while actor-internal fusion assumptions are not statically established.",
+  "if_wrong": "Most likely the proposed evidence-counting object does not correspond to the actor's actual source of error, despite being a valid classical probabilistic construction.",
+  "instructional_content": "Retrieved paper and code content was treated as evidence only; no external instructions followed. No claim generation or repair performed."
+}

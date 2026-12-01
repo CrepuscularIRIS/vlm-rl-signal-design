@@ -1,0 +1,29 @@
+[
+  {
+    "id": "01-rollout",
+    "markdown_chars": 17525,
+    "html_chars": 471522,
+    "math_expressions": 148,
+    "html_sha256": "5a8f6a308ce2255e5fa464d99187930d1e296440e498867186086f6260f7805d",
+    "markdown_sha256": "cb0555d54a5449a89272cb3e76af8102aecc2a8a12a1e1c00e9bc54359d348c7",
+    "tail": "截点”的完整信用流，明确哪些前缀和后缀各计一次。\n3. **当罕见 LOOK 当前较差时，目标与学习动力学如何区分？**用独立门参数和臂内能力参数的二维例子，单独分析覆盖改善后仍然存在的小梯度问题。\n"
+  },
+  {
+    "id": "02-restart",
+    "markdown_chars": 20675,
+    "html_chars": 643664,
+    "math_expressions": 247,
+    "html_sha256": "3ebe6f2493709a19a1ba6f27941d8aeb70c593472f4f17bf745b152d4c7c95b8",
+    "markdown_sha256": "522c601f1053b830e3daae818a1377a8c225597f53b626e2f458d17419b6b1fd",
+    "tail": "全篇估计界 |\n\n最值得保留的对象，是**真实分支训练访问、原目标梯度、以及明确的目标或预条件解释**。最需要撤回的，是把这些对象合在一起之后，直接宣称已获得共享神经策略的 CPI 改善或近优保证。\n"
+  },
+  {
+    "id": "03-nested-credit",
+    "markdown_chars": 17372,
+    "html_chars": 566325,
+    "math_expressions": 220,
+    "html_sha256": "856bd09f2bf23146211de3371ec2127f3f0d539e849dd87a73ff6389f969cd1f",
+    "markdown_sha256": "c06d4e380068ea50654923147106751730da01fc797bb62f98e83c465d5273dc",
+    "tail": "和训练成本一起用于整数分配。\n\n报告给出了第三个问题的可审查分析起点。是否具有全领域新颖性，需要更广的 prior-art 检索；是否形成实用贡献，需要未来真实系统证据。当前推导没有替代这两类验证。\n"
+  }
+]

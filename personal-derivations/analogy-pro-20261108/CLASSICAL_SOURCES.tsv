@@ -1,0 +1,22 @@
+group	authors	year	title	pro_reported_reading	codex_independent_check	primary_or_paper_url
+A	Hoeffding	1948	A Class of Statistics with Asymptotically Normal Distribution	前两页；未读完整方差证明	DOI落地不足以读正文；预览工具不可访问	https://doi.org/10.1214/aoms/1177730196
+A	Doob	1951	Continuous Parameter Martingales	相关定义与条件预测例子	Berkeley原文独立访问403	https://digicoll.lib.berkeley.edu/record/112761/files/math_s2_article-20.pdf
+A	Blackwell	1951	Comparison of Experiments	定义、风险与随机核比较	Berkeley原文独立访问403	https://digicoll.lib.berkeley.edu/nanna/record/112749/files/math_s2_article-08.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0
+A	Halpern; Pearl	2005	Causes and Explanations: A Structural-Model Approach. Part I: Causes	结构模型及AC1–AC3	作者PDF可读；题名/问题定位已核，未逐项核验定义细节	https://www.cs.cornell.edu/home/halpern/papers/actcaus.pdf
+A	Sutton; Precup; Singh	1999	Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning	option定义、Theorem 1及持续时间公式	PDF可取得但文本抽取乱码；未独立核验定理	https://people.eecs.berkeley.edu/~russell/classes/cs294/f05/papers/sutton%2Bal-1999.pdf
+A	Ng; Harada; Russell	1999	Policy Invariance under Reward Transformations: Theory and Application to Reward Shaping	Theorem 1、Corollary 2相关条件	本轮仅归档Pro回执	https://ai.stanford.edu/~ang/papers/shaping-icml99.pdf
+A	Shapley	1952 / 1953	A Value for N-Person Games	仅书目；未核公理证明	本轮仅归档Pro回执，不作为已读定理	https://www.rand.org/pubs/papers/P295.html
+B	Lauritzen; Spiegelhalter	1988	Local Computations with Probabilities on Graphical Structures and Their Application to Expert Systems	§1、§7–8	本轮仅归档Pro回执	https://www.stats.ox.ac.uk/~steffen/papers/LS88.pdf
+B	de Kleer	1986	An Assumption-based TMS	§1、§4.3–4.4及更新定义	作者PDF可读；问题定位与假设支持/问题求解器分工已核，未完整复现算法	https://www.dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf
+B	Savage	1971	Elicitation of Personal Probabilities and Expectations	§6、§9及结算讨论	独立访问镜像502	https://viterbi-web.usc.edu/~shaddin/teaching/cs699fa17/docs/Savage71.pdf
+B	Littman; Sutton; Singh	NIPS 2001 / proceedings 2002	Predictive Representations of State	定义、更新式及Theorem 1	独立访问原刊PDF超时	https://proceedings.neurips.cc/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf
+B	Dean; Givan	1997	Model Minimization in Markov Decision Processes	同质分区、Theorem 1和4	本轮仅归档Pro回执	https://engineering.purdue.edu/~givan/papers/aaai97-2.pdf
+C	Rota	1964	On the Foundations of Combinatorial Theory. I. Theory of Möbius Functions	导论及§3	原文可读；问题定位与反演命题位置已核，未复核全篇	https://webhomes.maths.ed.ac.uk/~v1ranick/papers/rota1.pdf
+C	Bellman	1952	On the Theory of Dynamic Programming	全文短文；详细证明另刊	PMC书目已核；未独立核验扫描定理	https://pmc.ncbi.nlm.nih.gov/articles/PMC1063639/
+C	Chernoff	1959	Sequential Design of Experiments	§1–2、§4–7	本轮仅归档Pro回执；未独立核验渐近条件	https://doi.org/10.1214/aoms/1177706205
+C	Russell; Wefald	1989	On Optimal Game-Tree Search using Rational Meta-Reasoning	§2–4；式8及单步假设	IJCAI原文可读；默认行动/部分计算及§4单步失败讨论已核	https://ijcai.org/proceedings/1989/0053.pdf
+D	Holmström	1979	Moral Hazard and Observability	§2、§4–5；Proposition 3	PDF可取得；文本仅封面书目，未独立核验命题	https://personal.utdallas.edu/~nina.baranchuk/Fin7310/papers/Holmstrom1979.pdf
+D	Holmström; Milgrom	1991	Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design	§2.1–2.3、§3.2	本轮仅归档Pro回执	https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf
+D	Akaike	1968	On the Use of a Linear Model for the Identification of Feedback Systems	导论、模型、一致性与错设偏差	本轮仅归档Pro回执	https://www.ism.ac.jp/editsec/aism/pdf/020_3_0425.pdf
+D	Amari	1998	Natural Gradient Works Efficiently in Learning	§2–4	DOI独立访问403；未独立核验Theorem 1	https://doi.org/10.1162/089976698300017746
+D	Tishby; Pereira; Bialek	1999 / arXiv 2000	The Information Bottleneck Method	导论、§3、Theorems 4–5	arXiv原文可读；相关目标、给定联合分布与瓶颈泛函已核，未复核全部收敛证明	https://arxiv.org/pdf/physics/0004057

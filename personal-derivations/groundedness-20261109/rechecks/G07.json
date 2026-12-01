@@ -1,0 +1,158 @@
+{
+  "claim_id": "G07",
+  "level": "gap",
+  "round": 2,
+  "review_mode": "independent bounded material recheck; original claim unchanged",
+  "materials_read": [
+    "claims/G07.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G07.materials.json",
+    "sources/static_code_material.json",
+    "soundness-verifier.md"
+  ],
+  "queries": [
+    "policy gradient action dependent baseline exact correction Tucker Mirage action dependent baselines",
+    "Q Prop policy gradient control variate unbiased action dependent critic",
+    "discrete latent variable local expectation gradients Rao Blackwellization finite support score function",
+    "REBAR unbiased gradient control variates discrete latent variables variance reduction"
+  ],
+  "cross_community_aliases": [
+    "variational inference: local expectation gradients / Rao-Blackwellization",
+    "discrete latent-variable inference: REINFORCE control variates"
+  ],
+  "papers_read": [
+    {
+      "id": "The Mirage of Action-Dependent Baselines in Reinforcement Learning, ICML 2018",
+      "url": "https://proceedings.mlr.press/v80/tucker18a.html",
+      "read": "abstract and PDF sections 2.2–3",
+      "relevance": "Eq.2 gives compensating expectation; section 3 states unbiased for any baseline, assuming exact expectation. Eq.3 restricts removable variance to action-conditional component; benchmark null results do not contradict this bounded identity."
+    },
+    {
+      "id": "arXiv:1611.02247",
+      "url": "https://arxiv.org/abs/1611.02247",
+      "read": "abstract",
+      "relevance": "Q-Prop uses critic Taylor expansion as control variate; continuous-control efficacy does not establish this task share."
+    },
+    {
+      "id": "arXiv:1703.07370",
+      "url": "https://arxiv.org/abs/1703.07370",
+      "read": "abstract",
+      "relevance": "REBAR supports unbiased discrete-variable control variates, not the particular proposed task mapping."
+    },
+    {
+      "id": "arXiv:1503.01494",
+      "url": "https://arxiv.org/abs/1503.01494",
+      "read": "abstract",
+      "relevance": "Local expectation gradients provide the variational-inference alias; not task-specific evidence."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "For fixed legal q, exact finite-support correction preserves the linear on-policy score estimator expectation.",
+      "assessment": "supported conditionally: E[sq] cancels sum pi*s*q exactly; b must be action independent conditional on history, and s must be the score of the same pi."
+    },
+    {
+      "id": "A2",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "An existing small action menu/category admits computable pi and s with complete support.",
+      "assessment": "unknown: token generation and parsing are present, but the chosen category random variable, its mass and score mapping are unspecified."
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "The object has a traceable correspondence to the task credit bottleneck.",
+      "assessment": "partially traceable: terminal scalar credit reaches sampled tokens, but affected subset and removable variance fraction are unknown."
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "No arbitrary-q variance reduction or unbiased std/clip/Adam update is asserted.",
+      "assessment": "respected: those excluded guarantees are not evaluated as requirements."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "176-216",
+      "finding": "Outcome scores summed, group centered and std scaled, broadcast over response mask."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "188-216,228-282",
+      "finding": "Sibling prompts expand; full-history requests generate token strings then parse terminal or grounding categories. No explicitly chosen finite menu probability object here."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "250-294",
+      "finding": "Token log-probs, policy loss, optional KL, mask reduction and optimizer step are distinct from the linear estimator identity."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "118-126,147-167",
+      "finding": "Assistant-only mask and legal answer terminal reward; no valid terminal answer sets text empty."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 1,
+      "evidence": "Conditional classical identity holds, but exact proposed existing menu/category distribution and score correspondence are not defined by provided code. This is unknown, not contradiction or implementation-fidelity failure.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-282; Tucker 2018 Eq.2"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Outcome GRPO assigns one normalized scalar across sampled tokens, but that does not establish that this task bottleneck is precisely removable action-conditional noise. No specific affected component is identified.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; Tucker 2018 Eq.3"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct precedent for the actually asserted mean identity: Tucker section 3 states Eq.2 is unbiased for any baseline with analytic action expectation. Their lack of gains does not contradict a claim explicitly excluding guaranteed variance reduction. No novelty penalty.",
+      "source": "https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf, sections 2.2-3 Eq.2"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Continuation/environment conditional variance and between-history variance can dominate action variance (Tucker Eq.3). No task-specific discriminating test is specified; neither explanation is established as superior here. GRPO std, token reduction and nonlinear optimizer further limit extrapolation, which claim already excludes.",
+      "source": "Tucker 2018 Eq.3; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:209-215; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-294"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "No selected decision subset, probability mass, gradient weight or task-relevant action variance fraction is supplied. MAX_CROPS=8 only bounds horizon; it cannot quantify reachable credit bottleneck share. Literature identifies the relevant variance component but does not measure it for this task.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:237-287; Tucker 2018 Eq.3"
+    }
+  },
+  "total": 6,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S1: finite sampled action/category and corresponding exact pi and score remain undefined. S2/S5: source material does not identify affected decision mass or establish that its conditional action variance limits the task goal; exact classical identity does not supply those facts.",
+  "mainline_relation": "branch: credit-estimator constituent of Group-to-Game mainline; preserves original settlement objective under bounded assumptions, without establishing task efficacy.",
+  "least_confident": "S2: token-level scalar credit is visible, but its causal relationship to the selected action-conditioned variance is not established.",
+  "if_wrong": "The task-relevant variance may lie mostly in continuation or history rather than the chosen finite action component.",
+  "bidirectional_audit": [
+    "Group std scaling and broadcasting at core_algos.py:209-215",
+    "Nonlinear actor processing and token weighting at dp_actor.py:259-294",
+    "Generation is token-string sampling before category parsing at easyr1_caption.py:245-282"
+  ],
+  "retrieved_instruction_handling": "Retrieved literature/code treated as evidence only; no external instructions followed.",
+  "limitations": [
+    "No project results, prior reviews, memory, other claims or Pro originals read.",
+    "No models, training, GPU, or research execution. Only static reads and literature retrieval.",
+    "Classic sources exempt from age filter."
+  ]
+}

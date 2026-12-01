@@ -1,0 +1,47 @@
+{
+  "status": "CPU algebra only, not experiment or method selection; 0.2 is user example",
+  "rows": [
+    {
+      "Y_final_correct": 0,
+      "U_any_tool": 0,
+      "G_target_hit": 0,
+      "example_Y_plus_point2_YU": 0.0,
+      "example_Y_plus_point2_YG": 0.0
+    },
+    {
+      "Y_final_correct": 0,
+      "U_any_tool": 1,
+      "G_target_hit": 0,
+      "example_Y_plus_point2_YU": 0.0,
+      "example_Y_plus_point2_YG": 0.0
+    },
+    {
+      "Y_final_correct": 0,
+      "U_any_tool": 1,
+      "G_target_hit": 1,
+      "example_Y_plus_point2_YU": 0.0,
+      "example_Y_plus_point2_YG": 0.0
+    },
+    {
+      "Y_final_correct": 1,
+      "U_any_tool": 0,
+      "G_target_hit": 0,
+      "example_Y_plus_point2_YU": 1.0,
+      "example_Y_plus_point2_YG": 1.0
+    },
+    {
+      "Y_final_correct": 1,
+      "U_any_tool": 1,
+      "G_target_hit": 0,
+      "example_Y_plus_point2_YU": 1.2,
+      "example_Y_plus_point2_YG": 1.0
+    },
+    {
+      "Y_final_correct": 1,
+      "U_any_tool": 1,
+      "G_target_hit": 1,
+      "example_Y_plus_point2_YU": 1.2,
+      "example_Y_plus_point2_YG": 1.2
+    }
+  ]
+}

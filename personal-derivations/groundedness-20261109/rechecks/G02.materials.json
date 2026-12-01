@@ -1,0 +1,34 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G02.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: Within the explicitly retained local-estimator scope, the claim does not specify which assistant-token/turn advantage entries receive a noncancelled term, with what coefficient and time convention; therefore the nonzero affected share relevant to task credit/exploration cannot be established from code. An exact existing definition of that entrance and its effective mask/weight would settle this static question; no implementation or performance guarantee is inferred.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Ng, Harada, Russell (1999), Policy invariance under reward transformations: Theory and application to reward shaping",
+      "url": "https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf"
+    },
+    {
+      "id": "arXiv:2208.09570v2, Calculus on MDPs: Potential Shaping as a Gradient",
+      "url": "https://arxiv.org/html/2208.09570v2"
+    },
+    {
+      "id": "Greensmith, Bartlett, Baxter (2001), Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+      "url": "https://papers.nips.cc/paper_files/paper/2001/hash/584b98aac2dddf59ee2cf19ca4ccb75e-Abstract.html"
+    },
+    {
+      "id": "arXiv:2502.01307, Improving the Effectiveness of Potential-Based Reward Shaping in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2502.01307"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

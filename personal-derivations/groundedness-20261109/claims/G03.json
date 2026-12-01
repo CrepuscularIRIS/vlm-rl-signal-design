@@ -1,0 +1,19 @@
+{
+  "id": "G03",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "COMA/差分回报：同决策条件的反事实参照",
+  "axes": [
+    "credit"
+  ],
+  "construction": "固定动作前完整历史，比较候选动作或终止与自然继续的期望终奖；可用动作前条件baseline或有明确定义的反事实差分减少无关变化。",
+  "explicit_boundaries": "顺序工具动作不能随意固定受其影响的后续文本；不把不同历史的兄弟回报差称为该crop因果贡献；未知反事实值需要支持或额外采样。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

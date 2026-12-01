@@ -1,0 +1,19 @@
+{
+  "status": "fulfilled",
+  "value": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "content": "# OPO: Observation Policy Optimization\n\nOfficial repository for **Learning Where to Look: Observation Policy Optimization for Thinking with Images** (NeurIPS 2026).\n\n[📄 Paper](https://arxiv.org/abs/2611.04943) · [🤗 Model](https://huggingface.co/Yann0122/OPO-8B) · [🤗 Training Data](https://huggingface.co/datasets/ChenShawn/DeepEyes-Datasets-47k)\n\n## Code Release\n\n**Code coming soon.** Training and evaluation code will be released in this repository.\n\n## Overview\n\n[![Overview of OPO: uncertainty-guided observation branching and evidence-localized advantage attribution.](assets/architecture.png)](assets/architecture.png)\n\nOPO learns where to look when reasoning with images through two components:\n\n- **Uncertainty-guided Observation Branching (UOB):** explores alternative observation actions from shared reasoning prefixes.\n- **Evidence-Localized Advantage Attribution (ELAA):** assigns visual evidence feedback to the corresponding observation actions.\n\n## Citation\n\n```bibtex\n@misc{wang2026opo,\n  title={Learning Where to Look: Observation Policy Optimization for Thinking with Images},\n  author={Wang, Junfeng and Liu, Jiawei and Xu, Yongchao and Jiang, Tao and Ai, Jiangbo and Zhang, Jin and Wang, Chong and Zhang, Qixing},\n  year={2026},\n  eprint={2611.04943},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2611.04943}\n}\n```\n\n## Acknowledgments\n\nOur work builds on [verl](https://github.com/volcengine/verl), [DeepEyes](https://github.com/Visual-Agent/DeepEyes), and [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL).\n",
+      "encoding": "utf-8",
+      "sha": "1f0f71eab2e1351ad4c41e7ad1ce5d05e7fbef81",
+      "display_url": "https://github.com/Yann0122/Observation-Policy-Optimization/blob/d88ff343b4ee2326606166df4436b4814f37ceb4/README.md",
+      "display_title": "README.md"
+    },
+    "isError": false
+  }
+}

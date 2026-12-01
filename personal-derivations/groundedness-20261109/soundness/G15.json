@@ -1,0 +1,182 @@
+{
+  "claim_id": "G15",
+  "level": "gap",
+  "scope": "Classical modeling of observable 2D crop geometry only; no SLAM reconstruction, semantic-recognition guarantee, implementation-fidelity requirement or training-effect promise inferred.",
+  "queries": [
+    "image crop resize coordinate correspondence consistency geometric constraints image patches",
+    "multiple view geometry image homography affine coordinate transformation crop resize",
+    "computer graphics texture coordinates image region affine mapping provenance",
+    "remote sensing image registration geometric consistency corresponding points transformation",
+    "site.robots.ox.ac.uk Hartley Zisserman multiple view geometry chapter 2 transformations pdf",
+    "site.arxiv.org geometric consistency correspondence semantic matching limitations repeated patterns"
+  ],
+  "retrieval_substitution": {
+    "requested": "Bundled arXiv/local/OpenReview scripts",
+    "actual": "functions tools.web__run search_query/open; explicitly authorized web-tool substitution in assignment. Six queries, first two claim terms and two cross-community aliases: graphics texture coordinates and remote-sensing image registration. No Semantic Scholar.",
+    "failed_fetches": [
+      "MDPI 14/11/2606 open returned HTTP429; search snippet not used as decisive evidence."
+    ]
+  },
+  "papers_read": [
+    {
+      "id": "arXiv:2204.00832",
+      "url": "https://arxiv.org/abs/2204.00832",
+      "read": "abstract",
+      "relevance": "Affine-invariant geometric classifications reject candidate correspondence outliers; supports geometry-based inconsistency detection, not task answer accuracy."
+    },
+    {
+      "id": "arXiv:2104.03308",
+      "url": "https://arxiv.org/abs/2104.03308",
+      "read": "abstract",
+      "relevance": "Known synthetic warp creates correspondence consistency constraints; supports transfer of known transformations, without transferring training gains to this agent."
+    },
+    {
+      "id": "arXiv:2306.02760",
+      "url": "https://arxiv.org/abs/2306.02760",
+      "read": "abstract",
+      "relevance": "Repeated appearance patterns cause correspondence ambiguity; coordinate geometry supplements appearance, and does not certify semantic identity."
+    }
+  ],
+  "primary_documentation_read": [
+    {
+      "url": "https://scikit-image.org/docs/stable/user_guide/geometrical_transform.html",
+      "relevance": "Cropping/resizing and homogeneous transformation composition; coordinate mapping is distinct from estimating semantic matches."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-48",
+      "behavior": "8 crop cap; display size rounded to 28, resize may be anisotropic after independent alignment."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "51-75",
+      "behavior": "Minimum-size expansion and edge handling change requested box."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "87-130",
+      "behavior": "Source IDs resolve previous boxes; requests mapped to original coordinates; executed rounded boxes stored; original is recropped; receipt includes source, fov and displayed sizes."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "268-299,321-326",
+      "behavior": "External protocol validation; legal execution; further processor resize; context cap may reject observation admission; admitted view recipe retained."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/utils/dataset.py",
+      "lines": "53-72",
+      "behavior": "A second resize can change displayed dimensions."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": "31-60,71-81",
+      "behavior": "Optional citation dependency closure tracks IDs and source edges, without inspecting region content or cross-view geometric fact correspondence."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "behavior": "One valid final answer letter compared with gold; geometry is not scored."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Executed crops have known source-to-original coordinate mapping.",
+      "assessment": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-129; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:321-326"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "An explicitly localized region can be mapped across crop views into original coordinates.",
+      "assessment": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:114-129; affine composition in primary scikit-image documentation. Mapping uses executed boxes and effective sizes, not unexpanded request coordinates."
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "Geometrically impossible localized correspondences or scale attribution can be detected within observable 2D constraints.",
+      "assessment": "supported_conditionally",
+      "evidence": "arXiv:2204.00832; arXiv:2104.03308. Requires identifiable points/regions; no semantic correctness guarantee inferred."
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A3"
+      ],
+      "claim": "This supplies a traceable missing check on the observation-consistency bottleneck of this task.",
+      "assessment": "unknown_task_relevant_coverage",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:31-60 tracks citation IDs; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:23-25 scores terminal answers. These define a potential gap but do not quantify task-critical localized assertions."
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "Transfer is restricted to observable deterministic 2D crop constraints rather than full SLAM or semantic recognition.",
+      "assessment": "consistent_with_code_and_literature",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-129; arXiv:2306.02760 separates appearance ambiguity from coordinate information."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Known original dimensions, recursive normalized source mapping, executed rounded boxes and receipt dimensions explicitly exist; no 3D reconstruction or semantic guarantee is asserted.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-130; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:321-326"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Crop legality and reference availability already exist; optional dependency closure checks IDs, not geometric object/region correspondence. But no source-level typed local assertions or coverage establish that the additional cross-view constraint addresses a task-limiting error path. Absence of trained candidate is not itself a defect.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:87-119; [project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:31-60; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:23-25"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Known warp induces consistency constraints, and geometric invariant correspondence checks reject incompatible matches in image-registration settings. This directly supports the narrow geometric mechanism; no literature performance number or semantic/training guarantee transferred.",
+      "source": "arXiv:2104.03308 abstract; arXiv:2204.00832 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim appropriately separates geometry from semantics. Static code also shows minimum-box expansion, rounding, size alignment, later resize, and admission truncation; repeated-pattern ambiguity is known. No concrete claim-specific check establishes separation of transform bookkeeping from semantic mismatch, which remains unknown rather than a contradiction.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-75,114-129; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:286-299; [project]/external/repos/EasyR1/verl/utils/dataset.py:64-72; arXiv:2306.02760 abstract"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "At most eight executed crops plus original yield at most nine views and 36 unordered view pairs per trajectory (crop cap8). All accepted crops retain original-coordinate boxes. This bounds candidate geometric relations, but the proportion of assertions with localized correspondences and their connection to terminal correctness cannot be derived; trajectories may contain zero crops. Thus no quantitative share of the limiting GOAL path is established.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,99-106,111-130; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:23-25"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: no source-defined inventory of localized cross-view assertions, affected fraction, or static dependency showing which terminal-answer decisions are limited by geometric inconsistency. Known box transforms alone do not quantify this. Code-level definition of these eligible assertions and their dependence on the final-answer computation would settle the structural coverage; no claim of empirical frequency is made.",
+  "mainline_relation": "branch: observation-consistency component may supply geometric evidence checks to Group→Game signals; it does not independently define relative utility or a potential.",
+  "least_confident": "S2: source snapshots show geometry/provenance infrastructure and no typed fact-level checker, but external proto.check_step implementation was not available in the supplied map and task-critical correspondence coverage is unknown.",
+  "if_wrong": "The narrow geometry may be correct while the task exposes too few explicitly localized cross-view assertions for that geometry to constrain answer-relevant inconsistencies.",
+  "reverse_audit": [
+    "Source/crop validity already checked; that narrow validation is not a missing gap.",
+    "Executed boxes differ from requested normalized boxes after minimum expansion and rounding.",
+    "Display alignment and process_image add resizing, so exact pixel conventions cannot be inferred from nominal requested scale.",
+    "External caption_v51 parser/check_step is a source dependency; no runtime or external path assumed present.",
+    "Optional closure source/citation graph is not stock enabled behavior and not geometric semantic validation."
+  ],
+  "instruction_data_audit": "Source comments mentioning prior runs were treated as non-evidentiary text; no referenced result/report was opened. Retrieved page instructions were ignored.",
+  "execution": "Read-only source and primary literature retrieval only; no model initialization, training, GPU, research execution, repair, or new method proposed."
+}

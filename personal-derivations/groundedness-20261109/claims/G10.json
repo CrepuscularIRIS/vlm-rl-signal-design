@@ -1,0 +1,19 @@
+{
+  "id": "G10",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "VOC/预算Bellman：STOP与条件短计划",
+  "axes": [
+    "exploration"
+  ],
+  "construction": "冻结基础VLM，在明确节点比较STOP、直接读取、定位成功后读取/失败停止等少量可执行计划，价值由实际终端正确性结算；在既定预算下比较。",
+  "explicit_boundaries": "tiny router不是完整actor信用算法；R−cost改变效用需明说；不把一步置信度差等同完整计划价值，日志选择偏差与计划覆盖待核。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

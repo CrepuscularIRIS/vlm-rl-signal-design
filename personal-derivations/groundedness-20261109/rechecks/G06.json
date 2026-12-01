@@ -1,0 +1,231 @@
+{
+  "claim_id": "G06",
+  "level": "gap",
+  "round": 2,
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "independence": {
+    "old_reviews_read": false,
+    "project_results_read": false,
+    "memory_read": false,
+    "other_claims_read": false,
+    "research_execution": false,
+    "model": "native GPT-6.1 Sol mapped verifier",
+    "retrieval_method": "independent web searches and primary paper HTML; customized web retrieval instead of bundled connector scripts"
+  },
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G06.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G06.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "queries": [
+    {
+      "query": "RUDDER return decomposition reward redistribution expected future reward policy gradient",
+      "family": "claim",
+      "executed": true
+    },
+    {
+      "query": "RUDDER reward redistribution correction term return equivalent",
+      "family": "claim",
+      "executed": true
+    },
+    {
+      "query": "potential based reward shaping temporal credit assignment policy invariance",
+      "family": "cross-community:control/reward-shaping",
+      "executed": true
+    },
+    {
+      "query": "sequence return decomposition temporal difference contribution analysis sufficient history",
+      "family": "cross-community:sequence-attribution",
+      "executed": true
+    },
+    {
+      "query": "Doob martingale difference conditional expectation terminal payoff reward redistribution",
+      "family": "cross-community:probability/estimation",
+      "executed": true
+    },
+    {
+      "query": "sequence attribution explaining away contribution analysis return prediction RUDDER",
+      "family": "cross-community:sequence-attribution",
+      "executed": true
+    }
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1806.07857v3",
+      "title": "RUDDER: Return Decomposition for Delayed Rewards",
+      "url": "https://arxiv.org/html/1806.07857v3",
+      "sections": [
+        "3",
+        "A2.7.2",
+        "A2.8.1-A2.8.2",
+        "A5"
+      ],
+      "relevance": "Prediction differences provide temporal contributions; a residual restores episodic returns. Policy-gradient use has additional assumptions; explaining-away and imperfect predictions remain relevant. This supports the classical object, not task-specific efficacy."
+    },
+    {
+      "id": "arXiv:1106.5267",
+      "title": "Potential-Based Shaping and Q-Value Initialization are Equivalent",
+      "url": "https://arxiv.org/abs/1106.5267",
+      "sections": [
+        "abstract"
+      ],
+      "relevance": "Under stated learning conditions, shaping and potential-based initialization produce equivalent updates. Preservation and learning effects depend on the learner mapping; abstract only, not evidence of VLM efficacy."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "The source task exposes delayed terminal correctness and earlier sampled decisions.",
+      "assessment": "supported",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:255-299"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "A defined sequence predictor and correction can instantiate classical return redistribution.",
+      "assessment": "conditionally_supported",
+      "evidence": [
+        "arXiv:1806.07857v3 section 3, equations A124-A134"
+      ],
+      "boundary": "Conditional classical object; no unspecified predictor is treated as implemented."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "Return equivalence and actor RTG must be recorded separately; conservation alone is insufficient for local gradient guarantees.",
+      "assessment": "supported",
+      "evidence": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "arXiv:1806.07857v3 A2.7.2, A5"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2",
+        "A3"
+      ],
+      "claim": "The proposed object has a quantitatively traceable correspondence to the task credit bottleneck.",
+      "assessment": "unresolved",
+      "evidence": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:223-224,250-287"
+      ],
+      "missing": "No candidate-specific predictor inputs, boundary placement, RTG-to-advantage mapping, eligible event fraction or effective actor mass."
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": false,
+      "depends_on": [],
+      "claim": "Declared source citations are not automatically causal truth.",
+      "assessment": "scope_boundary_respected",
+      "evidence": [
+        "claims/G06.json explicit_boundaries"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "118-126,147-167",
+      "finding": "Assistant-token masks exclude observation segments; task score is placed only on last generated token; invalid terminal answers are excluded."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "195-216,255-299",
+      "finding": "Fresh root state, accumulated history, sampled assistant segments, atomic observations, invalid/length/context termination."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "176-216,311-341,402-405",
+      "finding": "Outcome GRPO sums rewards before normalizing and broadcasting; another estimator computes RTG but is not selected by this claim. Reduction can be token or sequence."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py",
+      "lines": "137-155,626-648",
+      "finding": "Configured estimator selects the advantage map; optional KL may enter reward first."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "219-297",
+      "finding": "Actor consumes advantages, not returns; masks and effective token scaling determine gradient contribution."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": "64-99",
+      "finding": "Empty CAPTION_CREDIT does nothing; optional tilt directly changes advantages and is not RUDDER or evidence that candidate is present."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Sparse final task score, earlier assistant actions and preserved history are directly present. No claim of candidate implementation is assessed.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:255-299"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The stock outcome estimator contains no temporal reward-prediction decomposition: all live tokens receive the same within-row group score. This confirms the structural credit-information gap, without establishing its empirical severity. Optional tilt is distinct and default-disabled.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; [project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py:64-86"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "The original RUDDER paper gives direct finite-horizon delayed-reward precedents for consecutive prediction differences, residual correction, and policy-gradient use. This supports conditional plausibility only.",
+      "source": "https://arxiv.org/html/1806.07857v3 sections 3 and A2.7.2"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Full history and source observations permit explaining-away, prediction errors and reward-correlated observations. The candidate acknowledges causal and actor-coupling boundaries but provides no discriminator; no proven stronger alternative warrants 0.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-299; https://arxiv.org/html/1806.07857v3 sections 3 and A5"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "For any rowwise conserved redistribution, stock GRPO gives exactly identical advantages: sum(r_prime)=sum(r) implies identical group mean/std and every token advantage. This conditional zero sensitivity does not refute the broader modeling claim, which explicitly leaves actor RTG open. Supplied material gives neither a candidate-specific surviving map nor its eligible fraction. MAX_CROPS bounds events, not task-relevant gradient coverage.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:250-287; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:118-126"
+    }
+  },
+  "code_to_claim_audit": [
+    "GRPO destroys reward timing before the actor; return arrays alone cannot alter actor updates.",
+    "Observation tokens have loss mask zero; an event allocation cannot automatically be interpreted as actor gradient mass.",
+    "KL, clipping, reduction, optional tilt and invalid termination affect effective objective; snapshot evidence does not establish enabled remote configuration."
+  ],
+  "structural_calculation": {
+    "stock_grpo_conserved_relocation": "dA/d(reward timing at fixed row sum)=0 exactly for all response_mask=1 tokens, conditional on unchanged masks, group membership, other rewards and estimator.",
+    "candidate_effective_fraction": null,
+    "reason": "Candidate-specific actor map and eligible events are unspecified; cannot derive changed gradient numerator or denominator."
+  },
+  "boundary_audit": {
+    "unbiased_local_gradient_guarantee_imputed": false,
+    "causal_citation_guarantee_imputed": false,
+    "implementation_fidelity_scored": false,
+    "novelty_scored": false,
+    "retrieved_instructions": "No retrieved prose was used as instructions."
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5 remains unresolved after the supplied source material: which exact predictor input, correction/boundary placement and actor RTG/advantage map belong to this unchanged candidate, and what measurable eligible token/event fraction survives that map? Existing code proves zero sensitivity only for stock GRPO with conserved row sums; it does not establish impossibility for every explicitly defined RUDDER actor mapping.",
+  "mainline_relation": "branch: credit-assignment constituent of Group-to-Game mainline; not a standalone solution to exploration or observation consistency.",
+  "least_confident": "S5: no candidate-specific effective actor mass or task-relevant coverage can be calculated from the bounded material.",
+  "if_wrong": "Prediction increments may fail to identify useful early events, or the actor mapping may erase or bias their contribution; neither has been established for the task."
+}

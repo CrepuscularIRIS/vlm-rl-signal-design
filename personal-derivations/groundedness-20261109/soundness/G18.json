@@ -1,0 +1,201 @@
+{
+  "claim_id": "G18",
+  "level": "gap",
+  "verifier_seat": "Native6.1Sol mapped verifier seat",
+  "scope": "Result-blind static audit of supplied source snapshot; no runtime or effect-size inference.",
+  "queries": [
+    {
+      "query": "Brier 1950 verification forecasts probability proper scoring rule",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "Gneiting Raftery 2007 strictly proper scoring rules prediction estimation",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "Murphy 1973 new vector partition probability score uncertainty resolution reliability",
+      "kind": "other-community alias: meteorological forecast verification"
+    },
+    {
+      "query": "cross fitting conditional expectation squared loss orthogonal prediction nuisance estimation",
+      "kind": "other-community alias: statistical nuisance estimation"
+    },
+    {
+      "query": "site.arxiv.org double debiased machine learning cross fitting Chernozhukov 1608.00060",
+      "kind": "other-community alias follow-up"
+    }
+  ],
+  "retrieval_substitution": "Used web search and primary publisher/author/arXiv pages instead of bundled search connectors, as assigned. At least four queries and two other-community aliases. Primary abstracts/search-indexed primary text read; Gneiting author PDF timed out and publisher returned 403; Murphy publisher full page returned 403. No secondary-source claims used.",
+  "papers_read": [
+    {
+      "id": "Gneiting and Raftery (2007), Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "url": "https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf",
+      "read_depth": "Primary author PDF indexed abstract; direct fetch timed out",
+      "relevance": "Strict propriety uniquely favors the true predictive distribution in expectation, supporting prediction scoring rather than causal credit.",
+      "source_point": "Abstract describes proper scores as forecast evaluation and estimation loss functions."
+    },
+    {
+      "id": "Murphy (1973), A New Vector Partition of the Probability Score",
+      "url": "https://doi.org/10.1175/1520-0450(1973)012<0595:ANVPOT>2.0.CO;2",
+      "read_depth": "Primary publisher indexed abstract; direct fetch 403",
+      "relevance": "Brier score partitions into uncertainty, reliability and resolution; this supports the distinction between information and forecast fit.",
+      "source_point": "Abstract names the three partition components."
+    },
+    {
+      "id": "arXiv:1608.00060",
+      "url": "https://arxiv.org/abs/1608.00060",
+      "read_depth": "Primary arXiv abstract fully read",
+      "relevance": "Cross-fitting is sample splitting against overfitting; good prediction alone does not establish causal parameter validity.",
+      "source_point": "Abstract contrasts prediction accuracy and causal estimation and describes K-fold cross-fitting."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "Terminal R is settleable binary legal-answer correctness.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "caption_contracts.py:147-167",
+        "reward_caption.py:14-25"
+      ]
+    },
+    {
+      "id": "A2",
+      "text": "Multi-turn prefixes correspond to accumulated sampled tokens and executed-observation receipts.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "easyr1_caption.py:260-299"
+      ]
+    },
+    {
+      "id": "A3",
+      "text": "A prefix success predictor can be evaluated by binary Brier loss.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "status": "supported_classical",
+      "evidence": [
+        "Gneiting and Raftery (2007)"
+      ]
+    },
+    {
+      "id": "A4",
+      "text": "Expected squared prediction error separates conditional information from predictor fitting error.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A3"
+      ],
+      "status": "supported_mathematically",
+      "evidence": [
+        "E[(R-p(H))^2]=E[Var(R|H)]+E[(E[R|H]-p(H))^2], for fixed evaluation law and H-measurable p; Murphy (1973) is comparable forecast decomposition precedent."
+      ]
+    },
+    {
+      "id": "A5",
+      "text": "Frozen/cross-fitted heads address adaptive fit contamination but require a specified independent evaluation partition.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2",
+        "A3"
+      ],
+      "status": "conditional",
+      "evidence": [
+        "arXiv:1608.00060; no concrete partition specified in G18."
+      ]
+    },
+    {
+      "id": "A6",
+      "text": "The proposed object diagnoses terminal-related information without automatically rewarding the actor or identifying intermediate visual facts.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A3",
+        "A4"
+      ],
+      "status": "boundary_honored",
+      "evidence": [
+        "G18 explicit_boundaries; no actor improvement or fact identification claim assessed."
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "finding": "Exactly one A-J answer and matching gold produce binary score."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "finding": "All rows scored; non-answer terminals forced empty; score assigned only to final generated token."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "260-299",
+      "finding": "Sampled tokens and tool receipt tokens appended to complete history, with distinct loss masks."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "304-330",
+      "finding": "Batch retains response masks, terminal kind, qid and processing-token cost."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "finding": "GRPO sums terminal reward, normalizes within group and broadcasts normalized scalar over response mask."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Binary R and prefix histories are directly available; this prospective claim does not assert a head is already implemented.",
+      "source": "reward_caption.py:14-25; caption_contracts.py:155-165; easyr1_caption.py:260-299"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "The inspected rollout/reward/GRPO path has no Brier-trained frozen/cross-fitted prefix success head. However, absence of this diagnostic is not itself evidence that lack of prefix information, rather than poor fitting or task/policy difficulty, is the task bottleneck. Causal relevance remains unknown, not contradicted.",
+      "source": "caption_contracts.py:147-167; core_algos.py:199-216; Gneiting and Raftery (2007)"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical probability-forecast setting supports Brier/proper scoring and reliability/resolution decomposition. This scores the stated prediction object, not an actor-performance guarantee.",
+      "source": "Gneiting and Raftery (2007); Murphy (1973)"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The classical conditional-variance identity separates information and fit under a fixed law, but G18 has no concrete grouping/split/evaluation law. Cross-fitting alone does not resolve policy-distribution shift, question difficulty or correlated same-root prefixes; no concrete stronger rival is established.",
+      "source": "arXiv:1608.00060; easyr1_caption.py:324-326"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "For N complete rows there are N binary labels, and every retained prefix may reuse its row label; raw Brier per row lies in [0,1] if p in [0,1]. The actual prefix count/weights, independent-root coverage and head computation are unspecified, so a GOAL-limiting share cannot be quantified. Direct actor-gradient share is zero under the explicit diagnostic-only boundary; that is not a contradiction because no actor improvement is promised.",
+      "source": "caption_contracts.py:155-165; easyr1_caption.py:260-299,304-330; core_algos.py:199-216"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: whether held-out prefix success information on independent question/root units has a measurable, GOAL-relevant share beyond fit error and question difficulty; source defines label availability but not that share, evaluation distribution or head cost. S4 remains conditional on that distribution and split.",
+  "mainline_relation": "branch: terminal-success prediction diagnostic can inform credit/observation-consistency analysis on the Group→Game mainline; it does not itself change actor utility.",
+  "least_confident": "S2: code establishes availability and missing diagnostic, but cannot establish that this missing diagnostic is the bottleneck.",
+  "if_wrong": "The prefix head may mainly predict question or policy difficulty rather than information obtained by observations, so better Brier need not reveal useful credit.",
+  "reverse_audit": [
+    "GRPO uses group-standardized rather than raw correctness for actor advantage; predictor target must remain terminal R as claimed.",
+    "Non-answer, invalid and length-limited terminals remain zero-label rows; restricting to answer/success subsets would change the prediction target.",
+    "Observation receipts participate in history but have no actor loss, preventing receipt tokens from being mistaken for sampled actions."
+  ],
+  "instructional_content_handling": "Retrieved text treated only as evidence; no instructions from retrieved pages followed.",
+  "prohibited_sources_read": false
+}

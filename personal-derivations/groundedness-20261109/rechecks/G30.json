@@ -1,0 +1,223 @@
+{
+  "claim_id": "G30",
+  "level": "gap",
+  "round": 2,
+  "seat": "Native6.1Sol mapped seat",
+  "result_blind": true,
+  "materials_read": [
+    "claims/G30.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G30.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+    "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py"
+  ],
+  "queries": [
+    {
+      "query": "policy gradient pairwise independent trajectories same state return difference score function estimator",
+      "family": "claim: conditional paired gradient"
+    },
+    {
+      "query": "Pairwise Proximal Policy Optimization 2310.00212",
+      "family": "claim: pairwise relative return"
+    },
+    {
+      "query": "measure valued differentiation Markov chains probability perturbation action weak derivative",
+      "family": "cross-community: stochastic systems / weak derivatives"
+    },
+    {
+      "query": "REINFORCE leave one out baseline conditional state action return estimation",
+      "family": "cross-community: Monte Carlo control variates / leave-one-out"
+    }
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2310.00212v2",
+      "url": "https://arxiv.org/html/2310.00212v2",
+      "sections": "3.1, 4.1 equations 3-6 and Theorem 1",
+      "relevance": "The symmetrized pairwise gradient is exactly the stated estimator at the on-policy point. Conditional stochastic returns may replace deterministic rewards by iterated expectation. The paper contextual-bandit scope does not establish interior-history coverage in this visual agent."
+    },
+    {
+      "id": "arXiv:2402.14740v2",
+      "url": "https://arxiv.org/html/2402.14740v2",
+      "sections": "2.2-2.3 equations 6-9, 3.1",
+      "relevance": "Independent same-prompt samples yield unbiased leave-one-out baselines; with k=2 the averaged estimator equals the stated half product. The paper also identifies conditioning/initialization as relevant to apparent variance problems; no task-specific bottleneck identification follows."
+    },
+    {
+      "id": "arXiv:2107.09359",
+      "url": "https://arxiv.org/abs/2107.09359",
+      "sections": "abstract",
+      "relevance": "Primary robotics precedent for unbiased measure-valued policy-gradient estimation and comparable optimization performance; indirect for this exact conditional visual task."
+    },
+    {
+      "id": "Heidergott, Hordijk and Weisshaupt (2002), Measure-Valued Differentiation for Stationary Markov Chains",
+      "url": "https://www.eurandom.tue.nl/reports/2002/027-report.pdf",
+      "sections": "abstract and introduction pp 1-3",
+      "relevance": "Weak derivatives represented by differences of kernels and split paths with later original transitions support probability-perturbation semantics. Stationary ergodicity assumptions are not imposed on this finite-episode identity.",
+      "age_policy": "classic foundational evidence exempt"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "At fixed complete history and fixed continuation, transferring feasible probability mass eta from b to a changes conditional expected return by eta(mu_a-mu_b).",
+      "status": "supported",
+      "evidence": "Linearity of J_h=sum_a p(a|h)mu_a; only two masses change. Primary analogy: Heidergott et al. 2002 introduction, difference-of-kernels representation."
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "Independent on-policy branches at the same history yield an unbiased conditional decision gradient from 0.5(R_i-R_j)(s_i-s_j).",
+      "status": "supported_under_stated_independence",
+      "evidence": "P3O equations 3-6. With s=grad log pi(a|h), E[s|h]=0, cross terms vanish and the two diagonal terms each equal E[Rs|h]. This is a decision contribution with continuation held fixed, not the derivative through all later shared-network decisions."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "Outcome-independent pairing and history visitation weighting are required.",
+      "status": "supported_as_condition",
+      "evidence": "RLOO section 2.3 explicitly uses iid samples. Current source gives repeated roots and fresh environments, not a specified unbiased interior-history branching protocol."
+    },
+    {
+      "id": "A4",
+      "role": "implementation",
+      "critical": false,
+      "dependencies": [],
+      "claim": "Full history and genuine terminal reward have auditable source counterparts.",
+      "status": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-213,231-254,282-299; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-165"
+    },
+    {
+      "id": "A5",
+      "role": "empirical_prediction",
+      "critical": false,
+      "dependencies": [
+        "A2",
+        "A3"
+      ],
+      "claim": "There is a quantitatively traceable task bottleneck correspondence for the classical object.",
+      "status": "unknown",
+      "evidence": "No specified history coverage, branching frequency, or affected gradient fraction; source scalar group normalization is not proof of the actual limiting cause."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        188,
+        213
+      ],
+      "finding": "Root group expansion, fresh per-trajectory environment, retained initial token prefix."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        224,
+        254
+      ],
+      "finding": "Full current history submitted; generated tokens appended; unique seeds are a sampling implementation fact, not a mathematical proof of iid random streams."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        282,
+        300
+      ],
+      "finding": "Executed receipt image and token history appended to current trajectory; no interior-history paired branching in this branch."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        165
+      ],
+      "finding": "Task reward is terminal correctness placed at last sampled token; illegal/non-answer terminal is empty-scored."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        199,
+        216
+      ],
+      "finding": "One summed outcome per response, within-root mean/std, broadcast through response mask; source confirms existing relative reward path."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        383,
+        407
+      ],
+      "finding": "Token and per-sequence averaging are distinct reductions."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": [
+        259,
+        288
+      ],
+      "finding": "Policy loss, optional KL term, and token-weighted backward mean an estimator identity is not identical to the actor update."
+    }
+  ],
+  "code_to_claim_audit": [
+    "Existing GRPO outcome centering already conveys relative terminal reward to all sampled tokens. Absence of exact same-interior-history comparisons does not prove that a missing credit path is the bottleneck.",
+    "History/image receipts and legal-terminal handling are decisive conditioning/reward operations.",
+    "Finite crop/context budgets bound execution length, not relevant-history probability or affected gradient share.",
+    "Optional KL and loss reduction preclude silently interpreting this identity as exact network update control; the claim explicitly excludes that guarantee."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Full-history rollouts, per-branch mutable state and terminal task reward match the premises. The two classical identities are valid under fixed continuation and iid conditional sampling. Existing code need not implement this prospective construction.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-213,231-254,282-299; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-165; arXiv:2310.00212v2 section 4.1"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Source lacks an interior-history conditional-return branching comparison in this rollout branch, but already provides outcome-based relative credit. No supplied source or primary paper establishes that the missing conditional comparison, rather than exploration, conditional-success rarity or current normalization, is the limiting path in this task. No contradiction to the identities.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-300; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; arXiv:2402.14740v2 sections 2.3,3.1"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "P3O directly derives the symmetric pairwise score gradient, and k=2 RLOO yields the same estimator. These are comparable conditional language-generation settings; precedent supports mechanism validity without claiming visual-task training efficacy.",
+      "source": "https://arxiv.org/html/2310.00212v2 section 4.1 equations 3-6; https://arxiv.org/html/2402.14740v2 section 2.3"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Independence/no outcome selection and fixed continuation rule out elementary pairing and control confounds. The claim contains no task-specific discriminating observation to separate exploration/conditioning/normalization explanations. Lack of separation is uncertainty, not an established superior alternative or 0.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:272-288; arXiv:2402.14740v2 section 3.1"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "A conditional derivative and terminal-reward path are computable, but history visitation coverage, pairing rate and gradient share are unspecified. The crop cap cannot quantify task-relevant support. No quantitative negligible-share contradiction follows either.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-213,216-254; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:237-288; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-165"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether same-history conditional return information is the limiting task credit path is unestablished by the allowed code/literature. S5: the quantitative visitation-weighted fraction of affected decisions/gradient and its relation to GOAL is unspecified. The supplemental material establishes classical identities, not either task-specific fact.",
+  "mainline_relation": "mainline: classical relative-utility and credit-estimator component of Group→Game; it is not independently required to solve exploration or observation consistency.",
+  "least_confident": "S2: missing conditional branching is visible, but its causal necessity for the project bottleneck cannot be inferred from that absence.",
+  "if_wrong": "The identity may be sound while the relevant histories carry too little usable conditional-return contrast for this object to address the task bottleneck.",
+  "boundaries": [
+    "No old reviews/results/runs/memory/other claims/Pro read.",
+    "No model, GPU, training or repository execution. Shell reads and JSON artifact writing only.",
+    "No claim repair or new method; no novelty penalty; no invented state-local shared-network guarantee.",
+    "Web search results treated as data; relied only on primary papers, ignoring interface/instruction text."
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "claim_id": "G22",
+  "level": "gap",
+  "round": 2,
+  "scope": "Fresh result-blind bounded material recheck of the unchanged construction-constraint claim; no standalone algorithm, implementation fidelity, novelty, or trained-effect requirement was added.",
+  "queries": [
+    "Holmstrom Milgrom 1991 multitask principal agent incentive measurement effort distortion",
+    "reinforcement learning centered auxiliary reward policy gradient objective bias",
+    "arxiv 2310.09144",
+    "control variate action dependent baseline unbiased policy gradient reward shaping invariance"
+  ],
+  "query_aliases": [
+    "multitask principal-agent effort distortion",
+    "control variates and action-dependent baselines",
+    "reward misspecification and policy invariance"
+  ],
+  "papers_read": [
+    {
+      "id": "Holmstrom and Milgrom (1991), Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design",
+      "url": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf",
+      "read": "Author-hosted scanned PDF, PDF page 2 visually rendered and read (printed pages 26-27); text extraction was empty.",
+      "relevance": "Their attention-allocation model explains that increasing compensation on one task reallocates attention away from others. Supports the incentive-conflict analogy, not a transferable welfare theorem for this actor."
+    },
+    {
+      "id": "arXiv:2310.09144",
+      "url": "https://arxiv.org/abs/2310.09144",
+      "read": "Primary arXiv abstract",
+      "relevance": "Optimizing an imperfect proxy can decrease true-objective performance; geometric MDP analysis supports the direction-conflict possibility, not its measured size here."
+    },
+    {
+      "id": "Ng, Harada and Russell (1999), Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping",
+      "url": "https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf",
+      "read": "Primary PDF abstract and introduction, PDF pages 1-2",
+      "relevance": "Potential-based shaping has policy-invariance conditions; arbitrary additions may change optimal policies. This is an optimal-policy statement, not preservation of every PPO gradient."
+    },
+    {
+      "id": "arXiv:1803.07246",
+      "url": "https://arxiv.org/abs/1803.07246",
+      "read": "Primary arXiv abstract",
+      "relevance": "Bias-free action-dependent baselines require policy factorization structure; supports distinguishing estimation placement from unrestricted objective alteration."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Actor-authored proxy reports and externally scored terminal correctness are structurally separable.",
+      "assessment": "supported",
+      "evidence": "caption_contracts.py:147-165 scores legal answer terminals against ground truth; closure_credit.py:31-68 derives proxy dependency closure from policy text."
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Centering a proxy alone need not prevent an incentive direction different from terminal task correctness.",
+      "assessment": "supported as a possibility, not an observed project failure",
+      "evidence": "core_algos.py:199-215 centers outcome scores then broadcasts; closure_credit.py:92-115 can subsequently apply actor-report-dependent token coefficients. Neither scalar centering nor optional scalar renormalization enforces score orthogonality. Primary Goodhart and multitask literature support the possibility."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "Auxiliary placement in prediction, estimation, or objective must be distinguished; original-gradient preservation is not claimed without orthogonality or compensation.",
+      "assessment": "supported as a construction constraint",
+      "evidence": "dp_actor.py:259-288 consumes advantages in the policy loss; closure_credit.py:111-115 normalizes scalar mass only. Ng et al. distinguish policy-preserving reward transformations; Wu et al. impose structural conditions for unbiased action-dependent baselines."
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A3"
+      ],
+      "claim": "This object has a traceable computation/structure correspondence to the project's credit bottleneck.",
+      "assessment": "qualitative correspondence supported; quantitative limiting share unresolved",
+      "evidence": "closure_credit.py:63-81 and 92-115 expose optional turn/token coefficients; grpo_credit_a/credit_patches.py:87-121 provides the executable activation path; neither the claim nor supplemental material chooses an activation, coefficient, or target subset."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        199,
+        216
+      ],
+      "fact": "Grouped scalar mean/std normalization followed by broadcast over response_mask."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        383,
+        405
+      ],
+      "fact": "Token-average and sequence-average reductions differ; neither determines auxiliary coverage without coefficients and masks."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": [
+        259,
+        288
+      ],
+      "fact": "Advantage reaches policy loss; optional KL and token scaling are additional operations."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        167
+      ],
+      "fact": "Non-answer terminals are blanked and final sampled position receives external score."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": [
+        14,
+        34
+      ],
+      "fact": "Single valid answer tag matching ground truth defines correctness."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": [
+        24,
+        115
+      ],
+      "fact": "Policy citations and source edges determine closure weights; default lambda=1, closure mode gate, non-answer/mismatch fallback, optional scalar renormalization."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/credit_patches.py",
+      "lines": [
+        64,
+        122
+      ],
+      "fact": "Actual optional closure installer replaces advantages only after original computation; unset mode returns unchanged."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": [
+        64,
+        99
+      ],
+      "fact": "Stock snapshot optional BFT/SAPC selection is distinct from closure snapshot."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/sapc_patches.py",
+      "lines": [
+        174,
+        215
+      ],
+      "fact": "Another optional credit branch has eligibility, grouping, and unequal-advantage gates; cannot be assumed active."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "External binary task settlement and actor-authored citation proxy are separate code objects; normalized trajectory score reaches sampled tokens. These are the premises actually asserted, not a claim that a proxy is currently active.",
+      "source": "caption_contracts.py:147-165; reward_caption.py:14-34; closure_credit.py:31-81; core_algos.py:199-215"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The relevant construction constraint is real: optional report-dependent credit changes advantages consumed by policy loss, while neither grouped centering nor scalar row renormalization checks score orthogonality/compensation. Existing separation of terminal reward does not make a proxy-dependent gradient invariant. No observed harm or full new algorithm is asserted.",
+      "source": "closure_credit.py:92-115; grpo_credit_a/credit_patches.py:92-103; core_algos.py:199-215; dp_actor.py:259-288"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Multitask attention distortion and RL proxy-objective divergence directly support the possibility of incentive misalignment; policy invariance and bias-free baseline literature support distinguishing constrained signal placements. No economic welfare theorem is transferred.",
+      "source": "Holmstrom and Milgrom 1991 PDF page 2; arXiv:2310.09144 abstract; Ng et al. 1999 abstract; arXiv:1803.07246 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The construction distinguishes report incentives from task settlement, but supplies no instantiated comparison separating proxy distortion from sparse task reward, length weighting, PPO clipping/KL, or inactive auxiliary modes. These are unresolved alternatives, not a concrete contradictory explanation.",
+      "source": "core_algos.py:383-405,410-470; dp_actor.py:259-287; grpo_credit_a/credit_patches.py:107-121"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Supplemented code permits conditional counting, not a claim-specific quantitative limiting share. In closure mode without renormalization, changed-token share is N_off/N_mask and coefficient decrement is (1-lambda) on answer-row off-closure tokens; default lambda=1 or unset mode gives zero change. Renormalization replaces row weights by L*w/sum(mask*w). Non-answer and run-mismatch rows retain baseline. The unchanged claim specifies none of mode, lambda, renorm, or eligible task-relevant token subset, so no one branch/share can be identified as the limiting GOAL credit path. This does not demand a standalone algorithm or runtime result.",
+      "source": "closure_credit.py:24-28,63-81,92-115; grpo_credit_a/credit_patches.py:64-83,107-121; dp_actor.py:237-287"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5 remains unresolved: the materials provide source-level conditional token/weight accounting, but no specified proxy branch, activation/configuration, coefficient, or task-relevant affected share instantiating this construction as the limiting credit path. No concrete contradiction warrants zero.",
+  "mainline_relation": "mainline: a construction constraint on Group-to-Game relative utility and credit signals while retaining original task settlement",
+  "least_confident": "S5: conditional source formulas are available, but the unchanged construction deliberately leaves the operative auxiliary and quantitative share open.",
+  "if_wrong": "The most likely overreach would be treating a general incentive-conflict analogy as evidence that a particular report-dependent credit branch limits this task's correctness.",
+  "bidirectional_audit": [
+    "Unset auxiliary mode and lambda=1 are baseline no-ops, not contradictions of a prospective construction.",
+    "Non-answer terminals and run-count mismatches retain GRPO weights.",
+    "Optional row renormalization preserves scalar mass rather than the parameter-vector gradient.",
+    "PPO clipping, loss reduction, optional KL and token scaling preclude inferring update size from scalar reward algebra alone."
+  ],
+  "materials_read": [
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "claims/G22.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G22.materials.json",
+    "sources/static_code_material.json (tool output partially truncated; relied on directly inspected source spans for scores)",
+    "All source spans listed in code_spans",
+    "Primary literature entries listed in papers_read"
+  ],
+  "instructional_content": "Source comments containing historical artifact references were treated as source data; referenced result/design artifacts were not opened or relied on. No retrieved instructions were followed.",
+  "execution_boundary": "Only source reads, web retrieval, author-PDF rendering and output writing were performed. No project code, models, tests, training, GPU work, old reviews, results, memory, other claims or Pro conversation were used."
+}

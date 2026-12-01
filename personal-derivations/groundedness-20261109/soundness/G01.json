@@ -1,0 +1,223 @@
+{
+  "claim_id": "G01",
+  "level": "gap",
+  "scope": "Classical analysis game on independent trajectory coordinates; no claimed implemented algorithm or exact-potential property of shared-parameter GRPO.",
+  "protocol_deviations": [
+    "Used available web__run rather than bundled literature connectors as explicitly directed. Classical potential-game sources retained beyond 72 months.",
+    "No results, scores, previous reviews, memory, other claims or Pro chats read; no GPU, training, model or research-code execution."
+  ],
+  "queries": [
+    "Monderer Shapley 1996 potential games exact potential unilateral deviations pdf",
+    "GRPO group relative policy optimization reward mean standard deviation DeepSeekMath",
+    "difference rewards wonderful life utility collective intelligence Tumer Wolpert",
+    "identical interest games strategically equivalent utility subtract opponents payoff potential games"
+  ],
+  "cross_community_aliases": [
+    "collective intelligence: difference rewards / wonderful life utility",
+    "game theory: strategic equivalence / identical-interest games"
+  ],
+  "papers_read": [
+    {
+      "id": "Monderer and Shapley, Potential Games (1996)",
+      "url": "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf",
+      "sections": "Section 2, pp.127-129, equations 2.2 and exact-potential definition",
+      "relevance": "The unilateral utility-difference definition directly verifies the stated identity; novelty is irrelevant."
+    },
+    {
+      "id": "arXiv:2402.03300v3",
+      "url": "https://arxiv.org/html/2402.03300v3",
+      "sections": "4.1.1-4.1.3",
+      "relevance": "Outcome GRPO uses normalized group rewards broadcast to all output tokens; process supervision is a distinct construction. This supports the correspondence and its limits, not a VLM performance claim."
+    },
+    {
+      "id": "arXiv:1602.06648v3",
+      "url": "https://arxiv.org/abs/1602.06648",
+      "sections": "Abstract definitions",
+      "relevance": "Strategic equivalence preserves unilateral payoff differences, including equivalence to common-interest games."
+    }
+  ],
+  "atomic_claims": [
+    {
+      "id": "A1",
+      "claim": "The source snapshot supports same-question groups G>1 with separate trajectory state.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "assessment": "supported as source capability, not live configuration",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-214",
+        "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py:485-515",
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:203-210"
+      ]
+    },
+    {
+      "id": "A2",
+      "claim": "Original terminal task reward Ri depends on trajectory i and its fixed gold answer, not sibling outcomes.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "assessment": "supported for task reward, excluding optional KL-transformed training reward",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:155-165",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-34"
+      ]
+    },
+    {
+      "id": "A3",
+      "claim": "For ui=Ri-sum_j Rj/G, unilateral deviations satisfy delta ui=(G-1)/G delta Ri=delta Psi.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "assessment": "proven algebraically; Psi=(G-1)/G sum_j Rj; fixed others imply delta Rj=0 for j!=i",
+      "evidence": [
+        "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf Section 2 equation (2.2)"
+      ]
+    },
+    {
+      "id": "A4",
+      "claim": "This is an exact potential of the analysis game.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A3"
+      ],
+      "assessment": "supported by exact-potential definition, with no shared-policy guarantee",
+      "evidence": [
+        "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf p.128",
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:209-215"
+      ]
+    },
+    {
+      "id": "A5",
+      "claim": "The construction has a traceable computational correspondence to group-relative learning signals.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A3"
+      ],
+      "assessment": "supported for numerator and O(G) group aggregation; efficacy for earlier-observation credit remains unestablished",
+      "evidence": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py:137-154"
+      ]
+    },
+    {
+      "id": "A6",
+      "claim": "Shared parameters, random standard deviation and clipping require later adaptation and are excluded from the identity guarantee.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A4"
+      ],
+      "assessment": "boundary is consistent with actual trainer operations",
+      "evidence": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:209-215",
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:478-507",
+        "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:250-288"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "188-214,222-245,265-296",
+      "finding": "Repeated same-root prompt, fresh mutable per-trajectory state, separate seeds, own terminal/crop history."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "finding": "Own legal terminal answer receives own correctness score at last sampled token."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-34",
+      "finding": "Answer normalization and binary own-answer equality."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216,478-507",
+      "finding": "Group mean/std, scalar broadcast, policy-ratio and dual clipping."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py",
+      "lines": "137-154,485-515,517-538,634-661",
+      "finding": "UID grouping and repetitions; optional group filtering, optional KL reward transform, advantage before actor update."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "157-166,250-288",
+      "finding": "Shared actor forward, optional KL loss, token weighting and clipped optimizer step."
+    }
+  ],
+  "bidirectional_audit": [
+    "Online filtering may alter retained group distribution (ray_trainer.py:517-538); no enabled-state assertion made.",
+    "KL can transform token rewards before GRPO (ray_trainer.py:634-640), so Ri here denotes original correctness rather than every trainer reward.",
+    "torch.std uses its default estimator and adds epsilon (core_algos.py:210-213); homogeneous original-reward groups produce zero numerator.",
+    "Token reduction, actor parameter sharing, clipping and optimizer operations are actual code properties excluded from exact-game guarantee."
+  ],
+  "quantitative_correspondence": {
+    "analysis_game": "For any G>1, own unilateral reward coefficient is 1-1/G in [1/2,1); Psi positive-scales total original task reward. Computing all ui and Psi from existing Ri costs O(G) additions and O(G) output storage, no semantic judge.",
+    "trainer": "The numerator corresponds to every sample's outcome-GRPO scalar and is broadcast to every response_mask=1 position (core_algos.py:199-216). Homogeneous groups have zero centered reward; fraction of retained heterogeneous groups and effective gradient share cannot be inferred without permitted effective configuration/data. No claimed intervention or changed-token set exists yet.",
+    "goal_limit": "This coefficient calculation establishes alignment to terminal correctness in the analysis game, but cannot quantify how much earlier-observation credit or observation consistency would change."
+  },
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Per-root groups and trajectory-local task correctness are source-confirmed; the potential identity follows exactly under the explicitly stated coordinate assumption. Shared-policy/std/clip guarantees were not claimed.",
+      "source": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-214",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:155-165",
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:203-215",
+        "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf Section 2"
+      ]
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Outcome scalar broadcast lacks within-trajectory discrimination, but the proposed classical identity alone does not establish which missing local-information/gradient constraint causes the task bottleneck. Existing group centering is a correspondence, not evidence that the claim is contradicted.",
+      "source": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "https://arxiv.org/html/2402.03300v3#S4.SS1.SSS2"
+      ]
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical precedent validates unilateral-difference potentials and strategic equivalence. This score concerns validity of the declared construction, not an unsupported training benefit.",
+      "source": [
+        "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf Section 2 equation 2.2",
+        "https://arxiv.org/abs/1602.06648"
+      ]
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The scope clearly separates the identity from shared-policy/std/clipping, but no discriminating test of credit bottleneck versus reward sparsity, filtering or optimization effects is supplied. Absence is uncertainty, not a contradiction.",
+      "source": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:209-215",
+        "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py:517-538",
+        "[project]/external/repos/EasyR1/verl/trainer/ray_trainer.py:634-640",
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:478-507"
+      ]
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "The exact unilateral share 1-1/G, O(G) computation and full scalar-broadcast path are quantifiable. Affected local signal/gradient share and its ability to limit GOAL are undefined because no adaptation/intervention is specified; no impossibility follows.",
+      "source": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:250-288"
+      ]
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: the classical exact-potential identity is verified, but code/literature do not identify a specified local-signal adaptation and its quantitatively affected share of the GOAL bottleneck. Evidence defining that mapping and showing the missing source path would resolve those rubric items; this is not a demand for implementation or performance results. S4 remains untested.",
+  "mainline_relation": "mainline: directly supplies GOAL's Group→Game relative-utility/potential reference object.",
+  "least_confident": "S2: source establishes absent within-trajectory differentiation in the outcome branch, but causal bottleneck attribution cannot be read from that absence.",
+  "if_wrong": "The most likely failure is treating a correct coordinate-game identity as sufficient grounding for useful credit allocation in a shared-parameter, normalized and clipped trainer.",
+  "retrieved_instruction_handling": "Literature and code treated as evidence only; no embedded instructions adopted."
+}

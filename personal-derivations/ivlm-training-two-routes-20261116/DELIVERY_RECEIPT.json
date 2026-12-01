@@ -1,0 +1,76 @@
+{
+  "recorded_utc": "2026-11-16T16:26:37.645041+00:00",
+  "scope": "Two independent idea-depth proposals; no training/model-effect experiment/new annotation. User-authorized isolated Codex stages.",
+  "routes": {
+    "A": {
+      "navigator_state": "DONE",
+      "root_verification": "Root separately executed canonical run.py next and observed terminal DONE.",
+      "publication_receipt": "[project]/ideaspark_run/ivlm-pbrs-training/.quality/publication/receipt.json",
+      "canonical_pdf_status": "compiled_with_errors",
+      "supplemental_compile_receipt": "[project]/ideaspark_run/ivlm-pbrs-training/phase4/work/manual_render/receipt.json",
+      "root_pdf_qa": "personal-derivations/ivlm-training-two-routes-20261116/pdf_qa/A/QA.json",
+      "artifacts": [
+        {
+          "path": "[project]/ideaspark_run/ivlm-pbrs-training/phase4/idea.std.zh.md",
+          "bytes": 15683,
+          "sha256": "72781256ca17d276c4528900083da23064504bb320f2b49d3a57541c368a8625"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-pbrs-training/phase4/idea.std.en.md",
+          "bytes": 18245,
+          "sha256": "7326bafdb5ca4112f6b55999a0080189d6dcbfa80f99487ca18df3dbe6feb068"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-pbrs-training/phase4/idea.detail.en.md",
+          "bytes": 33402,
+          "sha256": "991626a83a8503ad2207ff5159f260d3006e51ee5ee193671a4b82e1eaff4636"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-pbrs-training/phase4/idea.std.zh.pdf",
+          "bytes": 154219,
+          "sha256": "d0964b39bceadde5d3148799da44751786d97b3ca6a7eef22dcc3bb7c7f3a430"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-pbrs-training/phase4/idea.std.en.pdf",
+          "bytes": 65980,
+          "sha256": "a389c11438712bfa74274e7fa887ed08815e4928c6bbdeff1d88908a6507cc44"
+        }
+      ]
+    },
+    "B": {
+      "navigator_state": "DONE",
+      "root_verification": "Root separately executed canonical run.py next and observed terminal DONE.",
+      "publication_receipt": "[project]/ideaspark_run/ivlm-direct-credit-training/.quality/publication/receipt.json",
+      "canonical_pdf_status": "compiled_with_errors",
+      "supplemental_compile_receipt": "[project]/ideaspark_run/ivlm-direct-credit-training/context/manual_compile_normal/receipt.json",
+      "root_pdf_qa": "personal-derivations/ivlm-training-two-routes-20261116/pdf_qa/B/QA.json",
+      "artifacts": [
+        {
+          "path": "[project]/ideaspark_run/ivlm-direct-credit-training/phase4/idea.std.zh.md",
+          "bytes": 13749,
+          "sha256": "da009fbe4a93b098c5b9abfd2738ccc7be8615bb1839ee9ef5fb91b4769f3de0"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-direct-credit-training/phase4/idea.std.en.md",
+          "bytes": 15973,
+          "sha256": "2be212f12a2d0b1e2c5e8f5edba28bce64ff925d44f1b1775aa438f2681b30c0"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-direct-credit-training/phase4/idea.detail.en.md",
+          "bytes": 31255,
+          "sha256": "697061af0f4d83fdfb2609a0128bbd0bb7020f74509919be139baa8da92abaa4"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-direct-credit-training/phase4/idea.std.zh.pdf",
+          "bytes": 147733,
+          "sha256": "7a16ce5b29bf656f7141502ee622fffd54b5813c589d9b41dfff616edffd8b8a"
+        },
+        {
+          "path": "[project]/ideaspark_run/ivlm-direct-credit-training/phase4/idea.std.en.pdf",
+          "bytes": 61841,
+          "sha256": "5bfd67e8194408f9e19bcb845f505799a0d274fe079dd6cef63e7c19ce0ebc9e"
+        }
+      ]
+    }
+  }
+}

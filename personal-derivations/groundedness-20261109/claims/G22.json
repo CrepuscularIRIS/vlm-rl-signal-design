@@ -1,0 +1,20 @@
+{
+  "id": "G22",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "多任务契约/激励：辅助信号何时改变目标",
+  "axes": [
+    "credit",
+    "group"
+  ],
+  "construction": "把actor可操纵的代理报告与外部可结算任务收益分开，以经典多任务激励分析为何中心化proxy仍可诱导错误方向；约束辅助信号进入预测、估计或目标的不同位置。",
+  "explicit_boundaries": "这是构造约束而非直接移植风险厌恶合同福利定理；没有score正交/补偿时不声称保持原梯度；不要求单独产出新算法。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "join": "Both endpoints must share source and occur in pool13k with the exact same source image as the pair record.",
+  "mme": {
+    "index_counts": {
+      "complement": 2627,
+      "independent": 4423,
+      "repeat": 42
+    },
+    "pool_matches_by_class": {
+      "complement": {
+        "families": 748,
+        "pairs": 923,
+        "unique_item_ids": 1601
+      },
+      "independent": {
+        "families": 157,
+        "pairs": 290,
+        "unique_item_ids": 436
+      },
+      "repeat": {
+        "families": 0,
+        "pairs": 0,
+        "unique_item_ids": 0
+      }
+    }
+  },
+  "pool_by_source": {
+    "mme": 2000,
+    "vp": 1900,
+    "zwz2": 9100
+  },
+  "qualification": "Static index overlap. No verification of facts, view readability, or same-prefix rollout.",
+  "sources": {
+    "mme_pairs": {
+      "repository_path": "obs/runs/rl_pool_v2_20261112/mme_pairs/mme_pairs.jsonl",
+      "sha256": "079086f3adf87b90bca29f4d245608f21434d5dcf51171d09b42c22cc72204e8"
+    },
+    "pool": {
+      "repository_path": "obs/runs/rl_pool_v2_20261112/pool13k/pool13k.csv",
+      "sha256": "53a8704c3701cb9c0ac58c03ef761bbbb30d025db076057605a8ac10f54579db"
+    },
+    "zwz2_pairs": {
+      "repository_path": "obs/runs/rl_pool_v2_20261112/zwz2_regions_v3/zwz2_pairs.jsonl",
+      "sha256": "2e5d6fc57ba7faa5568d818e943532aa92cf8fcfb12b53dae9b52f0167f8bd96"
+    },
+    "zwz2_regions": {
+      "repository_path": "obs/runs/rl_pool_v2_20261112/zwz2_regions_v3/ZWZ2_REGIONS.json",
+      "sha256": "823012f8234831d7ae9bb25fd829aa1f9f2a99bfeadf91d17b7dc3fcbb17c6ae"
+    }
+  },
+  "zwz2": {
+    "index_counts": {
+      "complement": 1373,
+      "independent": 1852,
+      "repeat": 352
+    },
+    "pool_matches_by_class": {
+      "complement": {
+        "families": 1230,
+        "pairs": 1361,
+        "unique_item_ids": 2542
+      },
+      "independent": {
+        "families": 1322,
+        "pairs": 1414,
+        "unique_item_ids": 2691
+      },
+      "repeat": {
+        "families": 27,
+        "pairs": 27,
+        "unique_item_ids": 54
+      }
+    }
+  },
+  "zwz2_regions": {
+    "box_occurrences_not_deduplicated": 20945,
+    "original_images": 2857,
+    "questions": 6059
+  }
+}

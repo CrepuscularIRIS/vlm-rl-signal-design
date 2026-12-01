@@ -1,0 +1,20 @@
+{
+  "id": "G18",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "适当评分/Brier：可纠错的预测评价",
+  "axes": [
+    "consistency",
+    "credit"
+  ],
+  "construction": "对可结算的终端R训练冻结/交叉拟合的前缀成功率小头，采用Brier等适当评分评价预测；改善可分为条件信息和拟合误差变化。",
+  "explicit_boundaries": "预测损失首先训练小头或作诊断/合法baseline，不自动把正的评分改善加给actor；不主张预测R识别每个中间视觉事实。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

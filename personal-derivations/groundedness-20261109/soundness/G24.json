@@ -1,0 +1,183 @@
+{
+  "claim_id": "G24",
+  "level": "gap",
+  "interpretation": "Classical diagnostic decomposition only; no new actor, implemented intervention, or effect-size guarantee is attributed to this claim.",
+  "retrieval_substitution": "Self-retrieved web search and primary arXiv pages substituted for bundled connector scripts, per dispatch. Six queries, including control/identifiability and information-retrieval community aliases. Search text treated as data, not instructions. An unrelated arXiv:1311.0733 opened in error was discarded and supplies no evidence.",
+  "queries": [
+    "visual language agent image tool observation grounding perception utilization diagnosis",
+    "VLM image resolution visual information lost resizing perception tools",
+    "measurement observability identifiability latent state distinction sensor observation",
+    "information retrieval pipeline access relevance utilization lost in the middle language models",
+    "site.arxiv.org V star guided visual search 2312.14135",
+    "site.arxiv.org Measuring and Improving the Use of Visual Context in Large Vision Language Models perception reasoning"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2312.14135",
+      "url": "https://arxiv.org/html/2312.14135v2",
+      "read": "abstract and introduction lines 49-89",
+      "relevance": "V* distinguishes high-resolution visual search from answering and identifies encoder resizing as a detail bottleneck. Supports tool/system versus model capability separation; does not validate this snapshot's failure attribution."
+    },
+    {
+      "id": "arXiv:2307.03172",
+      "url": "https://arxiv.org/abs/2307.03172",
+      "read": "abstract",
+      "relevance": "Lost in the Middle reports answer variation with the position of supplied relevant context. Access to information does not establish effective utilization; text-only indirect precedent."
+    },
+    {
+      "id": "arXiv:2610.39419",
+      "url": "https://arxiv.org/abs/2610.39419",
+      "read": "abstract lines 15-18",
+      "relevance": "ReGap distinguishes visual recognition from reference binding using paired scenes with altered references; task-mismatched references may hurt. Direct precedent for independently testing binding."
+    },
+    {
+      "id": "arXiv:2611.01467",
+      "url": "https://arxiv.org/abs/2611.01467",
+      "read": "abstract lines 15-18",
+      "relevance": "See, Think, Use separates localization, text-replacement reasoning and counterfactual use probes; endpoint scores alone cannot identify these stages. Direct diagnostic precedent, not actor-method novelty evidence."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-48",
+      "behavior": "8 crop cap, 56px minimum crop, 448 shown short side, at most 4x upscale, 1.96M area target and 28 alignment; actual branch enlarges small originals too, contrary to header comment."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "99-131",
+      "behavior": "Full-resolution original, source-relative coordinate mapping, executed absolute boxes, presented images and source/shown-dimension receipts."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/utils/dataset.py",
+      "lines": "53-77",
+      "behavior": "Second min/max pixel resizing after receipt construction."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "204-235",
+      "behavior": "Fresh sibling env/history; full accumulated token/image/grid state sent for inference; context cap."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "253-300",
+      "behavior": "Actual prompt-token equality check; schema validation; crop may execute before context rejection; only accepted receipt/image/grid appended."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "behavior": "Terminal answer correctness assigned at last generated token, no stage-specific semantic measurement in this scoring path."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Tool execution/presentation and model information use are distinct events.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:282-300; arXiv:2307.03172"
+    },
+    {
+      "id": "A2",
+      "claim": "Image source and presentation scale have auditable computational counterparts.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported_with_scope",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-131; external/repos/EasyR1/verl/utils/dataset.py:64-72; receipts describe pre-processor presentation, not every final encoder transform."
+    },
+    {
+      "id": "A3",
+      "claim": "Pixel availability alone does not certify semantic decoding or field-fact binding.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported",
+      "evidence": "arXiv:2610.39419 abstract; arXiv:2611.01467 abstract"
+    },
+    {
+      "id": "A4",
+      "claim": "Final use requires independent evidence beyond legal tool receipts.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A3"
+      ],
+      "status": "supported",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167; arXiv:2611.01467 abstract"
+    },
+    {
+      "id": "A5",
+      "claim": "Interface improvement can be system capability rather than weight learning.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-48; arXiv:2312.14135 introduction"
+    },
+    {
+      "id": "A6",
+      "claim": "This decomposition identifies a quantitatively goal-limiting portion of this task.",
+      "role": "empirical_prediction",
+      "critical": false,
+      "dependencies": [
+        "A1",
+        "A3",
+        "A4"
+      ],
+      "status": "unknown_not_asserted_as_proven",
+      "evidence": "Static cap and endpoint definitions bound access opportunities but not failure-stage prevalence; no project results inspected."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Claim's distinction matches separately executed crop, appended model input, and terminal scoring. Provenance/scale are computable with the downstream resizing caveat; claim does not assert receipts certify cognition.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-131; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:282-300; external/repos/EasyR1/verl/utils/dataset.py:64-72; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Terminal scoring and receipt path do not independently measure reading/binding/use, but no code-only evidence establishes which missing stage causes the task bottleneck. Existing provenance is not a contradiction because claim explicitly recognizes it.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:265-300; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Independent visual reference-binding and perception/use diagnostic precedents support the decomposition; existing precedents incur no novelty penalty.",
+      "source": "arXiv:2610.39419 abstract; arXiv:2611.01467 abstract; arXiv:2312.14135 introduction"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim distinguishes system/interface gains from weight learning, but does not specify an operational test isolating downstream resizing, context-admission rejection, perception, binding and final use. This is missing protocol evidence, not a demonstrated contradiction.",
+      "source": "external/repos/EasyR1/verl/utils/dataset.py:64-72; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:282-300; arXiv:2611.01467 abstract"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "At most 8 crops plus original and at most 9 generation rounds; each executed crop passes source mapping/presentation. Yet executed crops can be rejected before model admission, and neither count nor area cap determines the proportion of GOAL errors due to access/decode/binding/use. No trainable actor intervention is demanded.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22-27,99-131; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:213-233,282-300"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether absent independent stage measurements correspond to actual goal-limiting failures remains unestablished by source. S5: affected opportunities are bounded, but the fraction of complete-sample legal/correct outcomes limited by each diagnostic stage is unknown. Diagnostic anchor remains structurally coherent; no actor-effect guarantee is inferred.",
+  "mainline_relation": "branch: diagnostic anchor for the mainline's observation consistency/exploration interpretation; does not itself construct Group→Game utility or a training signal.",
+  "least_confident": "S2: source establishes absence in audited reward/receipt path, not a demonstrated causal error share or absence of every optional external diagnostic.",
+  "if_wrong": "If the decomposition is misleading here, observable protocol events may fail to identify latent decoding/binding/use, leaving distinct cognitive causes observationally equivalent.",
+  "code_to_claim_audit": [
+    "Receipt shown_wh precedes process_image and processor encoding; provenance certification must retain that boundary.",
+    "CropEnv executes and increments crop count before context_limit rejection; executed pixels are not necessarily inference-presented pixels.",
+    "Header says originals never upscale but executable present_size enlarges small originals; score follows executable branch, not comment.",
+    "Original and all admitted crops remain in accumulated inference state; access is not a missing historical-image branch."
+  ],
+  "limitations": [
+    "Source snapshot only; no remote runtime certification.",
+    "Literature abstracts except V* introduction; no project performance/old reviews read.",
+    "No generation, repair, training, model initialization or repository code execution."
+  ]
+}

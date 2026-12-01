@@ -1,0 +1,20 @@
+{
+  "id": "G30",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "概率交换导数与成对真实回报梯度",
+  "axes": [
+    "credit",
+    "group"
+  ],
+  "construction": "同一完整h与固定后续策略下，μa=E[R|h,a]；从b向a转移概率η，ΔJh=η(μa−μb)。独立同状态两分支的.5(Ri−Rj)(si−sj)可估计相应决策梯度。",
+  "explicit_boundaries": "不按结果挑配对，保留历史访问权重；共享网络一次更新不保证只移动一个状态的概率；本项是估计/构造基准而非新优化器。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

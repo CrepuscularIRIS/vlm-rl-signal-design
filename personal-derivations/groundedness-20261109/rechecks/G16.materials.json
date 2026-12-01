@@ -1,0 +1,37 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G16.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: Available source yields up to eight crop acquisitions and nine generation rounds, but cannot determine the fraction of reachable decision states with a valid risk/likelihood comparison that can alter legal terminal correctness. A specified prospective evidence/risk interface and its eligible-state definition would settle the structural share; absence of that specification is not a contradiction.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1203.4626",
+      "title": "Active sequential hypothesis testing",
+      "url": "https://arxiv.org/abs/1203.4626"
+    },
+    {
+      "id": "On the Foundations of Noise-free Selective Classification",
+      "url": "https://www.jmlr.org/papers/v11/el-yaniv10a.html"
+    },
+    {
+      "id": "arXiv:2210.01948",
+      "title": "Game-theoretic statistics and safe anytime-valid inference",
+      "url": "https://arxiv.org/abs/2210.01948"
+    },
+    {
+      "id": "arXiv:2410.16076",
+      "title": "Improving Wald's (approximate) sequential probability ratio test by avoiding overshoot",
+      "url": "https://arxiv.org/abs/2410.16076"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

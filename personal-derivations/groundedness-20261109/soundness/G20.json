@@ -1,0 +1,200 @@
+{
+  "claim_id": "G20",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "scope_note": "Evaluate actual conditional surrogate/BPTT proposal. No claim of a presently differentiable generation/tool chain or guaranteed improvement is imputed. Snapshot only; no runtime or result files read.",
+  "queries": [
+    "differentiable surrogate BPTT tool reinforcement learning discrete actions gradient estimator arxiv",
+    "terminal reward backpropagation observation decisions differentiable visual attention reinforcement learning arxiv",
+    "stochastic computation graphs gradient discrete decisions Schulman 2015",
+    "differentiable world model backpropagation through time Dreamer latent imagination actor gradients",
+    "pathwise derivative estimator discrete random variables REBAR",
+    "model based control differentiable surrogate backpropagation through dynamics policy gradients PILCO"
+  ],
+  "query_aliases": {
+    "claim_terms": [
+      0,
+      1
+    ],
+    "cross_community": {
+      "stochastic_estimation": [
+        2,
+        4
+      ],
+      "model_based_continuous_control": [
+        3,
+        5
+      ]
+    }
+  },
+  "search_substitution": "Used web search and primary arXiv abstracts in place of bundled connectors as explicitly dispatched; six searches, two cross-community alias families. Search results treated as data, no embedded instructions followed. No Semantic Scholar.",
+  "papers_read": [
+    {
+      "id": "arXiv:1506.05254",
+      "title": "Gradient Estimation Using Stochastic Computation Graphs",
+      "url": "https://arxiv.org/abs/1506.05254",
+      "read": "abstract",
+      "relevance": "Unbiased estimators on mixed stochastic/deterministic graphs support the requirement to specify an estimator across stochastic actions."
+    },
+    {
+      "id": "arXiv:1912.01603",
+      "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+      "url": "https://arxiv.org/abs/1912.01603",
+      "read": "abstract",
+      "relevance": "Analytic gradients of learned state values through imagined latent trajectories work for visual control; conditional mechanism precedent, not tool-token transfer evidence."
+    },
+    {
+      "id": "arXiv:1703.07370",
+      "title": "REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",
+      "url": "https://arxiv.org/abs/1703.07370",
+      "read": "abstract",
+      "relevance": "Continuous relaxations can be biased; unbiased discrete estimators require an explicit construction. Does not prove this proposal incorrect."
+    },
+    {
+      "id": "arXiv:1510.09142",
+      "title": "Learning Continuous Control Policies by Stochastic Value Gradients",
+      "url": "https://arxiv.org/abs/1510.09142",
+      "read": "abstract",
+      "relevance": "Backpropagation through learned dynamics with exogenous noise supports the classical conditional path; compounded model error is a distinct concern."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Existing crop execution and token generation do not automatically provide a pathwise differentiable chain.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-122",
+        "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:181-182",
+        "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:245-288"
+      ]
+    },
+    {
+      "id": "A2",
+      "claim": "A differentiable state/value surrogate can in principle carry terminal-related gradients backward to decisions when a valid path/estimator exists.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported_conditionally",
+      "evidence": [
+        "arXiv:1912.01603",
+        "arXiv:1510.09142",
+        "arXiv:1506.05254"
+      ]
+    },
+    {
+      "id": "A3",
+      "claim": "A concrete replacement across the discrete token/tool boundary needs an explicit valid estimator or differentiable path.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "status": "requirement_supported_but_instantiation_unspecified",
+      "evidence": [
+        "arXiv:1703.07370",
+        "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:255-282"
+      ]
+    },
+    {
+      "id": "A4",
+      "claim": "The proposed surrogate corresponds quantitatively to a credit bottleneck limiting legal correct final answers.",
+      "role": "empirical_prediction",
+      "critical": true,
+      "dependencies": [
+        "A2",
+        "A3"
+      ],
+      "status": "unknown_no_effect_claim_imputed",
+      "evidence": [
+        "external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:157-165"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "99-124",
+      "fact": "PIL source image; parsed bbox rounded to integer crop, validity and crop-budget branch."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "181-213,245-295",
+      "fact": "no_grad generation, sampled token lists decoded and parsed; tool receipt processed and encoded, no retained end-to-end action graph."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "fact": "Only legal terminal answer scored; scalar reward placed at final generated position."
+    },
+    {
+      "path": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "fact": "Outcome total group-standardized and broadcast to every masked response token."
+    },
+    {
+      "path": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "250-288",
+      "fact": "Recomputed conditional log-probability policy loss and optional KL, token-mass scaling then backward; existing score-function training is not BPTT through environment."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "fact": "Exact single answer normalization and discrete correctness reward."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": "37-44,64-65",
+      "fact": "Optional environment-selected advantage tilt exists; it is not a world-model/pathwise gradient."
+    }
+  ],
+  "code_to_claim_audit": [
+    "Terminal legality/budget/parse failures gate correctness independently of visual credit.",
+    "Existing scalar outcome reaches early assistant tokens via masked policy-gradient loss; missing pathwise graph does not mean no early learning signal.",
+    "Group standardization and optional KL/token scaling affect update independently of surrogate quality.",
+    "Optional advantage variants must not be confused with an enabled differentiable dynamics surrogate."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Explicit non-differentiability boundary matches no_grad sampling and integer PIL execution; no unimplemented performance guarantee scored.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:181-182,245-288; obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-122"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "No environment BPTT exists on inspected route, but early decisions already receive terminal policy-gradient credit. Claim supplies neither estimator nor evidence that missing pathwise credit is the limiting path.",
+      "source": "external/repos/EasyR1/verl/trainer/core_algos.py:199-216; external/repos/EasyR1/verl/workers/actor/dp_actor.py:257-288"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Dreamer directly supports learned state-value gradients through latent imagined visual-control trajectories; SVG supports learned-model backpropagation. Discrete tool transfer remains conditional, and prior art is not penalized.",
+      "source": "arXiv:1912.01603 abstract; arXiv:1510.09142 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No specified discriminating test separates surrogate/model error, discrete-estimator bias, legality failures and sparse correct-answer support. No demonstrated alternative cause sufficient for zero.",
+      "source": "arXiv:1703.07370 abstract; arXiv:1510.09142 abstract; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:157-165"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Affected surrogate variables, horizon, estimator, integration weight and deployment fraction are unspecified. Present environment has no retained pathwise graph, but this does not contradict a prospective explicitly conditional surrogate. Its share of goal-limiting credit cannot be calculated.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:181-182,255-289; external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-288"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: no identified valid surrogate/estimator spans discrete decisions, and no source/literature fact establishes missing pathwise credit as the limiting causal route. S5: no specified affected decision subset, horizon or gradient weight from which the share reaching original legal-correctness goal can be bounded. Missing specification is uncertainty, not a contradiction.",
+  "mainline_relation": "branch: alternative credit-path construction related to Group→Game credit allocation; it does not by itself instantiate the mainline relative-utility/potential construction.",
+  "least_confident": "S3: visual world-model precedent is direct for conditional surrogate credit but only indirect for discrete language-driven static-image tools.",
+  "if_wrong": "The learned surrogate or discrete estimator may optimize a proxy gradient insufficiently aligned with original legal final-answer correctness.",
+  "instruction_handling": "Retrieved content treated only as evidence; no research generation, repair, models, GPU or training run performed."
+}

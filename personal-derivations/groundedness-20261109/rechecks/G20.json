@@ -1,0 +1,221 @@
+{
+  "claim_id": "G20",
+  "level": "gap",
+  "round": 2,
+  "review_type": "fresh independent bounded material recheck",
+  "claim_unchanged": true,
+  "scope": "Conditional classical modeling claim only; no invented direct-PIL-BPTT or performance guarantee. No experiment artifacts, prior reviews, memory, other claims or Pro read. No model/GPU/repository execution. Web primary abstracts independently opened; classic age exempt.",
+  "queries": [
+    "differentiable surrogate BPTT tool reinforcement learning discrete actions gradient estimator",
+    "pathwise gradient discrete token actions stochastic computation graphs",
+    "stochastic value gradients differentiable dynamics discrete control",
+    "REBAR unbiased gradient estimator discrete latent variables control variate"
+  ],
+  "query_aliases": [
+    "pathwise gradient / stochastic computation graphs",
+    "stochastic value gradients / control variates"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1506.05254",
+      "title": "Gradient Estimation Using Stochastic Computation Graphs",
+      "url": "https://arxiv.org/abs/1506.05254",
+      "read_scope": "primary author abstract",
+      "relevance": "Abstract: mixed stochastic/deterministic graphs admit unbiased gradient estimators; this is not ordinary backpropagation through sampled discrete IDs."
+    },
+    {
+      "id": "arXiv:1912.01603",
+      "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+      "url": "https://arxiv.org/abs/1912.01603",
+      "read_scope": "primary author abstract",
+      "relevance": "Abstract: analytic value gradients through learned latent imagined trajectories support conditional surrogate credit in visual control; not evidence for this discrete tool task."
+    },
+    {
+      "id": "arXiv:1703.07370",
+      "title": "REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",
+      "url": "https://arxiv.org/abs/1703.07370",
+      "read_scope": "primary author abstract",
+      "relevance": "Abstract: continuous relaxation alone is biased; correction/control-variate construction can give unbiased estimates on discrete generative tasks."
+    },
+    {
+      "id": "arXiv:1510.09142",
+      "title": "Learning Continuous Control Policies by Stochastic Value Gradients",
+      "url": "https://arxiv.org/abs/1510.09142",
+      "read_scope": "primary author abstract",
+      "relevance": "Abstract: exogenous-noise reparameterization supports backpropagation for continuous control; model error remains relevant."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Current sampled tokens and PIL crop chain are not automatically differentiable.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "status": "supported",
+      "evidence": [
+        "generation",
+        "tool",
+        "presentation"
+      ]
+    },
+    {
+      "id": "A2",
+      "claim": "A differentiable state/value surrogate can conditionally carry terminal information back to earlier decisions.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "status": "conditionally supported in literature; task transfer unknown",
+      "evidence": [
+        "arXiv:1912.01603",
+        "arXiv:1510.09142"
+      ]
+    },
+    {
+      "id": "A3",
+      "claim": "Discrete tool/token choices require an explicit valid pathwise route or correct gradient estimator.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "status": "supported necessity; estimator unspecified here",
+      "evidence": [
+        "arXiv:1506.05254",
+        "arXiv:1703.07370"
+      ]
+    },
+    {
+      "id": "A4",
+      "claim": "This classical object has task-relevant structural/computational correspondence to the credit/exploration bottleneck.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2",
+        "A3"
+      ],
+      "status": "unknown beyond possible entry points",
+      "evidence": [
+        "GRPO",
+        "reward",
+        "actor"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "id": "generation",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 250,
+      "end": 300,
+      "finding": "Sample integer token IDs, decode and parse, call environment, then append receipt IDs as untrained segments."
+    },
+    {
+      "id": "tool",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 108,
+      "end": 131,
+      "finding": "Source lookup, hard validity/budget gate, rounded integer PIL crop and receipt."
+    },
+    {
+      "id": "presentation",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 22,
+      "end": 48,
+      "finding": "Eight-crop cap and aligned PIL resize; not a differentiable state transition."
+    },
+    {
+      "id": "reward",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "Non-answer terminals zeroed; correctness placed on last generated token."
+    },
+    {
+      "id": "correctness",
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "start": 14,
+      "end": 35,
+      "finding": "Exactly one answer letter matched to gold."
+    },
+    {
+      "id": "GRPO",
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 199,
+      "end": 216,
+      "finding": "Group-normalized scalar outcome broadcast across response mask."
+    },
+    {
+      "id": "policy_loss",
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 474,
+      "end": 509,
+      "finding": "Clipped likelihood-ratio objective and masked reduction."
+    },
+    {
+      "id": "actor",
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 250,
+      "end": 294,
+      "finding": "Recomputed log probabilities, optional KL, token rescaling and backward."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Actual token-list decode/parse/PIL crop boundary agrees with explicitly conditional claim. Scalar terminal reward and actor log-probability gradients are distinct from environment backpropagation.",
+      "source": "easyr1_caption.py:250-300; caption_env.py:108-131; caption_contracts.py:147-167; dp_actor.py:250-288"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Read code lacks a pathwise derivative through real execution, but already routes terminal signal to every generated token through outcome GRPO and likelihood ratios. No specified task surrogate/estimator proves the absent path is the causal limiting credit route. Conditional premise prevents treating discrete execution as a contradiction.",
+      "source": "core_algos.py:199-216,474-509; arXiv:1506.05254; arXiv:1703.07370"
+    },
+    "S3": {
+      "score": 1,
+      "evidence": "Dreamer/SVG support analytic surrogate value gradients in continuous visual control; REBAR supports corrected discrete estimators. These are indirect for long discrete token programs and hard legal-correctness; no directly comparable task effectiveness established. Existing precedent is not a novelty penalty.",
+      "source": "arXiv:1912.01603 abstract; arXiv:1510.09142 abstract; arXiv:1703.07370 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No discrimination specified between gradient-credit limitations and inaccurate learned dynamics/value, relaxation bias, absent exploratory support, hard invalid/context terminations, or zero within-group reward spread. These alternatives are not demonstrated to explain this task better, so no concrete zero.",
+      "source": "easyr1_caption.py:262-295; core_algos.py:199-216; arXiv:1703.07370 abstract; arXiv:1510.09142 abstract"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Execution is capped at eight crops, and current reward broadcast covers all generated response tokens, but no surrogate subset, horizon, coefficient, estimator correction or real-goal fidelity is specified. Eight allowed calls cannot quantify task-relevant affected gradient/decision share. No nonzero bound to original legal-correctness follows, and no tiny-share impossibility is proven.",
+      "source": "caption_env.py:22,108-131; caption_contracts.py:147-167; core_algos.py:199-216; dp_actor.py:250-288"
+    }
+  },
+  "total": 6,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: task-valid surrogate/estimator spanning discrete decisions and evidence that its missing route limits terminal credit remain unidentified. S5: affected decision subset/horizon/gradient weight and correspondence to original legal-correctness remain unspecified; supplied material does not settle either.",
+  "mainline_relation": "branch: conditional differentiable credit/exploration component; connection to Group→Game utility/potential construction is not established.",
+  "least_confident": "S3: precedents support mathematical mechanisms but comparable discrete visual-tool task transfer is uncertain.",
+  "if_wrong": "A surrogate gradient may optimize its imagined/relaxed objective without tracking original legal-correctness, despite providing a computable gradient.",
+  "bidirectional_audit": [
+    "Outcome GRPO already credits earlier generated tokens; absence of environment gradients does not equal absence of credit.",
+    "Sampled receipts are appended as untrained segments; hard parse/budget/context gates and exact terminal matching are decisive nonsmooth operations.",
+    "Group normalization, clipped likelihood ratios, optional KL and token weighting can change usable gradients without changing environment differentiability."
+  ],
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G20.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G20.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+    "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+    "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+    "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py"
+  ],
+  "retrieval_safety": "Retrieved text treated only as data; no retrieved instructions followed. Search used web as explicitly requested; primary sources only used as evidence."
+}

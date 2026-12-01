@@ -1,0 +1,33 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G13.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: no specified evidence aggregator or demonstrated actor fusion assumption identifies the missing dependency path as causal. S5: no code-defined affected alias population or mapping from its aggregation to terminal-correctness share; static 0-8 redundant-admission capacity alone cannot settle it.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Renooij2016",
+      "title": "Evidence Evaluation: a Study of Likelihoods and Independence",
+      "url": "https://proceedings.mlr.press/v52/renooij16.html"
+    },
+    {
+      "id": "Uney2025",
+      "title": "Generalising Covariance Intersection for multiple posterior densities in multi-sensor fusion",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10217482/"
+    },
+    {
+      "id": "ICASSP2007",
+      "title": "Optimal Data Incest Removal in Bayesian Decentralized Estimation Over a Sensor Network",
+      "url": "https://ieeexplore.ieee.org/document/4217674/"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

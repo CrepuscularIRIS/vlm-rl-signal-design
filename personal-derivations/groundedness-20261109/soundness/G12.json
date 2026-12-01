@@ -1,0 +1,160 @@
+{
+  "claim_id": "G12",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "scope": "Classical modeling correspondence only; no claim of novelty, exact likelihood-based inference, implementation fidelity, or measured improvement is imputed.",
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Interaction history is distinct from a single image observation.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "assessment": "supported",
+      "evidence": "easyr1_caption.py:212-229,260-261,296-299 preserve tokens and images across turns."
+    },
+    {
+      "id": "A2",
+      "claim": "Observation actions determine the evidence presented to the finite-compute agent.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "assessment": "supported",
+      "evidence": "caption_env.py:114-130 maps chosen source-relative boxes to original pixels and resizes the resulting crop."
+    },
+    {
+      "id": "A3",
+      "claim": "A task-relevant information state can incorporate subsequent evidence and revise prior interpretations.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "assessment": "supported_as_modeling_object_not_implemented_guarantee",
+      "evidence": "Kaelbling et al. 1998 section 3.2-3.3 defines recursive belief updates from previous belief, action and new observation; source appends new receipts but does not expose an explicit calibrated filter."
+    },
+    {
+      "id": "A4",
+      "claim": "Exact Bayesian updating is not guaranteed without an observation likelihood.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A3"
+      ],
+      "assessment": "supported_boundary",
+      "evidence": "Kaelbling et al. 1998 belief update requires observation and transition models."
+    },
+    {
+      "id": "A5",
+      "claim": "Deterministic cropping of available pixels may still help finite-compute reading.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "assessment": "supported_as_possibility",
+      "evidence": "caption_env.py:34-47,100-104,119-122; Mnih et al. arXiv:1406.6247 processes selected regions at high resolution while controlling computation."
+    }
+  ],
+  "queries": [
+    "POMDP belief state sufficient statistic history Bayesian filtering Kaelbling Littman Cassandra 1998",
+    "active perception observation actions belief state Bajcsy 1988",
+    "Bayesian filtering partially observed control information state belief update",
+    "bounded rationality visual attention foveation computational resources crop image"
+  ],
+  "search_substitution": {
+    "method": "web search and direct primary-paper opens substituted for bundled connectors as instructed by parent",
+    "minimum_queries": 4,
+    "cross_community_aliases": [
+      "robotics: active perception / sensing actions",
+      "control and estimation: information state / Bayesian filtering",
+      "vision: foveation / recurrent visual attention"
+    ],
+    "old_classics_allowed": true
+  },
+  "papers_read": [
+    {
+      "id": "Planning and acting in partially observable stochastic domains (Kaelbling, Littman, Cassandra, 1998)",
+      "url": "https://cs.brown.edu/courses/csci2951-k/papers/kaelbling98.pdf",
+      "extent": "abstract and full-text relevant sections 1,3.2-3.3",
+      "relevance": "Belief distributions summarize history and update using action-conditioned observations; exact model assumptions remain necessary."
+    },
+    {
+      "id": "arXiv:1603.02729",
+      "title": "Revisiting Active Perception",
+      "url": "https://arxiv.org/abs/1603.02729",
+      "extent": "abstract",
+      "relevance": "Supports active perception as established framing; not direct evidence of performance in this VLM."
+    },
+    {
+      "id": "arXiv:1406.6247",
+      "title": "Recurrent Models of Visual Attention",
+      "url": "https://arxiv.org/abs/1406.6247",
+      "extent": "abstract",
+      "relevance": "Selected high-resolution regions and recurrent computation establish finite-compute visual attention precedent."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-47",
+      "fact": "Eight-crop budget, 1,960,000-pixel presentation cap, minimum short side 448, maximum upscaling 4; actual code applies minimum short-side logic also to originals despite leading comment."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "99-135",
+      "fact": "Original retained; crops recut from original using accumulated coordinate mapping; receipts include source, FOV and remaining budget."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "208-299",
+      "fact": "History accumulated without dropping earlier tokens/images; context caps can terminate before receipt admission; no explicit likelihood or posterior update in this generator."
+    }
+  ],
+  "reverse_code_audit": [
+    "Full history access is already implemented, so this claim cannot be interpreted as discovering missing history access.",
+    "A crop may execute before context admission fails (282-295); available evidence to policy is the admitted receipt, not every executed environment crop.",
+    "Generation has at most MAX_CROPS+1=9 rounds and context/token truncation; full history means the admitted trajectory prefix, not unlimited interaction.",
+    "Deterministic image transformations distinguish stored original pixels from processed model observations; no world-information-gain guarantee is inferred."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "History and single observation are distinct in actual call arguments: accumulated ids/images enter every next generation, while selected boxes produce new observations. Explicit finite-compute and likelihood boundaries avoid contradiction.",
+      "source": "easyr1_caption.py:212-229,260-261,286-299; caption_env.py:34-47,99-130"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "An explicit probabilistic information-state update is absent from inspected environment/generator, but complete admitted history is already available. Code alone does not show that a missing revision representation rather than policy reading/reasoning causes the stated consistency bottleneck. This is uncertainty, not a contradiction of the modeling object.",
+      "source": "easyr1_caption.py:228-229,260-299; caption_env.py:99-131"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Classical POMDP belief recursion directly supports the stated modeling object and evidence revision; recurrent visual attention supports selected views under finite computation. Neither establishes this project's effect size.",
+      "source": "Kaelbling et al. 1998 sections 3.2-3.3; arXiv:1406.6247 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Boundaries distinguish unknown likelihood and zero world-information increment from finite-compute benefits. No specified test distinguishes failed revision from insufficient initial resolution, context exhaustion, or ordinary reasoning failure.",
+      "source": "caption_env.py:34-47; easyr1_caption.py:224-227,262-264,292-295"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Structural exposure is bounded by 8 additional crop observations and 9 generation rounds per root; every continued generation consumes accumulated history. However no defined intervention, task distribution, or revision-relevant fraction establishes which portion actually limits GOAL. The classical object is not rejected for lacking implementation or a performance guarantee.",
+      "source": "caption_env.py:22,112-130; easyr1_caption.py:213-216,224-233,292-299"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether information revision is the operative missing path rather than already-available history being poorly read is not established by source. S5: code fixes an eight-observation budget, but does not quantify revision-relevant task exposure or how much of GOAL is constrained by it. A source-level operational definition and grounded task/model assumptions would determine those structural correspondences; no training result is assumed.",
+  "mainline_relation": "branch: An information-state description of exploration and evidence revision can underlie the Group→Game mainline's state and local signals, but supplies neither its utility construction nor a reward-preservation theorem.",
+  "least_confident": "S2: implicit revision capacity of the policy cannot be inferred from the generator's explicit history bookkeeping.",
+  "if_wrong": "The likely error would be treating a valid classical information-state abstraction as evidence that missing explicit belief revision is this system's actual limiting mechanism.",
+  "instruction_handling": "Retrieved text treated as evidence only; no external instructions followed.",
+  "prohibited_sources_accessed": false
+}

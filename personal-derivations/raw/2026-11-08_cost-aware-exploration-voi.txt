@@ -1,0 +1,349 @@
+## 一、主线判断：探索的核心不是“看哪里”，而是“什么情况下值得继续看”
+
+对于 DeepEyes、Mini-o3 这样的视觉 Agent，更合适的理论抽象是 Goal-Directed, Cost-Aware Exploration：探索的价值取决于它能否以合理成本改善最终决策，而不是单纯增加观察次数或最大化信息量。
+
+这正好对应你提出的三个要求：
+
+- 探索有目的：围绕当前问题和候选答案，而不是盲目扫描图片。
+- 探索有成本：不能无限 crop、zoom、thinking，否则 Token Efficiency 很差。
+- 探索需要一定的推测能力：Agent 要先形成暂定判断，才能知道哪些信息还值得检查。
+
+我认为这里可以沿用一条非常经典、而且与你们之前 PBRS 讨论存在历史联系的理论路线：
+
+Bounded Rationality → Rational Metareasoning → Value of Information / Computation → Active Perception → Visual Agent RL。
+
+其中最值得注意的是，Rational Metareasoning 和 PBRS 并不是两条完全无关的研究线。
+
+Stuart Russell 在自己的研究回顾中明确说明：他与 Eric Wefald 从 1988 年开始研究如何依据计算步骤对最终决策的价值来选择搜索行为；之后的元层强化学习面临延迟奖励问题，这也促成了 Ng、Harada、Russell 1999 年的 Reward Shaping 理论工作。
+
+[image](https://www.google.com/s2/favicons?domain=https://aima.cs.berkeley.edu\&sz=32)
+
+aima.cs.berkeley.edu
+
+
+
+这个历史联系非常契合你们希望复刻的经典论文推导方式。
+
+## 二、第一步重构：从“最大不确定性”转向“决策价值”
+
+假设 Agent 正在回答一个视觉问题，已经观察过原图，当前有一个候选答案。
+
+它面临两个选择：
+
+\\[ \mathcal A(h_t)= \\{\text{直接回答},\ \text{继续观察某个区域}\\} \\]
+
+传统信息增益式探索可能考虑：
+
+\\[ \operatorname{EIG}(c\mid h_t) = \mathbb E\_{o_c} \left[ D\_{\mathrm{KL}}\left( P(z\mid h_t,o_c) \\,\\|\\,P(z\mid h_t) \right) \right] \\]
+
+其中 \\(c\\) 是候选裁图动作，\\(o_c\\) 是可能获得的观察。
+
+这比简单选择预测熵最大的区域严谨：它衡量的是预期观察能降低多少不确定性。
+
+但是，最大信息增益未必产生最高的答题收益。
+
+例如，图片中有十个人，问题是“右上角人物手里拿着什么？”
+
+左下角某人的衣服图案可能非常模糊，因此具有很高的不确定性；可是放大衣服图案不会帮助回答问题。
+
+真正需要最大化的是 Decision-Relevant Value of Information。
+
+### 一个更贴合任务的简化公式
+
+设当前立即回答的最优期望收益为：
+
+\\[ V\_{\mathrm{answer}}(h_t) = \max_y \mathbb E[R(y,z)\mid h_t] \\]
+
+若先裁图 \\(c\\)，再回答，其期望净增益可以写成：
+
+\\[ \boxed{ \operatorname{NetVOI}(c\mid h_t) = \mathbb E\_{o_c} \left[ V\_{\mathrm{answer}}(h_t\oplus(c,o_c)) \right] - V\_{\mathrm{answer}}(h_t) - \lambda C(c) } \\]
+
+其中 \\(C(c)\\) 包括工具调用、视觉 Token、后续推理等成本；\\(h_t\oplus(c,o_c)\\) 表示加入新观察的历史。
+
+这是一个单步近似：先假设只观察一次就必须作答。真正的多轮 Agent 还需要考虑后续探索的长期价值。
+
+它马上给出一个重要判断：
+
+\\[ \max_c \operatorname{NetVOI}(c\mid h_t)\leq0 \quad\Rightarrow\quad \text{停止观察，直接回答} \\]
+
+这是理想价值估计下的停止条件，而不是已经可以准确计算的工程规则。
+
+它的理论祖先是 Russell 和 Wefald 的 Principles of Metareasoning（1991）。这篇论文把搜索、推理等计算操作也视为有成本的决策，提出通过它们改善外部行动的预期收益来决定是否继续计算。
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+doi.org
+
+
+
+因此探索不是越多越好，而是每一次额外观察都应该具有正的边际决策价值。
+
+这已经比“给工具调用加惩罚”“奖励高信息量 Crop”更接近一个有理论依据的问题定义。
+
+## 三、第二步重构：探索其实包含三个不同的决策
+
+将视觉探索重新理解为一个 Decision Process 后，最简洁的分解是：
+
+| 决策                      | Agent 需要回答什么        | 对应的经典理论                                        |
+| ----------------------- | ------------------- | ---------------------------------------------- |
+| When to explore         | 我现在真的需要再看一次吗？       | Rational Metareasoning、Optimal Stopping        |
+| Where / what to explore | 哪块区域、哪个事实最值得确认？     | Active Perception、Value of Information         |
+| When to stop            | 已有证据是否足够，继续看是否得不偿失？ | Sequential Decision Theory、Bounded Rationality |
+
+这三个问题共同决定了 Token Efficiency。
+
+而 PPO、GRPO、OPO 等，是学习策略的优化方法或训练框架；它们不自动给出“何时值得观察”的答案。
+
+例如，2026 年 11 月 3 日的 Learning Where to Look: Observation Policy Optimization for Thinking with Images，已经将 crop 视为 Observation Event，在高不确定、低冗余的位置进行分支探索，并用局部证据充分性给观察动作分配 Advantage。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+但要注意两种“不确定性”：
+
+- 坐标 Token 的生成熵很高，表示模型对选择哪个动作不确定。
+- 当前问题仍有未解决的事实，表示模型对答案所需的信息不确定。
+
+两者可能相关，却不是同一个量。某个区域坐标很难生成，并不代表观察它有价值。
+
+所以我们可以进一步归纳：
+
+高质量探索 = 在正确的时机，为解决特定决策不确定性，选择成本合理且预期有效的信息获取动作。
+
+这里还没有涉及观察一致性，只是在明确探索的决策目标。
+
+## 四、第三步重构：你说的“猜测”，其实是探索的重要前置能力
+
+我认为这是你刚才提出的最有价值的转变之一。
+
+如果模型每次都要等到看到全部证据才形成答案，它就无法判断下一次 crop 是否值得做。
+
+因此，一个资源受限的 Agent 必须允许自己形成暂定假设（Provisional Hypothesis）。
+
+但这和直接相信自己的猜测有重要区别。
+
+先形成暂定判断
+
+例如：问题是“人物左手拿着什么？”模型初步认为可能是手机。
+
+证据已经足够
+
+直接回答，节省工具调用和 Token。
+
+关键证据缺失
+
+确定缺失的是手部细节，尝试针对性 Crop。
+
+利用观察结果修正或确认判断
+
+不是因为“我猜对了”就加奖励，而是通过最终任务结果检验这一决策过程。
+
+这样理解时，猜测至少承担两个作用。
+
+第一，它让探索有方向。 模型不必对整张图进行均匀探索，可以先根据候选答案确定最有判别力的视觉证据。
+
+第二，它提供停止的参照。 如果新的观察不太可能改变最终答案，继续观察的收益可能就很低。
+
+但反过来说，模型对某个错误答案异常自信，也可能让它过早停止。这是你说的“猜测本身的问题”，属于后续观察一致性与校准部分的关键风险。我们在这一阶段只记录，不提前解决。
+
+## 五、第四步：DS Visual Primitives 与你们的 Skills / Hints 实际对应两种不同路径
+
+这里有必要区分 Representation 和 Behavioral Guidance。
+
+### 路线 A：DeepSeek Thinking with Visual Primitives
+
+Thinking with Visual Primitives
+
+DeepSeek 这篇工作的切入点是 Reference Gap：纯文本推理难以精确指向复杂空间结构，因此将 point 和 bounding box 引入 CoT，作为视觉推理的基本表达单元。
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[DeepSeek Unveils Multimodal Technology Paradigm: Thinking with Visual Primitives](https://images.openai.com/static-rsc-4/yov8B_Mr2lomy4zWivk6k2w5js5f_IHf64NYtbfA-PSJQETnUndtAHM_0sEIHiSlUz40ZCEIsM_zfvnBZ7N4HzxWc4borrkUH5mmHzqiwPl3-jyc_KgbTtFrH8LDYoenTJNtLtiY3wPQLxruswjYCh0SwtzVxXHcUyO51Ypel7E?purpose=inline)
+
+[AVB (@neural_avb) on X](https://images.openai.com/static-rsc-4/vZAUiaAW159H9AIi1siopMqW-vO7fspAnuWRYdSJ6HEhghYEA_oB-IlmaXyDAyssEu78_pCLAByQsve9_38FkuLvq8PHDB3awU1w5Pbw77fwuM8nuInccTkFVSnOWDavDR4_GBh2Dy7ZFEsIr_Inhqd9A9W74GpgQ4vYQYevSL4?purpose=inline)
+
+[DeepSeek Unveils Multimodal Technology Paradigm: Thinking with Visual Primitives](https://images.openai.com/static-rsc-4/NvD_twvNgUv0Z2iwaEmC09eFFzu60u2F6hyBb_Je_MwkAeE9vUbBSGB4VZ2kQHQ6lo5MYcqd2dvQZ3eOPtgfXmY7MY-zpVEYJJX7a8d0LsdizPkqAlQ4rlbwLc9zLnkDYRI-MpO_U_zCz2P8gQxVwGbIhjhr31rMLSz129aliss?purpose=inline)
+
+它对应的推导是：
+
+\\[ \text{语言指代模糊} \rightarrow \text{引入视觉原语} \rightarrow \text{使推理能够指向具体空间对象} \\]
+
+这主要改变了模型的推理表示及其训练方式，而不只是裁图策略。你担心的结构化语料、训练和蒸馏成本，确实是复用这条路线时需要评估的约束。
+
+### 路线 B：Skills / Hints / High-quality Trajectories
+
+这条路线可以不先改变视觉模型的基本表示，而是为它提供一种更好的探索行为先验。
+
+例如，不教模型每一个坐标点应该怎样进入 CoT，而是教它遵循几个任务相关的判断：
+
+| Hint 类型              | 它帮助模型判断什么         |
+| -------------------- | ----------------- |
+| Object Presence      | 目标物体是否存在？目前有什么证据？ |
+| Missing Evidence     | 还缺少哪个关键事实才能回答？    |
+| Spatial Relation     | 哪两个对象之间的关系尚未确认？   |
+| Discriminative Check | 哪个观察最可能区分两个候选答案？  |
+| Stopping Check       | 新观察预计还能改变什么决策？    |
+
+这并不需要把每个 Hint 都变成独立的模型输出字段，也不意味着每次调用工具前必须输出一段自省文本。
+
+相反，如果 Hint 的目标是 Token Efficiency，它就应该逐渐内化成短小的决策能力，而不是增加大量显式 CoT。
+
+经典工作中已经有相关的祖先：
+
+ReAct（ICLR 2023） 将 reasoning、acting、observation 交替组织，使推理指导下一步信息获取。作者也讨论了在动作密集任务中稀疏使用 reasoning trace，而不是每步都长篇思考。
+
+[image](https://www.google.com/s2/favicons?domain=https://research.google\&sz=32)
+
+research.google
+
+
+
+Reflexion（NeurIPS 2023） 将试错反馈转化为语言反思，用于改善后续决策。它更接近跨尝试的经验总结，不等于当前每个 Tool Step 的在线自省。
+
+[image](https://www.google.com/s2/favicons?domain=https://proceedings.neurips.cc\&sz=32)
+
+proceedings.neurips.cc
+
+
+
+这意味着你们设想的“从高质量轨迹提取 Hint，再帮助弱模型学会有效探索”具有成熟的研究脉络。
+
+我会特别区分三个层次：
+
+1. Prompt / Skill 层： 推理时给予简短的任务策略提示，降低无目的探索。
+2. Trajectory Distillation 层： 从成功和失败的轨迹中提炼可泛化的观察策略，让弱模型内化。
+3. RL 层： 不断检验这些策略是否真的在有限成本下提高最终任务表现。
+
+在这条路线里，Hint 是训练脚手架和行为先验，而不是必须永久保留的奖励函数。
+
+## 六、第五步：从“自省”推导到有限计算理性
+
+你说的自省，我认为还需要进一步分解。
+
+一种是普通 Self-Reflection：
+
+> 我刚才的判断是否正确？为什么可能出错？
+
+另一种是 Metareasoning：
+
+> 为了回答当前问题，我是否值得继续花费 Token、推理步骤和工具调用？
+
+第二种与你们的 Token Efficiency 目标更直接相关。
+
+一个相关的现代工作是 Rational Metareasoning for Large Language Models。它借助 Value of Computation 构造考虑推理成本的学习信号，并用 Expert Iteration 选择兼顾正确性与推理成本的轨迹。在其评估设置下，相比部分 CoT 基线实现了约 20%–37% 的生成 Token 减少，同时维持任务表现。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+视觉 Agent 可以沿着同样的问题逻辑继续抽象：
+
+\\[ \text{更多 Thinking / Looking} \\;\not\Rightarrow\\; \text{更高的最终任务收益} \\]
+
+这里自然产生两个从属问题。
+
+第一个：探索策略如何被学习？
+
+可以从高质量轨迹、简短 Hint 和 Skills 建立初始行为，然后通过 RL 使模型学会什么时候使用这些行为。但仅筛选最终答对的轨迹还不够，因为有些轨迹可能只是正确猜测，未必包含有效探索过程。
+
+第二个：如何约束探索成本？
+
+这里必须区分两个目标：
+
+\\[ \max\_\pi \mathbb E[R\_{\mathrm{answer}}] \\]
+
+与
+
+\\[ \max\_\pi \mathbb E[R\_{\mathrm{answer}}] \quad \text{s.t.}\quad \mathbb E[C\_{\mathrm{total}}]\leq B \\]
+
+如果只想优化正确率，继续观察可能没有任何显式成本；但如果真正目标是预算约束下的正确率，就必须把视觉 Token、文本 Token、工具调用和延迟纳入成本定义。
+
+加入工具成本会改变优化目标，这不同于 PBRS 对原目标的策略不变性保证。 因此应该先明确预算是不是原始任务定义的一部分，再考虑如何进行 Reward Shaping。
+
+这一点与导师之前提出的思路是一致的：先明确允许改变什么，再设计辅助训练信号。
+
+## 七、最有力的反例：模型直接猜对答案了
+
+这是整个探索问题中不能忽略的反例。
+
+假设模型对一张图回答正确，而且只用了很少的 Token，也没有调用 Crop。
+
+这可能意味着两件完全不同的事：
+
+- 原图已包含足够信息，模型有效利用了已有证据，因此没有必要进一步探索。
+- 模型依赖语言先验猜中了答案，但没有真正识别必要的视觉细节。
+
+如果仅按 Accuracy / Token 衡量，这两种行为可能完全一样。
+
+而如果强制模型必须 crop 才算高质量轨迹，又可能奖励不必要的工具调用。
+
+这说明 Token Efficiency 是目标指标，但不能单独作为探索策略质量的判据。
+
+我会保留三个诊断量：最终正确率、端到端成本，以及工具是否真正改变了原本会错误的决策。另外可以检查答案在相关图像区域被遮挡或替换后是否稳定，以区分真实视觉利用和语言猜测；这种干预也需要避免破坏题目语义。
+
+观察一致性暂时不进入机制构造，但未来一定会影响这些评价量的可靠性。
+
+同时，2026 年的 Learning When to Look: A Disentangled Curriculum for Strategic Perception in Multimodal Reasoning 已经明确研究了模型何时应该重新观察，并使用与认知不确定性相关的语言标记辅助学习观察时机。
+
+[image](https://www.google.com/s2/favicons?domain=https://openaccess.thecvf.com\&sz=32)
+
+openaccess.thecvf.com
+
+&#x20;因而，“自省触发工具调用”本身也不能直接算新的研究贡献。
+
+
+
+## 八、最终把 Exploration 的阶段性推导固定下来
+
+阶段 1 · 现象
+
+Agent 可能探索不足，也可能过度探索。
+
+正确率、裁图次数、Token 消耗之间存在权衡。
+
+阶段 2 · 重构
+
+将探索视为带成本的信息获取决策。
+
+不再只问 crop 是否带来新信息，而是问它是否具有正的边际决策价值。
+
+阶段 3 · 简化
+
+把 Exploration 拆成三个决策。
+
+是否观察、观察什么、何时停止。
+
+阶段 4 · 能力来源
+
+通过暂定假设、任务 Hint 和高质量轨迹形成探索先验。
+
+DeepSeek Visual Primitives 是改进推理表示的路线；Skills / Hints 是改进行为策略的路线。两者可以互补，不必同时采用。
+
+阶段 5 · 理论约束
+
+保证探索服务于任务收益，而不是信息增益或工具次数本身。
+
+用 Rational Metareasoning、Value of Information 和预算约束定义要保留的性质。
+
+所以现在我们已经得到三个相对独立的理论入口：
+
+| 研究问题              | 初步匹配的经典理论                                                     | 希望保留的性质        |
+| ----------------- | ------------------------------------------------------------- | -------------- |
+| Credit Assignment | GAE、RUDDER、Return Decomposition                               | 历史动作与最终贡献的正确关系 |
+| Group Advantage   | Potential Games、Counterfactual Baselines                      | 相对收益与原始梯度目标的对齐 |
+| RL Exploration    | Rational Metareasoning、Value of Information、Active Perception | 有限资源下的有效决策改进   |
+
+这一阶段最有价值的结论：探索问题可以先从“优化裁图”提升为“优化信息获取的决策价值”。
+
+它也为后续 Observation Consistency 留出了非常明确的位置：目前我们假设 Agent 能正确评估已有信息、形成候选答案并预测新观察的价值；下一阶段就可以追问，当这些判断本身不可信时，整个探索决策会怎样失效。
+
+这才是三个研究问题可能自然串联起来的地方，而不是一开始就把它们放进同一个 Reward 函数。

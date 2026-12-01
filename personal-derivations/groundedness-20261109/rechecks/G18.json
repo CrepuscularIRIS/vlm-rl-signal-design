@@ -1,0 +1,176 @@
+{
+  "claim_id": "G18",
+  "level": "gap",
+  "round": 2,
+  "review_type": "fresh independent bounded material recheck",
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G18.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G18.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json"
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Settled terminal task outcome can label prefix success prediction.",
+      "status": "supported",
+      "evidence": "caption_contracts.py:147-167; reward_caption.py:14-35"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Brier proper score evaluates conditional success probabilities.",
+      "status": "supported",
+      "evidence": "arXiv:0806.0813 section 2 table 1 and proper-score definition."
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "Predictive improvement separates conditional information and fitting error.",
+      "status": "supported_conditionally",
+      "evidence": "For fixed distribution and H-measurable p, E[(R-p)^2]=E[Var(R|H)]+E[(E[R|H]-p)^2]. Nested histories permit the corresponding total-variance difference; independent score changes alone do not identify each term."
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": false,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Frozen or cross-fitted head is a prospective diagnostic or legal baseline, not automatic actor reward.",
+      "status": "consistent_prospective",
+      "evidence": "arXiv:1608.00060 abstract supports sample splitting against overfit; no implemented head asserted."
+    },
+    {
+      "id": "A5",
+      "role": "empirical_prediction",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "claim": "The object has a GOAL-relevant measurable structural share.",
+      "status": "unknown",
+      "evidence": "Code makes labels and histories available but not held-out conditional information share, head cost, or evaluation/split distribution."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "start": 14,
+      "end": 35,
+      "finding": "Binary exact normalized answer outcome; no semantic judge."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "Non-answer terminal zeroed; final eligible token receives settled outcome."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 188,
+      "end": 245,
+      "finding": "Replicated prompts receive fresh environment/history state and separate sampling seeds; history-conditioned continuation."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 286,
+      "end": 330,
+      "finding": "Observation receipts appended atomically to history; masks separate generated tokens; qid and terminal metadata retained."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 199,
+      "end": 216,
+      "finding": "Outcome grouped mean/std normalization then broadcast; not prefix conditional success estimation."
+    }
+  ],
+  "queries": [
+    "Brier proper scoring prefix success prediction conditional information fitting error",
+    "Brier score decomposition reliability resolution Murphy 1973",
+    "strictly proper scoring rules conditional probability squared loss Gneiting Raftery",
+    "cross fitting conditional outcome prediction nuisance estimation double machine learning"
+  ],
+  "query_aliases": [
+    "forecast verification: reliability/resolution",
+    "econometrics: nuisance estimation/cross-fitting"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:0806.0813",
+      "title": "Reliability, Sufficiency, and the Decomposition of Proper Scores",
+      "url": "https://arxiv.org/html/0806.0813v2",
+      "read_scope": "abstract and full HTML sections 1-2 plus decomposition discussion",
+      "relevance": "Direct finite-target scoring-rule precedent; Brier table and reliability/resolution distinction."
+    },
+    {
+      "id": "arXiv:1608.00060",
+      "title": "Double/Debiased Machine Learning for Treatment and Causal Parameters",
+      "url": "https://arxiv.org/abs/1608.00060",
+      "read_scope": "abstract",
+      "relevance": "Cross-fitting addresses overfit; causal validity additionally uses orthogonal scores, so cross-fitting alone is not causal identification."
+    }
+  ],
+  "retrieval_limits": [
+    "Gneiting/Raftery original author PDF timed out; DOI 403. Not counted as full paper read.",
+    "Murphy original publisher XML returned 403; not counted as read."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Binary settled R and retained history permit the stated prospective predictor. No requirement for already implemented head.",
+      "source": "reward_caption.py:14-35; caption_contracts.py:147-167; easyr1_caption.py:188-245,286-330"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Stock group advantage has no prefix predictor, but absence of a predictor does not establish useful prefix information beyond question difficulty and fit error. Supplement supplies definitions, not that missing fact.",
+      "source": "core_algos.py:199-216; easyr1_caption.py:325; arXiv:0806.0813 sections 2-3"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical probability-forecast precedent: Brier is strictly proper and proper-score decomposition separates reliability and resolution. This supports prediction evaluation, not actor improvements.",
+      "source": "arXiv:0806.0813 section 2 table 1, sections 2-3; arXiv:1608.00060 abstract for cross-fitting only"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Question/root dependence, differing terminal mixtures and estimation error can change score without proving observation credit. Claim contains no split/evaluation distribution settling these; cross-fitting alone is not identification of local visual facts. No concrete contradiction to bounded claim.",
+      "source": "easyr1_caption.py:188-214,324-326; arXiv:1608.00060 abstract; arXiv:0806.0813 section 2"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "All trajectories with generated tokens admit a terminal label and at most MAX_CROPS+1 generation rounds per root. These are eligibility/compute bounds, not a quantitative fraction of GOAL-limiting information. No predictor architecture, prefix weighting or held-out information share specifies the relevant fraction.",
+      "source": "caption_contracts.py:155-165; easyr1_caption.py:216-245; G18.materials.json question_to_resolve"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: held-out task-outcome conditional information attributable to prefix history beyond question/root difficulty, its distribution/weight and predictor cost are not provided by source or classical literature. No concrete impossibility is established. S4 distribution/split also unspecified.",
+  "mainline_relation": "branch: prediction evaluation can diagnose terminal-outcome-related prefix information for credit/consistency; does not establish actor reward shaping or intermediate fact correctness.",
+  "least_confident": "S2: an absent predictive diagnostic is confirmed, but its relation to the active bottleneck is not quantified.",
+  "if_wrong": "Useful conditional success variation could be negligible or fitted score changes could predominantly reflect difficulty/composition and estimation error.",
+  "reverse_audit": [
+    "Fresh states and distinct seeds do not prove statistical independence across common-question siblings.",
+    "Invalid/context-limited trajectories remain part of settled outcome; success-only evaluation would alter the target.",
+    "GRPO group standardization is not the raw binary R target for Brier prediction."
+  ],
+  "scoring_scope": "No novelty penalty; no runtime/performance claim; no automatic positive-score actor reward; no demand to identify every intermediate visual fact.",
+  "instructional_content_handling": "Retrieved paper/UI navigation text treated as data; no external instructions followed.",
+  "prohibited_sources_accessed": false,
+  "execution": "No repository code execution, training, GPU, models, prior verdicts or memory consulted."
+}

@@ -1,0 +1,30 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G18.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2/S5: whether held-out prefix success information on independent question/root units has a measurable, GOAL-relevant share beyond fit error and question difficulty; source defines label availability but not that share, evaluation distribution or head cost. S4 remains conditional on that distribution and split.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Gneiting and Raftery (2007), Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "url": "https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf"
+    },
+    {
+      "id": "Murphy (1973), A New Vector Partition of the Probability Score",
+      "url": "https://doi.org/10.1175/1520-0450(1973)012<0595:ANVPOT>2.0.CO;2"
+    },
+    {
+      "id": "arXiv:1608.00060",
+      "url": "https://arxiv.org/abs/1608.00060"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

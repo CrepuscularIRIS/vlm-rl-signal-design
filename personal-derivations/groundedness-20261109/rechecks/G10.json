@@ -1,0 +1,264 @@
+{
+  "claim_id": "G10",
+  "level": "gap",
+  "round2": true,
+  "independent_review": true,
+  "materials_read": [
+    "claims/G10.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G10.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py"
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "This source system offers history-dependent visual acquisition and legal answer termination under hard budgets.",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [],
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "start": 22,
+          "end": 27,
+          "finding": "Eight-crop cap and image presentation limits."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "start": 99,
+          "end": 135,
+          "finding": "Executable source-relative crop with original-pixel rendering; invalid/budget-exhausted action returns None."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "start": 188,
+          "end": 233,
+          "finding": "Independent fresh root state per sample; full history and bounded context; one sample per scheduled turn."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "start": 253,
+          "end": 300,
+          "finding": "Answer terminates, crop executes, invalid and length/context terminals; full receipts appended; no candidate-plan value comparison in this callable branch."
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "text": "Terminal correctness provides an executable settlement for completed candidate plans.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+          "start": 147,
+          "end": 167,
+          "finding": "Non-answer terminals get empty scored response; terminal correctness placed at last generated token."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+          "start": 14,
+          "end": 35,
+          "finding": "Exactly one normalized A-J answer matching gold gets one, otherwise zero."
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "text": "A frozen-base small router can be studied as bounded STOP/conditional-plan selection rather than full actor credit.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "status": "structurally plausible; candidate enumeration and coverage unknown",
+      "evidence": [
+        "Hay et al. 2012",
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "start": 253,
+          "end": 300,
+          "finding": "Answer terminates, crop executes, invalid and length/context terminals; full receipts appended; no candidate-plan value comparison in this callable branch."
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "text": "The selected nodes and limited plans can address a task-relevant share of complete-root failure.",
+      "role": "empirical_prediction",
+      "critical": true,
+      "depends_on": [
+        "A3"
+      ],
+      "status": "unknown, not asserted as an observed effect",
+      "evidence": [
+        "No node enumeration or reachable-correct-continuation fraction supplied."
+      ]
+    },
+    {
+      "id": "A5",
+      "text": "Budget comparisons retain original correctness; R-cost changes utility and is explicitly separate.",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "status": "consistent boundary; comparison protocol not implemented",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+          "start": 147,
+          "end": 167,
+          "finding": "Non-answer terminals get empty scored response; terminal correctness placed at last generated token."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+          "start": 14,
+          "end": 35,
+          "finding": "Exactly one normalized A-J answer matching gold gets one, otherwise zero."
+        }
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 22,
+      "end": 27,
+      "finding": "Eight-crop cap and image presentation limits."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 99,
+      "end": 135,
+      "finding": "Executable source-relative crop with original-pixel rendering; invalid/budget-exhausted action returns None."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 188,
+      "end": 233,
+      "finding": "Independent fresh root state per sample; full history and bounded context; one sample per scheduled turn."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 253,
+      "end": 300,
+      "finding": "Answer terminates, crop executes, invalid and length/context terminals; full receipts appended; no candidate-plan value comparison in this callable branch."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "Non-answer terminals get empty scored response; terminal correctness placed at last generated token."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "start": 14,
+      "end": 35,
+      "finding": "Exactly one normalized A-J answer matching gold gets one, otherwise zero."
+    }
+  ],
+  "queries": [
+    "value of computation metareasoning selecting computations stopping Hay Russell Tolpin Shimony 2012",
+    "visual agent tool use budget stopping conditional plan value of information",
+    "optimal stopping sequential decision metalevel MDP computation selection",
+    "off policy contextual bandits deficient support policy evaluation action coverage"
+  ],
+  "query_aliases": {
+    "claim_terms": [
+      "value of computation metareasoning selecting computations stopping Hay Russell Tolpin Shimony 2012",
+      "visual agent tool use budget stopping conditional plan value of information"
+    ],
+    "cross_community": {
+      "optimal stopping / metalevel MDP": "optimal stopping sequential decision metalevel MDP computation selection",
+      "off-policy evaluation / deficient support": "off policy contextual bandits deficient support policy evaluation action coverage"
+    }
+  },
+  "papers_read": [
+    {
+      "id": "Hay et al. (2012), Selecting Computations: Theory and Applications; arXiv:1408.2048",
+      "url": "https://proceedings.mlr.press/r10/hay12a.html",
+      "read": "publisher abstract",
+      "relevance": "Supports decision quality as the object of metalevel computation selection and finite sampling analysis. Simulated action selection differs from executed visual acquisition; not direct task-specific efficacy evidence."
+    },
+    {
+      "id": "Sachdeva, Su, Joachims (2020), Off-policy Bandits with Deficient Support; arXiv:2006.09438",
+      "url": "https://arxiv.org/abs/2006.09438",
+      "read": "primary abstract",
+      "relevance": "Logged action coverage is necessary for IPS; deficient support can invalidate value learning. This is a conditional caution rather than a contradiction of the explicit bounded claim."
+    },
+    {
+      "id": "Wang, Agarwal, Dudik (2017), Optimal and Adaptive Off-policy Evaluation in Contextual Bandits",
+      "url": "https://proceedings.mlr.press/v70/wang17a/wang17a.pdf",
+      "read": "abstract and PDF sections 1-2, pp1-2",
+      "relevance": "Section 2 defines target-policy value and requires target support within logging support; observed terminal labels alone do not identify every conditional plan value."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Executable crops, full accumulated token/image histories, terminal-answer branch and exact final correctness agree with the stated system premises. Candidate is prospective, so freeze/router implementation is not required. STOP corresponds to answering legally; silent stopping is not correctness.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-135; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-233,253-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "The callable generation branch samples a single continuation and does not explicitly compare a bounded list of full-plan terminal values. That establishes an absent explicit comparator, but not that its missing information is the cause of failures: task-relevant candidate coverage and selected nodes remain unspecified.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:222-300; arXiv:2006.09438"
+    },
+    "S3": {
+      "score": 1,
+      "evidence": "Metalevel computation selection is a classical supported object, but retrieved evidence concerns simulations/decision selection rather than this frozen visual model and actual crop-conditioned answer outcomes. Transfer is indirect; novelty is not penalized.",
+      "source": "https://proceedings.mlr.press/r10/hay12a.html"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim explicitly recognizes utility changes, partial plan value and log selection bias. It does not supply a discriminating test for plan omission, perception failure or context exhaustion; none is established as a superior explanation, so no zero.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-233,262-300; Wang et al. 2017 section 2; arXiv:2006.09438"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Source gives at most 8 crops and 9 generation rounds with additional context/token limits. This is not a quantitative share of root failures reachable by selected nodes and covered correct plans. Supplied materials expressly do not contain that missing node/plan support; no contradiction or impossibility bound follows.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,108-135; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:197-233,292-300"
+    }
+  },
+  "total": 6,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: Task-relevant support of the chosen nodes and bounded conditional plans, and their fraction of complete-root failures, are not established by this source-only supplement. Eight crops bounds length rather than correctness coverage. The decisive missing facts are the selected-node/plan enumeration with branch meanings and reachable-correct-terminal support relative to all roots.",
+  "mainline_relation": "branch: exploration-side bounded decision object linked to terminal utility; does not itself solve Group-to-Game credit or all observation consistency.",
+  "least_confident": "S3: classical metalevel selection evidence is indirect for actual visual acquisition under a frozen VLM.",
+  "if_wrong": "The bounded candidate set may omit the useful continuation or cover too few relevant nodes for terminal correctness to change.",
+  "reverse_audit": [
+    "Answer termination, invalid termination and silent STOP are not interchangeable under the legal correctness event.",
+    "Context exhaustion may occur before the eight-crop cap, including after a crop receipt would exceed remaining context.",
+    "Actual crop source may be an earlier view, but crop pixels are recut from full original and then resized; proposed plan meaning must respect this.",
+    "Every scheduled turn sees accumulated history; one-step confidence alone does not identify plan value."
+  ],
+  "boundary_audit": {
+    "prospective_not_implemented": true,
+    "no_effect_claim_inferred": true,
+    "no_new_method_or_repair": true,
+    "no_execution_or_training": true,
+    "forbidden_reviews_results_memory_read": false,
+    "retrieved_instruction_handling": "Retrieved content treated as evidence only; no external instructions adopted."
+  },
+  "retrieval_notes": [
+    "Four independent query strings issued through web; only primary papers above used. Hay HTML full-text endpoint returned 404; publisher abstract read.",
+    "Source material supplied multiple code excerpts; only relevant crop/rollout/reward source spans independently inspected. No old verdict or scores consulted."
+  ]
+}

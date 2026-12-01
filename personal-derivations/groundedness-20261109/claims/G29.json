@@ -1,0 +1,19 @@
+{
+  "id": "G29",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "合法短计划的直接router策略梯度",
+  "axes": [
+    "exploration"
+  ],
+  "construction": "冻结基础程序κk，只训练ρψ(k|h)选择少量完整条件计划；按实际R−b(h)更新∇logρψ(K|h)，无需计划价值头。原有小菜单含失败与预算耗尽分支。",
+  "explicit_boundaries": "每条只执行所选计划但不保证总工具成本不增；所有待学计划需正支持，缺计划不能靠baseline补；只学router不宣称完整原actor梯度。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

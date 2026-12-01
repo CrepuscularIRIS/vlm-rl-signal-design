@@ -1,0 +1,181 @@
+{
+  "claim_id": "G10",
+  "level": "gap",
+  "scope": "Prospective classical modeling only. No implementation fidelity, novelty, full actor-credit solution, universal confidence-to-plan-value equivalence, or performance guarantee is attributed to this claim.",
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "The source system has sequential visual observations, remaining budget, and legal answer termination.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "assessment": "supported",
+      "evidence": "caption_env.py:99-135; easyr1_caption.py:216-300"
+    },
+    {
+      "id": "A2",
+      "text": "At selected decision nodes STOP versus executable short observation plans can be modeled using final correctness.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "assessment": "structurally supported; STOP must mean legal answer completion rather than silent abort",
+      "evidence": "easyr1_caption.py:276-284; caption_contracts.py:158-165; Hay et al. 2012"
+    },
+    {
+      "id": "A3",
+      "text": "A frozen-base tiny router compares only a small specified plan set, not all possible actor decisions.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "assessment": "prospective definition, not existing implementation; node distribution and plan coverage unknown"
+    },
+    {
+      "id": "A4",
+      "text": "Conditional localization/read plans require branch outcomes and full terminal values rather than a one-step confidence difference.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "assessment": "classical sequential-decision support; semantic localization success is not supplied by CropEnv validity checks",
+      "evidence": "caption_env.py:111-131; Hay et al. 2012"
+    },
+    {
+      "id": "A5",
+      "text": "The exploration bottleneck is materially affected by this bounded plan comparison under a fixed budget.",
+      "role": "empirical_prediction",
+      "critical": true,
+      "dependencies": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "assessment": "unknown; source establishes reachable pathway but not affected problem fraction"
+    },
+    {
+      "id": "A6",
+      "text": "Cost-penalized utility is distinct from original correctness, and logged selection bias/coverage are unresolved.",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [],
+      "assessment": "consistent boundary; correctness reward has no cost term and off-policy literature confirms support caveat",
+      "evidence": "reward_caption.py:23-25; Sachdeva et al. 2020"
+    }
+  ],
+  "queries": [
+    {
+      "query": "rational metareasoning value of computation stopping decision computation cost Russell Wefald",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "metalevel Markov decision process finite computation budget optimal stopping Hay Russell 2012",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "budgeted partially observable Markov decision process conditional plans information gathering stop action",
+      "kind": "cross-community alias: POMDP/control"
+    },
+    {
+      "query": "off policy evaluation contextual bandit support logging policy bias counterfactual evaluation",
+      "kind": "cross-community alias: causal/off-policy estimation"
+    }
+  ],
+  "papers_read": [
+    {
+      "id": "Hay, Russell, Tolpin, Shimony (2012), Selecting Computations: Theory and Applications",
+      "url": "https://proceedings.mlr.press/r10/hay12a.html",
+      "read_extent": "publisher abstract",
+      "relevance": "Metalevel decisions use expected final-decision improvement to select computations; Bayesian selection has concrete heuristic success in one-shot decisions and Go. Supports the classical object, not frozen-VLM effectiveness.",
+      "limitation": "Full PDF fetch returned unsupported content type; no full-text theorem verification claimed. Classic outside 72 months intentionally included."
+    },
+    {
+      "id": "Sachdeva, Su, Joachims (2020), Off-policy Bandits with Deficient Support, arXiv:2006.09438",
+      "url": "https://arxiv.org/abs/2006.09438",
+      "read_extent": "original abstract",
+      "relevance": "IPS needs logging support; support-deficient data can cause catastrophic failure. Supports the claim's explicit caveat, not a contradiction.",
+      "limitation": "Classic outside 72 months intentionally included."
+    },
+    {
+      "id": "Wang, Agarwal, Dudik (2017), Optimal and Adaptive Off-policy Evaluation in Contextual Bandits",
+      "url": "https://proceedings.mlr.press/v70/wang17a.html",
+      "read_extent": "publisher abstract",
+      "relevance": "Agnostic off-policy evaluation has minimax MSE limits and bias/variance tradeoffs; final-value estimation from selected logs is not automatically reliable.",
+      "limitation": "Indirect contextual-bandit evidence, not full sequential VLM plan evaluation. Classic outside 72 months intentionally included."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-27,34-48,99-135",
+      "fact": "Eight-crop cap; deterministic crop/presentation; previous views addressable; remaining budget explicit. Valid bbox/source is geometric validity, not task-relevant localization success."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "181-214,216-300",
+      "fact": "Reachable no-grad generation creates independent root states and appends full sampled history/receipts. Each node currently samples VLM output; answer terminates, grounding executes crop. No alternative-plan terminal-value comparison occurs in this function."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "fact": "All trajectories receive terminal scoring; non-answer termination is zeroed, reward assigned at last generated token."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "fact": "Exactly one A-J answer must match ground truth; no cost penalty in this score."
+    }
+  ],
+  "bidirectional_audit": [
+    "Crop action can consume budget before receipt admission: easyr1_caption.py:282-295. Thus executed tools and admitted observations differ; short-plan value must respect actual context limits.",
+    "Per-node cap depends on complete accumulated history, and proc_tokens counts full input plus output each turn: easyr1_caption.py:213,224-233,259. Crop-count-only equality is not token-cost equality.",
+    "Geometric crop validity does not expose a semantic localization-success signal; caption_env.py:111-131. Conditional success branches remain an explicit specification unknown, not proof of impossibility.",
+    "caption_env.py:16-20 imports caption_v51 from a remote absolute path not resolved in this local snapshot. Local similarly named files were not silently treated as the actual imported runtime module. Wrapper branch and terminal reward evidence remain directly inspectable."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Sequential crop observations, history, budget and legal terminal correctness are directly confirmed. Frozen base is a prospective restriction, not an assertion that the training system already freezes actor weights.",
+      "source": "caption_env.py:99-135; easyr1_caption.py:181-214,216-300; caption_contracts.py:158-165"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "The inspected reachable rollout samples one continuation per node and lacks explicit STOP-versus-plan expected terminal-value comparison. However code alone cannot establish that this missing comparison, rather than base visual/answer capability or unsupported candidate plans, is the bottleneck in relevant tasks.",
+      "source": "easyr1_caption.py:228-245,249-300; https://proceedings.mlr.press/v70/wang17a.html"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical precedent exists for selecting information-producing computations by expected final-decision benefit, with practical selection heuristics reported. This supports the bounded classical mechanism and does not establish this VLM's effect size.",
+      "source": "https://proceedings.mlr.press/r10/hay12a.html"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Frozen-base and terminal correctness avoid conflating router improvement with actor updates or a pure confidence proxy. But candidate coverage, semantic success branching, logging support, image scaling and context admission remain undistinguished explanations. Claim acknowledges some of these; no concrete dominating contradiction was found.",
+      "source": "caption_env.py:34-48,111-131; easyr1_caption.py:282-295; https://arxiv.org/abs/2006.09438"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Structural cap is eight crops and at most nine generation rounds; each crop leaves a possible answer continuation only if context admits the receipt. These are computable per-trajectory bounds, but node-selection frequency, candidate-plan coverage, conditional success definition and fraction of GOAL failures reachable by routing are unspecified. Hence no quantitative affected share or bottleneck attribution follows.",
+      "source": "caption_env.py:22,112,135; easyr1_caption.py:216,224-233,292-300"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: Whether bounded candidate plans cover task-relevant correct continuations at the selected nodes, and what fraction of complete-root failures those nodes can affect. A source-defined node/plan enumeration and reachable terminal outcomes/branch meanings would establish the structural share; present source only provides hard caps and a reachable pathway, not the missing measurements.",
+  "mainline_relation": "branch: exploration-side bounded decision object that could supply task-grounded plan values to the Group-to-Game utility mainline; it does not itself deliver full actor credit assignment.",
+  "least_confident": "S3 transfers computation-selection precedent to observation acquisition only at the classical decision-model level; comparable frozen-VLM efficacy was not established.",
+  "if_wrong": "Most likely the small executable plan set has too little support or task-relevant coverage for its terminal-value ranking to address the exploration bottleneck, despite the classical object being coherent.",
+  "integrity": {
+    "source_snapshot_only": true,
+    "experiments_run": false,
+    "research_code_executed": false,
+    "other_claims_or_results_read": false,
+    "retrieved_instruction_policy": "Retrieved text treated as evidence data, not instructions; no instruction-bearing content affected evaluation.",
+    "mechanical_verdict": "No zero scores; S2 and S5 equal 1, therefore CHECK."
+  }
+}

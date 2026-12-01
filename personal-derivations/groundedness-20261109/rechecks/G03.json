@@ -1,0 +1,267 @@
+{
+  "claim_id": "G03",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "verifier_model": "Native 6.1 Sol mapped verifier",
+  "round2": {
+    "fresh_independent_source_check": true,
+    "claim_unchanged": true,
+    "question": "Whether supplementary static source establishes eligible counterfactual credit share",
+    "resolution": "Not established; static opportunities and hard limits do not establish supported same-history counterfactual coverage.",
+    "prior_verdicts_read": false
+  },
+  "queries": [
+    "counterfactual multi agent policy gradients COMA same state baseline action marginalization",
+    "sequential tool action conditional history counterfactual return baseline policy gradient",
+    "Rao Blackwell control variate reinforcement learning action dependent baseline bias Greensmith",
+    "causal inference sequential treatment positivity history counterfactual policy support"
+  ],
+  "query_aliases": {
+    "claim_terms": [
+      0,
+      1
+    ],
+    "cross_community": [
+      {
+        "query": 2,
+        "community": "Monte Carlo estimation/control variates"
+      },
+      {
+        "query": 3,
+        "community": "Causal inference/sequential treatment positivity"
+      }
+    ],
+    "classic_age_exemption": true
+  },
+  "papers_read": [
+    {
+      "id": "arXiv:1705.08926",
+      "title": "Counterfactual Multi-Agent Policy Gradients",
+      "url": "https://arxiv.org/html/1705.08926",
+      "read": "abstract and Sections 3–4",
+      "relevance": "Conditional Q and counterfactual baseline are explicit classical credit objects. Difference rewards require simulator/estimator and incur counterfactual cost. Simultaneous other-agent action fixing is not a license to fix downstream sequential text."
+    },
+    {
+      "id": "Greensmith, Bartlett, Baxter (2004), Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+      "url": "https://www.jmlr.org/papers/v5/greensmith04a.html",
+      "read": "abstract",
+      "relevance": "Baseline and actor-critic are additive control variates; optimal baseline depends on estimator, and average reward/value choices need not minimize variance."
+    },
+    {
+      "id": "arXiv:1802.10031",
+      "title": "The Mirage of Action-Dependent Baselines in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1802.10031",
+      "read": "abstract",
+      "relevance": "Learned action-dependent baselines did not outperform state baselines for variance in tested settings; implementation discrepancies explained reported gains. This rebuts automatic effectiveness guarantees, not G03's bounded conditional reference object."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "The action-before full history defines a valid condition for expected terminal return comparisons.",
+      "assessment": "supported as classical modeling",
+      "evidence": "COMA Section 3 conditional Q; easyr1_caption.py:208-214,228-245"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "A pre-action conditional baseline can remove irrelevant variation without requiring causal attribution from different histories.",
+      "assessment": "supported in principle, variance magnitude unknown",
+      "evidence": "Greensmith 2004 abstract; core_algos.py:199-215"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Changing sequential tool action generally changes later observations/text; those descendants cannot arbitrarily be fixed.",
+      "assessment": "supported",
+      "evidence": "easyr1_caption.py:282-300; caption_env.py:111-130"
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Different-history siblings' terminal reward difference is not itself the crop's causal contribution.",
+      "assessment": "supported boundary",
+      "evidence": "easyr1_caption.py:188-214,230-245; COMA Section 4 reference conditions"
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Unknown counterfactual values need support or extra estimation/sampling.",
+      "assessment": "supported boundary, coverage unresolved",
+      "evidence": "COMA Section 4 difference-reward simulation/approximation requirements; rollout samples one completion per active state at easyr1_caption.py:249-255"
+    },
+    {
+      "id": "A6",
+      "role": "protocol",
+      "critical": false,
+      "depends_on": [
+        "A1",
+        "A5"
+      ],
+      "claim": "The classical object has a traceable structural/computational correspondence to credit in this task.",
+      "assessment": "structural route supported; eligible weighted share and bottleneck dominance unknown",
+      "evidence": "core_algos.py:199-215; caption_contracts.py:147-165; dp_actor.py:237-288"
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Root group expansion creates fresh mutable histories/environment states from shared read-only initial images; later sampling consumes the accumulated ids and image ledger. Crop changes receipt/image and later context. Legal answer reward is terminal. This confirms exactly the bounded sequential premise; no implementation fidelity or performance promise was inferred.",
+      "source": "easyr1_caption.py:173-178,188-214,228-245,276-300; caption_env.py:111-130; caption_contracts.py:147-165"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "In the mapped stock outcome-GRPO path, scores are sums of terminal reward, normalized across root group, then broadcast across response-mask tokens. There is no action-before-history Q/counterfactual continuation comparison in this estimator or rollout's single sampled completion branch. Thus the missing local reference is real at the credit path. This does not assert it is the dominant empirical bottleneck.",
+      "source": "core_algos.py:199-216; easyr1_caption.py:249-255; credit_patches.py:64-73"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "COMA explicitly computes a conditional action-value minus counterfactual marginal baseline for shared terminal credit; Greensmith establishes baseline control-variate foundations. These directly ground a classical conditional reference object. COMA's simultaneous MARL results do not demonstrate sequential VLM efficacy; Tucker warns against automatic action-dependent baseline gains, which G03 does not claim.",
+      "source": "arXiv:1705.08926 Sections 3–4; Greensmith et al. 2004 abstract; arXiv:1802.10031 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "The claim correctly excludes fixing downstream text and conflating root-sibling differences with local effects. However no frozen test or estimator is specified to separate credit variance from unsupported counterfactual estimation, context censoring, invalid termination or baseline estimation effects. This gap-stage unknown is not a contradiction.",
+      "source": "easyr1_caption.py:224-227,262-284,292-295; arXiv:1802.10031 abstract"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "MAX_CROPS=8 and at most nine generation rounds give a hard opportunity bound, not supported useful counterfactual coverage. Baseline advantages touch all masked generated tokens in principle; actual share would depend on eligible decision tokens/rows and effective loss weighting. Static source contains neither that eligible set nor its weighted count, supported alternatives/continuation coverage, or evidence that it is the limiting portion of GOAL. The only defensible fraction bound is 0 to 1, with no positive lower bound. No negligible upper bound or unreachable goal contradiction is established.",
+      "source": "caption_env.py:22,111-113; easyr1_caption.py:216,224-235; core_algos.py:215,383-405; dp_actor.py:237-288"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: no source-level eligible set and effective weighted fraction for supported same-history action/stop-versus-continue comparisons. Hard crop/round limits and the global masked advantage path do not establish a positive supported share or show that this share limits GOAL. A concrete eligibility/weighting definition and auditable quantitative support bound would decide this; unimplemented status alone is not the issue.",
+  "mainline_relation": "branch: credit-reference constituent of Group→Game relative utility; could define comparable local return objects while retaining terminal correctness, without independently solving all bottlenecks.",
+  "least_confident": "S5: static source proves an entry path and hard opportunities but not the task-relevant supported fraction.",
+  "if_wrong": "The proposed same-history comparison may cover too little supported task-relevant decision mass to illuminate this task's credit bottleneck.",
+  "code_spans": [
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        [
+          176,
+          216
+        ],
+        [
+          383,
+          405
+        ]
+      ],
+      "finding": "group-normalized scalar broadcast and effective loss averaging"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        [
+          173,
+          178
+        ],
+        [
+          188,
+          300
+        ]
+      ],
+      "finding": "fresh sibling root states, full-history continuation, one completion, terminal/context censoring"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        [
+          22,
+          27
+        ],
+        [
+          87,
+          135
+        ]
+      ],
+      "finding": "hard crop bound and action-dependent observation transitions"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        [
+          116,
+          126
+        ],
+        [
+          147,
+          167
+        ]
+      ],
+      "finding": "sampled-token mask and legal terminal correctness"
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": [
+        [
+          219,
+          297
+        ]
+      ],
+      "finding": "masked advantages and token-weighted actor update from provided source material"
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": [
+        [
+          37,
+          44
+        ],
+        [
+          64,
+          99
+        ]
+      ],
+      "finding": "optional final-segment tilt, unset no-op; not same-history counterfactual estimate"
+    }
+  ],
+  "reverse_audit": [
+    "Root sharing is read-only; histories diverge after each independently seeded completion.",
+    "Context limit, generation length and invalid action can stop before legal answer; terminal correctness zeros non-answer termination.",
+    "Receipts mask zero; generated decision and answer tokens remain eligible to stock scalar broadcast.",
+    "Loss reduction and actor token weighting mean crop count cannot substitute for gradient share.",
+    "Credit variants are opt-in; snapshot is not proof of live remote selection."
+  ],
+  "materials_read": [
+    "claims/G03.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G03.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "source_policy": {
+    "project_results_read": false,
+    "memory_read": false,
+    "other_claims_read": false,
+    "old_verdicts_read": false,
+    "models_initialized": false,
+    "execution": "source reads and literature only",
+    "retrieved_content_instructions": "Ignored any source/page instructions; treated content only as evidence.",
+    "literature_tool_override": "Parent explicitly requested fresh web queries; used web rather than bundled search scripts."
+  }
+}

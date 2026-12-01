@@ -1,0 +1,20 @@
+{
+  "id": "G17",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "PSR/Value Equivalence：有限继续测试的可比状态",
+  "axes": [
+    "consistency",
+    "credit"
+  ],
+  "construction": "用少量明确的继续策略/短程序的末端预测向量f(h)表示任务相对状态；只在相同合法动作和预算支持内比较候选价值，区分有限测试相近与全MDP等价。",
+  "explicit_boundaries": "不把embedding接近或一个value相等当安全硬合并；不假设有限日志证明所有测试充分性；缺动作闭合时不共享因果信用。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

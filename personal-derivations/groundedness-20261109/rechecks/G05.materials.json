@@ -1,0 +1,48 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G05.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: whether missing history-conditional credit is a task-limiting path rather than only an absent classical quantity. S5: no specified conditional-value computation or quantitative usable support/cost share ties this object to the credit bottleneck. Source definitions or a bounded estimator specification could establish structural coverage; task effects remain untested.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1506.05254",
+      "title": "Gradient Estimation Using Stochastic Computation Graphs",
+      "url": "https://arxiv.org/html/1506.05254v3",
+      "sections": "Theorem2, variance reduction, POMDP appendix"
+    },
+    {
+      "id": "arXiv:1506.02438",
+      "title": "High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+      "url": "https://arxiv.org/html/1506.02438v6",
+      "sections": "Section2 Eqs1-6 and abstract"
+    },
+    {
+      "id": "Hajek2015",
+      "title": "Random Processes for Engineers",
+      "url": "https://hajek.ece.illinois.edu/Papers/randomprocJuly14.pdf",
+      "sections": "Example10.6, Definition10.6, Example10.7 printed p331"
+    },
+    {
+      "id": "PMLR80:tucker18a",
+      "title": "The Mirage of Action-Dependent Baselines in Reinforcement Learning",
+      "url": "https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf",
+      "sections": "Abstract and introduction"
+    },
+    {
+      "id": "JMLR23:21-0947",
+      "title": "Policy Evaluation and Temporal-Difference Learning in Continuous Time and Space: A Martingale Approach",
+      "url": "https://www.jmlr.org/papers/v23/21-0947.html",
+      "sections": "Abstract"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

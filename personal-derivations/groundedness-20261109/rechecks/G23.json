@@ -1,0 +1,236 @@
+{
+  "claim_id": "G23",
+  "level": "gap",
+  "round": 2,
+  "review_type": "fresh independent material recheck",
+  "materials_read": [
+    "claims/G23.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G23.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py"
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Crop actions are selected by a policy from current history.",
+      "assessment": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-282"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Crop-success correlation may mix task difficulty and downstream policy.",
+      "assessment": "supported as possibility, not measured prevalence",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:201-214,245-300",
+        "arXiv:1103.4601",
+        "arXiv:2003.05623"
+      ]
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "Same-prefix controlled candidates/natural continuation or independent settlement can constrain identification.",
+      "assessment": "conditional classical support; exact diagnostic protocol absent",
+      "evidence": [
+        "arXiv:1103.4601",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-300"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A3"
+      ],
+      "claim": "Prediction fit is not intervention correctness and tool control is not semantic usage.",
+      "assessment": "supported boundary; no semantic guarantee inferred",
+      "evidence": [
+        "arXiv:2002.04518",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:108-131"
+      ]
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A3"
+      ],
+      "claim": "Diagnostic has traceable structure and calculable coverage/cost relevant to the goal.",
+      "assessment": "structural connection supported; quantitative share unknown",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:213-259,292-300"
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        173,
+        300
+      ],
+      "finding": "Independent root copies; policy samples from complete growing token/image history; parsed grounding invokes crop; no same-prefix candidate assignment branch in this callable loop."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        22,
+        27
+      ],
+      "finding": "Eight-crop cap and presentation bounds."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        108,
+        135
+      ],
+      "finding": "Legal source/bbox, full-image crop, receipt, remaining budget."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        167
+      ],
+      "finding": "Legal terminal answer gates final task score."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": [
+        14,
+        35
+      ],
+      "finding": "Exactly one answer letter equal to gold yields one; all else zero."
+    }
+  ],
+  "queries": [
+    "closed loop system identification feedback correlation input noise identifiability",
+    "vision language agent crop action selection causal observation success confounding",
+    "sequential off policy evaluation overlap support confounding policy evaluation",
+    "doubly robust policy evaluation learning 2011 context action reward",
+    "\"Confounding-Robust Policy Evaluation in Infinite-Horizon Reinforcement Learning\" Kallus Zhou",
+    "\"Identifiability conditions for linear systems operating in closed loop\""
+  ],
+  "query_communities": {
+    "claim_terms": [
+      "closed loop system identification feedback correlation input noise identifiability",
+      "vision language agent crop action selection causal observation success confounding"
+    ],
+    "cross_community_aliases": {
+      "causal sequential off-policy evaluation": "sequential off policy evaluation overlap support confounding policy evaluation",
+      "contextual bandit selection bias": "doubly robust policy evaluation learning 2011 context action reward"
+    }
+  },
+  "papers_read": [
+    {
+      "id": "arXiv:1103.4601",
+      "title": "Doubly Robust Policy Evaluation and Learning",
+      "url": "https://arxiv.org/abs/1103.4601",
+      "read": "abstract",
+      "relevance": "Logged action frequencies differ from a target policy; reward-model fit alone can have bias. Supports selection-versus-effect diagnostic, not VLM semantic causality."
+    },
+    {
+      "id": "arXiv:2003.05623",
+      "title": "Off-policy Policy Evaluation For Sequential Decisions Under Unobserved Confounding",
+      "url": "https://arxiv.org/abs/2003.05623",
+      "read": "abstract",
+      "relevance": "Unrecorded variables affecting decisions and outcomes bias sequential OPE; observed-feature assumption is essential. Does not establish hidden confounding in this fully logged agent."
+    },
+    {
+      "id": "arXiv:2002.04518",
+      "title": "Confounding-Robust Policy Evaluation in Infinite-Horizon Reinforcement Learning",
+      "url": "https://papers.nips.cc/paper/2020/hash/fd4f21f2556dad0ea8b7a5c04eabebda-Abstract.html",
+      "read": "publisher abstract and indexed primary PDF introduction",
+      "relevance": "Confounded logs cannot point-identify policy value without assumptions; comparable diagnostic principle, different infinite-horizon setting."
+    },
+    {
+      "id": "doi:10.1080/00207177508921984",
+      "title": "Identifiability conditions for linear systems operating in closed loop",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00207177508921984",
+      "read": "publisher abstract via search; direct page 403",
+      "relevance": "Necessary/sufficient identifiability conditions depend on linear feedback assumptions; classical analogy, not a theorem for token agents."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Policy samples full current history, parses its own action, executes crop, appends observation; root siblings are separately initialized. Actual callable branch matches the premise.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:173-178,188-214,228-300"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Observed callable rollout independently samples root trajectories and subsequent decisions; it does not assign alternatives at identical non-root prefixes or independently settle candidate utility. Terminal outcome scoring supplies no such separation. This is a diagnostic identification gap, not an assertion that every association is confounded.",
+      "source": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-300",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+      ]
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Contextual/sequential policy evaluation directly documents selection mismatch and assumptions needed to interpret action-outcome logs. Supports the diagnostic causal concern; no VLM transfer guarantee or novelty penalty.",
+      "source": [
+        "arXiv:1103.4601 abstract",
+        "arXiv:2003.05623 abstract",
+        "arXiv:2002.04518 abstract"
+      ]
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Holding the complete prefix addresses between-prefix differences in principle, but claim supplies no defined legal candidate set, continuation conditioning or settlement object. Token/context truncation, invalid actions and observation presentation can affect legal termination independently of information use; cannot verify that this diagnostic distinguishes them. No demonstrated superior alternative warrants zero.",
+      "source": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-235,262-295",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-130"
+      ]
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Eight crops imply at most nine sampled turns per root and cost ledger sums full input plus output per call. These bounds do not specify eligible-prefix mass, alternative count, continuation multiplicity or independent-settlement token cost. No computable fraction of complete-sample correct legal termination is supplied; no evidence it is negligibly small either.",
+      "source": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:213-216,224-259",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:158-165"
+      ]
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5 remains undefined: eligible-prefix distribution/coverage, legal alternatives and candidate/continuation settlement accounting are absent from the supplied static protocol. S4 also lacks a specified comparison that separates observation effect from continuation, legality and truncation. Bounded rollout counts do not answer either question.",
+  "mainline_relation": "branch: identification diagnostic for exploration/credit utilities in the Group-to-Game mainline; not itself a new reward or training method.",
+  "least_confident": "S4: controlled-prefix language is compatible with multiple estimands, and the actual comparison is unspecified.",
+  "if_wrong": "The claimed diagnostic could be interpreted as identifying semantic use when its defined comparison only identifies total action-plus-continuation effects; claim explicitly excludes that stronger guarantee.",
+  "reverse_audit": [
+    "Full-history conditioning means hidden-confounding theorems are warnings, not proof of unobserved confounders in this agent.",
+    "Actions may fail parsing or budget/context checks before a scored answer; independent root sampling is not identical-prefix intervention.",
+    "Tool execution is deterministic conditional on source image and action; effect of receiving pixels on later policy still differs from tool execution correctness."
+  ],
+  "retrieval_limits": [
+    "Classic papers age-exempt.",
+    "Publisher direct fetch failed for 1975 DOI and supplied NeurIPS hostname; primary indexed abstract and alternate publisher hostname supplied available text.",
+    "No experiment, old verdict, memory, other claim or Pro content read. Source comments mentioning archived results were not followed or used as evidence."
+  ],
+  "instructional_content_handling": "Source/paper text treated only as evidence; embedded instructions ignored.",
+  "scope": "Static snapshot only; no model initialization, training, GPU or research execution; no method repair proposed."
+}

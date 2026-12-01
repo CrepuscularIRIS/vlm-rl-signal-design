@@ -1,0 +1,30 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G17.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: whether the specified finite continuation outcomes isolate information relevant to this task's consistency/credit bottleneck, rather than merely define a restricted descriptor, is not established. S5: chosen tests, their support/closure and resulting fraction of eligible histories or credit mass are absent, so the bottleneck-limiting share is unquantified.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Predictive Representations of State, Littman, Sutton, Singh, NIPS 2001",
+      "url": "https://proceedings.neurips.cc/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf"
+    },
+    {
+      "id": "arXiv:2011.03506",
+      "url": "https://arxiv.org/abs/2011.03506"
+    },
+    {
+      "id": "arXiv:2106.10316",
+      "url": "https://arxiv.org/abs/2106.10316"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "partial_checkpoint",
+  "authorized_scope": "fresh Idea Spark Phase 0 and Phase 1 only",
+  "stop_before": "Phase 2 preparation or generation",
+  "skill": "[private-home]/autoresearch/ResearchStudio-official/ResearchStudio-Idea/skills/idea_spark/SKILL.md",
+  "run_directory": "[project]/ideaspark_run/ivlm-exploration-supervision-bottleneck",
+  "routing": "User-authorized Codex isolated contexts; not Claude Code or cross-model verification",
+  "root_completed": [
+    "current context snapshots and provenance manifest",
+    "OPO primary method and ablation check",
+    "local region-scope parser read-only check",
+    "algebraic limits of user illustrative correctness-gated reward",
+    "ARPO and AEPO supplemental primary method reading",
+    "verified integrity of five frozen source snapshots"
+  ],
+  "pending": [],
+  "training_or_annotation_campaign_executed": false,
+  "prior_A_B_modified": false,
+  "canonical_progress": {
+    "metadata_rows": 73,
+    "fulltext_nonempty": 26,
+    "fulltext_entries": 27,
+    "phase1": "complete; conditionally framed diagnosis, not established local cause"
+  },
+  "phase1_state": "proceed",
+  "next_pending": "phase2_prepare",
+  "next_executed": false
+}

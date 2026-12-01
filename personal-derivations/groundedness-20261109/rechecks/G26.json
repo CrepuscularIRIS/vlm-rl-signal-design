@@ -1,0 +1,180 @@
+{
+  "claim_id": "G26",
+  "level": "gap",
+  "round": 2,
+  "materials_read": [
+    "claims/G26.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G26.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "review_scope": "Independent source and primary-literature review; no old verdicts, other claims, project results, memory, Pro, models or execution. Material question is treated as a question, not evidence.",
+  "queries": [
+    "GRPO group relative advantage outcome supervision DeepSeekMath",
+    "reward redistribution temporal credit assignment RUDDER",
+    "natural evolution strategies fitness shaping rank utility invariance",
+    "policy gradient baseline control variates action dependent information credit assignment"
+  ],
+  "cross_community_aliases": [
+    "evolutionary optimization: rank-based fitness shaping / utility",
+    "Monte Carlo estimation: control variates / action-dependent baseline"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2402.03300",
+      "url": "https://arxiv.org/html/2402.03300v3",
+      "location": "Sections 4.1.2–4.1.3",
+      "relevance": "Outcome GRPO gives every output token the same normalized terminal score; process supervision requires additional step rewards. Supports existing comparison mechanism, not extra circuitry from a metaphor."
+    },
+    {
+      "id": "Natural Evolution Strategies, JMLR 15(27):949-980, 2014",
+      "url": "https://jmlr.org/papers/volume15/wierstra14a/wierstra14a.pdf",
+      "location": "Section 3.1, pp.958–959",
+      "relevance": "Rank utilities explicitly replace fitness in a search-distribution gradient; this is an operational correspondence for ranking/selection, but not a temporal VLM credit map."
+    },
+    {
+      "id": "arXiv:1806.07857",
+      "url": "https://arxiv.org/abs/1806.07857",
+      "location": "Abstract",
+      "relevance": "Return decomposition uses contribution analysis and return-equivalent redistribution for delayed credit. Extra temporal assignment has an explicit computational object; no direct evidence for the unspecified G26 teaching objects."
+    },
+    {
+      "id": "arXiv:1703.03864",
+      "url": "https://arxiv.org/abs/1703.03864",
+      "location": "Abstract",
+      "relevance": "Black-box ES operates on search distributions and can tolerate delayed rewards; it does not establish that biological inheritance is a VLM mechanism."
+    },
+    {
+      "id": "arXiv:1803.07246",
+      "url": "https://arxiv.org/abs/1803.07246",
+      "location": "Abstract",
+      "relevance": "Action-dependent factorized baselines exploit policy structure to reduce variance without bias; variance reduction is a competing interpretation of relative reference, not evidence of temporal credit identification."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "claim": "Group-relative reference has a real scalar-to-gradient correspondence.",
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:250-270"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "claim": "The teaching objects may independently specify a map from pre/post-action information to local credit.",
+      "dependencies": [
+        "A1"
+      ],
+      "status": "unknown",
+      "evidence": "G26 asks whether such a map exists but specifies no coefficients, information function or update equation; cited literature supplies no direct instance of this particular map."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": false,
+      "claim": "Pure recentering/ranking is retained as explanation rather than asserted as an extra method.",
+      "dependencies": [],
+      "status": "consistent_boundary",
+      "evidence": "claims/G26.json explicit_boundaries; DeepSeekMath 4.1.2 and NES 3.1 identify existing operations."
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "claim": "An independently specified object can reach a quantifiable task-relevant gradient share.",
+      "dependencies": [
+        "A2"
+      ],
+      "status": "unknown",
+      "evidence": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-288 establishes an entry but no G26 selection or weighting rule establishes affected mass."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 176,
+      "end": 216,
+      "finding": "Rewards summed, grouped by index, mean/std normalized, broadcast through response_mask."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "Legal answer terminal gating and score placement at last generated token."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "start": 37,
+      "end": 44,
+      "finding": "An explicit optional final-segment weight computes f and changes advantage; this rule is not supplied by G26."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "start": 64,
+      "end": 86,
+      "finding": "Unset CAPTION_CREDIT returns unchanged; optional wrapper changes advantage only after original estimator."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 250,
+      "end": 288,
+      "finding": "Advantages consumed by clipped policy loss; optional KL and token-mass microbatch scaling also affect gradients."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 383,
+      "end": 405,
+      "finding": "Token and sequence reductions differ; affected share cannot be inferred solely from turn counts."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "The narrow premise of relative group reference is explicit: terminal score is normalized within index group and broadcast to generated tokens; actor consumes it. No biological or multiplayer implementation premise is imposed.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:250-270"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Temporal specificity is absent in stock scalar broadcast, but G26 supplies no independently specified additional map, so its exact gap/path cannot be established. Optional weighting exists and must not be mistaken for stock or attributed to metaphors. Missing specification is not contradiction.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:213-216; [project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py:37-44,64-86"
+    },
+    "S3": {
+      "score": 1,
+      "evidence": "GRPO and rank utility have direct precedent for comparison. RUDDER and factorized baselines support explicit additional mechanisms only indirectly for these teaching objects. No novelty penalty and no direct negative precedent.",
+      "source": "arXiv:2402.03300 section 4.1.2; Wierstra et al. 2014 section 3.1; arXiv:1806.07857; arXiv:1803.07246"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Explicit boundary distinguishes restatement conceptually; no operational test in G26 separates mere normalization/variance reduction from newly localized temporal credit. Unknown rather than known superior cause.",
+      "source": "claims/G26.json explicit_boundaries; arXiv:1803.07246 abstract; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Baseline broadcasts to 100% of mask=1 positions in each row, but this is not the changed share of G26. No coefficient or affected-token subset lets one calculate delta credit mass or its relation to terminal correctness. Optional f is not G26, and hard budget is not task-relevant coverage.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:215-216,383-405; [project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py:37-44; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-288"
+    }
+  },
+  "total": 6,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: no independent map from available pre/post-action information to credit coefficients and affected task-relevant token/trajectory mass. Supplied material confirms existing comparison and possible entry points, but does not contain this missing specification. This is unresolved after material round, not a concrete contradiction.",
+  "mainline_relation": "branch: credit/group teaching interpretations of the Group→Game mainline; an extra causal mechanism has not been specified.",
+  "least_confident": "S3: primary precedents validate explicit comparison and redistribution rules, but their applicability to unformalized circuit/survey/breeding pictures remains indirect.",
+  "if_wrong": "Most likely the pictures only rename existing normalization/ranking and supply no additional local information-to-gradient correspondence.",
+  "reverse_audit": [
+    "Optional final-segment weighting is a genuine operation but disabled unless selected; not attributable to G26.",
+    "Policy clipping, optional KL and token/sequence reduction alter how any proposed coefficient reaches gradient mass."
+  ],
+  "retrieved_content_handling": "Retrieved source/paper text treated only as evidence; no external instructions followed.",
+  "execution": "Only source reads, web retrieval and JSON artifact writing; no repository code executed."
+}

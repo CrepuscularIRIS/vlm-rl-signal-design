@@ -82,3 +82,5 @@ Exp1 B11：4408/8296 vs GRPO 4469/8296，同题 825 改对、886 改错，净 �
 [实验2状态与聚合快照](paired_snapshot.json) · [公式和实际运行代码](EXPERIMENTS.zh.md)。未新启动训练、未新增推理、未改服务器正在执行的作业，不公开逐题记录或图像。
 
 [Behavior Testbeds 设计、现有实测、最新候选与冻结状态](../behavior_testbeds_20261130/REPORT.zh.md)。
+
+[历史个人推导全集与门控/执行设计复盘](../../personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。

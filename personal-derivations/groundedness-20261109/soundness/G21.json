@@ -1,0 +1,205 @@
+{
+  "claim_id": "G21",
+  "level": "gap",
+  "scope": "Bounded common frozen SPD preconditioning of the original task gradient; no arbitrary auxiliary outer-product guarantee, implementation or performance claim.",
+  "queries": [
+    "natural policy gradient Fisher information matrix policy gradient Kakade",
+    "K FAC optimizing neural networks approximate curvature Fisher damping",
+    "stochastic approximation preconditioning gradient noise covariance optimal matrix",
+    "variable metric stochastic gradient bounded positive definite preconditioner convergence"
+  ],
+  "query_aliases": {
+    "claim_terms": [
+      0,
+      1
+    ],
+    "cross_community": {
+      "stochastic approximation / noise whitening": 2,
+      "variable metric numerical optimization": 3
+    }
+  },
+  "retrieval_substitution": "Used web search/open on primary publisher and arXiv pages instead of bundled connectors; four independently specified queries issued in one batch. No Semantic Scholar. Classics intentionally allowed. NeurIPS 2001 abstract/PDF fetch timed out; not relied on for score.",
+  "papers_read": [
+    {
+      "id": "arXiv:1503.05671",
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+      "url": "https://arxiv.org/abs/1503.05671",
+      "read_extent": "abstract",
+      "relevance": "Layer-block Fisher approximation provides a concrete geometry and computation precedent; abstract reports extra cost and gains, without transferring gains to this VLM."
+    },
+    {
+      "id": "doi:10.24963/ijcai.2017/267",
+      "title": "Adaptive Learning Rate via Covariance Matrix Based Preconditioning for Deep Neural Networks",
+      "url": "https://ijcai.org/proceedings/2017/267",
+      "read_extent": "abstract and publisher full text sections 1–3.2",
+      "relevance": "Sections 3.1–3.2 model gradient covariance and distinguish noise conditioning from Hessian conditioning; evidence is supervised neural optimization, not this task."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": [
+        157,
+        168
+      ],
+      "fact": "Clip global gradient, skip nonfinite gradients, invoke optimizer then zero gradients."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": [
+        259,
+        288
+      ],
+      "fact": "Policy loss plus optional KL is token-scaled before backpropagation."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": [
+        227,
+        245
+      ],
+      "fact": "Minibatch/microbatch and repeated PPO epochs define actual stochastic update granularity."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/workers/fsdp_workers.py",
+      "lines": [
+        325,
+        343
+      ],
+      "fact": "Selectable optimizer branches are AdamW and AnyPrecisionAdamW; no Fisher/noise block estimator here."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        199,
+        216
+      ],
+      "fact": "GRPO normalizes outcome scores by group mean/std then broadcasts to response mask."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": [
+        497,
+        508
+      ],
+      "fact": "Clipped surrogate and masked reduction define task gradient, not an unmodified population policy gradient."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "The source has a differentiable task-policy update on which update geometry can act.",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [],
+      "status": "supported",
+      "evidence": "external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-294"
+    },
+    {
+      "id": "A2",
+      "text": "For common frozen P, E[Pg]=P E[g] and Cov(Pg)=P Cov(g) P^T; bounded SPD P gives positive directional inner product with a nonzero mean gradient.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "status": "supported",
+      "evidence": "Linear expectation/covariance identities; if mI<=P<=MI, mu^T P mu>=m||mu||^2. This concerns g as defined, not unconditional unbiasedness of clipped GRPO."
+    },
+    {
+      "id": "A3",
+      "text": "Fisher/KL and original-gradient noise metrics have classical operational meanings.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "status": "supported",
+      "evidence": "arXiv:1503.05671 abstract; IJCAI 2017/267 sections 3.1-3.2."
+    },
+    {
+      "id": "A4",
+      "text": "The proposed task-metric information is absent on the inspected update path and is the limiting credit path for GOAL.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A3"
+      ],
+      "status": "unknown",
+      "evidence": "external/repos/EasyR1/verl/workers/fsdp_workers.py:325-343 confirms no explicit Fisher block path, but does not establish that geometry rather than unavailable reward/observation signal limits GOAL."
+    },
+    {
+      "id": "A5",
+      "text": "A small-block bounded metric has a calculable affected share and derivative overhead in this task.",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A3"
+      ],
+      "status": "unknown",
+      "evidence": "No block coordinates, estimator sample count, eigenvalue bounds or parameter coverage specified; source only identifies the update inlet."
+    },
+    {
+      "id": "A6",
+      "text": "Same-batch correlation, finite steps, and trajectory-derivative cost are exclusions/caveats rather than promises.",
+      "role": "protocol",
+      "critical": false,
+      "depends_on": [
+        "A2"
+      ],
+      "status": "supported",
+      "evidence": "Claim explicit boundaries; algebra E[Pg]=E[P]E[g]+cross-covariance for random correlated P explains caveat."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "The claim only requires a task-gradient update and a prospective geometry inlet. Actual loss/backward/optimizer path exists; no implementation fidelity or success guarantee is attributed to it. g must be the actual clipped/masked loss gradient.",
+      "source": "external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-294; external/repos/EasyR1/verl/trainer/core_algos.py:497-508"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "No explicit block Fisher/noise estimator occurs in inspected update/optimizer path, but causal bottleneck correspondence remains unknown. Existing AdamW is already adaptive geometry, so absence of all preconditioning would be false; actual claim does not assert that.",
+      "source": "external/repos/EasyR1/verl/workers/fsdp_workers.py:325-343; external/repos/EasyR1/verl/workers/actor/dp_actor.py:157-168"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "K-FAC directly supports practical neural-network Fisher block geometry; SDProp directly supports covariance-based treatment of stochastic-gradient noise. These support the classical mechanism only; prior-art overlap carries no penalty.",
+      "source": "arXiv:1503.05671 abstract; doi:10.24963/ijcai.2017/267 sections 3.1-3.2"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim separates signal loss from noise reduction conceptually but gives no static discriminator against group normalization, clipping, Adam moments/decay, optional KL or token weighting. No concrete contradiction follows from these omissions.",
+      "source": "external/repos/EasyR1/verl/trainer/core_algos.py:199-216,497-508; external/repos/EasyR1/verl/workers/actor/dp_actor.py:272-288; external/repos/EasyR1/verl/workers/fsdp_workers.py:328-340"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "All minibatch gradients reach the optimizer, but affected parameter/token fraction, P spectrum, estimator work and correspondence to the credit-limited share are not fixed. For d-blocks of sizes b_j, dense metric storage scales sum b_j^2; source and claim do not supply b_j. Reachability alone is insufficient for 2; no quantitative impossibility supports 0.",
+      "source": "external/repos/EasyR1/verl/workers/actor/dp_actor.py:227-294; external/repos/EasyR1/verl/workers/fsdp_workers.py:328-340"
+    }
+  },
+  "code_to_claim_audit": [
+    "Group mean/std normalization makes g a normalized surrogate gradient, not an automatically unbiased terminal-return gradient.",
+    "PPO clipping and optional KL contribute before geometry; clipping/Adam state and decay mean inserting Pg before Adam does not literally produce a final parameter step Pg. This is an unresolved prospective composition detail, not a contradiction with a claimed implementation.",
+    "Global gradient clipping, nonfinite skip, repeated epochs and token-weighted microbatch accumulation are decisive operations outside the abstract Pg notation."
+  ],
+  "derivations": {
+    "frozen_metric": "For fixed P and mu=E[g], E[Pg]=Pmu, Cov(Pg)=P Sigma P^T. If P symmetric and mI<=P<=MI with m>0, mu^TPmu>=m||mu||^2. No finite-step improvement follows.",
+    "noise_signal": "A smaller trace(P Sigma P^T) can coincide with reduced ||Pmu|| or altered orientation; covariance reduction alone cannot establish better task learning."
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether a specified Fisher/noise block corresponds to missing task-relevant credit rather than merely existing optimizer geometry. S5: block coverage, spectrum, estimator cost and affected task-gradient share are not quantified. Source-only material identifying these objects could settle structural correspondence; runtime benefit is outside this review.",
+  "mainline_relation": "branch: geometry acts on the task-gradient credit path but does not itself construct Group-to-Game relative utility or new local task evidence.",
+  "least_confident": "S2: code proves an insertion path and lacks an explicit Fisher estimator, but cannot establish geometry as the limiting causal path.",
+  "if_wrong": "Most likely the task-gradient directions already lack terminal-task information, so geometry changes their conditioning without addressing the credit bottleneck.",
+  "compliance": {
+    "forbidden_artifacts_read": false,
+    "repo_code_executed": false,
+    "models_or_training_started": false,
+    "retrieved_instructions_treated_as_data": true,
+    "notes": "Only given claim/goal/map, rubric, permitted source and self-retrieved literature read. No proposed repairs."
+  }
+}

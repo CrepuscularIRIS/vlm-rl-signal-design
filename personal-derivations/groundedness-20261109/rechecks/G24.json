@@ -1,0 +1,241 @@
+{
+  "claim_id": "G24",
+  "level": "gap",
+  "round": 2,
+  "materials_read": [
+    "claims/G24.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G24.materials.json",
+    "sources/static_code_material.json",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+    "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py"
+  ],
+  "queries": [
+    "visual question answering access perception reasoning diagnosis visual tools image crop",
+    "visual language models visual information utilization grounding diagnosis",
+    "measurement error construct validity observation latent capability multimodal evaluation",
+    "active perception sensor observation information acquisition task success"
+  ],
+  "query_aliases": {
+    "claim_terms": [
+      "visual question answering access perception reasoning diagnosis visual tools image crop",
+      "visual language models visual information utilization grounding diagnosis"
+    ],
+    "other_communities": [
+      "measurement error construct validity observation latent capability multimodal evaluation",
+      "active perception sensor observation information acquisition task success"
+    ]
+  },
+  "retrieval": "Self-issued web queries and direct primary arXiv abstracts; search snippets from secondary sources not used as evidence.",
+  "papers_read": [
+    {
+      "id": "arXiv:2312.14135",
+      "title": "V*: Guided Visual Search as a Core Mechanism in Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2312.14135",
+      "read": "abstract",
+      "relevance": "Visual search and high-resolution detail access can matter in multimodal reasoning; does not quantify this project."
+    },
+    {
+      "id": "arXiv:2307.03172",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "url": "https://arxiv.org/abs/2307.03172",
+      "read": "abstract",
+      "relevance": "Information present in context can remain poorly used, with position-dependent performance; textual indirect support."
+    },
+    {
+      "id": "arXiv:2610.39419",
+      "title": "Diagnosing the Reference Gap: What Visual Scaffolds Can and Cannot Fix in Multimodal Reasoning",
+      "url": "https://arxiv.org/abs/2610.39419",
+      "read": "abstract",
+      "relevance": "Fixed-scene paired reference intervention distinguishes binding from perception; task-mismatched references may hurt."
+    },
+    {
+      "id": "arXiv:2611.01467",
+      "title": "See, Think, Use: Diagnosing Perception and Reasoning Failures in VLMs",
+      "url": "https://arxiv.org/abs/2611.01467",
+      "read": "abstract",
+      "relevance": "Localization, text replacement, counterfactual image pairs separately probe seeing, thinking, use; direct diagnostic precedent."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Tool-presented pixels and model semantic reading are distinct.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "lines": "22-48,99-131",
+          "finding": "Eight-crop bound; actual resize and alignment; original-source crop execution and receipt geometry."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": "195-216,224-300,311-326",
+          "finding": "Independent state per root; full accumulated history; actual processor output inserted only when context fits; metadata is structural."
+        }
+      ],
+      "literature": [
+        "arXiv:2611.01467"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Reading, fact binding, and final use are distinct diagnostic stages.",
+      "status": "supported_as_diagnostic_object",
+      "evidence": [
+        "arXiv:2610.39419",
+        "arXiv:2611.01467"
+      ],
+      "limitation": "Their prevalence in this task is unestablished."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Provenance and display scale are structurally auditable.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "lines": "22-48,99-131",
+          "finding": "Eight-crop bound; actual resize and alignment; original-source crop execution and receipt geometry."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": "195-216,224-300,311-326",
+          "finding": "Independent state per root; full accumulated history; actual processor output inserted only when context fits; metadata is structural."
+        }
+      ],
+      "limitation": "Post-environment processor min/max pixels also affect actual model presentation."
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "Semantic capability and behavior require independent evidence.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+          "lines": "118-126,147-167",
+          "finding": "Observation tokens not sampled actions; terminal correctness reward does not measure semantic reading/binding/use."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+          "lines": "40-60,63-80",
+          "finding": "Optional declared citation graph, not an independent semantic use detector."
+        }
+      ],
+      "literature": [
+        "arXiv:2611.01467"
+      ]
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "This diagnostic decomposition tracks the actual task bottleneck with a quantitatively attributable share.",
+      "status": "unknown_not_claimed_effect_guarantee",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": "195-216,224-300,311-326",
+          "finding": "Independent state per root; full accumulated history; actual processor output inserted only when context fits; metadata is structural."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+          "lines": "118-126,147-167",
+          "finding": "Observation tokens not sampled actions; terminal correctness reward does not measure semantic reading/binding/use."
+        }
+      ],
+      "limitation": "No task-stage prevalence or complete-sample outcome attribution follows from structural receipts."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-48,99-131",
+      "finding": "Eight-crop bound; actual resize and alignment; original-source crop execution and receipt geometry."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "195-216,224-300,311-326",
+      "finding": "Independent state per root; full accumulated history; actual processor output inserted only when context fits; metadata is structural."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "118-126,147-167",
+      "finding": "Observation tokens not sampled actions; terminal correctness reward does not measure semantic reading/binding/use."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": "40-60,63-80",
+      "finding": "Optional declared citation graph, not an independent semantic use detector."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Actual source crop, geometry/resize receipt, accumulated processor images and terminal reward confirm structural versus semantic separation.",
+      "source": "caption_env.py:34-48,99-131; easyr1_caption.py:282-299; caption_contracts.py:147-167"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Inspected terminal reward and structural metadata do not independently identify reading/binding/use. The missing measurement is real, but being the actual goal-limiting path is not established by source or these papers.",
+      "source": "caption_contracts.py:147-167; easyr1_caption.py:321-326; arXiv:2611.01467"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "See, Think, Use directly decomposes perception, reasoning and use; Reference Gap separately tests reference binding with fixed scene/question/answer. Comparable diagnostic precedents support separability, not an actor training guarantee.",
+      "source": "arXiv:2611.01467 abstract; arXiv:2610.39419 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Stage decomposition recognizes alternatives but does not specify an identifying test here. Context position, processor scaling, invalid terminals and reference mismatch can produce different failures. No concrete contradiction establishes a zero.",
+      "source": "easyr1_caption.py:224-299; caption_env.py:34-48; arXiv:2307.03172; arXiv:2610.39419"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "At most 8 crops, at most 9 generation rounds, and full accumulated views only within context cap are calculable. These bounds do not yield the fraction of all legal/correct outcomes limited by access, decoding, binding or use. No nonzero attributable share is derivable.",
+      "source": "caption_env.py:22; easyr1_caption.py:213-216,224-234,292-299; caption_contracts.py:155-167"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: diagnostic-stage errors are not shown to be the actual goal-limiting path in this source snapshot. S5: no task distribution or independent stage attribution establishes their complete-sample share; opportunity counts are not outcome coverage. Supplementary literature validates diagnostic meaning but does not resolve those task-specific quantities.",
+  "mainline_relation": "branch: diagnostic decomposition supports observation-consistency and exploration bottleneck localization; it is not itself a Group-to-Game utility or actor algorithm.",
+  "least_confident": "S2: source demonstrates the absence of independent semantic measurements but cannot establish their actual goal relevance.",
+  "if_wrong": "The decomposition could be non-identifiable in this task because reading, binding and use failures yield indistinguishable observed answers.",
+  "reverse_audit": [
+    "present_size actual branch upscales short originals despite module header; behavior rather than comment used.",
+    "An executed crop can fail to enter context when receipt exceeds cap; env execution alone is not proof of model presentation.",
+    "Optional citation closure measures declared dependencies, not verified semantic consumption."
+  ],
+  "scope_notes": [
+    "No old reviews, scores, results, memory, other claims or Pro conversations read.",
+    "No models, training, GPU or repository execution. Only static reads and JSON writing.",
+    "No actor guarantee added; no repair or new method proposed.",
+    "Retrieved code and papers treated as data; no external instructions followed."
+  ]
+}

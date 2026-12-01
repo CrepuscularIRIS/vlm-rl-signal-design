@@ -1,0 +1,3492 @@
+{
+  "schema": "author_source_coverage.v1",
+  "scope": "EXTRACTION ONLY; no groundedness/soundness verdicts, scores, novelty generation, execution or experiments",
+  "counts": {
+    "source_documents": 24,
+    "original_pasted_chats": 7,
+    "pro_responses": 16,
+    "report_page_companions": 1,
+    "claim_files_read": 31,
+    "mapped_claim_ids": 31,
+    "source_mapping_records": 133,
+    "additional_extraction_descriptors": 8,
+    "host_paraphrase_flags": 8
+  },
+  "reading_method": "Read each of all24 source documents in line-numbered bounded chunks. Re-read output-truncated spans. Claim JSONs read only for mechanism mapping; no prior verdicts/results/reviews/memory read.",
+  "sources": [
+    {
+      "index": 0,
+      "path": "personal-derivations/analogy-pro-20261108/raw/Q01.md",
+      "sha256": "2f2c57aa92336747f0982c2e467134660cc0ea07089959b5a7d08dabed393844",
+      "line_count": 250,
+      "read_status": "full",
+      "read_span": [
+        1,
+        250
+      ],
+      "claim_ids": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G22",
+        "G26",
+        "G31"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [
+        "劳动经济学、古籍校勘：仅教学图景，无独立算法"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 1,
+      "path": "personal-derivations/analogy-pro-20261108/raw/Q02.md",
+      "sha256": "6e2689776edd2677ff13ebc15e1a1c8e75bc2f94d0de15a6a8cf1301ebe57270",
+      "line_count": 287,
+      "read_status": "full",
+      "read_span": [
+        1,
+        287
+      ],
+      "claim_ids": [
+        "G03",
+        "G04",
+        "G22",
+        "G26",
+        "G30",
+        "G31"
+      ],
+      "mapping_count": 6,
+      "named_or_overview_only": [
+        "心理物理、音乐：仅图景"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 2,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "sha256": "f4d814cdedff4756a3eafd8a27037124455bc53625092e480087984fb3b945f1",
+      "line_count": 1355,
+      "read_status": "full",
+      "read_span": [
+        1,
+        1355
+      ],
+      "claim_ids": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G08",
+        "G10",
+        "G12",
+        "G18",
+        "G22",
+        "G23",
+        "G25",
+        "G27",
+        "G28"
+      ],
+      "mapping_count": 12,
+      "named_or_overview_only": [
+        "资格迹、成对胜负、战略博弈：召回/排除项；合作价值v=sum/max为目标边界例"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 3,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "sha256": "4f0be9d72bde6f08384d0bd3c2bcf0aae00b8c63d513a0fa060abc9dfb2a1bb2",
+      "line_count": 623,
+      "read_status": "full",
+      "read_span": [
+        1,
+        623
+      ],
+      "claim_ids": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G08",
+        "G10",
+        "G12",
+        "G18",
+        "G22",
+        "G23",
+        "G25",
+        "G27",
+        "G28"
+      ],
+      "mapping_count": 8,
+      "named_or_overview_only": [
+        "R1-A的报告页伴随稿；同理论不可重复计数"
+      ],
+      "text_status": "report_page_companion_relayout_not_independent"
+    },
+    {
+      "index": 4,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R1-B.md",
+      "sha256": "9540eccb67cdae09cf22e80c18d0e8ba64cc84e678d7f7cad83c856551ada873",
+      "line_count": 353,
+      "read_status": "full",
+      "read_span": [
+        1,
+        353
+      ],
+      "claim_ids": [
+        "G02",
+        "G05",
+        "G12",
+        "G13",
+        "G14",
+        "G17",
+        "G18",
+        "G22"
+      ],
+      "mapping_count": 6,
+      "named_or_overview_only": [
+        "未知相关融合：召回项，没有完整融合算法"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 5,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R1-C.md",
+      "sha256": "a877e208325075f9cf3848e130d7f198e5082e65f256fc0f97287105e70691c9",
+      "line_count": 370,
+      "read_status": "full",
+      "read_span": [
+        1,
+        370
+      ],
+      "claim_ids": [
+        "G09",
+        "G10",
+        "G11",
+        "G19"
+      ],
+      "mapping_count": 4,
+      "named_or_overview_only": [
+        "次模选择、双重控制：召回；Wald-Wolfowitz：书目；非独立实现"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 6,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R1-D.md",
+      "sha256": "b5aa3cc724ef6d911112ca26403d044ac5177a84279d9705854cb2f4cc98e14e",
+      "line_count": 400,
+      "read_status": "full",
+      "read_span": [
+        1,
+        400
+      ],
+      "claim_ids": [
+        "G02",
+        "G18",
+        "G19",
+        "G21",
+        "G22",
+        "G23",
+        "G24",
+        "G25"
+      ],
+      "mapping_count": 6,
+      "named_or_overview_only": [
+        "约束优化：分类项；无新增优化器"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 7,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R2-A.md",
+      "sha256": "46c8fc3521cfa10e75205ee20dd84ccfeeddfee4d6db13c9b574a12890846b5b",
+      "line_count": 548,
+      "read_status": "full",
+      "read_span": [
+        1,
+        548
+      ],
+      "claim_ids": [
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G10",
+        "G18",
+        "G19",
+        "G22",
+        "G25"
+      ],
+      "mapping_count": 6,
+      "named_or_overview_only": [],
+      "text_status": "source_document"
+    },
+    {
+      "index": 8,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R2-B.md",
+      "sha256": "0b5256b75c18bd6a1f07134f2feab3c7deb9700115de15d39211191c00158fbd",
+      "line_count": 517,
+      "read_status": "full",
+      "read_span": [
+        1,
+        517
+      ],
+      "claim_ids": [
+        "G05",
+        "G12",
+        "G13",
+        "G14",
+        "G17",
+        "G18",
+        "G22",
+        "G23",
+        "G24"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [],
+      "text_status": "source_document"
+    },
+    {
+      "index": 9,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "sha256": "c438a166c8f8e7a86eaaf0593e3a69182cf2c2a3eaae7974ecfc68fa87eba40e",
+      "line_count": 842,
+      "read_status": "full",
+      "read_span": [
+        1,
+        842
+      ],
+      "claim_ids": [
+        "G05",
+        "G06",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G19",
+        "G29"
+      ],
+      "mapping_count": 7,
+      "named_or_overview_only": [],
+      "text_status": "interrupted_draft_1_254_then_restart_256_842"
+    },
+    {
+      "index": 10,
+      "path": "personal-derivations/analogy-pro-20261108/raw/R2-D.md",
+      "sha256": "7270d7cf26e415ff9a660b07e4e199c4ced6f4f53a30013e3487ee675c79040e",
+      "line_count": 574,
+      "read_status": "full",
+      "read_span": [
+        1,
+        574
+      ],
+      "claim_ids": [
+        "G05",
+        "G07",
+        "G17",
+        "G18",
+        "G19",
+        "G21",
+        "G22",
+        "G24",
+        "G25"
+      ],
+      "mapping_count": 6,
+      "named_or_overview_only": [],
+      "text_status": "source_document"
+    },
+    {
+      "index": 11,
+      "path": "personal-derivations/classical-objects-20261109/raw/01-control-variates.md",
+      "sha256": "121eee818b55fffe0fb1f1fe99197e52cb2b42492839cdffcf7094a99a5e2312",
+      "line_count": 558,
+      "read_status": "full",
+      "read_span": [
+        1,
+        558
+      ],
+      "claim_ids": [
+        "G03",
+        "G04",
+        "G07",
+        "G23"
+      ],
+      "mapping_count": 6,
+      "named_or_overview_only": [
+        "Q-Prop和Mirage：原理对照/边界；未移植连续critic训练"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 12,
+      "path": "personal-derivations/classical-objects-20261109/raw/02-potential-shaping.md",
+      "sha256": "07173abdad3f5157f9200d5bd3b8a396c13347f082ebb5dc4bdc792a2f3d3068",
+      "line_count": 314,
+      "read_status": "full",
+      "read_span": [
+        1,
+        314
+      ],
+      "claim_ids": [
+        "G02",
+        "G05",
+        "G22"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [
+        "SAC：被述论文训练器；非本项目已执行"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 13,
+      "path": "personal-derivations/classical-objects-20261109/raw/03-metareasoning.md",
+      "sha256": "bf08c22bd142e63e5cf2f7f443d75bad25c4fbc222d080481837148363200135",
+      "line_count": 323,
+      "read_status": "full",
+      "read_span": [
+        1,
+        323
+      ],
+      "claim_ids": [
+        "G05",
+        "G10",
+        "G11",
+        "G19"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [
+        "1991两文：摘要/书目；实际定义依1989文"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 14,
+      "path": "personal-derivations/classical-objects-20261109/raw/04-mobius-credit.md",
+      "sha256": "8a74974397007429464783ead3a408fcb16953c5ea994923b2673c4dd976a08c",
+      "line_count": 439,
+      "read_status": "full",
+      "read_span": [
+        1,
+        439
+      ],
+      "claim_ids": [
+        "G04",
+        "G06",
+        "G09"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [],
+      "text_status": "source_document"
+    },
+    {
+      "index": 15,
+      "path": "personal-derivations/classical-objects-20261109/raw/05-atms-consistency.md",
+      "sha256": "284ed2ec6fe88ee655c2626883e4404be8a1606ac503de14e0c2ecae1a2b4ded",
+      "line_count": 280,
+      "read_status": "full",
+      "read_span": [
+        1,
+        280
+      ],
+      "claim_ids": [
+        "G13",
+        "G14",
+        "G22",
+        "G24"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [],
+      "text_status": "source_document"
+    },
+    {
+      "index": 16,
+      "path": "personal-derivations/classical-objects-20261109/raw/06-doob-step-credit.md",
+      "sha256": "cdb11329d094530a0d51871229e2f76998dab65d906e97738c4fcd5d5106ea9b",
+      "line_count": 409,
+      "read_status": "full",
+      "read_span": [
+        1,
+        409
+      ],
+      "claim_ids": [
+        "G04",
+        "G05",
+        "G06",
+        "G12"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [],
+      "text_status": "source_document"
+    },
+    {
+      "index": 17,
+      "path": "personal-derivations/raw/2026-11-08_cost-aware-exploration-voi.txt",
+      "sha256": "025b338d4e06f274f2792b476ad932ee604af7fc2b1bec3403cdf5983096d2a0",
+      "line_count": 349,
+      "read_status": "full",
+      "read_span": [
+        1,
+        349
+      ],
+      "claim_ids": [
+        "G10",
+        "G11",
+        "G22",
+        "G24"
+      ],
+      "mapping_count": 3,
+      "named_or_overview_only": [
+        "Bounded Rationality、Active Perception、Optimal Stopping：理论路径命名；无单独算子",
+        "ReAct、Reflexion、Visual Primitives：现代行为/表示案例，非新增经典推导"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 18,
+      "path": "personal-derivations/raw/2026-11-08_decision-relevant-surrogates-value-equivalence.txt",
+      "sha256": "2423de810adbe231a840dd122ea25a42fe0c75d60546f1dcae716b28d15f5e30",
+      "line_count": 294,
+      "read_status": "full",
+      "read_span": [
+        1,
+        294
+      ],
+      "claim_ids": [
+        "G02",
+        "G12",
+        "G13",
+        "G15",
+        "G17",
+        "G19",
+        "G20"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [
+        "Stochastic Value Gradients、Dreamer、MBPO、Spatial Transformer：模型可微联想与条件；无本任务pathwise构造",
+        "Active Inference：epistemic/pragmatic命名，无自由能目标推导",
+        "SPR、Rate-Distortion/Value-Equivalent Sampling：方向概要，没有可执行loss/率失真优化"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 19,
+      "path": "personal-derivations/raw/2026-11-08_evidence-to-decision-capability-audit.txt",
+      "sha256": "b7d4ab4f9c50e9a5cb417d92716f394018915d135aa43a1d0836b111c35ab6a5",
+      "line_count": 399,
+      "read_status": "full",
+      "read_span": [
+        1,
+        399
+      ],
+      "claim_ids": [
+        "G02",
+        "G23",
+        "G24"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [
+        "ResearchStudio patterns：研究组织语言，不是训练构造"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 20,
+      "path": "personal-derivations/raw/2026-11-08_group-game-state-transitions.txt",
+      "sha256": "c79cc9bc5a441ff1fc10b426e00bb99bbadc6087d41cc5ddb86ffd3b1a042c35",
+      "line_count": 224,
+      "read_status": "full",
+      "read_span": [
+        1,
+        224
+      ],
+      "claim_ids": [
+        "G01",
+        "G02",
+        "G12",
+        "G22",
+        "G24"
+      ],
+      "mapping_count": 3,
+      "named_or_overview_only": [],
+      "text_status": "source_document"
+    },
+    {
+      "index": 21,
+      "path": "personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.txt",
+      "sha256": "aef0d078a191104882fd2096caec57b7fcdc83a5b9cafc1e851c3b9bf8d206c1",
+      "line_count": 387,
+      "read_status": "full",
+      "read_span": [
+        1,
+        387
+      ],
+      "claim_ids": [
+        "G02",
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16"
+      ],
+      "mapping_count": 6,
+      "named_or_overview_only": [
+        "AGM：原则及故事，无具体partial-meet算子",
+        "Chow reject option：命名与任务目标边界，无阈值构造",
+        "SLAM/factor graph：可验证几何对应；未建立SLAM优化问题"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 22,
+      "path": "personal-derivations/raw/2026-11-08_temporal-credit-evidence-graphs.txt",
+      "sha256": "553682c4bae26c44d0dcd303ade78690bc731887f3b856d5203e114e1d2fa94e",
+      "line_count": 341,
+      "read_status": "full",
+      "read_span": [
+        1,
+        341
+      ],
+      "claim_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G08",
+        "G12",
+        "G23"
+      ],
+      "mapping_count": 5,
+      "named_or_overview_only": [
+        "TVT：记忆关联传递价值的机制概要，无数值/估计器",
+        "Hindsight Credit Assignment：阅读清单，仅命名"
+      ],
+      "text_status": "source_document"
+    },
+    {
+      "index": 23,
+      "path": "personal-derivations/raw/2026-11-08_theory-to-estimator-identifiability.txt",
+      "sha256": "e51b3a0cc86152c3790570052e4b3f28e20d525caa0ad3ae7f7099bac75c36f6",
+      "line_count": 291,
+      "read_status": "full",
+      "read_span": [
+        1,
+        291
+      ],
+      "claim_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G09",
+        "G17",
+        "G23"
+      ],
+      "mapping_count": 4,
+      "named_or_overview_only": [
+        "TIPS、TRACE、SALT、GraphGPO、GRAFT、GiGPO、CounterCredit、CFPO、OPO、GLANCE、PerceptRL：既有工作概要，非本源新增构造",
+        "2026 U-statistic论文：命名与性质概要；本源未展开其核/方差证明"
+      ],
+      "text_status": "source_document"
+    }
+  ],
+  "mappings": [
+    {
+      "source_index": 0,
+      "span": [
+        20,
+        83
+      ],
+      "claim_ids": [
+        "G26",
+        "G04"
+      ],
+      "mathematical_object": "悬浮节点 b=mean(R), I_i=R_i-b；平移/尺度/离群/同分算例",
+      "insertion_point": "组相对参照解释，不是内部信用",
+      "quote": {
+        "line": 27,
+        "text": "b=\\bar R,\\qquad I_i=R_i-\\bar R."
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q01.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 0,
+      "span": [
+        91,
+        100
+      ],
+      "claim_ids": [
+        "G05",
+        "G03"
+      ],
+      "mathematical_object": "(R_i-b_-i(h)) score；匹配完整动作前历史",
+      "insertion_point": "actor 条件 baseline",
+      "quote": {
+        "line": 98,
+        "text": "它进入 actor 的梯度权重。无需精确价值函数；关键是基线停止梯度，并且在给定 \\(h\\) 后不依赖本条当前动作。没有匹配者时，退回普通基线继续更新，不能把这些步骤直接丢掉。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q01.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 0,
+      "span": [
+        122,
+        181
+      ],
+      "claim_ids": [
+        "G26",
+        "G04"
+      ],
+      "mathematical_object": "指数选择导数=经验 Cov(R,f)；共享历史动作 score 抵消与子集 (m/G)(meanR_B-meanR)",
+      "insertion_point": "解释终奖对行为的选择压力；共享分叉梯度",
+      "quote": {
+        "line": 130,
+        "text": "右边就是性状与回报的经验协方差。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q01.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 0,
+      "span": [
+        183,
+        197
+      ],
+      "claim_ids": [
+        "G31"
+      ],
+      "mathematical_object": "[(u_i-u_j)-(R_i-R_j)]²",
+      "insertion_point": "视觉编码器与小头的差分结果监督",
+      "quote": {
+        "line": 195,
+        "text": "它可能促使表示保留与成功有关的视觉差异，但也可能学到位置、文本形式等捷径。准确名称是**结果监督的对比表示学习**，而不是已经获得了中间贡献真值。如果把头的分数直接加成奖励，就开始优化另一个可被利用的代理目标。"
+      },
+      "extraction_only": "E01/G31: 结果监督的对比表示学习，应与图景解释分开",
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q01.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 0,
+      "span": [
+        203,
+        244
+      ],
+      "claim_ids": [
+        "G02",
+        "G04",
+        "G22"
+      ],
+      "mathematical_object": "势差边界、LOO 系数、二值归一化特例、额外辅助梯度",
+      "insertion_point": "目标/估计保证分账",
+      "quote": {
+        "line": 225,
+        "text": "固定题目、当前 policy 独立采样、奖励和权重停止梯度时，含自身的组均值给出："
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q01.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 1,
+      "span": [
+        20,
+        118
+      ],
+      "claim_ids": [
+        "G26",
+        "G04"
+      ],
+      "mathematical_object": "C_i-C_j=R_i-R_j；Var(R|h)=动作差异+结果噪声",
+      "insertion_point": "中心化/尺度/排名的信息账本",
+      "quote": {
+        "line": 102,
+        "text": "所以组标准差同时装着“动作确实不同”和“同一动作也会有不同结果”。**除以它，是按总差异缩放，不能直接解释为按可靠性加权。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q02.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 1,
+      "span": [
+        120,
+        132
+      ],
+      "claim_ids": [
+        "G31"
+      ],
+      "mathematical_object": "(共同历史,实际行为差异,R_i-R_j) 的差分回归",
+      "insertion_point": "视觉辅助表示头",
+      "quote": {
+        "line": 132,
+        "text": "这仍属于差分结果监督。解释力来自明确记录比较条件和行为差异；仅给成对回归换一个地理学名字，没有增加方法内容。"
+      },
+      "extraction_only": "E01/G31",
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q02.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 1,
+      "span": [
+        158,
+        195
+      ],
+      "claim_ids": [
+        "G30",
+        "G03"
+      ],
+      "mathematical_object": "μ_a-μ_b 与概率质量转移 ΔJ_h=η(μ_a-μ_b)",
+      "insertion_point": "定义可学习的 policy 修改方向",
+      "quote": {
+        "line": 175,
+        "text": "这个对象比归一化奖励多了一项关键含义：它对应一个明确的 policy 修改方向。"
+      },
+      "extraction_only": "E02/G30: 概率交换导数，不只是排名教学",
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q02.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 1,
+      "span": [
+        197,
+        223
+      ],
+      "claim_ids": [
+        "G26"
+      ],
+      "mathematical_object": "等均值非传递骰子胜率5/9；二值胜率=1/2+(p_a-p_b)/2",
+      "insertion_point": "排名与期望收益的区别",
+      "quote": {
+        "line": 213,
+        "text": "真实期望回报对三者没有偏好，但胜率比较产生循环。换一组参照对手，推荐方向就可能改变。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q02.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 1,
+      "span": [
+        225,
+        249
+      ],
+      "claim_ids": [
+        "G30",
+        "G04",
+        "G03"
+      ],
+      "mathematical_object": "1/2(R_i-R_j)(s_i-s_j) 的无偏配对梯度",
+      "insertion_point": "同完整历史自然随机分叉；保留访问权重",
+      "quote": {
+        "line": 245,
+        "text": "它对应当前决策对原始期望终奖的梯度项。组统计没有变成额外可领取的奖；比较只是组织原始奖励梯度的一种方式。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q02.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 1,
+      "span": [
+        255,
+        281
+      ],
+      "claim_ids": [
+        "G04",
+        "G22"
+      ],
+      "mathematical_object": "成对差仅G-1自由度；环和0不认证可靠；停止梯度不消除统计路径",
+      "insertion_point": "配对、归一化和辅助信号边界",
+      "quote": {
+        "line": 267,
+        "text": "其次，**停止梯度切断计算图，并不切断动作影响代理分数的统计路径。** policy 仍会改变下一批样本的均值、方差和对手构成。冻结参照能减少尺子漂移，却不能自动把胜率目标变回期望回报目标。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/Q02.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        63,
+        113
+      ],
+      "claim_ids": [
+        "G04"
+      ],
+      "mathematical_object": "对称核 U_G 的组合平均",
+      "insertion_point": "同题完整 rollout 的统计分析",
+      "quote": {
+        "line": 105,
+        "text": "如果只是把 \\(R_i-\\bar R\\) 改写成 pairwise difference，确实只是代数改名。真正有用的是："
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        117,
+        171
+      ],
+      "claim_ids": [
+        "G05"
+      ],
+      "mathematical_object": "递增过滤 M_k=E[R|F_k], D_k=M_k-M_{k-1}",
+      "insertion_point": "动作/观察/反馈事件定义",
+      "quote": {
+        "line": 157,
+        "text": "动作被选中、工具观察到达、推理文本生成、最终反馈揭示，是不同事件。它们对应不同的信息集合扩张。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        175,
+        219
+      ],
+      "claim_ids": [
+        "G27",
+        "G10",
+        "G12"
+      ],
+      "mathematical_object": "状态无关随机退化核 P_W=P_Z K；最优风险不增",
+      "insertion_point": "信息价值的决策约束，非轻量奖励器",
+      "quote": {
+        "line": 207,
+        "text": "关键条件是允许采用相应决策规则，包括忽略额外信息。原文用可达到的风险集合建立这种比较。[digicoll.lib.berkeley.edu](https://digicoll.lib.berkeley.edu/nanna/record/112749/files/math_s2_article-08.pdf?registerDownload=1&version"
+      },
+      "extraction_only": "E03/G27: Blackwell 实验比较的随机核/风险构造",
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        223,
+        285
+      ],
+      "claim_ids": [
+        "G28",
+        "G03",
+        "G23"
+      ],
+      "mathematical_object": "结构方程 V_j=f_j(Pa_j,U_j), do 替换；来源/触发/必要性/先后四关系",
+      "insertion_point": "定义删除干预和 dummy 判据",
+      "quote": {
+        "line": 285,
+        "text": "但模型本身不是从终奖免费获得的。删除后冻结后文，与删除后重新生成后文，是不同干预。该理论提供的是**可审查的因果问题定义**，而不是廉价的 causal oracle。"
+      },
+      "extraction_only": "E04/G28: SCM 实际因果问题定义，不能被日志相关性替代",
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        289,
+        342
+      ],
+      "claim_ids": [
+        "G08"
+      ],
+      "mathematical_object": "option=(I,π,β) 与持续时长 K 的累计奖/γ^K bootstrap",
+      "insertion_point": "时间抽象与策略类边界",
+      "quote": {
+        "line": 307,
+        "text": "一个 option 包含启动集合、内部策略和终止规则："
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        379,
+        611
+      ],
+      "claim_ids": [
+        "G04"
+      ],
+      "mathematical_object": "对称pair核=LOO；(G-1)/G；Hoeffding方差、真实相关c项；G=3手算",
+      "insertion_point": "线性 on-policy 组估计",
+      "quote": {
+        "line": 457,
+        "text": "**这一步本身没有新增信用：它恰好就是 leave-one-out baseline。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        615,
+        687
+      ],
+      "claim_ids": [
+        "G05",
+        "G03"
+      ],
+      "mathematical_object": "b_it=f(H_it,D_-i)；score加权最优baseline与二阶矩误差",
+      "insertion_point": "每步 actor 权重；整轨迹交叉拟合",
+      "quote": {
+        "line": 636,
+        "text": "相似度和匹配规则可以使用目标动作前的历史，以及其他轨迹的信息；不能使用目标当前动作之后的 crop 结果、后续解释或终奖来挑选参照。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        691,
+        932
+      ],
+      "claim_ids": [
+        "G05",
+        "G12"
+      ],
+      "mathematical_object": "F^-⊂F^a⊂F^+；D^a=Q-V，D^o=V^+-Q；确定crop D^o=0",
+      "insertion_point": "正确score配对与有限计算边界",
+      "quote": {
+        "line": 821,
+        "text": "**把精确的“工具观察到达后的预测创新”单独作为发起该工具动作的即时奖励，其期望梯度为零。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        934,
+        1005
+      ],
+      "claim_ids": [
+        "G05",
+        "G06"
+      ],
+      "mathematical_object": "守恒但偏差0.05算例；XOR揭示顺序改变增量归属",
+      "insertion_point": "区分必要性、最后揭示与局部梯度",
+      "quote": {
+        "line": 1001,
+        "text": "- 必要性并不等于非零预测增量；"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        1009,
+        1127
+      ],
+      "claim_ids": [
+        "G05",
+        "G18"
+      ],
+      "mathematical_object": "局部误差ΣE[s e^+]；λ插值/Rao-Blackwell单步方差；尾残差 R-Mhat",
+      "insertion_point": "局部actor、合法baseline、预测头三个入口",
+      "quote": {
+        "line": 1110,
+        "text": "**代价是：它确实退回条件 baseline。** 全部加回后，不存在额外的局部信用优势可以凭空保留。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        1131,
+        1189
+      ],
+      "claim_ids": [
+        "G08",
+        "G05"
+      ],
+      "mathematical_object": "块score求和样本恒等式；停止边界投影仅保期望",
+      "insertion_point": "token/工具命令颗粒度",
+      "quote": {
+        "line": 1163,
+        "text": "工具宏动作还必须包含参数 token 的 score，不能只保留“crop”这个类别标签的概率。观察本身没有 actor score。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 2,
+      "span": [
+        1193,
+        1325
+      ],
+      "claim_ids": [
+        "G02",
+        "G04",
+        "G22",
+        "G25"
+      ],
+      "mathematical_object": "归一化随机权重偏差；完整分解组中心抵消；势差边界",
+      "insertion_point": "统一成本和四种保证；零和不足是反例边界",
+      "quote": {
+        "line": 1247,
+        "text": "各样本 score 不同，所以组中心本身不会使梯度必然归零。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        27,
+        63
+      ],
+      "claim_ids": [
+        "G04",
+        "G05"
+      ],
+      "mathematical_object": "U-statistics与条件投影",
+      "insertion_point": "统计估计与信息事件",
+      "quote": {
+        "line": 39,
+        "text": "**原理论性质。** 核平均无偏估计 E[h(Z,Z′)]；有限二阶矩使方差分析可行。关键不是有多少 pair，而是 pair 共享哪些随机样本。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        65,
+        124
+      ],
+      "claim_ids": [
+        "G27",
+        "G28",
+        "G10",
+        "G12",
+        "G03",
+        "G23"
+      ],
+      "mathematical_object": "Blackwell随机核与SCM干预四关系",
+      "insertion_point": "信息/必要性约束",
+      "quote": {
+        "line": 89,
+        "text": "**多得到什么。** 它排除“信息多就必该奖励”的简单规则，并区分证据信息和受限计算者的可用性。它本身不提供免费、轻量的 Bayes 最优决策器，故不作为两份主数值草案之一。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        126,
+        166
+      ],
+      "claim_ids": [
+        "G08"
+      ],
+      "mathematical_object": "options/SMDP及完整轨迹score",
+      "insertion_point": "颗粒度与采样假设",
+      "quote": {
+        "line": 143,
+        "text": "**映射与不对应。** 多 token 的工具命令、带内部行为的推理过程可以考虑为时间抽象；任意事后段落不是自动合法的 option。完整历史可作为状态；压缩摘要的充分性需要另外论证。原任务只有终奖且没有时间折扣，本轮取 γ=1，不为套公式偷偷加入长度偏好。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        168,
+        262
+      ],
+      "claim_ids": [
+        "G04"
+      ],
+      "mathematical_object": "LOO等价、方差、c项、G=3",
+      "insertion_point": "组梯度估计",
+      "quote": {
+        "line": 204,
+        "text": "固定 G 时是已知常数缩放，可以修正，但未经修正不能称原梯度无偏。这个代数改写本身没有创造新信用。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        264,
+        310
+      ],
+      "claim_ids": [
+        "G05",
+        "G03"
+      ],
+      "mathematical_object": "条件peer baseline和score加权最优参照",
+      "insertion_point": "每步actor",
+      "quote": {
+        "line": 290,
+        "text": "因此可把 Acond 作为每步 log-probability 的权重进入原 actor 更新。baseline 不需要准确才无偏；准确程度和自身噪声影响方差。若拟合小头，最简单的是使用此前数据训练并在当前批次冻结；严格交叉拟合必须排除整条目标轨迹，而不是只遮住一个标签。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        312,
+        448
+      ],
+      "claim_ids": [
+        "G05",
+        "G12",
+        "G06"
+      ],
+      "mathematical_object": "动作观察投影、确定crop与XOR/偏差算例",
+      "insertion_point": "局部score配对",
+      "quote": {
+        "line": 337,
+        "text": "精确 V、Q 只用于定义目标和推导，本草案不预设它们可免费计算。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        450,
+        531
+      ],
+      "claim_ids": [
+        "G05",
+        "G18",
+        "G08"
+      ],
+      "mathematical_object": "误差插值、终端残差、预测损失与块合成",
+      "insertion_point": "三入口及颗粒度",
+      "quote": {
+        "line": 503,
+        "text": "使用完整剩余量进入 actor，合法 baseline 下无需精确价值函数也可无偏；代价是它确实退回条件 baseline，没有额外局部信用魔法。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 3,
+      "span": [
+        533,
+        623
+      ],
+      "claim_ids": [
+        "G02",
+        "G04",
+        "G22",
+        "G25"
+      ],
+      "mathematical_object": "随机尺度、抵消与势差保证",
+      "insertion_point": "边界/成本",
+      "quote": {
+        "line": 575,
+        "text": "分解信息确实消失。若把这个完整和再次加给 R，则只得到重复奖励及尺度变化。若逐步乘不同 score，数值上不必抵消，但必须另证梯度正确，三步反例已说明总和守恒不够。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-A.report.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 4,
+      "span": [
+        17,
+        44
+      ],
+      "claim_ids": [
+        "G13",
+        "G14"
+      ],
+      "mathematical_object": "团树分隔集除重；ATMS最小一致支持集",
+      "insertion_point": "来源聚合与局部撤回",
+      "quote": {
+        "line": 27,
+        "text": "这里 \\(S\\) 是公共分隔集，按团树边计重；分母使共享部分不会重复计入。关键性质是局部计算与指定联合分布的条件化一致。[stats.ox.ac.uk](https://www.stats.ox.ac.uk/~steffen/papers/LS88.pdf?utm_source=chatgpt.com)"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 4,
+      "span": [
+        46,
+        91
+      ],
+      "claim_ids": [
+        "G18",
+        "G17"
+      ],
+      "mathematical_object": "Brier适当性；PSR受控测试；MDP动作闭合同质分区",
+      "insertion_point": "预测评分和硬合并边界",
+      "quote": {
+        "line": 91,
+        "text": "这比“当前价值接近”更强：合并后再行动仍可一致更新。迁移到视觉历史时，需要包含预算、合法动作和相关记忆；这些条件不能由相同 crop 坐标或 embedding 接近自动推出。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 4,
+      "span": [
+        95,
+        165
+      ],
+      "claim_ids": [
+        "G13",
+        "G12"
+      ],
+      "mathematical_object": "条件似然比、精确alias幂等；4与4³赔率例；同源新细节可反证",
+      "insertion_point": "专门证据聚合器，不约束整个policy",
+      "quote": {
+        "line": 165,
+        "text": "可通过唯一载荷索引直接实现，也可作为辅助一致性损失。**该约束只施加到证据聚合，不施加到整个历史表示、解释文本或动作分布。** 同一观察被重新分析后，解释和决策仍可以改变。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 4,
+      "span": [
+        167,
+        201
+      ],
+      "claim_ids": [
+        "G18",
+        "G05"
+      ],
+      "mathematical_object": "评分改善=条件预测增量平方+旧误差平方-新误差平方",
+      "insertion_point": "终奖预测头/合法baseline",
+      "quote": {
+        "line": 191,
+        "text": "第一项来自条件预测量的变化，后两项来自预测误差变化。没有新像素时，有限模型仍可能通过重新计算减少误差。因此，**预测改善既不能全部算成新增证据，也不能因判断改变而全部判负。** 当 \\(Z=R\\) 时，它还混有后续决策能力的变化，不能称为纯像素信息增益。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 4,
+      "span": [
+        205,
+        296
+      ],
+      "claim_ids": [
+        "G17",
+        "G05"
+      ],
+      "mathematical_object": "有限继续向量；ε+2η；信息/当前policy/预算三种可比性",
+      "insertion_point": "动作前peer筛选，不硬合并",
+      "quote": {
+        "line": 227,
+        "text": "第一层适合做候选匹配，不能直接宣称第三层成立。近似阈值关系也未必传递。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 4,
+      "span": [
+        300,
+        343
+      ],
+      "claim_ids": [
+        "G18",
+        "G02",
+        "G22"
+      ],
+      "mathematical_object": "总评分改善中心化=(1-2q0)(R_i-meanR)",
+      "insertion_point": "禁止把预测改善直接当新增奖励",
+      "quote": {
+        "line": 328,
+        "text": "它可能只是原组优势的缩放，甚至反号。若头与策略可共同操纵，还可能通过压低初始预测制造改善。适当评分保证不能直接转成 actor 奖励保证。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 5,
+      "span": [
+        16,
+        76
+      ],
+      "claim_ids": [
+        "G09",
+        "G10",
+        "G11"
+      ],
+      "mathematical_object": "Möbius累计反演、预算Bellman、Chernoff max-min KL、同更新估值器VOC",
+      "insertion_point": "经典决策约束",
+      "quote": {
+        "line": 76,
+        "text": "但原文同时指出：一步计算可能不改行动，却开启下一步收益；把每步都当最后一步会失败。[ijcai.org](https://ijcai.org/proceedings/1989/0053.pdf?utm_source=chatgpt.com) 对视觉 Agent，这要求保留内部计算状态；不能把“这一步没改答案”直接当负例。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 5,
+      "span": [
+        80,
+        189
+      ],
+      "claim_ids": [
+        "G09"
+      ],
+      "mathematical_object": "合法F_h(S)、四格交互、XOR互补、4η误差与均分约定",
+      "insertion_point": "交互头/方案排序；无四格时只预测联合结果",
+      "quote": {
+        "line": 153,
+        "text": "守恒来自代数；**平分不是原理论证明的唯一正确信用**。把两次观察合成一个块后，原来的二阶交互成为块的一阶收益，说明信用依赖颗粒度。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 5,
+      "span": [
+        193,
+        294
+      ],
+      "claim_ids": [
+        "G10",
+        "G11"
+      ],
+      "mathematical_object": "状态(E,m,H,b)预算递推；.9→.5→.9、条件计划.972/1.18",
+      "insertion_point": "STOP与多步判别探索",
+      "quote": {
+        "line": 263,
+        "text": "整个方案的准确率为"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 5,
+      "span": [
+        296,
+        360
+      ],
+      "claim_ids": [
+        "G10",
+        "G19"
+      ],
+      "mathematical_object": "有限计划Q/C头；优势误差2ε+cδ；标签和末奖成本",
+      "insertion_point": "结果预测/合法baseline；不直接加入交互reward",
+      "quote": {
+        "line": 329,
+        "text": "所以超过此误差裕量才足以判定优于停止；所有候选均低于负裕量时，只能证明停止优于**这些候选**。遗漏三步互补计划的风险不包含在该界中。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 6,
+      "span": [
+        16,
+        66
+      ],
+      "claim_ids": [
+        "G22",
+        "G23"
+      ],
+      "mathematical_object": "监测充分性、向量努力激励；闭环创新正交/可辨识矩",
+      "insertion_point": "辅助信号位置与识别条件",
+      "quote": {
+        "line": 66,
+        "text": "映射到 D2，内部判断影响 crop 与引用，所得解释又强化内部判断。**稳定、一致和低预测误差，都没有替代识别条件。** 但也不能反过来说闭环必然不可辨识；已有随机采样与真实终奖可能提供必要变化。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 6,
+      "span": [
+        68,
+        101
+      ],
+      "claim_ids": [
+        "G21",
+        "G19"
+      ],
+      "mathematical_object": "指定度量自然梯度；IB任务条件KL失真",
+      "insertion_point": "更新几何和结果压缩",
+      "quote": {
+        "line": 80,
+        "text": "对 D1，它提供一个不同入口：辅助信息用于构造更新度量，优化目标仍是原任务。任意正定度量并不自动加速；下面只推导受限性质。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 6,
+      "span": [
+        105,
+        143
+      ],
+      "claim_ids": [
+        "G22",
+        "G25",
+        "G02"
+      ],
+      "mathematical_object": "零均值proxy仍有score梯度；组中心8/3反例；势差抵消",
+      "insertion_point": "区分改估计器/几何/辅助目标/约束",
+      "quote": {
+        "line": 135,
+        "text": "\\(G=3\\) 时为 \\(8/3\\)。**未加权总和抵消，不代表逐样本 score 加权更新抵消。** 若 \\(Z\\) 可由另一参数单独操纵，这个梯度甚至可以只改善报告。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 6,
+      "span": [
+        147,
+        235
+      ],
+      "claim_ids": [
+        "G21"
+      ],
+      "mathematical_object": "P=(I+λuuᵀ)^-1、平滑性改善下界、低秩公式",
+      "insertion_point": "冻结小参数块预条件器（R1版本）",
+      "quote": {
+        "line": 171,
+        "text": "因此同一 \\(J\\) 的小步仍是上升方向，正定性也保留驻点；坏驻点同样被保留。这是度量思想的构造，不声称 \\(P\\) 是 Fisher 矩阵。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 6,
+      "span": [
+        239,
+        329
+      ],
+      "claim_ids": [
+        "G19",
+        "G18"
+      ],
+      "mathematical_object": "程序条件IB、Brier噪声+D2；sqrt(2mD2)选择界；可预测失败反例",
+      "insertion_point": "小头预测/压缩，不等于actor改进",
+      "quote": {
+        "line": 303,
+        "text": "- 若忽略方案编号 \\(C\\)，均匀方案产生的 \\(R\\) 与 \\(H\\) 独立；单一成功率预测头根本看不出应保存哪一位信息。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 6,
+      "span": [
+        333,
+        390
+      ],
+      "claim_ids": [
+        "G23",
+        "G24"
+      ],
+      "mathematical_object": "闭环零拟合错误斜率；L→开放→编码→决策；J(θ,H)分解",
+      "insertion_point": "Harness与权重能力归属",
+      "quote": {
+        "line": 365,
+        "text": "例如 \\(Y\\) 是公平比特、\\(Z=Y\\)，probe 可完全解码；actor 恒答 0，成功率仍只有 \\(1/2\\)。**已编码不等于已使用。** 新增外接 decoder 取得成功率 1，也可能只是 Harness 学会了读取已有表示。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R1-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 7,
+      "span": [
+        9,
+        205
+      ],
+      "claim_ids": [
+        "G04",
+        "G05",
+        "G25"
+      ],
+      "mathematical_object": "LOO等价、合法信息集、泄漏η偏差、整组控制项协方差、再次中心1/8反例",
+      "insertion_point": "动作前baseline；不是任意proxy中心化",
+      "quote": {
+        "line": 205,
+        "text": "纯 LOO 是特例，其残差本来逐组和为零，再中心化完全不变。不能把这个反例误套给纯 LOO。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 7,
+      "span": [
+        209,
+        291
+      ],
+      "claim_ids": [
+        "G03",
+        "G05",
+        "G10"
+      ],
+      "mathematical_object": "动作价值/输入必要性/观察揭示/修复四对象；XOR四种不同分配",
+      "insertion_point": "信用对象定义及修复的部分识别",
+      "quote": {
+        "line": 277,
+        "text": "最后一组是该路径的修复差，其跨题平均为 \\(1/2\\)。四组量的条件不同，本来就不应具有相同总和。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 7,
+      "span": [
+        295,
+        428
+      ],
+      "claim_ids": [
+        "G08",
+        "G05",
+        "G06"
+      ],
+      "mathematical_object": "串到语义命令边缘化、完整score、停止时刻、长度目标；即时互补增量漏梯度",
+      "insertion_point": "颗粒度及残差RTG",
+      "quote": {
+        "line": 403,
+        "text": "其中已经包含未来互补机会。“此刻证据够不够”不是“按当前 policy 继续后的条件终奖”。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 7,
+      "span": [
+        432,
+        462
+      ],
+      "claim_ids": [
+        "G05"
+      ],
+      "mathematical_object": "整组控制系数α*=E[g0ᵀC]/E||C||²及估计代价",
+      "insertion_point": "旧批次冻结baseline",
+      "quote": {
+        "line": 454,
+        "text": "在真实二阶矩已知时，这是全轨迹、全组的最优标量系数；估计误差增加的方差恰为"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 7,
+      "span": [
+        464,
+        514
+      ],
+      "claim_ids": [
+        "G07"
+      ],
+      "mathematical_object": "动作相关q精确补偿、误差方差、二元退化/三元非共线、完整支持",
+      "insertion_point": "actor估计器（非新增任务奖励）",
+      "quote": {
+        "line": 484,
+        "text": "无偏性来自精确补偿，不来自精确价值函数。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 7,
+      "span": [
+        516,
+        548
+      ],
+      "claim_ids": [
+        "G18",
+        "G19",
+        "G22"
+      ],
+      "mathematical_object": "共享主干额外预测损失与独立头区别",
+      "insertion_point": "新增表示训练方向；保留待验证",
+      "quote": {
+        "line": 527,
+        "text": "它可能改善表示，但通常不是原任务梯度的无偏估计。独立头只改善测量；回传主干才改变表示，同时增加计算和目标冲突。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-A.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 8,
+      "span": [
+        7,
+        106
+      ],
+      "claim_ids": [
+        "G13",
+        "G12",
+        "G24"
+      ],
+      "mathematical_object": "载荷/访问/解释/决策四层；alias、同源细节、重算；Γ幂等",
+      "insertion_point": "证据聚合，不强迫policy不变",
+      "quote": {
+        "line": 106,
+        "text": "否则会同时禁止必要重算、记忆恢复和纠错。可以约束“独立证据计数不增加”，不能因此约束“答案分布不得改变”。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 8,
+      "span": [
+        110,
+        215
+      ],
+      "claim_ids": [
+        "G14",
+        "G23"
+      ],
+      "mathematical_object": "小型ATMS多支持、nogood、撤回vs否定、截断不完整、KV影响",
+      "insertion_point": "typed ledger/输入重建；修正日志能认证控制链",
+      "quote": {
+        "line": 185,
+        "text": "因此，**“日志只能认证来源、不能认证控制关系”的表述过窄，应修正。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 8,
+      "span": [
+        219,
+        371
+      ],
+      "claim_ids": [
+        "G18",
+        "G22",
+        "G05"
+      ],
+      "mathematical_object": "Brier误差拆分、工具/计算/头更新三界面、policy漂移公式、奖励失败反例",
+      "insertion_point": "独立头或动作前baseline；不是事后reward",
+      "quote": {
+        "line": 363,
+        "text": "即使没有自报通道、结算真实可靠，也会奖励失败。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 8,
+      "span": [
+        375,
+        499
+      ],
+      "claim_ids": [
+        "G17"
+      ],
+      "mathematical_object": "受控reward测试、ε+2η值差、2η+2ε迁移遗憾、m=1反例、选择偏差",
+      "insertion_point": "带覆盖标记预测器",
+      "quote": {
+        "line": 409,
+        "text": "像素和 crop 坐标相同，继续表现仍可不同。预算不足的程序应标为不可执行，不能随意填一个数后参与匹配。"
+      },
+      "extraction_only": "E05: 有限测试迁移选择界与覆盖，而非全MDP合并",
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 8,
+      "span": [
+        503,
+        517
+      ],
+      "claim_ids": [
+        "G14",
+        "G17",
+        "G24"
+      ],
+      "mathematical_object": "两轻量构造的成本/保证和Harness归属",
+      "insertion_point": "记忆失效提示、结构头、有限程序选择",
+      "quote": {
+        "line": 515,
+        "text": "这两个构造的收益归属必须分别记录：接入账本或让预测头代选程序，是 **Harness 改进**；独立头学会预测，是**测量改善**；辅助损失回传共享主干，是**新增表示训练方向**；固定推理接口下，actor 参数行为改善，才是相应意义的**参数习得**。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-B.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 9,
+      "span": [
+        7,
+        254
+      ],
+      "claim_ids": [
+        "G09",
+        "G05",
+        "G08"
+      ],
+      "mathematical_object": "中断初稿：合法三节点偏序与随机门控梯度、守恒RTG反例",
+      "insertion_point": "前段未完成，不能作为独立第二响应",
+      "quote": {
+        "line": 254,
+        "text": "且前一时刻预测满足"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 9,
+      "span": [
+        256,
+        382
+      ],
+      "claim_ids": [
+        "G09"
+      ],
+      "mathematical_object": "重启完整版：合法五节点域、Boolean局部方格与链、未知F(v)",
+      "insertion_point": "合法程序交互/覆盖账本",
+      "quote": {
+        "line": 294,
+        "text": "**不是价值低，而是按当前程序定义没有意义**：没有 \\(\\ell\\)，也没有可复述的 \\(U\\)。把完整轨迹中的旧坐标塞给单独的 \\(v\\)，已经改变了信息条件，不能回填为原来的 \\(F(v)\\)。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 9,
+      "span": [
+        386,
+        552
+      ],
+      "claim_ids": [
+        "G05",
+        "G06",
+        "G08"
+      ],
+      "mathematical_object": "同policy门控梯度、五权重、未来分账RTG偏差、真实M增量",
+      "insertion_point": "完整块score与合法baseline",
+      "quote": {
+        "line": 515,
+        "text": "分别乘对应 score，就得到正确梯度。第一项已经包含“之后取得第二次观察”的概率；它不等于“当前证据是否足够作答”。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 9,
+      "span": [
+        556,
+        688
+      ],
+      "claim_ids": [
+        "G10"
+      ],
+      "mathematical_object": "完整/部分计算VOC；.972条件计划；硬预算与成本目标",
+      "insertion_point": "保留当前不改答案但开启后续机会的计划",
+      "quote": {
+        "line": 560,
+        "text": "Russell–Wefald 的“完整计算”明确指之后不再进行推理；“部分计算”则会改变后续计算机会的价值。原文也明确指出，把部分计算当完整计算处理，会漏掉本身不改动作、却让下一步变得有用的计算。[ijcai.org](https://ijcai.org/proceedings/1989/0053.pdf?utm_source=chatgpt.com)"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 9,
+      "span": [
+        690,
+        744
+      ],
+      "claim_ids": [
+        "G10",
+        "G19"
+      ],
+      "mathematical_object": "优势误差ε+ε0+λδ；候选遗漏Ω+2E；max乐观偏差",
+      "insertion_point": "有限计划停止比较器",
+      "quote": {
+        "line": 735,
+        "text": "遗漏不是估值误差。本例若候选只有 STOP 和一步观察，预测完全准确也会遗漏硬预算收益 \\(0.072\\)；在 \\(c=0.05\\) 时遗漏净收益 \\(0.013\\)。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 9,
+      "span": [
+        748,
+        787
+      ],
+      "claim_ids": [
+        "G29",
+        "G10"
+      ],
+      "mathematical_object": "J_route=Σρψ(k|h)E[R-λC|κk]；scoreρ乘真实末奖",
+      "insertion_point": "直接训练计划选择策略，不需要价值头",
+      "quote": {
+        "line": 772,
+        "text": "入口 B 的对象是策略，而不是价值预测。固定底层程序，令"
+      },
+      "extraction_only": "E06/G29: 直接计划路由策略梯度，G10只概括停止器/价值比较",
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 9,
+      "span": [
+        789,
+        842
+      ],
+      "claim_ids": [
+        "G29",
+        "G10",
+        "G11"
+      ],
+      "mathematical_object": "STOP实际结算、替代后缀差、假设提案、fallback与覆盖",
+      "insertion_point": "计划路由与预算停止两独立入口",
+      "quote": {
+        "line": 810,
+        "text": "模型自写的 \\(P(o\\mid H_0)\\)、\\(P(o\\mid H_1)\\) 不能直接作为真实似然。候选的学习标签应来自实际末奖、消耗和执行结果；“观察符合我原来的猜测”本身不增加奖励。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-C.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 10,
+      "span": [
+        1,
+        33
+      ],
+      "claim_ids": [
+        "G21"
+      ],
+      "mathematical_object": "修正 R1 辅助损失负号 g-2u；任意uuᵀ降为诊断",
+      "insertion_point": "原任务噪声小块度量保留",
+      "quote": {
+        "line": 33,
+        "text": "前者增加了辅助损失的下降方向；后者改变原梯度的几何。这个区别成立，**但不足以推荐 \\(uu^\\top\\)**。本轮的判断是：任意辅助损失梯度外积应降为诊断草案；有原任务噪声依据的小块预条件器可以保留；有限结果代理优先用于测量和合法条件参照。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 10,
+      "span": [
+        35,
+        152
+      ],
+      "claim_ids": [
+        "G22",
+        "G25",
+        "G05",
+        "G07"
+      ],
+      "mathematical_object": "答案/报告双参数零均值反例；score正交三充分入口",
+      "insertion_point": "辅助监测激励边界",
+      "quote": {
+        "line": 126,
+        "text": "辅助分数均值为零不够，需要"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 10,
+      "span": [
+        156,
+        293
+      ],
+      "claim_ids": [
+        "G21"
+      ],
+      "mathematical_object": "谱界mI≤P≤I、共同冻结改善界、同批相关b项、按题重标反例",
+      "insertion_point": "更新几何须有信号/噪声依据",
+      "quote": {
+        "line": 266,
+        "text": "**按题目改变度量。**动作前固定还不够。如果两题梯度为 \\(2,-1\\)，等概率总体梯度为 \\(0.5\\)，分别取 \\(P_X=0.1,1\\)，平均更新是 \\(-0.4\\)，与总体梯度反向。每题的 \\(g_X^\\top P_Xg_X>0\\)，不保证共享参数的平均更新提高总体目标。因此，上述界要求对总体梯度批次共同冻结 \\(P\\)，或者明确只讨论条件目标 \\"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 10,
+      "span": [
+        295,
+        329
+      ],
+      "claim_ids": [
+        "G21"
+      ],
+      "mathematical_object": "同题独立梯度差外积估Σ；score Fisher的KL二阶式",
+      "insertion_point": "有任务依据的低秩/对角小块预条件",
+      "quote": {
+        "line": 297,
+        "text": "**来源 A：旧批次原奖励梯度的噪声方向。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 10,
+      "span": [
+        333,
+        504
+      ],
+      "claim_ids": [
+        "G19",
+        "G18",
+        "G17"
+      ],
+      "mathematical_object": "B=N+Dcomp+Dfit；IPW覆盖；漂移L2三角；actor利用Uq选择界",
+      "insertion_point": "有限结果代理测量、校准、baseline",
+      "quote": {
+        "line": 437,
+        "text": "小倾向概率会增加方差；零覆盖无法恢复。若编号是根据未来后缀事后归类，也不能直接套这个公式。覆盖首先是识别条件，不是另一个自动可估的正交平方项。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 10,
+      "span": [
+        508,
+        574
+      ],
+      "claim_ids": [
+        "G24",
+        "G21"
+      ],
+      "mathematical_object": "访问/编码/解码类别/利用损失四项；J(θ,η)归属分解",
+      "insertion_point": "能力诊断与两保留路线",
+      "quote": {
+        "line": 541,
+        "text": "这是定义与条件分解，不假设这些最优值可免费计算。单个训练好的 probe 只提供该解码族可达值的证据，不能当作最优 decoder；actor 有旁路时，必须纳入 \\(Z\\) 或停止使用这条链。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/analogy-pro-20261108/raw/R2-D.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 11,
+      "span": [
+        9,
+        64
+      ],
+      "claim_ids": [
+        "G07"
+      ],
+      "mathematical_object": "X-q+E q的均值及Cov方差条件",
+      "insertion_point": "Monte Carlo控制变量基础",
+      "quote": {
+        "line": 47,
+        "text": "**精确性要求落在“所减代理的期望”上，不落在“代理必须等于真值”上。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/01-control-variates.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 11,
+      "span": [
+        66,
+        230
+      ],
+      "claim_ids": [
+        "G07"
+      ],
+      "mathematical_object": "s(R-q)+E[sq]；三动作算例；二元退化；参数梯度最优系数",
+      "insertion_point": "精确动作控制变量",
+      "quote": {
+        "line": 199,
+        "text": "**两组正确估计器均值完全相同，一组减方差，一组增方差。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/01-control-variates.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 11,
+      "span": [
+        232,
+        342
+      ],
+      "claim_ids": [
+        "G04",
+        "G07"
+      ],
+      "mathematical_object": "LOO系数、q与b组合、整轨迹排除、std/clip/长度非线性",
+      "insertion_point": "线性on-policy actor",
+      "quote": {
+        "line": 322,
+        "text": "的分母包含 \\(R_i\\)，因而依赖目标动作。不能把随机分母当常数移出条件期望；把补偿也除以同一个分母，并不自动恢复原证明。即使标准差只用其他轨迹估计，也会缩放各题梯度，改变题目之间的权重。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/01-control-variates.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 11,
+      "span": [
+        344,
+        397
+      ],
+      "claim_ids": [
+        "G07",
+        "G03",
+        "G23"
+      ],
+      "mathematical_object": "动作噪声+后续随机性方差；R=LD vs LDV识别反例",
+      "insertion_point": "控制噪声，不能认证语义必要性",
+      "quote": {
+        "line": 395,
+        "text": "这说明的是**缺少相关分支覆盖时不可识别**，不是说终奖永远不能学习动作价值。充分覆盖、合适的随机化和可观测性假设，可以支持估计 \\(Q^\\pi\\)；但经典控制变量不会凭空创造这些条件，更不会把条件成功率自动变成语义证据的必要性。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/01-control-variates.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 11,
+      "span": [
+        399,
+        492
+      ],
+      "claim_ids": [
+        "G07"
+      ],
+      "mathematical_object": "词表穷尽类别q=u_class；∇ΣP_k u_k精确补偿surrogate",
+      "insertion_point": "历史冻结小表与已有logits同次backward",
+      "quote": {
+        "line": 443,
+        "text": "注意这里**加到标量 surrogate 的是 \\(\\mathbb E[q]\\)，对它求导后才得到补偿向量 \\(\\mathbb E[sq]\\)**。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/01-control-variates.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 11,
+      "span": [
+        494,
+        558
+      ],
+      "claim_ids": [
+        "G07"
+      ],
+      "mathematical_object": "完整支持、匹配采样分布、top-k一致截断qK；Q-Prop线性可积分代理",
+      "insertion_point": "补偿成本及适用边界",
+      "quote": {
+        "line": 524,
+        "text": "Q-Prop 展示的正是这个区别：它取 critic 的一阶 Taylor 代理，使代理对动作呈线性，从而能解析计算补偿。**近似的是 critic 的形状；精确补偿的是实际扣掉的那个线性代理。**它不要求精确积分整个原 critic。其 §3.2 又转用 advantage 方差作为系数选择的代理指标，不能将该系数无条件解释成一般参数梯度方差最优。[arx"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/01-control-variates.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 12,
+      "span": [
+        18,
+        85
+      ],
+      "claim_ids": [
+        "G02"
+      ],
+      "mathematical_object": "折扣望远镜、终点边界、循环与动态时长",
+      "insertion_point": "保持相同原目标的势差",
+      "quote": {
+        "line": 43,
+        "text": "每个中间状态的势，前一项加一次、后一项减一次。**“不刷辅助奖励”的结构来源是这种结算关系，而不是势函数识别进展的准确率。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/02-potential-shaping.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 12,
+      "span": [
+        87,
+        125
+      ],
+      "claim_ids": [
+        "G02"
+      ],
+      "mathematical_object": "VLM偏好→Bradley-Terry评分→有界终点零势→SAC重算奖励",
+      "insertion_point": "原文示例构造，不是本项目实验",
+      "quote": {
+        "line": 101,
+        "text": "及交叉熵学习图像评分 \\(r_\\psi\\)。这一阶段得到的是偏好代理，不是已经校准的成功概率。[researchgate.net+1](https://www.researchgate.net/publication/408106242_Automating_Potential-based_Reward_Shaping_with_Vision_Languag"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/02-potential-shaping.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 12,
+      "span": [
+        127,
+        213
+      ],
+      "claim_ids": [
+        "G02",
+        "G05"
+      ],
+      "mathematical_object": "完整组优势逐样本相同；RTG历史baseline；两同题算例",
+      "insertion_point": "分清序列级抵消与步骤剩余量",
+      "quote": {
+        "line": 154,
+        "text": "这是**同一批数据上逐样本严格相等**，比“最优策略不变”更具体。若其余损失、输入和优化过程相同，把优势广播到各 token 后，梯度也相同；此时 PPO ratio clipping 同样不会制造差异。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/02-potential-shaping.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 12,
+      "span": [
+        215,
+        264
+      ],
+      "claim_ids": [
+        "G02",
+        "G22"
+      ],
+      "mathematical_object": "时间一致动态势、截断bootstrap、逐步clip破坏抵消；策略集可靠性边界",
+      "insertion_point": "实现一致性约束",
+      "quote": {
+        "line": 217,
+        "text": "**局部替换。** 直接把 \\(F_t\\) 当作该步 advantage，或只奖励定位、裁剪而删掉回退与终点项，没有保留完整抵消结构。PBRS 定理不自动覆盖这种训练权重。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/02-potential-shaping.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 12,
+      "span": [
+        266,
+        302
+      ],
+      "claim_ids": [
+        "G02",
+        "G05"
+      ],
+      "mathematical_object": "w_it=R_i-LOO-[Φ(h_it)-Φ(h0)]",
+      "insertion_point": "冻结缓存历史成功头作合法baseline",
+      "quote": {
+        "line": 280,
+        "text": "它恰好等于整形 RTG 减去其他轨迹的整形完整回报均值。在独立同题采样、冻结势、按轨迹累加步骤 score、没有 clipping 和结果相关归一化的 on-policy 估计中，附加项具有 baseline 的零期望性质。恢复现有复杂 surrogate 后，需要重新分析相应梯度，不能直接沿用这个结论。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/02-potential-shaping.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 13,
+      "span": [
+        19,
+        50
+      ],
+      "claim_ids": [
+        "G10"
+      ],
+      "mathematical_object": "实际基础回答器v0与完整条件计划VOC",
+      "insertion_point": "STOP对象定义",
+      "quote": {
+        "line": 33,
+        "text": "一个条件计划 \\(p\\) 指定下一步观察，以及看到不同结果后怎样继续、何时停止。它只能使用届时已经获得的信息，所有分支都必须合法且满足预算。令终止状态为 \\(s_\\tau\\)，未来成本为 \\(C_p\\)，则"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/03-metareasoning.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 13,
+      "span": [
+        54,
+        198
+      ],
+      "claim_ids": [
+        "G10",
+        "G11"
+      ],
+      "mathematical_object": "固定G/W、失败fallback；定位单步净负而完整计划VOC=.11；增熵纠错",
+      "insertion_point": "有限计算者计划价值，不能用理想后验替代实际回答器",
+      "quote": {
+        "line": 148,
+        "text": "定位的价值来自**开启后续有效读取**。这并不证明每次定位都值得做，也没有给定位凭空添加中间奖励。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/03-metareasoning.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 13,
+      "span": [
+        200,
+        233
+      ],
+      "claim_ids": [
+        "G10"
+      ],
+      "mathematical_object": "冻结VLM三计划router；只对所选真实末奖训练小头",
+      "insertion_point": "计划价值回归和合法mask",
+      "quote": {
+        "line": 233,
+        "text": "整个系统可能因为计划选得更好而提高正确率，但此处**只优化 router，没有自动改善整条 VLM actor 的梯度、定位技能或阅读能力。**"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/03-metareasoning.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 13,
+      "span": [
+        235,
+        297
+      ],
+      "claim_ids": [
+        "G10",
+        "G19"
+      ],
+      "mathematical_object": "δcover+δfeature+2ε与STOP误差边界、forward账目",
+      "insertion_point": "覆盖/特征/拟合分账",
+      "quote": {
+        "line": 257,
+        "text": "但小均方误差不自动给出这个逐状态一致界；\\(\\epsilon\\) 更不是一次末端 \\(R\\) 能告知的量。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/03-metareasoning.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 13,
+      "span": [
+        299,
+        323
+      ],
+      "claim_ids": [
+        "G10",
+        "G05"
+      ],
+      "mathematical_object": "qSTOP动作前合法baseline",
+      "insertion_point": "可选actor估计器，不作为VOC奖励",
+      "quote": {
+        "line": 313,
+        "text": "在 on-policy 采样、基线只依赖动作前历史、且不经过基线反传的条件下，它仍针对原目标 \\(\\mathbb E[R]\\)：基线误差影响方差，不引入期望梯度方向偏差。不过它不保证降低方差，也不产生步骤因果信用。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/03-metareasoning.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 14,
+      "span": [
+        3,
+        79
+      ],
+      "claim_ids": [
+        "G09"
+      ],
+      "mathematical_object": "五元素整除偏序ζ逆μ；显式可逆矩阵",
+      "insertion_point": "有限偏序反演",
+      "quote": {
+        "line": 79,
+        "text": "**反演恢复已有累计信息中的基本量；它不替缺失查询创造答案。**下面的程序建模必须保留这条边界。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/04-mobius-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 14,
+      "span": [
+        81,
+        195
+      ],
+      "claim_ids": [
+        "G09"
+      ],
+      "mathematical_object": "order ideals五节点、交换语义、完整F表、条件重复d=-.6",
+      "insertion_point": "合法程序分析，非自动因果信用",
+      "quote": {
+        "line": 175,
+        "text": "**前置必要性属于定义域。** \\(d(u)=0\\) 表示定位后立即作答没有增益；\\(u\\) 仍然是执行读取的必要条件。不能据此宣布定位没有价值。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/04-mobius-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 14,
+      "span": [
+        197,
+        271
+      ],
+      "claim_ids": [
+        "G09"
+      ],
+      "mathematical_object": "束系数唯一/动作分配不唯一；Max(I)局部方块公式",
+      "insertion_point": "局部数值提取与缺角检查",
+      "quote": {
+        "line": 271,
+        "text": "但缺角仍然是缺数据。若删掉未观察到的 \\(ur\\)，把图缩成一条链，顶端差分会变成 \\(F(uvr)-F(uv)=0\\)，不再是完整图的 \\(-0.6\\)。那是换了偏序，而不是完成了原分解。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/04-mobius-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 14,
+      "span": [
+        273,
+        362
+      ],
+      "claim_ids": [
+        "G09",
+        "G06",
+        "G04"
+      ],
+      "mathematical_object": "相同完整日志三价值模型；组优势不补信息；平分未来奖RTG偏一半",
+      "insertion_point": "识别与训练边界",
+      "quote": {
+        "line": 360,
+        "text": "所谓“第一步信用”看到了第二步动作，不能作为过去已知奖励删去。通常删除过去项所需的是对动作前历史可测等条件，守恒并不提供这些条件；停止信用数值的梯度也不能消除这种统计依赖。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/04-mobius-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 14,
+      "span": [
+        364,
+        439
+      ],
+      "claim_ids": [
+        "G09"
+      ],
+      "mathematical_object": "O(K2^w)候选角点查询与2^kε误差",
+      "insertion_point": "已有日志结构审计和筛选，不默认补采",
+      "quote": {
+        "line": 427,
+        "text": "有 \\(n\\) 个动作、\\(m\\) 条边时，构图为 \\(O(n+m)\\)，核验 \\(K\\) 个候选为 \\(O(K(n+m))\\)。设候选末端动作数至多 \\(w\\)，数值部分需要至多 \\(O(K2^w)\\) 次已有值查询；朴素集合构造再乘 \\(n\\) 的开销。角点可逐个处理。完整 ideal 集合仍可能指数大，因此轻量性来自**限制候选与末端宽度**，不是反演"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/04-mobius-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 15,
+      "span": [
+        7,
+        105
+      ],
+      "claim_ids": [
+        "G14"
+      ],
+      "mathematical_object": "assumption/label/environment/nogood；全局标签与当前context；8分支更新表",
+      "insertion_point": "多支持撤回维护",
+      "quote": {
+        "line": 101,
+        "text": "**步骤6不是删除整条结论。**撤回 \\(a\\) 只让 ab 不再包含于当前 \\(X\\)；`c` 仍可用，所以 \\(q,r\\) 都继续成立于当前 context。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/05-atms-consistency.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 15,
+      "span": [
+        107,
+        148
+      ],
+      "claim_ids": [
+        "G14",
+        "G13"
+      ],
+      "mathematical_object": "typed scope与来源门/读法门；同字节不同语境；同源重算",
+      "insertion_point": "harness结构化读法和白名单规则",
+      "quote": {
+        "line": 134,
+        "text": "关闭 \\(v_1\\) 后第二条路线保留。这里证明的是**另一路不依赖被撤门**，没有证明两个来源在统计上独立。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/05-atms-consistency.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 15,
+      "span": [
+        150,
+        218
+      ],
+      "claim_ids": [
+        "G14"
+      ],
+      "mathematical_object": "增量环境传播、指数爆炸、完整环境截断、当前context前向闭包",
+      "insertion_point": "有预算的部分支持表与完整当前冲突检查",
+      "quote": {
+        "line": 206,
+        "text": "它保留“留下的环境确有规则推导”，以及“不含已知 nogood”；它不保证替代支持完整，也不保证发现全部冲突。前件支持被截断，通往 \\(\\bot\\) 的组合也可能漏掉。因此应称“部分支持表”，不能继续承诺经典标签的全部性质。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/05-atms-consistency.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 15,
+      "span": [
+        220,
+        234
+      ],
+      "claim_ids": [
+        "G14",
+        "G24"
+      ],
+      "mathematical_object": "重建实际输入/KV；PS+S(S+1)/2与KV字节式",
+      "insertion_point": "撤回进入有效context的工程入口",
+      "quote": {
+        "line": 224,
+        "text": "若要求后续生成不再以那段错误历史为条件，需要用固定任务前缀、当前账本和必要图像重建输入，从最后未变化的前缀开始重算。**只删除错误位置的 KV 不够**，后续位置的表示可能已经受它影响。这是根据缓存机制得到的工程推论；本次另阅读全文核对了官方文档 [*How caching works*](https://huggingface.co/docs/transf"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/05-atms-consistency.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 15,
+      "span": [
+        236,
+        280
+      ],
+      "claim_ids": [
+        "G14",
+        "G22"
+      ],
+      "mathematical_object": "结构信号、A′=A+λ(s-means)、R=(0,0)反例",
+      "insertion_point": "输出门控/审计/结构头，不当语义reward",
+      "quote": {
+        "line": 240,
+        "text": "它们适合做输出门控、审计，或训练一个预测账本状态变化的小模块。例如“关闭 \\(a\\) 后哪些节点仍有支持”可以由程序提供监督，无需全面语义 judge。但这些标签只监督依赖管理。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/05-atms-consistency.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 16,
+      "span": [
+        7,
+        97
+      ],
+      "claim_ids": [
+        "G05"
+      ],
+      "mathematical_object": "真实条件期望过滤、八分支三阶段鞅算例",
+      "insertion_point": "揭示顺序的预测修正",
+      "quote": {
+        "line": 97,
+        "text": "负创新表示新情况低于此前的条件预测，不直接表示“这次观察有害”。这套概率是解释定义的玩具模型，并不假设真实 Agent 已经知道这些分支概率。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/06-doob-step-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 16,
+      "span": [
+        99,
+        243
+      ],
+      "claim_ids": [
+        "G05",
+        "G12"
+      ],
+      "mathematical_object": "动作/返回/交付/推理/评测时序；score与创新配对；观察项零",
+      "insertion_point": "局部正确梯度与完整图像边界",
+      "quote": {
+        "line": 195,
+        "text": "过去项消失用的是 **score 条件零均值**；未来项消失用的是 **真实创新条件零均值**。两者不能互换。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/06-doob-step-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 16,
+      "span": [
+        245,
+        308
+      ],
+      "claim_ids": [
+        "G04",
+        "G05"
+      ],
+      "mathematical_object": "LOO不是鞅创新；G=4二值std c4(p)；长度/clip",
+      "insertion_point": "组统计训练器边界",
+      "quote": {
+        "line": 289,
+        "text": "一般不为零。故 group 相对回报不能自动叫 martingale innovation。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/06-doob-step-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 16,
+      "span": [
+        310,
+        367
+      ],
+      "claim_ids": [
+        "G05",
+        "G06"
+      ],
+      "mathematical_object": "近似M反向梯度；终端残差恢复R-Mhat前项",
+      "insertion_point": "保留MC残差，不能只用即时差",
+      "quote": {
+        "line": 345,
+        "text": "总和守恒，局部更新仍完全反向。漏掉的残差贡献是 \\(\\mathbb E[sD_2]=1/2\\)。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/06-doob-step-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 16,
+      "span": [
+        369,
+        409
+      ],
+      "claim_ids": [
+        "G05"
+      ],
+      "mathematical_object": "αLOO+(1-α)旧头合法baseline及成本",
+      "insertion_point": "保留终奖的小表/小头",
+      "quote": {
+        "line": 405,
+        "text": "**这个严格成立的轻量版本就是 baseline。** 它保留原终奖梯度的均值，没有识别每一步真实创新，也没有证明方差下降或训练改善。若称其“无 hacking”，保证对象最多是：在上述原始估计式中，预测头不向期望梯度添加新的代理奖励项；不包括终奖评测不可利用、推理忠实或 PPO 全流程无偏。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/classical-objects-20261109/raw/06-doob-step-credit.md",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 17,
+      "span": [
+        27,
+        81
+      ],
+      "claim_ids": [
+        "G10"
+      ],
+      "mathematical_object": "NetVOI=E Vanswer(h+obs)-Vanswer(h)-λC；myopic停止",
+      "insertion_point": "探索决策定义，不是可计算工程证书",
+      "quote": {
+        "line": 63,
+        "text": "这是一个单步近似：先假设只观察一次就必须作答。真正的多轮 Agent 还需要考虑后续探索的长期价值。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_cost-aware-exploration-voi.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 17,
+      "span": [
+        118,
+        224
+      ],
+      "claim_ids": [
+        "G11",
+        "G24"
+      ],
+      "mathematical_object": "暂定假设→缺口→判别观察→末奖；Hints/Skills/轨迹蒸馏分层",
+      "insertion_point": "探索行为先验；非永久reward",
+      "quote": {
+        "line": 224,
+        "text": "在这条路线里，Hint 是训练脚手架和行为先验，而不是必须永久保留的奖励函数。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_cost-aware-exploration-voi.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 17,
+      "span": [
+        226,
+        293
+      ],
+      "claim_ids": [
+        "G10",
+        "G22",
+        "G24"
+      ],
+      "mathematical_object": "硬/期望预算目标区别；猜对vs证据利用诊断",
+      "insertion_point": "成本目标及工具救援检查",
+      "quote": {
+        "line": 270,
+        "text": "加入工具成本会改变优化目标，这不同于 PBRS 对原目标的策略不变性保证。 因此应该先明确预算是不是原始任务定义的一部分，再考虑如何进行 Reward Shaping。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_cost-aware-exploration-voi.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 18,
+      "span": [
+        13,
+        60
+      ],
+      "claim_ids": [
+        "G20"
+      ],
+      "mathematical_object": "模型内BPTT联想、离散工具需要可微路径/估计器",
+      "insertion_point": "明确不是现有PIL/crop可自动反传",
+      "quote": {
+        "line": 52,
+        "text": "第二，VLM 生成的 Tool Call 通常涉及离散 Token、工具执行和非可微的观察反馈。如果希望让 BPTT 直接取代 PPO 的梯度估计，就需要为这些环节提供可微路径或合适的梯度估计器。连续裁图坐标可以借鉴 Spatial Transformer 的可微采样技术，但它并不自动让整个 VLM 工具交互过程可微。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_decision-relevant-surrogates-value-equivalence.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 18,
+      "span": [
+        61,
+        109
+      ],
+      "claim_ids": [
+        "G12",
+        "G13"
+      ],
+      "mathematical_object": "b′=Uθ(b,a,o)；重复稳定与反证修订规范",
+      "insertion_point": "可靠状态更新，早期强稳定需被R2细化",
+      "quote": {
+        "line": 105,
+        "text": "这些是期望满足的性质，并不是 VLM 当前已经具有的能力。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_decision-relevant-surrogates-value-equivalence.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 18,
+      "span": [
+        110,
+        161
+      ],
+      "claim_ids": [
+        "G17",
+        "G19"
+      ],
+      "mathematical_object": "指定策略/价值函数Bellman等价；相关Q(h,a)近似",
+      "insertion_point": "有限决策范围状态比较",
+      "quote": {
+        "line": 155,
+        "text": "这与 Value Equivalence 和经典状态抽象理论都有关联，但还需要明确比较的策略、动作集合与价值函数范围，不能直接获得全局等价保证。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_decision-relevant-surrogates-value-equivalence.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 18,
+      "span": [
+        162,
+        212
+      ],
+      "claim_ids": [
+        "G19",
+        "G15"
+      ],
+      "mathematical_object": "SPR潜在自预测方向；已知T(x,c)无需学像素；结构/语义分账",
+      "insertion_point": "轻量状态评价与来源约束",
+      "quote": {
+        "line": 187,
+        "text": "因此，至少在静态图像和确定性工具的情况下，我们没有必要再训练一个模型去预测 Crop 的原始像素。工具本身就能给出准确观察。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_decision-relevant-surrogates-value-equivalence.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 18,
+      "span": [
+        213,
+        294
+      ],
+      "claim_ids": [
+        "G02",
+        "G17",
+        "G13"
+      ],
+      "mathematical_object": "历史势差；等价/重复/决定性新证据三诊断",
+      "insertion_point": "待检验状态性质，不是成立的统一算法",
+      "quote": {
+        "line": 294,
+        "text": "这不是已经成立的统一理论，而是目前最有解释力、也最适合继续逆向经典论文的抽象方向。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_decision-relevant-surrogates-value-equivalence.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 19,
+      "span": [
+        1,
+        58
+      ],
+      "claim_ids": [
+        "G24"
+      ],
+      "mathematical_object": "获取/保留/利用/修订与奖励优化的分解",
+      "insertion_point": "证据到决策诊断",
+      "quote": {
+        "line": 58,
+        "text": "这提示我们：Reward 改善、Advantage 估计改善、真正的视觉工具能力改善，是三个需要分别验证的结果。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_evidence-to-decision-capability-audit.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 19,
+      "span": [
+        60,
+        186
+      ],
+      "claim_ids": [
+        "G24"
+      ],
+      "mathematical_object": "可寻址视觉记忆、inspect问题驱动、精确像素",
+      "insertion_point": "Harness可访问性/读取接口；转述论文结果非本轮验证",
+      "quote": {
+        "line": 150,
+        "text": "这些是论文内的累积式 Harness 消融，并不是 RL 训练结果。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_evidence-to-decision-capability-audit.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 19,
+      "span": [
+        188,
+        261
+      ],
+      "claim_ids": [
+        "G24",
+        "G02"
+      ],
+      "mathematical_object": "完整历史/可访问证据/决策表示；PBRS优势相同",
+      "insertion_point": "状态假设审计及代数抵消",
+      "quote": {
+        "line": 221,
+        "text": "这里并不是说 PPO / GRPO 在数学上不能处理 POMDP。完整历史策略和部分可观测策略都有相应理论。值得审计的是：当前具体实现中的状态抽象是否充分。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_evidence-to-decision-capability-audit.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 19,
+      "span": [
+        263,
+        346
+      ],
+      "claim_ids": [
+        "G24",
+        "G23"
+      ],
+      "mathematical_object": "潜在工具结果平均效果=救援-损害",
+      "insertion_point": "工具利用的独立结果归属",
+      "quote": {
+        "line": 320,
+        "text": "这是概念上的潜在结果分解；对一次真实 Rollout，两个潜在结果通常不能同时观察，需要受控实验估计。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_evidence-to-decision-capability-audit.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 19,
+      "span": [
+        348,
+        399
+      ],
+      "claim_ids": [
+        "G24"
+      ],
+      "mathematical_object": "固定权重×可寻址记忆2×2；accuracy/救援/损害/成本",
+      "insertion_point": "受控诊断建议（未执行）",
+      "quote": {
+        "line": 357,
+        "text": "保持相同的问题、工具能力、答案评价方式，并控制端到端推理预算，包括模型 Token 与工具成本。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_evidence-to-decision-capability-audit.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 20,
+      "span": [
+        5,
+        94
+      ],
+      "claim_ids": [
+        "G12",
+        "G24"
+      ],
+      "mathematical_object": "时间t×轨迹i与实际信息状态",
+      "insertion_point": "问题分解，不自动同一reward",
+      "quote": {
+        "line": 94,
+        "text": "这三个方向可以用同一个轨迹结构描述，但不必立刻用同一个公式解决。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_group-game-state-transitions.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 20,
+      "span": [
+        96,
+        148
+      ],
+      "claim_ids": [
+        "G01"
+      ],
+      "mathematical_object": "u_i=R_i-meanR；Ψ=(1-1/G)ΣR；单坐标差相等",
+      "insertion_point": "分析博弈基准，非共享policy真实博弈",
+      "quote": {
+        "line": 108,
+        "text": "我们暂时把每条 rollout 抽象为一个参与者，它的策略就是选择一条轨迹。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_group-game-state-transitions.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 20,
+      "span": [
+        150,
+        224
+      ],
+      "claim_ids": [
+        "G02",
+        "G22"
+      ],
+      "mathematical_object": "PBRS保留最优集合不能增加一致性独立偏好",
+      "insertion_point": "保持性目标边界",
+      "quote": {
+        "line": 204,
+        "text": "这里还要提前记下一个重要的理论边界：如果原始 Reward 只评价最终答案，而两个轨迹都答对了，其中一个观察过程自相矛盾、另一个完全一致，那么严格保持原始最优策略集合的 PBRS，不能凭空把“观察一致性”变成新的任务偏好。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_group-game-state-transitions.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 21,
+      "span": [
+        43,
+        71
+      ],
+      "claim_ids": [
+        "G12"
+      ],
+      "mathematical_object": "保留历史的条件Bayes更新",
+      "insertion_point": "规范模型，非已有精确VLM后验",
+      "quote": {
+        "line": 69,
+        "text": "但这不是说 VLM 内部真的维护了标准贝叶斯分布。它只是一个可以用于分析的规范模型。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 21,
+      "span": [
+        73,
+        115
+      ],
+      "claim_ids": [
+        "G14"
+      ],
+      "mathematical_object": "AGM收缩修订与最小改变原则",
+      "insertion_point": "概念级修订，未给AGM算子或公理算法",
+      "quote": {
+        "line": 115,
+        "text": "不过，AGM 原本处理的是逻辑信念集合，不是带概率和噪声的图像观察。因此它适合帮助定义原则，不宜直接当成完整的视觉状态更新算法。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 21,
+      "span": [
+        117,
+        171
+      ],
+      "claim_ids": [
+        "G13"
+      ],
+      "mathematical_object": "同一LR=3重复误乘27；条件互信息与同源细节",
+      "insertion_point": "证据计数/依赖图",
+      "quote": {
+        "line": 171,
+        "text": "因此，不能把“来自同一张图”简单等同于“没有任何新信息”。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 21,
+      "span": [
+        173,
+        213
+      ],
+      "claim_ids": [
+        "G15"
+      ],
+      "mathematical_object": "crop坐标/变换/source与引用链的确定性几何检查",
+      "insertion_point": "结构一致审计，不认证鸟数",
+      "quote": {
+        "line": 205,
+        "text": "但如果模型说 Crop 中有三只鸟，而实际只有两只，坐标正确并不能证明语义正确。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 21,
+      "span": [
+        217,
+        255
+      ],
+      "claim_ids": [
+        "G16"
+      ],
+      "mathematical_object": "序贯log LR停止、拒答选项与观测条件",
+      "insertion_point": "规范性停止方向，未给可执行阈值保证",
+      "quote": {
+        "line": 237,
+        "text": "不过，SPRT 的经典最优性结论依赖其观测模型与统计条件。VLM 主动选择的 Crop 高度相关，不能简单把每次工具调用当作独立样本，再直接套用原始阈值保证。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.txt",
+      "elaboration": "normative_or_mechanism_overview_with_limits_not_complete_algorithm"
+    },
+    {
+      "source_index": 21,
+      "span": [
+        257,
+        387
+      ],
+      "claim_ids": [
+        "G02",
+        "G12",
+        "G13",
+        "G14"
+      ],
+      "mathematical_object": "M=(E,B,C)、势差边界、四种诊断",
+      "insertion_point": "证据与假设区分；仅问题抽象",
+      "quote": {
+        "line": 387,
+        "text": "这只是问题抽象阶段，但已经有可能把 Observation Consistency 从泛泛的 LLM Hallucination，转化为一个可以分析假设、构造反例、寻找数学不变性和设计可验证实验的强化学习研究问题。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 22,
+      "span": [
+        18,
+        74
+      ],
+      "claim_ids": [
+        "G05"
+      ],
+      "mathematical_object": "δ=r+γV′-V；GAE尾和Σ(γλ)^lδ",
+      "insertion_point": "工具步骤时间信用；λ不是因果强度",
+      "quote": {
+        "line": 74,
+        "text": "还有一个重要细节：\\\\(\\lambda\\\\) 决定多长的未来 TD 信息会进入当前步骤估计。它控制的是估计中的偏差—方差折中，不等于真实贡献的因果强度。"
+      },
+      "extraction_only": "E07: GAE/TD(λ)尾和公式，不能只以Doob名义吞并",
+      "source_path": "personal-derivations/raw/2026-11-08_temporal-credit-evidence-graphs.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 22,
+      "span": [
+        76,
+        126
+      ],
+      "claim_ids": [
+        "G08",
+        "G02"
+      ],
+      "mathematical_object": "option三元组、SMDP δ with γ^Δ、宏势差",
+      "insertion_point": "时间颗粒度与折扣一致",
+      "quote": {
+        "line": 126,
+        "text": "需要注意，这不意味着把 PPO 的 Token Ratio 换成 Macro-action Ratio 后两者的裁剪目标完全等价。时间抽象与优化目标还需要分别讨论。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_temporal-credit-evidence-graphs.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 22,
+      "span": [
+        128,
+        208
+      ],
+      "claim_ids": [
+        "G06",
+        "G23"
+      ],
+      "mathematical_object": "回报预测差+边界校正；时间/来源/因果边三分；TVT记忆关联",
+      "insertion_point": "回报重分配联想；TVT仅机制概要",
+      "quote": {
+        "line": 184,
+        "text": "| Causal Credit Edge          | 哪次观察真正影响了最终正确率                         | 不能仅从引用图直接得出          |"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_temporal-credit-evidence-graphs.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 22,
+      "span": [
+        210,
+        249
+      ],
+      "claim_ids": [
+        "G12"
+      ],
+      "mathematical_object": "belief与历史压缩状态的充分性",
+      "insertion_point": "价值估计前的信息状态检查",
+      "quote": {
+        "line": 245,
+        "text": "这时单纯把 \\\\(\\hat s_t\\\\) 当作 Markov State，就可能带来错误的价值估计。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_temporal-credit-evidence-graphs.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 22,
+      "span": [
+        251,
+        341
+      ],
+      "claim_ids": [
+        "G03",
+        "G01"
+      ],
+      "mathematical_object": "COMA固定他人动作反事实baseline及顺序后缀限制",
+      "insertion_point": "条件动作参照；不能把tool steps当静态玩家",
+      "quote": {
+        "line": 277,
+        "text": "如果把同一条轨迹的多个 Tool Step 视为“参与者”，也必须小心：第 \\\\(t\\\\) 步 Crop 改变后，后续 Observation 和动作都可能改变，不能简单固定后续步骤而认为得到了有效反事实。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_temporal-credit-evidence-graphs.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 23,
+      "span": [
+        31,
+        105
+      ],
+      "claim_ids": [
+        "G01",
+        "G04"
+      ],
+      "mathematical_object": "势博弈恒等式与U-statistic采样统计路线",
+      "insertion_point": "分开目标结构与统计估计",
+      "quote": {
+        "line": 99,
+        "text": "前者侧重优化目标结构，后者侧重统计估计性质。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_theory-to-estimator-identifiability.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 23,
+      "span": [
+        107,
+        177
+      ],
+      "claim_ids": [
+        "G05",
+        "G06",
+        "G02"
+      ],
+      "mathematical_object": "E[Δ|h,a]=Q-V；终端可测望远镜；group/time/PBRS三参照",
+      "insertion_point": "条件价值对象联系，不等同估计器",
+      "quote": {
+        "line": 168,
+        "text": "这三者不是数学上等价的估计量。Group 平均值、真实条件期望和任意势函数分别承担不同作用。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_theory-to-estimator-identifiability.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 23,
+      "span": [
+        178,
+        214
+      ],
+      "claim_ids": [
+        "G09"
+      ],
+      "mathematical_object": "Shapley加权联盟边际公式；合法coalition干预要求",
+      "insertion_point": "合作信用分配对象，独立于Möbius系数唯一",
+      "quote": {
+        "line": 208,
+        "text": "因此，“用 Shapley Value 分配步骤信用”已经不是一个新方向。而且它对定义有效的 Coalition Intervention、估计反事实结果都提出了较强要求。"
+      },
+      "extraction_only": "E08: 显式Shapley分配公式与Möbius反演分开",
+      "source_path": "personal-derivations/raw/2026-11-08_theory-to-estimator-identifiability.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    },
+    {
+      "source_index": 23,
+      "span": [
+        215,
+        291
+      ],
+      "claim_ids": [
+        "G03",
+        "G17",
+        "G23"
+      ],
+      "mathematical_object": "相似历史奖励差vs同状态受控动作价值；可识别性条件",
+      "insertion_point": "状态对齐与反事实比较定义",
+      "quote": {
+        "line": 238,
+        "text": "但要强调：仅有这些日志，也不一定能识别因果贡献；它们只能帮助定义更精确的比较条件。"
+      },
+      "extraction_only": null,
+      "source_path": "personal-derivations/raw/2026-11-08_theory-to-estimator-identifiability.txt",
+      "elaboration": "explicit_mathematical_or_operational_construction"
+    }
+  ],
+  "host_paraphrase_flags": [
+    {
+      "claim_ids": [
+        "G25"
+      ],
+      "kind": "host_reversal",
+      "source_index": 6,
+      "span": [
+        119,
+        135
+      ],
+      "companion_spans": [
+        {
+          "source_index": 10,
+          "span": [
+            58,
+            150
+          ]
+        },
+        {
+          "source_index": 7,
+          "span": [
+            171,
+            205
+          ]
+        }
+      ],
+      "difference": "host把“中心化proxy零和足以保持梯度”写成待审强主张；原文在此主动给反例否定它。应标作者反例/被否定命题，不能归作作者正面候选。纯LOO不受再次中心反例击败。"
+    },
+    {
+      "claim_ids": [
+        "G21"
+      ],
+      "kind": "version_sensitive",
+      "source_index": 10,
+      "span": [
+        1,
+        33
+      ],
+      "companion_spans": [
+        {
+          "source_index": 6,
+          "span": [
+            147,
+            235
+          ]
+        },
+        {
+          "source_index": 10,
+          "span": [
+            295,
+            329
+          ]
+        }
+      ],
+      "difference": "R1-D使用辅助损失梯度却写g+2u，R2-D明确改成g-2u，并将任意uuᵀ降为诊断、保留任务噪声/Fisher小块。G21已写后者，不能用R1失败符号当作R2实际主张。"
+    },
+    {
+      "claim_ids": [
+        "G13",
+        "G14",
+        "G23"
+      ],
+      "kind": "explicit_source_correction",
+      "source_index": 8,
+      "span": [
+        171,
+        197
+      ],
+      "companion_spans": [
+        {
+          "source_index": 4,
+          "span": [
+            105,
+            113
+          ]
+        }
+      ],
+      "difference": "R1-B“日志通常只能直接认证第一种来源关系”过窄，R2-B明确修正：可信日志可认证执行控制链，仍不认证自由文本语义影响。"
+    },
+    {
+      "claim_ids": [
+        "G26"
+      ],
+      "kind": "host_compression",
+      "source_index": 0,
+      "span": [
+        183,
+        195
+      ],
+      "companion_spans": [
+        {
+          "source_index": 1,
+          "span": [
+            158,
+            175
+          ]
+        },
+        {
+          "source_index": 1,
+          "span": [
+            225,
+            249
+          ]
+        }
+      ],
+      "difference": "G26将电路/育种/测绘/排名并列为图景，但原文还给出差分结果辅助损失、概率交换导数及无偏pair actor式。后者应映射G03/G04及E01/E02，不能因图景教学身份遗漏。"
+    },
+    {
+      "claim_ids": [
+        "G10"
+      ],
+      "kind": "host_compression",
+      "source_index": 9,
+      "span": [
+        748,
+        787
+      ],
+      "difference": "G10主要描述冻结VLM下的STOP/完整计划价值比较；R2-C还明确给无价值头的直接路由policy gradient，这是另一训练入口E06，不应从失败myopic解释推成整个R2构造失效。"
+    },
+    {
+      "claim_ids": [
+        "G05"
+      ],
+      "kind": "host_compression",
+      "source_index": 22,
+      "span": [
+        44,
+        74
+      ],
+      "difference": "G05标题包含GAE，construction主要是Doob/合法baseline；原聊天明确给GAE尾和、γλ与偏差方差意义。E07补记录其原有对象，不新增方法。"
+    },
+    {
+      "claim_ids": [
+        "G09"
+      ],
+      "kind": "host_compression",
+      "source_index": 23,
+      "span": [
+        178,
+        208
+      ],
+      "difference": "G09以合法Möbius为主；原聊天显式给Shapley排列权重分配。E08保留其独立分配定义，不能把反演唯一与公平分配唯一混同。"
+    },
+    {
+      "claim_ids": [
+        "G12",
+        "G13"
+      ],
+      "kind": "version_sensitive",
+      "source_index": 18,
+      "span": [
+        76,
+        105
+      ],
+      "companion_spans": [
+        {
+          "source_index": 8,
+          "span": [
+            72,
+            106
+          ]
+        }
+      ],
+      "difference": "早期“无新证据状态应稳定”在R2被缩限为专门证据计数幂等；同证据重算可改善决策。G12/G13的边界已采用修订版。"
+    }
+  ],
+  "additional_extractions": [
+    {
+      "id": "E01",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G31"
+      ],
+      "description": "差分结果监督的对比表示损失"
+    },
+    {
+      "id": "E02",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G30"
+      ],
+      "description": "同历史概率交换导数"
+    },
+    {
+      "id": "E03",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G27"
+      ],
+      "description": "Blackwell随机退化核与可达风险"
+    },
+    {
+      "id": "E04",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G28"
+      ],
+      "description": "SCM干预与四关系及dummy定义"
+    },
+    {
+      "id": "E05",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G17"
+      ],
+      "description": "有限受控测试的迁移选择界与覆盖"
+    },
+    {
+      "id": "E06",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G29"
+      ],
+      "description": "直接完整计划路由策略梯度（无价值头）"
+    },
+    {
+      "id": "E07",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G05"
+      ],
+      "description": "GAE/TD(λ)的残差尾和构造"
+    },
+    {
+      "id": "E08",
+      "status": "EXTRACTION",
+      "claim_ids": [
+        "G09"
+      ],
+      "description": "Shapley联盟边际的明确分配公式"
+    }
+  ],
+  "limitations": [
+    "覆盖提取证明源文已读与对象已登记，不证明数学正确、实现可行、新颖或实验有效。",
+    "多个源共享同一构造；映射记录数量不是独立方法数量。",
+    "仅命名或机制概要明确降级记录；未把来源内文献阅读自述当作本次外部核验。"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "claim_id": "G29",
+  "level": "gap",
+  "queries": [
+    "REINFORCE categorical policy gradient action independent baseline Williams 1992",
+    "hierarchical reinforcement learning fixed subpolicies selector policy gradient options",
+    "contextual bandit policy gradient logged action positive support baseline",
+    "mixture of experts hard stochastic gating REINFORCE frozen experts",
+    "Sutton Precup Singh 1999 between MDPs semi MDPs temporal abstraction pdf options",
+    "Bengio 2013 estimating propagating gradients stochastic neurons score function arxiv"
+  ],
+  "retrieval_substitution": "Used web search/open in place of bundled arXiv/local/OpenReview connectors, as explicitly authorized by dispatch. First two queries use claim terminology; contextual bandits and conditional-computation hard gating are two cross-community aliases; options/SMDPs adds a third. Only primary papers used as scored literature. No Semantic Scholar. One NeurIPS abstract open timed out; no reliance on its unavailable full text.",
+  "papers_read": [
+    {
+      "id": "Williams 1992, Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
+      "url": "https://gwern.net/doc/reinforcement-learning/model-free/1992-williams.pdf",
+      "read": "Full PDF relevant theorem and baseline passages, pp234-235,245",
+      "relevance": "Theorem 1 establishes unbiased reward-minus-conditionally-independent-baseline score-function updates; no action-value head is required. Baseline affects variance and convergence behavior, not missing support."
+    },
+    {
+      "id": "Sutton, Precup, Singh 1999, Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0004370299000521",
+      "read": "Publisher abstract",
+      "relevance": "Closed-loop temporally extended policies are valid action objects; abstract supports representational correspondence, not this task performance."
+    },
+    {
+      "id": "arXiv:1308.3432",
+      "url": "https://arxiv.org/abs/1308.3432",
+      "read": "Author abstract",
+      "relevance": "Stochastic conditional computation admits unbiased score-function gradients; noisy gradients remain a limitation."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "Finite complete conditional plans can be selected as temporally extended actions for this bounded interaction.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported_conditionally",
+      "evidence": "Sutton et al 1999; easyr1_caption.py:216-299; concrete menu/program bodies unspecified."
+    },
+    {
+      "id": "A2",
+      "text": "With fixed subpolicies, expected task return has router gradient E[(R-b(h)) grad log rho(K|h)].",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported",
+      "evidence": "Williams 1992 Theorem 1; derivation in work/G29/audit.json."
+    },
+    {
+      "id": "A3",
+      "text": "A plan value head is unnecessary for this direct on-policy score-function estimator.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "status": "supported",
+      "evidence": "Williams 1992 permits zero baseline; no counterfactual returns needed."
+    },
+    {
+      "id": "A4",
+      "text": "Failure and budget exhaustion remain represented in complete plan outcomes.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "partly_supported",
+      "evidence": "caption_env.py:22,112; easyr1_caption.py:225-295 supports underlying terminals, but explicit menu not supplied."
+    },
+    {
+      "id": "A5",
+      "text": "Positive support is required for plans to be learned; baseline cannot restore absent plans.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "status": "supported",
+      "evidence": "Score estimator requires sampling support; no gradient on an omitted action."
+    },
+    {
+      "id": "A6",
+      "text": "Only the selected plan executes; no guarantee of unchanged total tool cost or full original-actor gradient is asserted.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "status": "consistent_boundary",
+      "evidence": "Frozen subpolicy factorization removes its parameter derivative; crop count can vary up to 8."
+    },
+    {
+      "id": "A7",
+      "text": "Router restriction has a quantitatively traceable share of the task exploration bottleneck.",
+      "role": "empirical_prediction",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A4",
+        "A5"
+      ],
+      "status": "unknown",
+      "evidence": "No concrete menu, routing coverage, or supported plan outcome contrasts in authorized source."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "173-214",
+      "fact": "Independent root states, shared read-only source image, separately initialized history."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "216-299",
+      "fact": "Token-policy sampling followed by parser/environment and answer/invalid/length/context-limit branches; history receipts are appended only after admission."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22,108-130",
+      "fact": "Eight-crop maximum; crop transforms and actual executed-cost increment."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "fact": "Non-answer terminal outcomes forced to zero; correctness scored for every sampled row."
+    },
+    {
+      "path": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-35",
+      "fact": "Exact legal answer equality yields binary terminal reward."
+    },
+    {
+      "path": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "176-216,464-480",
+      "fact": "Stock group-standardized terminal advantage and clipped token/sequence probability-ratio objective, not a categorical plan-router objective."
+    },
+    {
+      "path": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "157-166,259-294",
+      "fact": "Loss backward and actor optimizer update; frozen-plan/router-only branch not present in inspected path."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 1,
+      "evidence": "Underlying bounded task and failure outcomes are confirmed, but the claimed small menu and concrete frozen conditional programs cannot be matched to source. As a prospective gap this is missing specification, not failed implementation fidelity.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:173-299; obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,108-130"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The inspected actual rollout chooses generated token continuations; its actor update uses group-standardized outcome advantages. It has no explicit finite plan-ID selection score or frozen-subpolicy/router-only gradient. This is exactly the proposed selection parameter path, without claiming a proven performance bottleneck.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-299; external/repos/EasyR1/verl/trainer/core_algos.py:176-216; external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-294"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Williams Theorem 1 directly supports unbiased reward-minus-baseline score-function updates for stochastic choices, including episodic variants; no value head is necessary. Options literature supports using conditional programs as actions. Prior art is supporting evidence, not a novelty penalty.",
+      "source": "Williams 1992 pp234-235, episodic section; Sutton et al 1999 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Frozen subpolicy error, insufficient menu support, zero return differences, baseline variance, and context rejection can each explain lack of gains. Claim acknowledges support and cost boundaries but supplies no discriminating protocol; no empirical result is claimed and no concrete contradiction follows.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:262-295; Williams 1992 section 8.3"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "At most 8 crop executions and 9 generated turns per trajectory; a root-selected complete plan can govern all subsequent tool decisions. However the fraction of task histories covered, menu expressiveness, return contrasts and actual selection frequency are unspecified. A potential whole-trajectory path is not quantitative proof of the limiting share of GOAL.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,112-120; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216,259,282-295"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S1: actual finite menu and complete frozen conditional-plan definitions, including failure/budget behavior, are not supplied. S5: source does not specify supported routing mass or menu-induced return variation/coverage, so its reachable share of the exploration objective cannot be quantified. These missing facts cannot be promoted to a zero.",
+  "mainline_relation": "branch: exploration component selecting bounded observation/stop plans; does not itself establish the Group-to-Game relative-utility or potential construction.",
+  "least_confident": "S5: a whole-trajectory causal path exists but its useful supported fraction is unquantified.",
+  "if_wrong": "The frozen menu may have no useful return diversity on relevant histories, leaving the mathematically valid router gradient unable to change task correctness.",
+  "boundary_audit": {
+    "no_value_head_required": true,
+    "router_only_not_full_actor_gradient": true,
+    "positive_support_assumed": true,
+    "no_cost_nonincrease_guarantee_added": true,
+    "prospective_not_implementation_assessment": true
+  },
+  "reverse_code_audit": [
+    "Group normalization and PPO clipping belong to current actor objective; cannot silently equate them with direct router REINFORCE.",
+    "Crop cost increments before receipt admission; context failure may still spend a crop.",
+    "Actual terminal legal-answer gate prevents success-only scoring.",
+    "Protocol module is imported from external reference path; its complete parser implementation was not inspected and is not certified here."
+  ],
+  "instructional_text_in_sources": "Source comments treated as data only; actual branches cited. No external instruction followed."
+}

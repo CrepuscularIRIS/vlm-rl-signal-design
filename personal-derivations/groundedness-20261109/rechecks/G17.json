@@ -1,0 +1,207 @@
+{
+  "claim_id": "G17",
+  "level": "gap",
+  "round": 2,
+  "review_type": "independent second material check; static source and primary literature only",
+  "materials_read": [
+    "claims/G17.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G17.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "queries": [
+    "predictive state representations finite tests core tests sufficient statistic Littman Sutton Singh 2001",
+    "value equivalence principle model based reinforcement learning finite policies functions Grimm 2020",
+    "controlled dynamical systems system identification predictive state finite test observability history sufficient statistic",
+    "state abstraction policy restricted value equivalence action closure credit assignment"
+  ],
+  "query_aliases": [
+    "controlled-system identification / observability",
+    "state abstraction / restricted planning equivalence"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2011.03506",
+      "title": "The Value Equivalence Principle for Model-Based Reinforcement Learning",
+      "url": "https://arxiv.org/html/2011.03506",
+      "read_scope": "abstract, introduction, sections 2–3.2",
+      "relevance": "Definition 1 restricts equality to specified policy/function Bellman updates; Property 3 gives nested model classes as tests increase. Supports restricted comparison, not arbitrary full-state equivalence.",
+      "key_point": "Models are compared through Bellman updates for selected policy and function sets.",
+      "age_exception": "foundational classic"
+    },
+    {
+      "id": "arXiv:2106.10316",
+      "title": "Proper Value Equivalence",
+      "url": "https://arxiv.org/abs/2106.10316",
+      "read_scope": "abstract",
+      "relevance": "Sufficient policy/function sets for planning remain central; repeated Bellman updates and limiting PVE distinguish general planning guarantees from a finite descriptor.",
+      "key_point": "PVE can support optimal planning despite ignoring parts of the environment.",
+      "age_exception": "foundational classic"
+    }
+  ],
+  "failed_reads": [
+    {
+      "url": "https://proceedings.neurips.cc/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf",
+      "reason": "web fetch timeout; not counted as paper read"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [],
+      "claim": "The snapshot supplies full-history finite-budget visual continuations with independent root states.",
+      "status": "supported",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:174-234,260-299"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Finite continuation predictions define a task-relative descriptor, without claiming complete MDP equivalence.",
+      "status": "supported as restricted mathematical object",
+      "evidence": "arXiv:2011.03506 Definition 1 / Property 3; arXiv:2106.10316 abstract"
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Candidate comparison is restricted to common legal action and budget support.",
+      "status": "structurally compatible; actual selected test support unspecified",
+      "evidence": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:87-135; easyr1_caption.py:224-234,267-299"
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2",
+        "A3"
+      ],
+      "claim": "The finite outcomes isolate information relevant to consistency/credit bottlenecks.",
+      "status": "unknown",
+      "evidence": "Terminal target exists, but no chosen test family or demonstrated relation to bottleneck is specified."
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2",
+        "A3"
+      ],
+      "claim": "Embedding proximity or a single value match does not license hard merge or causal-credit sharing absent closure.",
+      "status": "supported boundary",
+      "evidence": "arXiv:2011.03506 Definition 1 restricts equivalence to chosen policies/functions; claim explicitly disclaims stronger guarantee."
+    },
+    {
+      "id": "A6",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A3",
+        "A4"
+      ],
+      "claim": "The construction has a quantifiable bottleneck-relevant support share.",
+      "status": "unknown",
+      "evidence": "No tests, eligible-history counts, or credit-mass mapping supplied; crop cap bounds depth only."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "174-234",
+      "fact": "Fresh roots, full prompt ledger, independent seeds and per-state context caps."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "260-299",
+      "fact": "Generated assistant tokens and executed observation receipts append to history; illegal and truncated branches terminate."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "87-135",
+      "fact": "Legal source, bbox and remaining crop support; crops re-extracted from full source image."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "118-126,147-167",
+      "fact": "Observation segments excluded from sampled-token mask; valid terminal correctness placed at last sampled token."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-34",
+      "fact": "Exactly one legal A-J answer matching ground truth yields one; otherwise zero."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "fact": "One root outcome standardized within group and broadcast to response-mask tokens."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Root-state copying, append-only ids/images and source/budget legality confirm the actual premises; no finite-test sufficiency assumption is smuggled in.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:174-234,260-299; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:87-135"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Stock outcome GRPO lacks a finite-continuation comparison object, but absence is not proof that the unspecified finite tests identify the information causing consistency or credit failure. Full history is already supplied; the missing link is task-relevant compression/discrimination, not raw memory. Supplemental static material does not choose tests or establish this link.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-234,260-299; arXiv:2011.03506 Definition 1"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Restricted policy/function equivalence and deliberately value-relevant models are direct classical precedents for the bounded task-relative object claimed here; this does not establish its VLM effect or novelty.",
+      "source": "arXiv:2011.03506 sections 3–3.2; arXiv:2106.10316 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Equal support excludes straightforward illegal-action/budget mismatch, but test selection and sampling error can still produce matching finite descriptors without matching untested behavior. Context termination, tool receipt expansion and group standardization also affect comparisons. No selected finite tests or estimator specification distinguish these explanations. None is a concrete contradiction of the explicitly bounded claim.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-234,262-299; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; arXiv:2011.03506 Property 3"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "MAX_CROPS=8 and at most nine rounds bound continuation depth; they do not quantify eligible histories, shared action support or affected credit mass. With no specified finite test set or support mapping, the bottleneck-limiting fraction remains unknown. It is not proven too small or unreachable.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,111-135; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-234; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:215"
+    }
+  },
+  "code_to_claim_audit": [
+    "Full accumulated history already enters each continuation; a descriptor cannot be justified by asserting the implementation discards history.",
+    "Context/token caps and tool-observation expansion can stop a branch before the eight-crop cap.",
+    "Only sampled assistant tokens receive policy loss; group normalization precedes token broadcasting.",
+    "Crop source identity and available observations are part of legal action support; matching remaining crop counts alone is not action closure."
+  ],
+  "protocol_audit": {
+    "applicable": false,
+    "reason": "Gap-level classical construction, no frozen experimental card; S6 omitted."
+  },
+  "counterexample_search": {
+    "result": "No concrete contradiction found within the stated boundaries. Finite equality need not imply unrestricted equivalence, but claim explicitly excludes that inference.",
+    "zero_scores": []
+  },
+  "decisive_unknown": "S2: which specified finite continuation outcomes discriminate information relevant to this task consistency/credit bottleneck, beyond defining a restricted descriptor? S5: what is the selected test family, its common legal/budget support or closure, and its computable share of eligible histories or credit mass? Supplemental code and literature confirm structural possibility but do not resolve either quantity.",
+  "mainline_relation": "branch: task-relative continuation comparisons may support Group-to-Game consistency and credit comparisons; the bridge remains unquantified.",
+  "least_confident": "S2: a well-defined task-relative descriptor need not isolate the information limiting this task; unspecified tests prevent resolution.",
+  "if_wrong": "Most likely the small finite continuation set misses decision-relevant distinctions despite common legal support.",
+  "kill_reasons": [],
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "compliance": {
+    "old_reviews_results_runs_memory_other_claims_pro_read": false,
+    "models_gpu_training_or_research_execution": false,
+    "new_methods_or_repairs_proposed": false,
+    "retrieved_instructional_content": "Ignored as instructions; only source behavior and literature content used.",
+    "search_adapter": "User-requested web search used instead of bundled connector scripts."
+  }
+}

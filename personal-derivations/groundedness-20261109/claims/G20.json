@@ -1,0 +1,20 @@
+{
+  "id": "G20",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "可微surrogate/BPTT替代工具RL梯度",
+  "axes": [
+    "credit",
+    "exploration"
+  ],
+  "construction": "考虑通过可微状态/价值surrogate把终端信号反传到观察决策；若工具或token离散，需要明确pathwise可微路径或正确梯度估计器。",
+  "explicit_boundaries": "当前默认crop执行/PIL和离散token不自动可微；原始经典联想本身不证明现有生成链可直接BPTT；应审核这个直接替代是否有真实路径。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

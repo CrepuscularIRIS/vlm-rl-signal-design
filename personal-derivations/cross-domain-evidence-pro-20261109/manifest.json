@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "scope": "Four completed cross-domain training-evidence literature consultations; no experiments",
+  "jobs": [
+    {
+      "id": "01-potential",
+      "conversation_url": "private-conversation-not-published",
+      "model_ui": "Pro",
+      "submitted_at_utc": "2026-11-09T13:30:10.394Z",
+      "prompt": "prompts/01-potential.txt",
+      "status": "complete",
+      "last_checked_at_utc": "2026-11-09T13:54:37.805Z",
+      "completed_at_utc": "2026-11-09T13:54:37.805Z",
+      "raw": "raw/01-potential.md",
+      "completion": "Response complete; Stop absent; final Copy control visible",
+      "extraction": "final response Copy button; checked against rendered visible report",
+      "review": "reviews/01-potential.zh.md"
+    },
+    {
+      "id": "02-credit",
+      "conversation_url": "private-conversation-not-published",
+      "model_ui": "Pro",
+      "submitted_at_utc": "2026-11-09T13:30:56.659Z",
+      "prompt": "prompts/02-credit.txt",
+      "status": "complete",
+      "last_checked_at_utc": "2026-11-09T13:53:45.323Z",
+      "completed_at_utc": "2026-11-09T13:53:45.323Z",
+      "raw": "raw/02-credit.md",
+      "completion": "Response complete; Stop absent; final Copy control visible",
+      "extraction": "final response Copy button; checked against rendered visible report",
+      "review": "reviews/02-credit.zh.md"
+    },
+    {
+      "id": "03-exploration",
+      "conversation_url": "private-conversation-not-published",
+      "model_ui": "Pro",
+      "submitted_at_utc": "2026-11-09T13:31:51.363Z",
+      "prompt": "prompts/03-exploration.txt",
+      "status": "complete",
+      "last_checked_at_utc": "2026-11-09T13:46:29.676Z",
+      "completed_at_utc": "2026-11-09T13:46:29.676Z",
+      "raw": "raw/03-exploration.md",
+      "completion": "Response complete; Stop absent; final Copy control visible",
+      "extraction": "final response Copy button; checked against rendered visible report",
+      "review": "reviews/03-exploration.zh.md"
+    },
+    {
+      "id": "04-consistency",
+      "conversation_url": "private-conversation-not-published",
+      "model_ui": "Pro",
+      "submitted_at_utc": "2026-11-09T13:32:01.508Z",
+      "prompt": "prompts/04-consistency.txt",
+      "status": "complete",
+      "last_checked_at_utc": "2026-11-09T14:02:07.510Z",
+      "completed_at_utc": "2026-11-09T14:02:07.510Z",
+      "raw": "raw/04-consistency.md",
+      "completion": "Response complete; Stop absent; final Copy control visible",
+      "extraction": "final response Copy button; checked against rendered visible report",
+      "review": "reviews/04-consistency.zh.md"
+    }
+  ],
+  "completed_at_utc": "2026-11-09T14:02:07.510Z",
+  "summary": "SUMMARY.zh.md",
+  "review_status": "complete",
+  "independent_primary_source_checks": "evidence/primary-source-checks.json",
+  "corrections": "reviews/ERRATA.zh.md",
+  "no_experiments": true
+}

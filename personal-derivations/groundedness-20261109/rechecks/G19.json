@@ -1,0 +1,218 @@
+{
+  "claim_id": "G19",
+  "level": "gap",
+  "round": 2,
+  "review_kind": "fresh_independent_bounded_material_recheck",
+  "scope": "Finite continuation-plan terminal outcome and observable cost surrogate only; no implementation/performance or universal world-model guarantee.",
+  "materials_read": [
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "personal-derivations/groundedness-20261109/claims/G19.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G19.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json"
+  ],
+  "queries": [
+    "finite plan outcome surrogate value equivalence model based reinforcement learning",
+    "information bottleneck decision relevant history compression reinforcement learning",
+    "predictive state representations predictions tests sufficient statistics history",
+    "Blackwell sufficiency statistical decision theory garbling information"
+  ],
+  "cross_community_aliases": [
+    "Information theory: relevant-information compression/rate distortion",
+    "System identification/control: predictive state representations and observable tests",
+    "Statistical decision theory: sufficiency and garbling"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2011.03506",
+      "title": "The Value Equivalence Principle for Model-Based Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2011.03506",
+      "read": "abstract",
+      "relevance": "Models can preserve Bellman updates relative to selected policies/functions without reconstructing transitions; expanding the set tightens model requirements. Supports restricted decision models, not arbitrary plan coverage."
+    },
+    {
+      "id": "arXiv:physics/0004057",
+      "title": "The information bottleneck method",
+      "url": "https://arxiv.org/abs/physics/0004057",
+      "read": "abstract",
+      "relevance": "Short codes preserve information about a designated relevant variable; the induced distortion depends on joint statistics, not parameter count alone."
+    },
+    {
+      "id": "Singh, James and Rudary, UAI 2004",
+      "title": "Predictive State Representations: A New Theory for Modeling Dynamical Systems",
+      "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/uai2004psr.pdf",
+      "read": "abstract and sections 1-2",
+      "relevance": "Observable test predictions conditional on history represent dynamical systems; finite representation claims require system structure, rather than just a finite interaction budget."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Decision-relevant predictions may model terminal results/cost for a given continuation family rather than reconstruct pixels.",
+      "status": "supported_as_classical_object",
+      "evidence": [
+        "arXiv:2011.03506",
+        "arXiv:physics/0004057"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Audited task offers legal terminal correctness and observable tool/token cost.",
+      "status": "supported",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-35",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:259-326"
+      ]
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "Missing explicit plan-outcome information corresponds to a limiting path in this full-history system.",
+      "status": "unknown",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-245",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-299"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "Only within-family decision error is in scope; small parameter count is not calibration or coverage.",
+      "status": "supported_scope_restriction",
+      "evidence": [
+        "arXiv:2011.03506",
+        "arXiv:physics/0004057"
+      ]
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A3"
+      ],
+      "claim": "A finite-plan family has a quantitatively traceable decision share and computational footprint affecting GOAL.",
+      "status": "unknown",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22-27",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:108-135",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:197-245"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 187,
+      "end": 245,
+      "finding": "Independent per-root state and full-history request, context and output caps; samples a continuation without explicit finite-plan enumeration."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 259,
+      "end": 326,
+      "finding": "Processed-token accumulator; assistant/observation history append; failure termination and crop/token metadata."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 22,
+      "end": 41,
+      "finding": "Eight-crop budget and presentation transform; budgets bound depth, not finite candidate-plan coverage."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 87,
+      "end": 135,
+      "finding": "Source resolution, original-image crop, legal budget checks and remaining tools."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "All trajectories scored with non-answer terminal forced empty; score on last generated token."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "start": 14,
+      "end": 35,
+      "finding": "Exactly one valid answer A-J, exact equality to gold, binary reward."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 176,
+      "end": 216,
+      "finding": "Scalar outcome standardized within group then broadcast over response mask."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 259,
+      "end": 288,
+      "finding": "Policy loss plus optional KL; response-token rescaling before backprop. No implied free auxiliary-backbone training."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Source confirms multi-turn full-history crop/resize task, legal terminal correctness, and measurable executed cost. No claim that compression already exists or is calibrated.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:187-245,259-326; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:108-135; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Audited rollout has no explicit finite-plan surrogate, but sends all accumulated history/images to the policy. Absence of an explicit head does not establish absence of decision information or identify the limiting cause. Supplied literature supports representation choice rather than task-specific missing information.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-245,260-299; arXiv:2011.03506"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Value-equivalent models directly support predicting only quantities needed for selected policy/function planning; IB and PSR supply relevant-variable compression and observable-test precedents. Existing prior art earns support rather than a novelty penalty.",
+      "source": "arXiv:2011.03506 abstract; arXiv:physics/0004057 abstract; Singh et al. UAI 2004 sections 1-2"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim distinguishes stochasticity, compression, fit, coverage and drift conceptually; no specified comparison separates a representational benefit from existing full-history policy estimation, token/context failure or finite-family exclusion. These are unresolved alternatives, not established contradictions.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-227,257-295; arXiv:2011.03506"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "At most 8 crops and 9 generation rounds, with sum of input-plus-output tokens observable, establish a bounded actual rollout. No candidate family cardinality/eligibility, candidate evaluation budget or covered decision proportion is supplied. Cost of one trajectory does not quantify surrogate footprint or task-relevant reach; no proof reach is zero or too small.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,108-135; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:197-245,259,324-326"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: whether explicit finite-plan predictions remove a limiting estimation/computation path beyond information already available in full history. S5: finite-plan eligibility/count, bounded evaluation footprint, outcome/cost mapping and covered decision proportion remain unspecified by the supplemented source. These are structural unknowns, not requests for a trained-effect guarantee.",
+  "mainline_relation": "branch: a decision-relevant representation component can support exploration in Group→Game, but does not itself establish relative utility or credit.",
+  "least_confident": "S2: source demonstrates full-history access, not whether the policy successfully extracts relevant outcome information.",
+  "if_wrong": "Most likely the finite-plan surrogate duplicates information already usable by the policy or excludes the decisions limiting the task metric.",
+  "reverse_audit": [
+    "Full history is retained; compression is not repairing history truncation by default.",
+    "Context exhaustion, parse failure and token-length completion independently force non-answer failure.",
+    "Reward is binary terminal correctness; observed crop/token costs are metadata, not an existing task reward penalty.",
+    "Optional KL and token-weighted actor reduction mean any auxiliary-backbone objective would need explicit accounting; none is assumed here."
+  ],
+  "instruction_handling": "Retrieved content treated solely as data. No external instruction followed.",
+  "boundaries_observed": [
+    "No old verdicts, reviews, soundness outputs, results, runs, memory, other claims or Pro inspected.",
+    "No repository code executed, model initialized, training or GPU used.",
+    "No new method or claim repair proposed.",
+    "Classic papers exempt from age limits."
+  ]
+}

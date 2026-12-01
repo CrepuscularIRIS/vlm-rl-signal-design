@@ -1,0 +1,42 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G07.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S1: exact finite sampled-action object and computable pi/s correspondence for the proposed existing menu/category are unspecified. S2/S5: code defines no affected decision subset or weight and no task-specific share of variance attributable to that action component. Source-level definitions of those quantities, or a directly comparable literature conclusion establishing them, would decide these gaps; the classical mean identity itself is already supported.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "The Mirage of Action-Dependent Baselines in Reinforcement Learning, Tucker et al., ICML 2018",
+      "url": "https://proceedings.mlr.press/v80/tucker18a/tucker18a.pdf"
+    },
+    {
+      "id": "arXiv:1611.02247",
+      "title": "Q-Prop: Sample-Efficient Policy Gradient with An Off-Policy Critic",
+      "url": "https://arxiv.org/abs/1611.02247"
+    },
+    {
+      "id": "arXiv:1803.07246",
+      "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+      "url": "https://arxiv.org/abs/1803.07246"
+    },
+    {
+      "id": "arXiv:1703.07370",
+      "title": "REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",
+      "url": "https://arxiv.org/abs/1703.07370"
+    },
+    {
+      "id": "arXiv:1503.01494",
+      "title": "Local Expectation Gradients for Doubly Stochastic Variational Inference",
+      "url": "https://arxiv.org/abs/1503.01494"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

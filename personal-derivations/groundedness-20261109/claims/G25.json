@@ -1,0 +1,20 @@
+{
+  "id": "G25",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "peer proxy再中心化可保持原梯度的强主张",
+  "axes": [
+    "credit",
+    "group"
+  ],
+  "construction": "审查强主张：将依赖本次样本动作的辅助proxy做组内中心化后加到A，因组内零和即可保证原终奖梯度均值不变。",
+  "explicit_boundaries": "本项确实要求零和足以推出梯度保持，允许用有限动作score反例击败；不得把合法LOO baseline等价性当作一般proxy结论。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

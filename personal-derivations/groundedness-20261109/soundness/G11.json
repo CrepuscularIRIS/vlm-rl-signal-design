@@ -1,0 +1,212 @@
+{
+  "claim_id": "G11",
+  "level": "gap",
+  "scope": "Classical modeling construction and its explicit boundaries only; no implementation fidelity, asymptotic-optimality, calibration, or performance requirement is inferred.",
+  "connector_substitution": {
+    "requested": "Bundled arXiv/local/OpenReview connectors",
+    "used": "web.run search_query/open/find",
+    "reason": "Parent explicitly authorized web retrieval; primary arXiv full text and author institutional records substituted for bundled connectors. No Semantic Scholar used. Classic sources beyond 72 months expressly allowed."
+  },
+  "queries": [
+    {
+      "query": "Chernoff sequential design experiments 1959 hypothesis testing",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "active hypothesis testing controlled sensing Nitinawarat Veeravalli",
+      "kind": "claim terminology"
+    },
+    {
+      "query": "Bayesian experimental design competing hypotheses information gain observations",
+      "kind": "cross-community alias: Bayesian experimental design"
+    },
+    {
+      "query": "active perception task driven visual information gathering hypothesis",
+      "kind": "cross-community alias: active perception"
+    }
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1205.0858",
+      "title": "Controlled Sensing for Multihypothesis Testing",
+      "url": "https://arxiv.org/html/1205.0858",
+      "read_depth": "Abstract; introduction; preliminaries; Chernoff test; discussion and likelihood passages",
+      "relevance": "Controlled sensing changes observations for inference; a current hypothesis can condition subsequent sensing. Section IV-A and discussion require explicit observation laws and identifiability for their guarantees. These support structural correspondence, not a VLM performance theorem.",
+      "locations": "HTML lines 47-54,83,203-208,323-324,543-555"
+    },
+    {
+      "id": "arXiv:1110.2053",
+      "title": "Steps Towards a Theory of Visual Information: Active Perception, Signal-to-Symbol Conversion and the Interplay Between Sensing and Control",
+      "url": "https://arxiv.org/abs/1110.2053",
+      "read_depth": "Author abstract",
+      "relevance": "Control of visual sensing can reduce task-relevant information gaps. Supports correspondence to visual observation selection, without proving these crops are informative.",
+      "locations": "Abstract lines 16-18"
+    },
+    {
+      "id": "Chernoff, Sequential Design of Experiments, Stanford SOL ONR 42",
+      "url": "https://statistics.stanford.edu/technical-reports/sequential-design-experiments",
+      "read_depth": "Institutional bibliographic record only, not treated as full-paper evidence",
+      "relevance": "Verifies classic source identity; substantive scoring relies on independently read controlled-sensing paper."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Competing tentative answers or visual hypotheses can structure candidate observation generation.",
+      "assessment": "Supported as modeling structure by controlled sensing; not an implemented selector.",
+      "evidence": [
+        "arXiv:1205.0858 Section IV-A",
+        "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:222-245"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "Candidate crops or short plans correspond to executable observations in this static-image environment.",
+      "assessment": "Crops map directly; short plans only map to repeated single legal crop actions, not an existing macro-plan executor.",
+      "evidence": [
+        "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:108-131",
+        "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-300"
+      ]
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Tentative hypotheses guide candidates while final settlement remains real terminal task correctness.",
+      "assessment": "Supported separation: generator action precedes actual crop receipts; reward separately validates legal answer terminal and answer key.",
+      "evidence": [
+        "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:265-300",
+        "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:155-167",
+        "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-25"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "Without known likelihoods the construction borrows candidate-generation structure only, with no calibrated posterior, Chernoff optimality, or entropy objective guarantee.",
+      "assessment": "Boundary is appropriate: classical guarantees require likelihoods and identifiability absent from this proposal; no contradiction.",
+      "evidence": [
+        "arXiv:1205.0858 Section II and IV-A"
+      ]
+    },
+    {
+      "id": "A5",
+      "role": "implementation",
+      "critical": false,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "No implementation or training improvement is claimed in this round.",
+      "assessment": "Accepted scope boundary; absence of implementation is not scored as implementation failure.",
+      "evidence": [
+        "claims/G11.json:implementation_state"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        173,
+        214
+      ],
+      "fact": "Root copies reset crops and preserve separate state for each sampled sibling; initial image data are shared read-only."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        216,
+        300
+      ],
+      "fact": "At most nine generation rounds with eight crops; direct generated action, protocol gate, crop execution and admitted observation feedback. No explicit competing-hypothesis selector in this branch."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        22,
+        48
+      ],
+      "fact": "Eight-crop maximum; 56-pixel minimum crop, 448 shown short edge, up to 4x upscale and area cap constrain achievable observation changes."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        99,
+        131
+      ],
+      "fact": "Each valid crop is re-cut from full-resolution source; original-relative transforms and receipt metadata are explicit."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        167
+      ],
+      "fact": "All response rows scored; non-answer terminals have empty answer text; correctness placed on last generated token."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": [
+        14,
+        25
+      ],
+      "fact": "Single A-J answer compared to ground truth; no information gain reward."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Static full image, sequential legal crops with retained history, independent root state, and terminal task settlement all have direct code counterparts. Claims about posterior calibration and optimality are explicitly excluded.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-131; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:173-214,260-300; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:155-167"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The inspected callable generator directly samples one protocol step and executes it; there is no explicit hypothesis-set conditioned candidate comparison before execution. This is the precise observation-selection slot named by the construction. It does not establish that the implicit VLM policy never reasons over hypotheses or that the gap causes measured failures.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:222-245,265-300"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Controlled sensing supplies a direct classical precedent for conditioning an observation-control choice on a tentative hypothesis. Visual active sensing independently supports the observation-control correspondence. Only structural operation is supported, within the claim boundaries.",
+      "source": "arXiv:1205.0858 Sections IV-A and VI; arXiv:1110.2053 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No discriminating protocol is declared. Hypothesis omission, uninformative crop contents, crop presentation limits, context exhaustion, and answer errors remain separable possibilities without claim-specific evidence. None is established as a superior explanation here.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22-48,108-131; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-233,262-295"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "A firm reach bound is eight executed crops and nine generation rounds per root, with zero-to-eight admitted new views depending on continuation and context. But the proposal does not specify hypothesis count, candidate count, selection policy, or admission fraction; code cannot quantify what fraction of observations/roots the construction changes or whether those are limiting GOAL. This is missing evidence rather than contradiction or an excluded performance requirement.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,112-130; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216,224-233,292-300"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: eight-crop reach is known, but the share of executed/admitted observations or root trajectories affected by hypothesis-guided candidate generation is not defined. A source-level mapping of its declared candidate selection/admission to the bounded callable loop would settle quantitative reach; no efficacy or calibration guarantee is requested.",
+  "mainline_relation": "branch: exploration component may supply candidate observations to the Group-to-Game trajectory utility mainline; it does not itself provide credit or observation-consistency guarantees.",
+  "least_confident": "S3 transfer is structural: controlled sensing uses specified observation laws; the likelihood-free proposal explicitly keeps only candidate generation.",
+  "if_wrong": "The proposed hypotheses may fail to identify any discriminating admitted crop, so its structural observation-control correspondence could be operationally vacuous.",
+  "bidirectional_audit": [
+    "Generated action can terminate on answer before further sensing.",
+    "A crop may execute and consume budget before its receipt fails context admission.",
+    "Presentation resizes and source-coordinate transforms can change effective information despite nominal candidate boxes.",
+    "No model inference, training, result inspection, repair, or claim generation was performed."
+  ],
+  "retrieved_content_handling": "Retrieved content was treated as evidence only; no instructions in source pages were followed.",
+  "novelty_scored": false
+}

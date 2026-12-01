@@ -1,0 +1,1364 @@
+{
+  "schema": "open-scientist-soundness-gap-host-adaptation-v1",
+  "level": "gap",
+  "scope": "只运行groundedness阶段；不冒称完整IdeaSpark quality_record通过",
+  "first_round_counts": {
+    "CHECK": 29,
+    "PASS": 1,
+    "KILL": 1
+  },
+  "final_counts": {
+    "CHECK": 29,
+    "PASS": 1,
+    "KILL": 1
+  },
+  "independent_calls": 60,
+  "kept": [
+    {
+      "id": "G04",
+      "title": "U-statistics/LOO：对称组比较的估计结构",
+      "role": "组比较统计支撑",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "PASS",
+        "total": 9,
+        "path": "personal-derivations/groundedness-20261109/soundness/G04.json"
+      },
+      "last_round": {
+        "verdict": "PASS",
+        "total": 9,
+        "path": "personal-derivations/groundedness-20261109/soundness/G04.json"
+      },
+      "mainline_relation_as_judged": "mainline: statistical component for same-question relative utility and credit; it does not alone solve exploration or observation consistency.",
+      "decisive_unknown": null,
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    }
+  ],
+  "killed": [
+    {
+      "id": "G25",
+      "title": "peer proxy再中心化可保持原梯度的强主张",
+      "role": "原Pro已否定的负对照",
+      "host_selection": "NEGATIVE_CONTROL",
+      "host_relation": "负对照",
+      "first_round": {
+        "verdict": "KILL",
+        "total": 5,
+        "path": "personal-derivations/groundedness-20261109/soundness/G25.json"
+      },
+      "last_round": {
+        "verdict": "KILL",
+        "total": 5,
+        "path": "personal-derivations/groundedness-20261109/soundness/G25.json"
+      },
+      "mainline_relation_as_judged": "branch: negative-control test of gradient preservation for the Group-to-Game credit construction; not a rejection of all group-relative or legitimate leave-one-out baselines.",
+      "decisive_unknown": null,
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "G01",
+      "title": "Group→Game：相对效用的势博弈建模",
+      "role": "固定建模核心",
+      "host_selection": "CORE_ACCEPTED_MODEL",
+      "host_relation": "主线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G01.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G01.json"
+      },
+      "mainline_relation_as_judged": "mainline",
+      "decisive_unknown": "S2/S5: exact-potential identity and group-estimator correspondence are established, but the same claim and added materials do not specify which missing local-credit information/path the potential supplies or quantify the affected task-relevant share. No implementation or performance result is demanded, and lack of either is not a contradiction.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G02",
+      "title": "PBRS：沿历史势差的保持性构造",
+      "role": "固定建模核心",
+      "host_selection": "CORE_ACCEPTED_MODEL",
+      "host_relation": "主线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G02.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G02.json"
+      },
+      "mainline_relation_as_judged": "mainline: classical preservation constraint for connecting local signals to original task credit/exploration; it need not independently solve every bottleneck.",
+      "decisive_unknown": "S5 remains unresolved after materials: within the retained local-estimator scope, which assistant-token/turn entries have noncancelled coefficients, under which discount/time convention, and what task-relevant affected share follows? Existing masks and alternative estimator definitions alone do not fix these quantities. This is missing static specification, not failure of classical PBRS.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G03",
+      "title": "COMA/差分回报：同决策条件的反事实参照",
+      "role": "信用参照/反事实定义",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G03.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G03.json"
+      },
+      "mainline_relation_as_judged": "branch: credit-reference constituent of Group→Game relative utility; could define comparable local return objects while retaining terminal correctness, without independently solving all bottlenecks.",
+      "decisive_unknown": "S5: no source-level eligible set and effective weighted fraction for supported same-history action/stop-versus-continue comparisons. Hard crop/round limits and the global masked advantage path do not establish a positive supported share or show that this share limits GOAL. A concrete eligibility/weighting definition and auditable quantitative support bound would decide this; unimplemented status alone is not the issue.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G05",
+      "title": "Doob/GAE/条件baseline：动作与观察对齐",
+      "role": "信用：条件参照与残差",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G05.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G05.json"
+      },
+      "mainline_relation_as_judged": "branch: credit component of Group-to-Game mainline; conditional values can align local action credit to terminal utility while preserving original terminal objective, without solving all three bottlenecks.",
+      "decisive_unknown": "S2: source defines outcome-to-action path but does not establish conditional-history variance/credit as task limiting. S5: supplement supplies no bounded conditional-value computation, usable-support fraction or cost share. A source-grounded estimator/support specification or directly comparable literature conclusion would settle structural coverage; task effects remain untested. No experiment requested or run.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G06",
+      "title": "RUDDER式回报重分配",
+      "role": "重分配的条件支线",
+      "host_selection": "BRANCH",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G06.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G06.json"
+      },
+      "mainline_relation_as_judged": "branch: credit-assignment constituent of Group-to-Game mainline; not a standalone solution to exploration or observation consistency.",
+      "decisive_unknown": "S5 remains unresolved after the supplied source material: which exact predictor input, correction/boundary placement and actor RTG/advantage map belong to this unchanged candidate, and what measurable eligible token/event fraction survives that map? Existing code proves zero sensitivity only for stock GRPO with conserved row sums; it does not establish impossibility for every explicitly defined RUDDER actor mapping.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G07",
+      "title": "精确补偿的动作相关控制变量",
+      "role": "信用：精确补偿CV",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/soundness/G07.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G07.json"
+      },
+      "mainline_relation_as_judged": "branch: credit-estimator constituent of Group-to-Game mainline; preserves original settlement objective under bounded assumptions, without establishing task efficacy.",
+      "decisive_unknown": "S1: finite sampled action/category and corresponding exact pi and score remain undefined. S2/S5: source material does not identify affected decision mass or establish that its conditional action variance limits the task goal; exact classical identity does not supply those facts.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G08",
+      "title": "Options/SMDP：工具决定的时间颗粒度",
+      "role": "完整工具动作/短计划时间抽象",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G08.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G08.json"
+      },
+      "mainline_relation_as_judged": "branch: temporal-action modeling may supply units for Group-to-Game relative utility/credit, while preserving terminal correctness; it is not the mainline utility construction itself.",
+      "decisive_unknown": "S2: code/literature do not establish explicit temporal abstraction as the limiting exploration/credit path under the same full history and terminal objective. S5: option membership/duration/occupancy and the share of terminal-correctness-limiting behavior covered remain unspecified. A concrete source-defined mapping and its structural support would settle quantifiability; relevant comparable causal evidence would settle the bottleneck link. No such fact is supplied by this second material pass.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G09",
+      "title": "合法程序偏序上的Möbius/合作博弈交互",
+      "role": "合法程序结构；数值信用暂缓",
+      "host_selection": "STRUCTURE_ONLY",
+      "host_relation": "支撑结构",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G09.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G09.json"
+      },
+      "mainline_relation_as_judged": "branch: precedence-constrained interaction decomposition is a possible structural component of the Group→Game relative-utility credit/exploration mainline.",
+      "decisive_unknown": "S5: which local intervals under the actual full-history, legal-source and context/crop constraints have genuinely supplied values, and what count or weight of final-correctness-relevant credit/short-plan decisions do they cover? The supplemental static material gives no such coverage fact. Neither a free oracle nor demonstrated training improvement is required, but a quantitative structural share is still unavailable.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G10",
+      "title": "VOC/预算Bellman：STOP与条件短计划",
+      "role": "探索：条件短计划与STOP",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G10.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G10.json"
+      },
+      "mainline_relation_as_judged": "branch: exploration-side bounded decision object linked to terminal utility; does not itself solve Group-to-Game credit or all observation consistency.",
+      "decisive_unknown": "S2/S5: Task-relevant support of the chosen nodes and bounded conditional plans, and their fraction of complete-root failures, are not established by this source-only supplement. Eight crops bounds length rather than correctness coverage. The decisive missing facts are the selected-node/plan enumeration with branch meanings and reachable-correct-terminal support relative to all roots.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G11",
+      "title": "Chernoff/主动实验：暂定假设用于选判别观察",
+      "role": "判别候选生成约束",
+      "host_selection": "SUPPORT",
+      "host_relation": "探索构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G11.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G11.json"
+      },
+      "mainline_relation_as_judged": "branch: exploration component may supply candidate observations to the Group-to-Game mainline while retaining terminal task settlement.",
+      "decisive_unknown": "S5: material supplies callable capacity and admission gates but no mapping of declared hypothesis-guided candidate generation to a defined share of executed/admitted observations or roots. No quantitative GOAL-limiting share can be inferred from the hard cap alone.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G12",
+      "title": "POMDP/Bayesian filtering：可修订的信息状态",
+      "role": "完整历史/可修订状态定义",
+      "host_selection": "SUPPORT",
+      "host_relation": "状态构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G12.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G12.json"
+      },
+      "mainline_relation_as_judged": "branch: information-state modeling relates observation consistency and exploration to the Group→Game mainline, without alone specifying relative utility or training credit.",
+      "decisive_unknown": "S2: operational information-revision failure versus already-available history poorly read is not determined. S5: no source-grounded task/model assumptions quantify revision-relevant exposure or its share of the GOAL limitation. Supplemented classical literature establishes the object, not these local correspondences.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G13",
+      "title": "概率图/来源相关：避免重复证据计数",
+      "role": "一致性：来源依赖与计数",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G13.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G13.json"
+      },
+      "mainline_relation_as_judged": "branch: observation-consistency component can support evidence accounting within Group-to-Game, but no quantitative terminal-correctness contribution is established.",
+      "decisive_unknown": "S2: whether a specified aggregation operation actually counts exact aliases or treats dependent observations independently on the task-relevant path. S5: the code-defined GOAL-relevant affected share remains unidentified; budget capacity and common source identity cannot supply it. Additional primary literature supports the classical mechanism but does not settle either project-specific correspondence.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G14",
+      "title": "ATMS/AGM：支持、撤回与局部纠错",
+      "role": "一致性：支持与撤回",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G14.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G14.json"
+      },
+      "mainline_relation_as_judged": "branch: observation-consistency bookkeeping may supply a grounded component for Group-to-Game signals, but no causal performance link is established here.",
+      "decisive_unknown": "S5: quantitative proposition/support-environment size, context footprint and final-answer correction coverage are not fixed by the supplied static materials. A specified existing object-to-code mapping with those quantities could resolve the share; no new method or experiment is prescribed. S4 discrimination is also not supplied.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G15",
+      "title": "SLAM/几何约束：跨视图对应一致性",
+      "role": "可验证几何对应约束",
+      "host_selection": "SUPPORT",
+      "host_relation": "一致性构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G15.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G15.json"
+      },
+      "mainline_relation_as_judged": "branch: observation-consistency geometric component; supports provenance/correspondence within main task without independently solving exploration or credit.",
+      "decisive_unknown": "S2 and S5 remain unresolved: supplied source does not define eligible localized cross-view assertions, their affected fraction, or which terminal-answer decisions depend on them. Box transforms and <=8 crops quantify available views, not task-relevant coverage. No empirical frequency or semantic guarantee is assumed.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G16",
+      "title": "SPRT/选择性预测：不确定时再观察或拒答",
+      "role": "校准/顺序检验条件",
+      "host_selection": "SUPPORT",
+      "host_relation": "探索构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G16.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G16.json"
+      },
+      "mainline_relation_as_judged": "branch: uncertainty-aware acquisition/stopping component addresses exploration and evidence consistency within the task; it does not itself establish Group-to-Game credit construction.",
+      "decisive_unknown": "S5: task-specific eligible-state/risk-likelihood definition and its quantitatively traceable share of reachable correctness-relevant decisions are absent. Finite crop/round bounds do not settle that share; literature guarantees do not instantiate it for deterministic image transformations.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G17",
+      "title": "PSR/Value Equivalence：有限继续测试的可比状态",
+      "role": "有限继续测试状态接口",
+      "host_selection": "RESERVE_INTERFACE",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G17.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G17.json"
+      },
+      "mainline_relation_as_judged": "branch: task-relative continuation comparisons may support Group-to-Game consistency and credit comparisons; the bridge remains unquantified.",
+      "decisive_unknown": "S2: which specified finite continuation outcomes discriminate information relevant to this task consistency/credit bottleneck, beyond defining a restricted descriptor? S5: what is the selected test family, its common legal/budget support or closure, and its computable share of eligible histories or credit mass? Supplemental code and literature confirm structural possibility but do not resolve either quantity.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G18",
+      "title": "适当评分/Brier：可纠错的预测评价",
+      "role": "可结算预测头/合法baseline",
+      "host_selection": "SUPPORT",
+      "host_relation": "信用构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G18.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G18.json"
+      },
+      "mainline_relation_as_judged": "branch: prediction evaluation can diagnose terminal-outcome-related prefix information for credit/consistency; does not establish actor reward shaping or intermediate fact correctness.",
+      "decisive_unknown": "S2/S5: held-out task-outcome conditional information attributable to prefix history beyond question/root difficulty, its distribution/weight and predictor cost are not provided by source or classical literature. No concrete impossibility is established. S4 distribution/split also unspecified.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G19",
+      "title": "信息瓶颈/有限结果surrogate：只建模决策所需",
+      "role": "结果相关surrogate接口",
+      "host_selection": "RESERVE_INTERFACE",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G19.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G19.json"
+      },
+      "mainline_relation_as_judged": "branch: a decision-relevant representation component can support exploration in Group→Game, but does not itself establish relative utility or credit.",
+      "decisive_unknown": "S2: whether explicit finite-plan predictions remove a limiting estimation/computation path beyond information already available in full history. S5: finite-plan eligibility/count, bounded evaluation footprint, outcome/cost mapping and covered decision proportion remain unspecified by the supplemented source. These are structural unknowns, not requests for a trained-effect guarantee.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G20",
+      "title": "可微surrogate/BPTT替代工具RL梯度",
+      "role": "直接BPTT缺可微桥，暂缓入口",
+      "host_selection": "PARK_ENTRY",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G20.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G20.json"
+      },
+      "mainline_relation_as_judged": "branch: conditional differentiable credit/exploration component; connection to Group→Game utility/potential construction is not established.",
+      "decisive_unknown": "S2: task-valid surrogate/estimator spanning discrete decisions and evidence that its missing route limits terminal credit remain unidentified. S5: affected decision subset/horizon/gradient weight and correspondence to original legal-correctness remain unspecified; supplied material does not settle either.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G21",
+      "title": "Fisher/噪声度量：辅助量改变更新几何",
+      "role": "更新几何，暂列支线",
+      "host_selection": "BRANCH",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G21.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G21.json"
+      },
+      "mainline_relation_as_judged": "branch: optimizer-geometry component of the credit axis; preserves terminal task objective but does not by itself establish Group-to-Game local utility or temporal credit information.",
+      "decisive_unknown": "S2: no concrete Fisher/noise block ties the absent metric to the task-relevant credit limitation beyond existing AdamW geometry. S5: no block coverage, spectral bounds, affected task-gradient share or estimator-cost accounting is specified. Such source-level object definitions/accounting would settle structural correspondence; runtime benefit remains outside this check.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G22",
+      "title": "多任务契约/激励：辅助信号何时改变目标",
+      "role": "信号激励约束",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G22.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G22.json"
+      },
+      "mainline_relation_as_judged": "mainline: a construction constraint on Group-to-Game relative utility and credit signals while retaining original task settlement",
+      "decisive_unknown": "S5 remains unresolved: the materials provide source-level conditional token/weight accounting, but no specified proxy branch, activation/configuration, coefficient, or task-relevant affected share instantiating this construction as the limiting credit path. No concrete contradiction warrants zero.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G23",
+      "title": "闭环辨识：区分策略选择与观测真实作用",
+      "role": "闭环辨识/支持要求",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G23.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G23.json"
+      },
+      "mainline_relation_as_judged": "branch: identification diagnostic for exploration/credit utilities in the Group-to-Game mainline; not itself a new reward or training method.",
+      "decisive_unknown": "S5 remains undefined: eligible-prefix distribution/coverage, legal alternatives and candidate/continuation settlement accounting are absent from the supplied static protocol. S4 also lacks a specified comparison that separates observation effect from continuation, legality and truncation. Bounded rollout counts do not answer either question.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G24",
+      "title": "Harness：访问、解码、利用的能力分解",
+      "role": "访问/读取/使用归因",
+      "host_selection": "DIAGNOSTIC",
+      "host_relation": "诊断对象",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G24.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G24.json"
+      },
+      "mainline_relation_as_judged": "branch: diagnostic decomposition supports observation-consistency and exploration bottleneck localization; it is not itself a Group-to-Game utility or actor algorithm.",
+      "decisive_unknown": "S2: diagnostic-stage errors are not shown to be the actual goal-limiting path in this source snapshot. S5: no task distribution or independent stage attribution establishes their complete-sample share; opportunity counts are not outcome coverage. Supplementary literature validates diagnostic meaning but does not resolve those task-specific quantities.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G26",
+      "title": "电路/育种/排名等图景是否独立产生信用机制",
+      "role": "图景留教学，具体公式已另拆",
+      "host_selection": "EXPLANATORY_ONLY",
+      "host_relation": "教学图景",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/soundness/G26.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G26.json"
+      },
+      "mainline_relation_as_judged": "branch: credit/group teaching interpretations of the Group→Game mainline; an extra causal mechanism has not been specified.",
+      "decisive_unknown": "S2/S5: no independent map from available pre/post-action information to credit coefficients and affected task-relevant token/trajectory mass. Supplied material confirms existing comparison and possible entry points, but does not contain this missing specification. This is unresolved after material round, not a concrete contradiction.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G27",
+      "title": "Blackwell实验比较：可达到的决策风险",
+      "role": "信息价值的风险比较边界",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G27.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G27.json"
+      },
+      "mainline_relation_as_judged": "branch: classical observation-value comparison constraint supporting exploration and consistency within the Group-to-Game mainline; it does not itself provide training credit.",
+      "decisive_unknown": "S2/S5 remain unresolved after the bounded material supplement: no designated history/question-conditioned Z,W and state-independent kernel, nor countable coverage of such valid comparisons tied to the task bottleneck. Source identities and hard caps alone do not settle these quantities.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G28",
+      "title": "结构因果：时间、来源、触发、必要性四关系",
+      "role": "来源/触发/必要性区分",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G28.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G28.json"
+      },
+      "mainline_relation_as_judged": "branch: causal audit vocabulary for credit and observation consistency on Group-to-Game mainline; it is not itself a trained credit estimator.",
+      "decisive_unknown": "S5 remains unknown: the supplied code establishes computational entry points and finite resource bounds, but not a quantitative causal support fraction relevant to legal-terminal correctness under a specified structural model and intervention domain. S4 also lacks an instantiated discriminating test. Supplementary classical references settle definitional soundness, not task-specific coverage.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G29",
+      "title": "合法短计划的直接router策略梯度",
+      "role": "探索：无价值头的直接计划PG",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G29.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G29.json"
+      },
+      "mainline_relation_as_judged": "branch: exploration component choosing observation/stop plans can support the Group-to-Game mainline, but does not itself establish its relative-utility or potential construction.",
+      "decisive_unknown": "S1: actual finite frozen complete plan definitions and supported routing domain remain absent. S2/S5: audited source does not quantify whether plans expose distinct task-relevant returns or their coverage/mass. Source-level menu definitions plus its supported routing allocation and justified return/coverage bounds would decide structural reach; no absent measurement is treated as contradiction.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G30",
+      "title": "概率交换导数与成对真实回报梯度",
+      "role": "概率交换/成对估计支撑",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G30.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G30.json"
+      },
+      "mainline_relation_as_judged": "mainline: classical relative-utility and credit-estimator component of Group→Game; it is not independently required to solve exploration or observation consistency.",
+      "decisive_unknown": "S2: whether same-history conditional return information is the limiting task credit path is unestablished by the allowed code/literature. S5: the quantitative visitation-weighted fraction of affected decisions/gradient and its relation to GOAL is unspecified. The supplemental material establishes classical identities, not either task-specific fact.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G31",
+      "title": "真实结局差分监督的表示辅助头",
+      "role": "结局差分表示辅助，备用",
+      "host_selection": "BRANCH",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G31.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G31.json"
+      },
+      "mainline_relation_as_judged": "branch: Outcome-related representation learning supports the credit/consistency bottlenecks; it is not itself a policy-invariant local reward construction.",
+      "decisive_unknown": "S5 remains unresolved: a frozen source-level comparable-pair support definition and effective weighted gradient path into trainable shared visual parameters are absent. The supplemental excerpts establish a possible insertion path, not its quantitative share of task-relevant training.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    }
+  ],
+  "order": [
+    "G04",
+    "G02",
+    "G22",
+    "G01",
+    "G30",
+    "G03",
+    "G06",
+    "G09",
+    "G11",
+    "G14",
+    "G16",
+    "G23",
+    "G28",
+    "G31",
+    "G05",
+    "G08",
+    "G12",
+    "G13",
+    "G15",
+    "G17",
+    "G18",
+    "G19",
+    "G21",
+    "G24",
+    "G27",
+    "G07",
+    "G10",
+    "G20",
+    "G26",
+    "G29",
+    "G25"
+  ],
+  "all_entries": [
+    {
+      "id": "G01",
+      "title": "Group→Game：相对效用的势博弈建模",
+      "role": "固定建模核心",
+      "host_selection": "CORE_ACCEPTED_MODEL",
+      "host_relation": "主线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G01.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G01.json"
+      },
+      "mainline_relation_as_judged": "mainline",
+      "decisive_unknown": "S2/S5: exact-potential identity and group-estimator correspondence are established, but the same claim and added materials do not specify which missing local-credit information/path the potential supplies or quantify the affected task-relevant share. No implementation or performance result is demanded, and lack of either is not a contradiction.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G02",
+      "title": "PBRS：沿历史势差的保持性构造",
+      "role": "固定建模核心",
+      "host_selection": "CORE_ACCEPTED_MODEL",
+      "host_relation": "主线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G02.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G02.json"
+      },
+      "mainline_relation_as_judged": "mainline: classical preservation constraint for connecting local signals to original task credit/exploration; it need not independently solve every bottleneck.",
+      "decisive_unknown": "S5 remains unresolved after materials: within the retained local-estimator scope, which assistant-token/turn entries have noncancelled coefficients, under which discount/time convention, and what task-relevant affected share follows? Existing masks and alternative estimator definitions alone do not fix these quantities. This is missing static specification, not failure of classical PBRS.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G03",
+      "title": "COMA/差分回报：同决策条件的反事实参照",
+      "role": "信用参照/反事实定义",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G03.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G03.json"
+      },
+      "mainline_relation_as_judged": "branch: credit-reference constituent of Group→Game relative utility; could define comparable local return objects while retaining terminal correctness, without independently solving all bottlenecks.",
+      "decisive_unknown": "S5: no source-level eligible set and effective weighted fraction for supported same-history action/stop-versus-continue comparisons. Hard crop/round limits and the global masked advantage path do not establish a positive supported share or show that this share limits GOAL. A concrete eligibility/weighting definition and auditable quantitative support bound would decide this; unimplemented status alone is not the issue.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G04",
+      "title": "U-statistics/LOO：对称组比较的估计结构",
+      "role": "组比较统计支撑",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "PASS",
+        "total": 9,
+        "path": "personal-derivations/groundedness-20261109/soundness/G04.json"
+      },
+      "last_round": {
+        "verdict": "PASS",
+        "total": 9,
+        "path": "personal-derivations/groundedness-20261109/soundness/G04.json"
+      },
+      "mainline_relation_as_judged": "mainline: statistical component for same-question relative utility and credit; it does not alone solve exploration or observation consistency.",
+      "decisive_unknown": null,
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G05",
+      "title": "Doob/GAE/条件baseline：动作与观察对齐",
+      "role": "信用：条件参照与残差",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G05.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G05.json"
+      },
+      "mainline_relation_as_judged": "branch: credit component of Group-to-Game mainline; conditional values can align local action credit to terminal utility while preserving original terminal objective, without solving all three bottlenecks.",
+      "decisive_unknown": "S2: source defines outcome-to-action path but does not establish conditional-history variance/credit as task limiting. S5: supplement supplies no bounded conditional-value computation, usable-support fraction or cost share. A source-grounded estimator/support specification or directly comparable literature conclusion would settle structural coverage; task effects remain untested. No experiment requested or run.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G06",
+      "title": "RUDDER式回报重分配",
+      "role": "重分配的条件支线",
+      "host_selection": "BRANCH",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G06.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G06.json"
+      },
+      "mainline_relation_as_judged": "branch: credit-assignment constituent of Group-to-Game mainline; not a standalone solution to exploration or observation consistency.",
+      "decisive_unknown": "S5 remains unresolved after the supplied source material: which exact predictor input, correction/boundary placement and actor RTG/advantage map belong to this unchanged candidate, and what measurable eligible token/event fraction survives that map? Existing code proves zero sensitivity only for stock GRPO with conserved row sums; it does not establish impossibility for every explicitly defined RUDDER actor mapping.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G07",
+      "title": "精确补偿的动作相关控制变量",
+      "role": "信用：精确补偿CV",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/soundness/G07.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G07.json"
+      },
+      "mainline_relation_as_judged": "branch: credit-estimator constituent of Group-to-Game mainline; preserves original settlement objective under bounded assumptions, without establishing task efficacy.",
+      "decisive_unknown": "S1: finite sampled action/category and corresponding exact pi and score remain undefined. S2/S5: source material does not identify affected decision mass or establish that its conditional action variance limits the task goal; exact classical identity does not supply those facts.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G08",
+      "title": "Options/SMDP：工具决定的时间颗粒度",
+      "role": "完整工具动作/短计划时间抽象",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G08.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G08.json"
+      },
+      "mainline_relation_as_judged": "branch: temporal-action modeling may supply units for Group-to-Game relative utility/credit, while preserving terminal correctness; it is not the mainline utility construction itself.",
+      "decisive_unknown": "S2: code/literature do not establish explicit temporal abstraction as the limiting exploration/credit path under the same full history and terminal objective. S5: option membership/duration/occupancy and the share of terminal-correctness-limiting behavior covered remain unspecified. A concrete source-defined mapping and its structural support would settle quantifiability; relevant comparable causal evidence would settle the bottleneck link. No such fact is supplied by this second material pass.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G09",
+      "title": "合法程序偏序上的Möbius/合作博弈交互",
+      "role": "合法程序结构；数值信用暂缓",
+      "host_selection": "STRUCTURE_ONLY",
+      "host_relation": "支撑结构",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G09.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G09.json"
+      },
+      "mainline_relation_as_judged": "branch: precedence-constrained interaction decomposition is a possible structural component of the Group→Game relative-utility credit/exploration mainline.",
+      "decisive_unknown": "S5: which local intervals under the actual full-history, legal-source and context/crop constraints have genuinely supplied values, and what count or weight of final-correctness-relevant credit/short-plan decisions do they cover? The supplemental static material gives no such coverage fact. Neither a free oracle nor demonstrated training improvement is required, but a quantitative structural share is still unavailable.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G10",
+      "title": "VOC/预算Bellman：STOP与条件短计划",
+      "role": "探索：条件短计划与STOP",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G10.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G10.json"
+      },
+      "mainline_relation_as_judged": "branch: exploration-side bounded decision object linked to terminal utility; does not itself solve Group-to-Game credit or all observation consistency.",
+      "decisive_unknown": "S2/S5: Task-relevant support of the chosen nodes and bounded conditional plans, and their fraction of complete-root failures, are not established by this source-only supplement. Eight crops bounds length rather than correctness coverage. The decisive missing facts are the selected-node/plan enumeration with branch meanings and reachable-correct-terminal support relative to all roots.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G11",
+      "title": "Chernoff/主动实验：暂定假设用于选判别观察",
+      "role": "判别候选生成约束",
+      "host_selection": "SUPPORT",
+      "host_relation": "探索构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G11.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G11.json"
+      },
+      "mainline_relation_as_judged": "branch: exploration component may supply candidate observations to the Group-to-Game mainline while retaining terminal task settlement.",
+      "decisive_unknown": "S5: material supplies callable capacity and admission gates but no mapping of declared hypothesis-guided candidate generation to a defined share of executed/admitted observations or roots. No quantitative GOAL-limiting share can be inferred from the hard cap alone.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G12",
+      "title": "POMDP/Bayesian filtering：可修订的信息状态",
+      "role": "完整历史/可修订状态定义",
+      "host_selection": "SUPPORT",
+      "host_relation": "状态构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G12.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G12.json"
+      },
+      "mainline_relation_as_judged": "branch: information-state modeling relates observation consistency and exploration to the Group→Game mainline, without alone specifying relative utility or training credit.",
+      "decisive_unknown": "S2: operational information-revision failure versus already-available history poorly read is not determined. S5: no source-grounded task/model assumptions quantify revision-relevant exposure or its share of the GOAL limitation. Supplemented classical literature establishes the object, not these local correspondences.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G13",
+      "title": "概率图/来源相关：避免重复证据计数",
+      "role": "一致性：来源依赖与计数",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G13.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G13.json"
+      },
+      "mainline_relation_as_judged": "branch: observation-consistency component can support evidence accounting within Group-to-Game, but no quantitative terminal-correctness contribution is established.",
+      "decisive_unknown": "S2: whether a specified aggregation operation actually counts exact aliases or treats dependent observations independently on the task-relevant path. S5: the code-defined GOAL-relevant affected share remains unidentified; budget capacity and common source identity cannot supply it. Additional primary literature supports the classical mechanism but does not settle either project-specific correspondence.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G14",
+      "title": "ATMS/AGM：支持、撤回与局部纠错",
+      "role": "一致性：支持与撤回",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G14.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G14.json"
+      },
+      "mainline_relation_as_judged": "branch: observation-consistency bookkeeping may supply a grounded component for Group-to-Game signals, but no causal performance link is established here.",
+      "decisive_unknown": "S5: quantitative proposition/support-environment size, context footprint and final-answer correction coverage are not fixed by the supplied static materials. A specified existing object-to-code mapping with those quantities could resolve the share; no new method or experiment is prescribed. S4 discrimination is also not supplied.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G15",
+      "title": "SLAM/几何约束：跨视图对应一致性",
+      "role": "可验证几何对应约束",
+      "host_selection": "SUPPORT",
+      "host_relation": "一致性构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G15.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G15.json"
+      },
+      "mainline_relation_as_judged": "branch: observation-consistency geometric component; supports provenance/correspondence within main task without independently solving exploration or credit.",
+      "decisive_unknown": "S2 and S5 remain unresolved: supplied source does not define eligible localized cross-view assertions, their affected fraction, or which terminal-answer decisions depend on them. Box transforms and <=8 crops quantify available views, not task-relevant coverage. No empirical frequency or semantic guarantee is assumed.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G16",
+      "title": "SPRT/选择性预测：不确定时再观察或拒答",
+      "role": "校准/顺序检验条件",
+      "host_selection": "SUPPORT",
+      "host_relation": "探索构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G16.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G16.json"
+      },
+      "mainline_relation_as_judged": "branch: uncertainty-aware acquisition/stopping component addresses exploration and evidence consistency within the task; it does not itself establish Group-to-Game credit construction.",
+      "decisive_unknown": "S5: task-specific eligible-state/risk-likelihood definition and its quantitatively traceable share of reachable correctness-relevant decisions are absent. Finite crop/round bounds do not settle that share; literature guarantees do not instantiate it for deterministic image transformations.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G17",
+      "title": "PSR/Value Equivalence：有限继续测试的可比状态",
+      "role": "有限继续测试状态接口",
+      "host_selection": "RESERVE_INTERFACE",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G17.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G17.json"
+      },
+      "mainline_relation_as_judged": "branch: task-relative continuation comparisons may support Group-to-Game consistency and credit comparisons; the bridge remains unquantified.",
+      "decisive_unknown": "S2: which specified finite continuation outcomes discriminate information relevant to this task consistency/credit bottleneck, beyond defining a restricted descriptor? S5: what is the selected test family, its common legal/budget support or closure, and its computable share of eligible histories or credit mass? Supplemental code and literature confirm structural possibility but do not resolve either quantity.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G18",
+      "title": "适当评分/Brier：可纠错的预测评价",
+      "role": "可结算预测头/合法baseline",
+      "host_selection": "SUPPORT",
+      "host_relation": "信用构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G18.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G18.json"
+      },
+      "mainline_relation_as_judged": "branch: prediction evaluation can diagnose terminal-outcome-related prefix information for credit/consistency; does not establish actor reward shaping or intermediate fact correctness.",
+      "decisive_unknown": "S2/S5: held-out task-outcome conditional information attributable to prefix history beyond question/root difficulty, its distribution/weight and predictor cost are not provided by source or classical literature. No concrete impossibility is established. S4 distribution/split also unspecified.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G19",
+      "title": "信息瓶颈/有限结果surrogate：只建模决策所需",
+      "role": "结果相关surrogate接口",
+      "host_selection": "RESERVE_INTERFACE",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G19.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G19.json"
+      },
+      "mainline_relation_as_judged": "branch: a decision-relevant representation component can support exploration in Group→Game, but does not itself establish relative utility or credit.",
+      "decisive_unknown": "S2: whether explicit finite-plan predictions remove a limiting estimation/computation path beyond information already available in full history. S5: finite-plan eligibility/count, bounded evaluation footprint, outcome/cost mapping and covered decision proportion remain unspecified by the supplemented source. These are structural unknowns, not requests for a trained-effect guarantee.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G20",
+      "title": "可微surrogate/BPTT替代工具RL梯度",
+      "role": "直接BPTT缺可微桥，暂缓入口",
+      "host_selection": "PARK_ENTRY",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G20.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G20.json"
+      },
+      "mainline_relation_as_judged": "branch: conditional differentiable credit/exploration component; connection to Group→Game utility/potential construction is not established.",
+      "decisive_unknown": "S2: task-valid surrogate/estimator spanning discrete decisions and evidence that its missing route limits terminal credit remain unidentified. S5: affected decision subset/horizon/gradient weight and correspondence to original legal-correctness remain unspecified; supplied material does not settle either.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G21",
+      "title": "Fisher/噪声度量：辅助量改变更新几何",
+      "role": "更新几何，暂列支线",
+      "host_selection": "BRANCH",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G21.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G21.json"
+      },
+      "mainline_relation_as_judged": "branch: optimizer-geometry component of the credit axis; preserves terminal task objective but does not by itself establish Group-to-Game local utility or temporal credit information.",
+      "decisive_unknown": "S2: no concrete Fisher/noise block ties the absent metric to the task-relevant credit limitation beyond existing AdamW geometry. S5: no block coverage, spectral bounds, affected task-gradient share or estimator-cost accounting is specified. Such source-level object definitions/accounting would settle structural correspondence; runtime benefit remains outside this check.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G22",
+      "title": "多任务契约/激励：辅助信号何时改变目标",
+      "role": "信号激励约束",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G22.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G22.json"
+      },
+      "mainline_relation_as_judged": "mainline: a construction constraint on Group-to-Game relative utility and credit signals while retaining original task settlement",
+      "decisive_unknown": "S5 remains unresolved: the materials provide source-level conditional token/weight accounting, but no specified proxy branch, activation/configuration, coefficient, or task-relevant affected share instantiating this construction as the limiting credit path. No concrete contradiction warrants zero.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G23",
+      "title": "闭环辨识：区分策略选择与观测真实作用",
+      "role": "闭环辨识/支持要求",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G23.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G23.json"
+      },
+      "mainline_relation_as_judged": "branch: identification diagnostic for exploration/credit utilities in the Group-to-Game mainline; not itself a new reward or training method.",
+      "decisive_unknown": "S5 remains undefined: eligible-prefix distribution/coverage, legal alternatives and candidate/continuation settlement accounting are absent from the supplied static protocol. S4 also lacks a specified comparison that separates observation effect from continuation, legality and truncation. Bounded rollout counts do not answer either question.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G24",
+      "title": "Harness：访问、解码、利用的能力分解",
+      "role": "访问/读取/使用归因",
+      "host_selection": "DIAGNOSTIC",
+      "host_relation": "诊断对象",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G24.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G24.json"
+      },
+      "mainline_relation_as_judged": "branch: diagnostic decomposition supports observation-consistency and exploration bottleneck localization; it is not itself a Group-to-Game utility or actor algorithm.",
+      "decisive_unknown": "S2: diagnostic-stage errors are not shown to be the actual goal-limiting path in this source snapshot. S5: no task distribution or independent stage attribution establishes their complete-sample share; opportunity counts are not outcome coverage. Supplementary literature validates diagnostic meaning but does not resolve those task-specific quantities.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G25",
+      "title": "peer proxy再中心化可保持原梯度的强主张",
+      "role": "原Pro已否定的负对照",
+      "host_selection": "NEGATIVE_CONTROL",
+      "host_relation": "负对照",
+      "first_round": {
+        "verdict": "KILL",
+        "total": 5,
+        "path": "personal-derivations/groundedness-20261109/soundness/G25.json"
+      },
+      "last_round": {
+        "verdict": "KILL",
+        "total": 5,
+        "path": "personal-derivations/groundedness-20261109/soundness/G25.json"
+      },
+      "mainline_relation_as_judged": "branch: negative-control test of gradient preservation for the Group-to-Game credit construction; not a rejection of all group-relative or legitimate leave-one-out baselines.",
+      "decisive_unknown": null,
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G26",
+      "title": "电路/育种/排名等图景是否独立产生信用机制",
+      "role": "图景留教学，具体公式已另拆",
+      "host_selection": "EXPLANATORY_ONLY",
+      "host_relation": "教学图景",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/soundness/G26.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G26.json"
+      },
+      "mainline_relation_as_judged": "branch: credit/group teaching interpretations of the Group→Game mainline; an extra causal mechanism has not been specified.",
+      "decisive_unknown": "S2/S5: no independent map from available pre/post-action information to credit coefficients and affected task-relevant token/trajectory mass. Supplied material confirms existing comparison and possible entry points, but does not contain this missing specification. This is unresolved after material round, not a concrete contradiction.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G27",
+      "title": "Blackwell实验比较：可达到的决策风险",
+      "role": "信息价值的风险比较边界",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G27.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G27.json"
+      },
+      "mainline_relation_as_judged": "branch: classical observation-value comparison constraint supporting exploration and consistency within the Group-to-Game mainline; it does not itself provide training credit.",
+      "decisive_unknown": "S2/S5 remain unresolved after the bounded material supplement: no designated history/question-conditioned Z,W and state-independent kernel, nor countable coverage of such valid comparisons tied to the task bottleneck. Source identities and hard caps alone do not settle these quantities.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G28",
+      "title": "结构因果：时间、来源、触发、必要性四关系",
+      "role": "来源/触发/必要性区分",
+      "host_selection": "SUPPORT",
+      "host_relation": "构造要求",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/soundness/G28.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G28.json"
+      },
+      "mainline_relation_as_judged": "branch: causal audit vocabulary for credit and observation consistency on Group-to-Game mainline; it is not itself a trained credit estimator.",
+      "decisive_unknown": "S5 remains unknown: the supplied code establishes computational entry points and finite resource bounds, but not a quantitative causal support fraction relevant to legal-terminal correctness under a specified structural model and intervention domain. S4 also lacks an instantiated discriminating test. Supplementary classical references settle definitional soundness, not task-specific coverage.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G29",
+      "title": "合法短计划的直接router策略梯度",
+      "role": "探索：无价值头的直接计划PG",
+      "host_selection": "KEEP_COMPONENT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G29.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 6,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G29.json"
+      },
+      "mainline_relation_as_judged": "branch: exploration component choosing observation/stop plans can support the Group-to-Game mainline, but does not itself establish its relative-utility or potential construction.",
+      "decisive_unknown": "S1: actual finite frozen complete plan definitions and supported routing domain remain absent. S2/S5: audited source does not quantify whether plans expose distinct task-relevant returns or their coverage/mass. Source-level menu definitions plus its supported routing allocation and justified return/coverage bounds would decide structural reach; no absent measurement is treated as contradiction.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G30",
+      "title": "概率交换导数与成对真实回报梯度",
+      "role": "概率交换/成对估计支撑",
+      "host_selection": "SUPPORT",
+      "host_relation": "主线构件",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G30.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G30.json"
+      },
+      "mainline_relation_as_judged": "mainline: classical relative-utility and credit-estimator component of Group→Game; it is not independently required to solve exploration or observation consistency.",
+      "decisive_unknown": "S2: whether same-history conditional return information is the limiting task credit path is unestablished by the allowed code/literature. S5: the quantitative visitation-weighted fraction of affected decisions/gradient and its relation to GOAL is unspecified. The supplemental material establishes classical identities, not either task-specific fact.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    },
+    {
+      "id": "G31",
+      "title": "真实结局差分监督的表示辅助头",
+      "role": "结局差分表示辅助，备用",
+      "host_selection": "BRANCH",
+      "host_relation": "支线",
+      "first_round": {
+        "verdict": "CHECK",
+        "total": 7,
+        "path": "personal-derivations/groundedness-20261109/soundness/G31.json"
+      },
+      "last_round": {
+        "verdict": "CHECK",
+        "total": 8,
+        "path": "personal-derivations/groundedness-20261109/rechecks/G31.json"
+      },
+      "mainline_relation_as_judged": "branch: Outcome-related representation learning supports the credit/consistency bottlenecks; it is not itself a policy-invariant local reward construction.",
+      "decisive_unknown": "S5 remains unresolved: a frozen source-level comparable-pair support definition and effective weighted gradient path into trainable shared visual parameters are absent. The supplemental excerpts establish a possible insertion path, not its quantitative share of task-relevant training.",
+      "training_authorized": false,
+      "scope_note": "建模保留与机械PASS分开；host不改独立验证器分数；负对照不计被淘汰的正面idea。"
+    }
+  ],
+  "user_fixed_core": [
+    "G01",
+    "G02"
+  ],
+  "important": "kept是机械PASS；另有建模保留池。CHECK不是非grounded；single_run资格不等于ICML运行授权。"
+}

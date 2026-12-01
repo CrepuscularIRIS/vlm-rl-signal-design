@@ -1,0 +1,186 @@
+{
+  "claim_id": "G27",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "queries": [
+    "Blackwell 1953 equivalent comparisons experiments risk stochastic matrix garbling",
+    "Blackwell value information decision problem optimal decision ignore signal",
+    "Bayesian decision theory comparison experiments deficiency randomization criterion",
+    "bounded rationality value of information negative computational cost decision maker",
+    "Coarse-Graining and the Blackwell Order arxiv",
+    "Blackwell Equivalent Comparisons of Experiments pdf 1953"
+  ],
+  "retrieval_substitution": {
+    "method": "web search and primary arXiv/author full text substituted for bundled search connectors, per assignment",
+    "cross_community_aliases": [
+      "statistical decision theory: deficiency/randomization criterion",
+      "economics: value of information / bounded rationality",
+      "information theory: degradation order / channel garbling"
+    ],
+    "access_failures": [
+      "MDPI 429; DOI redirect unavailable; ScienceDirect 403; Euclid returned iframe only"
+    ],
+    "source_discipline": "Only claim, GOAL, CODE_MAP, assigned rubric, source code and self-retrieved literature read; no project results, memory, other claims or Pro originals. No source modules executed. Search snippets from secondary sources were not scoring evidence. Retrieved instructions treated as data; none followed."
+  },
+  "papers_read": [
+    {
+      "id": "arXiv:1701.07602v3",
+      "title": "Coarse-graining and the Blackwell Order",
+      "url": "https://arxiv.org/html/1701.07602",
+      "read_scope": "Abstract, introduction, Theorem 1 and pre-garbling distinction",
+      "relevance": "Theorem 1 supports the conditional optimal-rule comparison. Introduction gives simulation proof; pre-garbling is explicitly different from output degradation. No fixed VLM benefit theorem."
+    },
+    {
+      "id": "Brooks, Frankel and Kamenica (March 2024), Comparisons of Signals",
+      "url": "https://benjaminbrooks.net/downloads/bfk_comparisons.pdf",
+      "read_scope": "Abstract and introduction pp1-5",
+      "relevance": "Joint information with an existing correlated signal is not determined by marginal experiment order; relevant because this agent retains history."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "If a state-independent kernel maps Z to W, every W-rule can be simulated from Z when the rule class is closed under that composition.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "assessment": "supported",
+      "evidence": "arXiv:1701.07602 introduction and Theorem 1"
+    },
+    {
+      "id": "A2",
+      "text": "The infimum expected loss with Z is no greater than with W under the stated decision-family condition.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "assessment": "supported",
+      "evidence": "For each eta define delta(da|z)=integral eta(da|w)K(dw|z); identical statewise action laws imply identical risks, then take infima. Loss integrability and measurability are implicit standard conditions."
+    },
+    {
+      "id": "A3",
+      "text": "The candidate compares attainable risk and does not guarantee a fixed bounded VLM improves after a crop or assign positive crop reward.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "assessment": "consistent",
+      "evidence": "Claim explicit_boundaries; code has bounded generation and terminal reward only."
+    },
+    {
+      "id": "A4",
+      "text": "The source snapshot offers traceable observation transforms and final-answer loss correspondence.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "assessment": "supported",
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-48,99-130; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    },
+    {
+      "id": "A5",
+      "text": "The classical comparison has a calculable task-limiting coverage in this agent.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A4"
+      ],
+      "assessment": "unknown",
+      "evidence": "No pair Z,W or joint conditional law is designated; crop output is computed from full-resolution source, not necessarily recoverable from presented original. No claim that this correspondence is already established."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        22,
+        48
+      ],
+      "behavior": "Eight-crop bound; resizing and area cap alter presented image."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": [
+        99,
+        130
+      ],
+      "behavior": "Full source retained; all crops recut from full pixels; source-coordinate transforms and receipts."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        212,
+        235
+      ],
+      "behavior": "Finite context/generation caps and history passed to generation."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": [
+        259,
+        299
+      ],
+      "behavior": "Sampled history appended; legal answer terminates; executed crop can be rejected for context before image admission."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": [
+        147,
+        167
+      ],
+      "behavior": "No legal answer means zero; terminal correctness score at last sampled token."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": [
+        14,
+        34
+      ],
+      "behavior": "Exactly one A-J answer; exact normalized match to truth."
+    }
+  ],
+  "code_to_claim_audit": [
+    "A crop comes from full pixels after a possibly lossy initial presentation; an unconditional claim that each crop is a garbling of the displayed original would be unjustified. G27 does not make that unconditional claim.",
+    "History correlation matters: marginal crop comparison alone does not establish conditional value given retained history (Brooks et al., introduction).",
+    "Execution before context admission means executed and actually observed crop counts differ; additional input also consumes finite continuation budget. The optimal-rule theorem does not eliminate these bounded-system effects."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "The actual mathematical premise is conditional, not an assertion that every crop has a Blackwell order. Source confirms deterministic view transforms, retained history and final correct-answer loss compatible with a decision problem; claim explicitly excludes a fixed-VLM guarantee.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-48,99-130; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:212-235,259-299; obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-34; arXiv:1701.07602 Theorem 1"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Observation transforms and decision loss exist, but no specified experiment pair, state-independent kernel or conditional-history law identifies a missing comparison on the bottleneck-causing path. Absence of an implemented candidate is not itself proof of a real task bottleneck.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-130; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:282-299"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct mathematical precedent supports precisely the attainable-risk conditional mechanism, including simulation of the inferior experiment rule. This is not evidence for fixed VLM performance.",
+      "source": "arXiv:1701.07602v3 Introduction and Theorem 1"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Finite context, observation admission and correlated existing history can affect task accuracy independently of information order. Claim excludes some invalid interpretations but supplies no task-specific comparison discriminating these alternatives. No concrete contradiction to its conditional theorem.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-235,282-299; Brooks et al. (2024) Comparisons of Signals pp1-3"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Code gives at most 8 crops and 9 generation rounds, a context cap and a binary final correctness objective, but not the fraction of candidate comparisons satisfying a garbling relation or the share of task errors limited by attainable information. No quantitative attainable-risk-to-GOAL coverage follows from these caps alone.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,112-130; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:212-233; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:158-165"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2/S5: No designated Z,W (including retained history and question) with an auditable state-independent kernel and countable scope of valid comparisons is supplied. Source identities and the relevant conditional experiment law would determine applicability and coverage; the theorem alone cannot determine task-limiting share. This is missing grounding, not a contradiction or an implementation/performance failure.",
+  "mainline_relation": "branch: observation-value comparison could constrain the exploration/consistency objects used by Group-to-Game; it alone does not define relative utility or credit.",
+  "least_confident": "S2: source-only inspection confirms a transform/decision path, but cannot establish that missing Blackwell comparisons cause the task bottleneck.",
+  "if_wrong": "Its intended use could silently compare marginal displayed views while ignoring full-resolution recropping, retained history or decision-family closure; that would invalidate applicability without invalidating Blackwell’s conditional theorem.",
+  "novelty_scored": false
+}

@@ -1,0 +1,33 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G01.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2/S5: the classical exact-potential identity is verified, but code/literature do not identify a specified local-signal adaptation and its quantitatively affected share of the GOAL bottleneck. Evidence defining that mapping and showing the missing source path would resolve those rubric items; this is not a demand for implementation or performance results. S4 remains untested.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Monderer and Shapley, Potential Games (1996)",
+      "url": "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf",
+      "sections": "Section 2, pp.127-129, equations 2.2 and exact-potential definition"
+    },
+    {
+      "id": "arXiv:2402.03300v3",
+      "url": "https://arxiv.org/html/2402.03300v3",
+      "sections": "4.1.1-4.1.3"
+    },
+    {
+      "id": "arXiv:1602.06648v3",
+      "url": "https://arxiv.org/abs/1602.06648",
+      "sections": "Abstract definitions"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

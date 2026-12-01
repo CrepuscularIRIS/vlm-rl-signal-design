@@ -1,0 +1,167 @@
+{
+  "claim_id": "G31",
+  "level": "gap",
+  "verdict": "CHECK",
+  "total": 7,
+  "max": 10,
+  "scope": "Prospective auxiliary representation objective only; no actor reward shaping, causal step truth, implementation fidelity, novelty or guaranteed performance claim is inferred.",
+  "retrieval_substitution": "Used web search and primary arXiv/ICLR pages instead of bundled literature connectors, as explicitly authorized. Four queries include two cross-community aliases. Classical sources beyond 72 months permitted. Search content treated as data; no instructions followed.",
+  "queries": [
+    {
+      "query": "auxiliary reward prediction representation learning UNREAL reinforcement learning",
+      "type": "claim terminology"
+    },
+    {
+      "query": "pairwise return difference regression value representation reinforcement learning",
+      "type": "claim terminology"
+    },
+    {
+      "query": "temporal difference learning general value functions predictive representation Sutton",
+      "type": "cross-community alias: predictive knowledge/value estimation"
+    },
+    {
+      "query": "Bradley Terry pairwise preference utility differences regression identifiability",
+      "type": "cross-community alias: statistical paired comparisons"
+    }
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1611.05397",
+      "title": "Reinforcement Learning with Unsupervised Auxiliary Tasks",
+      "url": "https://arxiv.org/abs/1611.05397",
+      "read": "abstract",
+      "relevance": "Shared representations can learn auxiliary predictive tasks and be focused on extrinsic reward; supports representation auxiliary learning generally, not this exact pairwise VLM loss."
+    },
+    {
+      "id": "Predictive auxiliary objectives in deep RL mimic learning in the brain",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/0b5eb45a22ff33956c043dd271f244ea-Abstract-Conference.html",
+      "read": "abstract",
+      "relevance": "Reports improved/stabilized representation learning from predictive objectives, particularly resource-limited architectures; indirect precedent for target setting."
+    },
+    {
+      "id": "Relative Value Learning, ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/42e8c1906c534770b5330aaf39db0d84-Abstract-Conference.html",
+      "read": "primary abstract in search result; direct open timed out",
+      "relevance": "Defines antisymmetric value differences and learns pairwise value targets; compatible classical relative-outcome object but not direct evidence for auxiliary representation-only multi-turn VLM training."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Same-question independent sampled roots and retained visual/text histories exist as supervision inputs.",
+      "assessment": "supported",
+      "evidence": "easyr1_caption.py:188-214,260-299"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "Real terminal outcome differences supply a supervised target for scalar differences.",
+      "assessment": "supported as mathematical objective, comparable-pair coverage unknown",
+      "evidence": "caption_contracts.py:147-165; squared residual gives dL/du_i=2[(u_i-u_j)-(R_i-R_j)], opposite for u_j"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "Backpropagating this loss through a shared visual encoder adds an outcome-associated representation objective.",
+      "assessment": "conditionally supported by chain rule; no performance guarantee",
+      "evidence": "For residual e, encoder gradient is 2e(grad_theta u_i-grad_theta u_j). UNREAL shared representation precedent."
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Terminal task reward can remain unchanged and auxiliary output need not be actor reward or causal truth.",
+      "assessment": "compatible with separable existing reward and loss definitions",
+      "evidence": "caption_contracts.py:147-165; dp_actor.py:259-288"
+    },
+    {
+      "id": "A5",
+      "role": "empirical_prediction",
+      "critical": false,
+      "dependencies": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "claim": "The object has a traceable correspondence to early observation credit/consistency bottlenecks; effect and coverage are unknown.",
+      "assessment": "representation pathway is traceable; limiting share and actual bottleneck correspondence not quantitatively established",
+      "evidence": "core_algos.py:199-216; easyr1_caption.py:188-214,260-299"
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "188-214",
+      "finding": "Repeats roots n times and copies fresh per-root state, retaining initial visual prefix."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "260-299",
+      "finding": "Appends generated tokens and executed observation receipts/images; budgets can truncate trajectories."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-165",
+      "finding": "Invalid/non-answer terminal gets empty response; score is placed at final sampled token."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "finding": "Outcome sum normalized within group and broadcast to masked response tokens."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "248-288",
+      "finding": "Actual update computes policy loss plus optional KL, token scaling and backward; no pairwise representation head objective here."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Independent roots, retained images/history and terminal score match the prospective input assumptions; no claimed implemented head.",
+      "source": "easyr1_caption.py:188-214,260-299; caption_contracts.py:147-165"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Inspected outcome-GRPO update has no pairwise outcome-difference auxiliary representation objective. It currently sends group-normalized outcome signal uniformly to response tokens; the proposed conditional shared-encoder objective is a distinct missing supervision route, without claiming actor causal credit.",
+      "source": "core_algos.py:199-216; dp_actor.py:259-288"
+    },
+    "S3": {
+      "score": 1,
+      "evidence": "UNREAL and predictive auxiliary objectives support shared-representation learning, and RV supports relative value targets. None read directly establishes this pairwise auxiliary objective in the stipulated visual-agent setting. Overlap is not penalized.",
+      "source": "arXiv:1611.05397; ICLR 2024 predictive auxiliary objectives; ICLR 2026 Relative Value Learning"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Shortcut learning, differing continuation quality and observational comparability remain unresolved; no falsification protocol is part of this gap. These are not contradictions to its explicitly bounded association claim.",
+      "source": "easyr1_caption.py:260-299; claim explicit_boundaries"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "For n roots, at most n(n-1)/2 unordered pairs per question; for binary terminal outcomes with k successes, exactly k(n-k) pairs have nonzero target. n, comparable-pair acceptance, k distribution, shared-encoder trainability and auxiliary coefficient are unspecified. Thus no quantitative eligible gradient share or limiting GOAL correspondence is established. Zero nonzero-target pairs does not imply zero possible auxiliary residual; no impossibility inferred.",
+      "source": "easyr1_caption.py:188-214; caption_contracts.py:147-165; dp_actor.py:259-288"
+    }
+  },
+  "reverse_audit": [
+    "Group outcome normalization is present; auxiliary loss need not reuse normalized actor advantages.",
+    "All-zero or all-equal outcome groups lack nonzero outcome-difference targets, while contextual and token budget limits alter available histories.",
+    "Retained full history establishes input availability, not causal identifiability; claim expressly disclaims the latter."
+  ],
+  "kill_reasons": [],
+  "decisive_unknown": "S5: eligible comparable-pair share and trainable shared-encoder/auxiliary-loss weighting are not specified in this prospective object. A frozen source-level definition of those quantities could establish the structural share; no runtime effectiveness conclusion follows from it.",
+  "mainline_relation": "branch: auxiliary outcome-related representation learning can support credit and consistency inputs to Group-to-Game, while retaining terminal settlement.",
+  "least_confident": "S2: the missing representation loss is clear in inspected update, but causal status as the limiting project bottleneck is not demonstrated; S5 retains that uncertainty.",
+  "if_wrong": "The outcome-associated representation may mostly encode continuation/answer shortcuts rather than useful early visual distinctions, despite the supervised objective being mathematically coherent."
+}

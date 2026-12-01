@@ -1,0 +1,30 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G22.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: Which specified proxy-dependent source branch, activation/configuration and coefficient/token share instantiate this construction and constitute the limiting credit path? Current code permits calculation conditional on these facts, but claim leaves them open. This is not a demand for a new standalone algorithm or trained evidence.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Holmstrom and Milgrom (1991), Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design",
+      "url": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf"
+    },
+    {
+      "id": "arXiv:2310.09144",
+      "url": "https://arxiv.org/abs/2310.09144"
+    },
+    {
+      "id": "Ng, Harada and Russell (1999), Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping",
+      "url": "https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

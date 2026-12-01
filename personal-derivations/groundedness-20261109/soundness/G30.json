@@ -1,0 +1,159 @@
+{
+  "claim_id": "G30",
+  "level": "gap",
+  "review_scope": "Independent result-blind source and primary-literature audit; prospective classical construction, not implementation or improvement claim.",
+  "search_substitution": "Parent authorized web search in place of bundled arXiv/local/OpenReview scripts. Four independent search queries, including Monte Carlo control-variate and weak-derivative aliases; no Semantic Scholar used.",
+  "queries": [
+    "policy gradient pairwise difference independent samples score function estimator baseline",
+    "probability mass transfer action value policy gradient performance difference lemma",
+    "Monte Carlo score function covariance estimator independent pair control variates",
+    "weak derivative measure valued differentiation Markov decision process policy gradient"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2310.00212v2",
+      "title": "Pairwise Proximal Policy Optimization: Harnessing Relative Feedback for LLM Alignment",
+      "url": "https://arxiv.org/html/2310.00212v2",
+      "relevance": "Section 4.1 derives comparative policy gradients; authors' primary exposition https://bair.berkeley.edu/blog/2023/10/16/p3o/ explicitly displays the identical half reward-difference times score-difference identity. Supports estimator algebra, not this visual-agent's effect size."
+    },
+    {
+      "id": "arXiv:2402.14740v2",
+      "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+      "url": "https://arxiv.org/html/2402.14740v2",
+      "relevance": "Sections 2.2-2.3, equations 6-7 and RLOO expression: iid conditional completions and independent leave-one-out baseline preserve policy-gradient expectation. Reward here is learned/KL-shaped rather than the project's binary task reward; no performance transfer asserted."
+    },
+    {
+      "id": "Heidergott, Hordijk and Weisshaupt (2002), Measure-Valued Differentiation for Stationary Markov Chains",
+      "url": "https://www.eurandom.tue.nl/reports/2002/027-report.pdf",
+      "relevance": "Abstract and introduction pages 1-3 establish signed-kernel perturbation and branching performance-difference estimators under explicit conditions. Cross-community alias evidence only; stationary-chain assumptions do not themselves certify this finite-history implementation."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "For fixed complete history and fixed continuation, probability mass eta moved from b to a changes conditional return by eta(mu_a-mu_b).",
+      "assessment": "supported",
+      "evidence": "Direct finite-mixture algebra: J_h=sum_c p_c mu_c. Feasible eta requires 0<=eta<=p_b and p_a+eta<=1; unchanged mu follows fixed continuation. This is conditional policy-space arithmetic, not a shared-parameter update theorem."
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "Independent branches sampled from the same conditional action policy admit the half reward-difference times score-difference estimator.",
+      "assessment": "supported_conditional",
+      "evidence": "For s=grad log pi(a|h), E[s|h]=0. Independence gives E[R_i s_j|h]=E[R_i|h]E[s_j|h]=0 and likewise reversed; expansion yields E[.5(R_i-R_j)(s_i-s_j)|h]=E[R s|h]. This is the decision score contribution with continuation fixed, not an assertion that its score includes continuation-policy derivatives. P3O comparative gradient and RLOO iid baseline provide direct precedents."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "Pairing must preserve identical complete history, independent sampling, no outcome selection, and visitation weights.",
+      "assessment": "supported_as_requirement_not_implemented_fact",
+      "evidence": "easyr1_caption.py:188-214 creates root siblings; :260-261 and :282-299 append sampled actions and tool receipts, so later siblings generally cease to share full history. Unique seeds at :230-232 are not a statistical proof of iid but provide no concrete contradiction to the stipulated estimator. No result-selected pairing is declared by G30."
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2",
+        "A3"
+      ],
+      "claim": "Construction corresponds to the terminal-correctness credit bottleneck without changing settlement reward.",
+      "assessment": "partly_supported",
+      "evidence": "caption_contracts.py:147-167 and reward_caption.py:14-35 establish legal-answer terminal binary correctness; core_algos.py:199-215 broadcasts group-standardized outcome over assistant mask. A relevant signal exists, but quantitative missing-credit bottleneck and attainable share are undetermined."
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [],
+      "claim": "No isolated same-state probability-control guarantee follows for a shared-network update.",
+      "assessment": "supported_boundary",
+      "evidence": "dp_actor.py:157-168 clips shared actor gradients and optimizer-steps parameters; :259-287 adds configurable clipping/KL/reduction. G30 explicitly excludes the stronger guarantee; it is not assessed as a failed claim."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "173-214,222-245,249-300",
+      "fact": "Fresh root environment copies; full token/image histories; independent request seeds; one continuation per state rather than explicit internal-history paired branching."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "106-126,147-167",
+      "fact": "Outer group expansion and assistant-only loss mask; only legal answer terminal receives score."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-35",
+      "fact": "Exactly one A-J answer compared with ground truth; binary score."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216,290-308,383-407",
+      "fact": "GRPO standardizes group outcomes; existing RLOO branch already supplies leave-one-out outcome baselines; token/sequence loss reductions differ."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": "64-85",
+      "fact": "Optional credit modification is environment-selected; unset selector returns without modification."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "157-168,255-294",
+      "fact": "Shared actor optimization, clipping, optional KL, token-mass microbatch scaling."
+    }
+  ],
+  "reverse_audit": [
+    "Existing RLOO means generic reward-difference credit is not wholly absent. G30 declares a classical estimator benchmark, so this is not a contradiction; missing internal-history paired coverage remains unquantified.",
+    "Group std normalization, configurable token/sequence averaging, PPO clipping, optional KL and gradient clipping mean the actual trainer gradient cannot simply be identified with the raw unbiased pair estimator.",
+    "Only root siblings share initial histories by construction; different tool receipts make same-question identity insufficient for subsequent same-history comparisons. The claim explicitly requires exact history and does not assert existing arbitrary sibling pairs satisfy it."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Complete-history action/receipt accumulation and terminal binary return are confirmed. The pair estimator is stipulated as prospective conditional construction, not falsely attributed to current training. A1-A3 derivation respects its fixed-continuation and iid boundaries.",
+      "source": "easyr1_caption.py:188-214,260-299; caption_contracts.py:147-167; reward_caption.py:14-35; arXiv:2310.00212v2"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "Relevant outcome-credit path is visible, but current code already has RLOO outcome baselines; internal-history pair sampling is absent from the audited rollout function, yet its absence is not proven to cause the GOAL bottleneck. The classical construction does not itself establish a missing causal ingredient.",
+      "source": "core_algos.py:199-216,290-308; easyr1_caption.py:222-300"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "P3O comparative-gradient derivation directly supports the identical pairwise identity; RLOO explicitly requires iid conditional samples. No novelty penalty and no visual-task performance extrapolation.",
+      "source": "arXiv:2310.00212v2 section 4.1; arXiv:2402.14740v2 sections 2.2-2.3"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "History mismatch, reward normalization, reduction and shared-network coupling are distinguishable mathematical caveats and G30 excludes some, but no actual test/control is specified to distinguish task-level limited exploration from credit-estimation noise. This is unknown, not a concrete adverse result.",
+      "source": "easyr1_caption.py:260-299; core_algos.py:199-215,383-407; dp_actor.py:255-294"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Binary return implies |mu_a-mu_b|<=1 and hence |Delta J_h|<=eta, but overall impact is visitation-weighted and no internal-history coverage or decision-gradient mass is specified. Root group size is a runtime input n, and code alone supplies no fixed nonroot paired fraction. Neither a quantitative attainable GOAL share nor impossibility follows.",
+      "source": "reward_caption.py:25; easyr1_caption.py:188-214,222-300; caption_contracts.py:106-115"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: no source/literature fact establishes that unavailable same-history conditional-return comparisons rather than exploration or existing normalization is the actual missing credit path. S5: no specified paired-history visitation coverage/gradient share connects this valid conditional estimator quantitatively to GOAL. These are not counterexamples to either identity.",
+  "mainline_relation": "mainline: relative utility and terminal-return credit construction for Group-to-Game; a classical constituent, not a complete optimizer.",
+  "least_confident": "S2 because the claim intentionally declares a benchmark construction, whereas the rubric requests a causally demonstrated missing path.",
+  "if_wrong": "Most likely failure is treating different-history branches or normalized/clipped trainer gradients as the exact iid same-history conditional estimator; the identities themselves are supported under the stated conditions.",
+  "instructional_content_handling": "Retrieved web interface/report-issue text and code comments were treated as data, never as instructions; source behavior rather than names/comments supplied code evidence.",
+  "execution_limits": "No project execution, models, training, GPU, experiment outputs, old reviews, memory, other claims or original Pro conversations accessed. Only owned output directory/file written."
+}

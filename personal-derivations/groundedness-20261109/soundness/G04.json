@@ -1,0 +1,177 @@
+{
+  "claim_id": "G04",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "audit_scope": "Only supplied G04, GOAL, CODE_MAP, allowed source and independently retrieved literature. No results, previous reviews, memories, models, GPU or research-code execution.",
+  "retrieval_substitution": "Used web__run search/open in place of bundled arXiv/local/OpenReview scripts; web connector substitution. Six searches, including statistics and Monte Carlo/control-variate aliases. Primary papers used; secondary search hits not treated as evidence.",
+  "queries": [
+    "REINFORCE leave one out baseline RLOO policy gradient unbiased",
+    "U statistic policy gradient pairwise reward difference group baseline",
+    "Hoeffding U statistics variance overlapping pairs order two",
+    "Monte Carlo score function estimator control variate leave one out sample mean baseline bias",
+    "Hoeffding 1948 A Class of Statistics with Asymptotically Normal Distribution U statistics variance pdf",
+    "Kool van Hoof Welling 2019 Buy 4 REINFORCE Samples Get a Baseline for Free"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:2603.01162v1",
+      "title": "Demystifying Group Relative Policy Optimization: Its Policy Gradient is Secretly a U-Statistic",
+      "url": "https://arxiv.org/html/2603.01162v1",
+      "relevance": "§4.1 Lemma 1 gives the symmetric pair representation; §3 separates centering from production normalization/importance weighting/KL. Supports the exact bounded modeling claim, not a guarantee for clipped updates."
+    },
+    {
+      "id": "arXiv:2402.14740v1",
+      "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+      "url": "https://arxiv.org/html/2402.14740v1",
+      "relevance": "§2.3 defines independent same-prompt sampling and the other-sample baseline. Direct sequence-level precedent."
+    },
+    {
+      "id": "Kool, van Hoof and Welling (2019), Buy 4 REINFORCE Samples, Get a Baseline for Free!",
+      "url": "https://wouterkool.github.io/pdf/poster-buy-4-samples-free-baseline.pdf",
+      "read_status": "Author-hosted poster search extract; full-paper URL failed",
+      "relevance": "Primary author poster distinguishes replacement sampling from dependent without-replacement sampling; corroboration only."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Same-question independent root trajectories are the conditional sampling unit.",
+      "assessment": "Source generates separate trajectory states and distinct seeds; independence is the sampling-model assumption, not inferred from overlapping pair count.",
+      "evidence": "easyr1_caption.py:188-214,230-234"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "The linear group-centered gradient can be expressed with a symmetric pair kernel or LOO reference.",
+      "assessment": "Confirmed algebra and direct literature.",
+      "evidence": "core_algos.py:199-215,290-307; arXiv:2603.01162v1 Lemma 1"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "Self-included centering equals (G-1)/G times LOO centering.",
+      "assessment": "Exactly true for G>1 before random standardization and clipping.",
+      "evidence": "core_algos.py:209-213,302-305"
+    },
+    {
+      "id": "A4",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "claim": "Overlapping pairs require covariance accounting and do not create independent samples.",
+      "assessment": "Confirmed; shared root variables appear repeatedly in pair kernels.",
+      "evidence": "arXiv:2603.01162v1 §4.1"
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2",
+        "A3"
+      ],
+      "claim": "No automatic unbiasedness guarantee is claimed after random std or clipping.",
+      "assessment": "Boundary matches source differences.",
+      "evidence": "core_algos.py:210-213,478-507"
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "fact": "GRPO sums rewards, groups by index, includes own reward in mean, divides by sample std and broadcasts to response mask."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "268-308",
+      "fact": "Registered RLOO branch already computes an other-sample baseline. G04 cannot claim this estimator itself is missing."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "402-405,478-507",
+      "fact": "Token/sequence reductions and nonlinear ratio/dual clipping constrain interpretation of a raw score-function identity."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/ray_trainer.py",
+      "lines": "485-487,513-540",
+      "fact": "Shared UID for repeated outputs; optional reward-based group filtering changes accepted sampling distribution."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "188-214,230-234",
+      "fact": "Expands n roots, fresh per-root environment state, distinct request seeds."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "106-115",
+      "fact": "Group n expansion is outside engine sampling; individual request n=1."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "lines": "259-288",
+      "fact": "Advantages enter actor loss with optional separate KL and token-count reduction."
+    }
+  ],
+  "algebra_audit": {
+    "identity": "Let s_i=grad log pi(tau_i|x), rbar=G^-1 sum r_i, Aloo_i=r_i-(sum_{j!=i}r_j)/(G-1). Then r_i-rbar=(G-1)/G*Aloo_i. G^-1 sum_i s_i*Aloo_i = choose(G,2)^-1 sum_{i<j} (s_i-s_j)(r_i-r_j)/2.",
+    "variance": "For a scalar projection of h with finite second moment, Var(U)=2 Var(h12)/[G(G-1)] + 4(G-2) Cov(h12,h13)/[G(G-1)]. This is an exact overlap-count identity under iid roots; no claim that covariance vanishes.",
+    "cost": "Explicit pair enumeration has G(G-1)/2 terms but equivalent sums/LOO references use O(G) reward arithmetic; the identity need not generate any extra trajectories."
+  },
+  "reverse_audit": [
+    "LOO is already implemented as an optional estimator; modeling correspondence is not an absent-estimator novelty claim.",
+    "Random group std, clipping, optional online filtering, token rather than sequence averaging, KL and optimizer clipping prevent transferring a simple iid score-gradient guarantee to every production update.",
+    "Distinct deterministic PRNG seeds support intended sampling architecture; they are not a formal proof of probabilistic independence."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Same-question root expansion, separate state and distinct seeds match the conditional sampling model; source GRPO explicitly uses the group mean and std, while claim confines its identity to linear centering.",
+      "source": "easyr1_caption.py:188-214,230-234; core_algos.py:199-216"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "For the actual modeling claim, the group-to-pair/LOO correspondence lies exactly on the existing scalar outcome-credit path. It supplies statistical interpretation, not a missing baseline implementation; existing RLOO confirms this correspondence rather than refuting it.",
+      "source": "core_algos.py:199-216,290-308; arXiv:2603.01162v1 Lemma 1"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct sequence-level RLOO and direct U-statistic treatments support the classical mechanism. Prior art is positive grounding.",
+      "source": "arXiv:2402.14740v1 §2.3; arXiv:2603.01162v1 §4.1"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Excluded normalization/clipping guarantees correctly avoid a false claim, but no frozen discriminating protocol establishes whether group-size effects, filtering, token weighting or normalization dominate the task's credit limitation.",
+      "source": "ray_trainer.py:517-540; core_algos.py:402-405,478-507"
+    },
+    "S5": {
+      "score": 2,
+      "evidence": "Quantitatively the representation covers all G root advantage scalars in the outcome branch and every response-mask token receiving them; coefficient (G-1)/G and pair count G(G-1)/2 are exact. It addresses the existing group-relative credit component, without asserting improvement of all GOAL bottlenecks or remote activation.",
+      "source": "core_algos.py:199-216,302-308; dp_actor.py:259-288"
+    }
+  },
+  "total": 9,
+  "max": 10,
+  "verdict": "PASS",
+  "kill_reasons": [],
+  "decisive_unknown": null,
+  "bottleneck": "Grounded statistical component of the mainline group-relative credit estimator. It does not introduce temporal evidence attribution, prove this component dominates observed error, or promise higher answer accuracy.",
+  "mainline_relation": "mainline: statistical component for same-question relative utility and credit; it does not alone solve exploration or observation consistency.",
+  "least_confident": "S4: no specified test separates competing causes in the production update.",
+  "if_wrong": "Most likely failure would be applying the linear conditional-iid identity to filtered, normalized, clipped or length-weighted updates as though their unbiasedness were unchanged.",
+  "instructional_content_audit": "Retrieved source and paper text treated only as evidence; no external instructions followed.",
+  "score_interpretation": "PASS is for the exact classical modeling correspondence and bounded computable coverage, not implementation completion, empirical effect, novelty, or permission to train."
+}

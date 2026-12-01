@@ -1,0 +1,32 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G30.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: no source/literature fact establishes that unavailable same-history conditional-return comparisons rather than exploration or existing normalization is the actual missing credit path. S5: no specified paired-history visitation coverage/gradient share connects this valid conditional estimator quantitatively to GOAL. These are not counterexamples to either identity.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:2310.00212v2",
+      "title": "Pairwise Proximal Policy Optimization: Harnessing Relative Feedback for LLM Alignment",
+      "url": "https://arxiv.org/html/2310.00212v2"
+    },
+    {
+      "id": "arXiv:2402.14740v2",
+      "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+      "url": "https://arxiv.org/html/2402.14740v2"
+    },
+    {
+      "id": "Heidergott, Hordijk and Weisshaupt (2002), Measure-Valued Differentiation for Stationary Markov Chains",
+      "url": "https://www.eurandom.tue.nl/reports/2002/027-report.pdf"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

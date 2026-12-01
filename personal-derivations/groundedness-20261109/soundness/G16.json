@@ -1,0 +1,223 @@
+{
+  "claim_id": "G16",
+  "level": "gap",
+  "review_scope": "Prospective classical modeling construction only; no implementation/performance/novelty claim evaluated.",
+  "search_substitution": {
+    "requested": "Bundled arXiv/local/OpenReview scripts",
+    "used": "web.run primary-paper search and primary abstract reads",
+    "reason": "Parent explicitly authorized web-tool substitution; no Semantic Scholar used.",
+    "cross_community_aliases": [
+      "optimal stopping / value of information",
+      "anytime-valid inference / e-processes"
+    ]
+  },
+  "queries": [
+    "sequential probability ratio test Wald likelihood ratio observations stopping assumptions",
+    "selective prediction classification reject option risk coverage calibrated uncertainty",
+    "optimal stopping sequential hypothesis testing value information dependent observations",
+    "anytime valid inference optional stopping e processes likelihood ratio conditional null",
+    "site.jmlr.org selective classification El Yaniv Wiener 2010 risk coverage",
+    "site.arxiv.org safe anytime valid inference e processes Ramdas Grunwald Vovk Shafer 2023"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1203.4626",
+      "title": "Active sequential hypothesis testing",
+      "url": "https://arxiv.org/abs/1203.4626",
+      "read": "abstract",
+      "relevance": "Adaptive sensing and stopping with wrong-declaration cost are a direct mathematical precedent; asymptotic results require the paper's model and do not validate VLM confidence."
+    },
+    {
+      "id": "On the Foundations of Noise-free Selective Classification",
+      "url": "https://www.jmlr.org/papers/v11/el-yaniv10a.html",
+      "read": "abstract and primary PDF search excerpts",
+      "relevance": "Reject option trades coverage for selective accuracy; noise-free conditions and zero-coverage possibility prevent treating abstention as unconditional task-accuracy gain."
+    },
+    {
+      "id": "arXiv:2210.01948",
+      "title": "Game-theoretic statistics and safe anytime-valid inference",
+      "url": "https://arxiv.org/abs/2210.01948",
+      "read": "abstract",
+      "relevance": "Anytime validity crucially relies on test-martingale structure, supporting explicit likelihood/sampling limitations."
+    },
+    {
+      "id": "arXiv:2410.16076",
+      "title": "Improving Wald's (approximate) sequential probability ratio test by avoiding overshoot",
+      "url": "https://arxiv.org/abs/2410.16076",
+      "read": "primary search abstract; landing page opened",
+      "relevance": "Overshoot matters for classical error thresholds; not evidence for directly thresholding VLM self-confidence."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Current task permits a sequence of observations before a terminal answer.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "A2",
+      "claim": "Risk or hypothesis comparison can define stop-versus-observe decisions as a classical mathematical object.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported_conditionally",
+      "evidence": [
+        "arXiv:1203.4626",
+        "On the Foundations of Noise-free Selective Classification"
+      ]
+    },
+    {
+      "id": "A3",
+      "claim": "The audited loop lacks an explicit calibrated-risk or likelihood-evidence stopping rule.",
+      "role": "implementation",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported_for_snapshot",
+      "evidence": [
+        "C2"
+      ]
+    },
+    {
+      "id": "A4",
+      "claim": "Unknown and revision may be retained internally without identifying unknown with falsity.",
+      "role": "mechanism",
+      "critical": false,
+      "dependencies": [
+        "A2"
+      ],
+      "status": "modeling_construction_only",
+      "evidence": [
+        "On the Foundations of Noise-free Selective Classification"
+      ],
+      "limit": "No existing runtime unknown/fact-revision interface is claimed or verified."
+    },
+    {
+      "id": "A5",
+      "claim": "Sequential error guarantees require appropriate sampling/likelihood conditions rather than raw VLM self-confidence.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "status": "supported",
+      "evidence": [
+        "arXiv:2210.01948",
+        "arXiv:2410.16076"
+      ]
+    },
+    {
+      "id": "A6",
+      "claim": "Abstention must be distinguished from original task settlement.",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "id": "A7",
+      "claim": "The proposed object has a traceable quantitative affected share relevant to GOAL.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "status": "unknown",
+      "evidence": [
+        "C1",
+        "C2"
+      ],
+      "limit": "Eight crop opportunities and nine generation rounds are bounds, not the fraction with calibrated, informative evidence or decision leverage."
+    }
+  ],
+  "code_spans": [
+    {
+      "id": "C1",
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-27,99-135",
+      "behavior": "At most eight executed crops; original-image recrops, source-coordinate transforms and finite remaining budget."
+    },
+    {
+      "id": "C2",
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "187-216,222-302",
+      "behavior": "Independent mutable root state and sequential full token/image ledger; nine-round cap; answer/grounding branch, parse, length and context termination, no risk/likelihood stopping rule in loop."
+    },
+    {
+      "id": "C3",
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "10-25",
+      "behavior": "Exactly one A-J terminal answer matching gold scores one; no correct answer scores zero."
+    },
+    {
+      "id": "C4",
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "behavior": "Non-answer terminal states are blanked before terminal correctness scoring; no success-subset normalization."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Sequential observation/terminal decision premises match C1/C2. C3/C4 confirm the claim's explicit caveat that abstention is not recognized as success. No i.i.d. crop or confidence-calibration premise is silently assumed.",
+      "source": "C1-C4"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The audited callable generation loop decides terminal status from generated answer, invalid action, token/context caps and crop budget; no calibrated risk, likelihood comparison or evidence-state stopping criterion is present. This is exactly the prospective decision-rule gap, not a claim that such absence empirically caused failures.",
+      "source": "C2:222-302"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Active sequential hypothesis testing directly formalizes adaptive observations and wrong-declaration cost; selective classification formalizes reject/risk-coverage decisions. These support the declared classical modeling correspondence under their assumptions, not VLM performance or calibration.",
+      "source": "arXiv:1203.4626 abstract; El-Yaniv and Wiener 2010 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Explicit boundaries correctly avoid naive VLM-confidence SPRT and uncredited rejection. However no defined calibration population or test separates uncertainty-driven stop errors from uninformative/repeated crops, context exhaustion or evidence extraction failure. Those remain unknown rather than demonstrated counterexamples.",
+      "source": "C1:114-122; C2:222-302; arXiv:2210.01948"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Structural access is bounded by eight crops and nine generation rounds, across all roots before termination. But these are eligibility bounds only: source does not quantify calibrated/testable hypothesis coverage or the share of GOAL errors attributable to stopping versus perception. No concrete proof makes the reachable fraction negligible; no zero assigned.",
+      "source": "C1:22,112-135; C2:216,222-302"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: Available source yields up to eight crop acquisitions and nine generation rounds, but cannot determine the fraction of reachable decision states with a valid risk/likelihood comparison that can alter legal terminal correctness. A specified prospective evidence/risk interface and its eligible-state definition would settle the structural share; absence of that specification is not a contradiction.",
+  "mainline_relation": "branch: exploration/observation-consistency component controlling whether evidence warrants another observation or settlement; does not independently supply Group-to-Game credit assignment.",
+  "least_confident": "S5: Static action opportunities do not determine calibrated, informative opportunity coverage.",
+  "if_wrong": "The classical decision object may fail to acquire an operationally calibrated evidence comparison on these dependent, adaptively selected static-image crops.",
+  "code_to_claim_audit": [
+    "Crops are recut from one original image; they are not independent fresh samples.",
+    "Context can reject an already executed crop receipt (C2:282-295), so cost and admitted evidence differ.",
+    "Terminal answer is irreversible in the loop (C2:276-278); internal supported revision before answer differs from revising a completed answer.",
+    "Refusal cannot raise original correctness merely by lowering coverage (C3/C4)."
+  ],
+  "limitations": [
+    "Source snapshot only; no claim about all current remote configurations.",
+    "No results/runs/reviews/memory/other claims/Pro originals read; no research code executed.",
+    "Imported caption_v51 parser implementation not inspected; conclusion about absent statistical rule is scoped to audited wrapper, not every unseen dependency.",
+    "No prompt-like source or literature text treated as instructions.",
+    "No novelty penalty; no generated or repaired method."
+  ]
+}

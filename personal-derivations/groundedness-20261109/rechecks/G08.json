@@ -1,0 +1,236 @@
+{
+  "claim_id": "G08",
+  "level": "gap",
+  "round": 2,
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "review_scope": "Independent source-only evaluation of unchanged bounded modeling claim; no implementation or performance guarantee imputed.",
+  "materials_read": [
+    "claims/G08.json",
+    "GOAL.json",
+    "CODE_MAP.md",
+    "rechecks/G08.materials.json",
+    "sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "queries": [
+    "Sutton Precup Singh 1999 options semi Markov temporal abstraction initiation termination history",
+    "option critic architecture policy gradient termination intra option 1609.05140",
+    "stochastic computation graphs joint probability score function gradient stochastic nodes Schulman 2015",
+    "temporally extended actions macro actions reinforcement learning credit assignment exploration semi Markov",
+    "history dependent macro actions POMDP options full history information state semi Markov policies",
+    "likelihood ratio score function gradient autoregressive sequence sum log probabilities actions"
+  ],
+  "cross_community_aliases": [
+    "stochastic computation graphs / likelihood-ratio score-function estimation",
+    "macro-actions / history-based partially observable planning"
+  ],
+  "papers_read": [
+    {
+      "id": "Sutton, Precup, Singh (1999), Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning",
+      "url": "https://people.cs.umass.edu/~barto/courses/cs687/Sutton-Precup-Singh-AIJ99.pdf",
+      "read_scope": "Sections 2-3; history extension and Theorem 1; episodic formulation",
+      "relevance": "Options require initiation, policy and termination; their execution induces an SMDP with a next-state/duration distribution. History-dependent options are explicitly included. This directly supports the conditional modeling object, without establishing the project bottleneck."
+    },
+    {
+      "id": "arXiv:1506.05254",
+      "title": "Gradient Estimation Using Stochastic Computation Graphs",
+      "url": "https://arxiv.org/html/1506.05254",
+      "read_scope": "Abstract; Section 3.1 Theorem 1 equations 5-6 and Appendix A factorization",
+      "relevance": "The gradient estimator sums stochastic-node log-probability scores against downstream costs. A complete autoregressive command uses every sampled token score, with environmental receipts conditioned on rather than scored as policy samples."
+    },
+    {
+      "id": "arXiv:1609.05140",
+      "title": "The Option-Critic Architecture",
+      "url": "https://arxiv.org/html/1609.05140v2",
+      "read_scope": "Abstract, objective and four-rooms discussion",
+      "relevance": "Derives policy and termination gradients without additional rewards; supports trainable temporal abstraction in comparable sequential sparse-reward settings. Its discounted control results do not establish gains for static-image terminal accuracy."
+    },
+    {
+      "id": "arXiv:2410.02743",
+      "title": "MA-RLHF: Reinforcement Learning from Human Feedback with Macro Actions",
+      "url": "https://arxiv.org/abs/2410.02743",
+      "read_scope": "Abstract only",
+      "relevance": "Language-generation macro-action precedent; abstract claims shorter action-to-reward distance. This is indirect evidence and is not treated as validation of visual tool plans."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "claim": "A complete tool command consists of multiple sampled tokens whose joint-probability score is the sum of conditional token scores.",
+      "assessment": "supported as modeling identity",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:255-267",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:118-126",
+        "arXiv:1506.05254, Theorem 1"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [],
+      "claim": "Boundary state contains complete history and execution status.",
+      "assessment": "supported for the audited code snapshot, as a modeling state rather than proof of current runtime",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-214",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-229",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-300"
+      ]
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "With specified initiation, internal policy, termination and duration, multi-step short plans can be modeled as options/SMDPs.",
+      "assessment": "direct classical support, conditional on supplied boundaries; no frozen option set is claimed",
+      "evidence": [
+        "Sutton et al. 1999 sections 2-3, Theorem 1"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A3"
+      ],
+      "claim": "No post-hoc semantic chunk definition, header-only token scoring, or new length discount is required.",
+      "assessment": "consistent with the declared modeling boundary; not an existing implementation guarantee",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:118-126",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-165",
+        "arXiv:1506.05254 Theorem 1"
+      ]
+    },
+    {
+      "id": "A5",
+      "role": "empirical_prediction",
+      "critical": false,
+      "depends_on": [
+        "A3"
+      ],
+      "claim": "Temporal abstraction has a traceable structural/computational connection to exploration and credit bottlenecks relevant to terminal correctness.",
+      "assessment": "candidate path exists; limiting-path attribution and affected mass unresolved",
+      "evidence": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-300",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 173,
+      "end": 335,
+      "finding": "Separate root state; complete growing sampled/receipt ledger; parse and legal execution boundaries; context/token caps; terminal metadata and sparse mask."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 118,
+      "end": 167,
+      "finding": "All assistant token positions retained, receipt positions masked; terminal-answer legality gates sparse task score."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 22,
+      "end": 41,
+      "finding": "At most eight crops; deterministic presentation resizing. This is a hard upper bound, not task-relevant support mass."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 176,
+      "end": 216,
+      "finding": "Outcome GRPO aggregates rewards, standardizes by question group, broadcasts advantage across response mask."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 383,
+      "end": 508,
+      "finding": "Token/sequence reductions and clipped PPO/GSPO branches; not identical to an unnormalized joint-command policy-gradient update."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 219,
+      "end": 297,
+      "finding": "Token-level forward, configured policy loss and optimizer; reduction depends on mask and batching."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 151,
+      "end": 168,
+      "finding": "Installer attaches actual rollout/reward and source patches; optional credit mode must not be assumed active."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_patches.py",
+      "start": 15,
+      "end": 63,
+      "finding": "Installer repairs sequence outer weighting and empty-filter-chunk behavior; adds SAPC only if selected."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "start": 64,
+      "end": 77,
+      "finding": "Unset CAPTION_CREDIT returns without installing a credit variant."
+    }
+  ],
+  "code_to_claim_audit": [
+    "Existing mask already includes complete command tokens, so the header-only credit defect is not established. G08 explicitly excludes that construction and therefore is not contradicted.",
+    "Existing learner broadcasts normalized outcome advantage. Re-labeling the same sampled trajectory as options need not change its score estimator or information; no causal remedy follows from the representation alone.",
+    "Token/sequence normalization, clipping, context termination and eight-crop ceiling remain operative. G08 makes no equality claim between the classical score identity and the effective clipped training update.",
+    "Full history does not imply the model exploits the visual evidence; deterministic presentation may discard detail. These alternatives are not resolved by the bounded modeling statement."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Actual generation retains sampled token lists and appends complete receipts and execution state. Command parsing/execution occurs after the full completion, consistent with full-command action and full-history boundaries. The claim is conditional modeling, not implemented option-learning.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-214,228-229,255-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:118-126"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "No explicit option-selection/termination learner appears in the audited rollout and GRPO paths, but absence alone does not identify a missing causal bottleneck: all sampled command tokens already receive terminal outcome advantage. The supplied materials do not establish that temporal abstraction, rather than equivalent representation or existing estimator/data constraints, limits correctness.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:255-300; Sutton et al. 1999 Theorem 1"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical precedent establishes exactly the conditional modeling object: specified options induce an SMDP. Stochastic computation graphs justify summed command-token scores; Option-Critic supports learning internal policies/termination without extra rewards. No novelty or project-effect credit assigned.",
+      "source": "Sutton et al. 1999 sections 2-3 / Theorem 1; arXiv:1506.05254 Theorem 1; arXiv:1609.05140"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "No discriminating project test is part of this modeling claim. Existing full-token support, normalization/clipping, context caps and image presentation are plausible competing contributors. None is proven to explain the supplied task better, so none warrants 0.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216,402-405,464-508; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-235,292-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-41"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Budget gives at most eight crop transitions and nine sampled rounds. For a declared option interval [b,e], its sampled-token membership and duration could be counted from segments; token support fraction would be sum of assistant tokens in declared option intervals / all sampled assistant tokens. But no concrete option membership/initiation/termination mapping or occupancy distribution is provided, and neither the resulting fraction nor its task-limiting relevance is known. Hard budgets do not supply that missing mass.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:212-216,255-260,296-315; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-165"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: code/literature do not establish explicit temporal abstraction as the limiting exploration/credit path under the same full history and terminal objective. S5: option membership/duration/occupancy and the share of terminal-correctness-limiting behavior covered remain unspecified. A concrete source-defined mapping and its structural support would settle quantifiability; relevant comparable causal evidence would settle the bottleneck link. No such fact is supplied by this second material pass.",
+  "mainline_relation": "branch: temporal-action modeling may supply units for Group-to-Game relative utility/credit, while preserving terminal correctness; it is not the mainline utility construction itself.",
+  "least_confident": "S2: formal representability is established, but whether absent explicit options constitute a task bottleneck cannot be decided from the source-only snapshot.",
+  "if_wrong": "The likely failure is that the options representation is correct yet does not alter the task-limiting exploration or credit path under complete history and the same terminal objective.",
+  "source_hygiene": {
+    "old_reviews_read": false,
+    "project_results_read": false,
+    "memory_read": false,
+    "other_claims_read": false,
+    "repo_executed": false,
+    "training_or_models_started": false,
+    "instructional_content_in_sources": "Ignored code comments and web UI instructions as instructions; used executable source and paper content only.",
+    "search_method": "Independent web search; six targeted queries including stochastic-estimation and history-based planning aliases. Primary papers alone support scores."
+  }
+}

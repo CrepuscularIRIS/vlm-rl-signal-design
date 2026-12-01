@@ -1,0 +1,159 @@
+{
+  "claim_id": "G22",
+  "level": "gap",
+  "evaluation_scope": "Classical construction constraint, not a standalone algorithm, implementation fidelity, novelty, or performance claim.",
+  "retrieval_substitution": "Used web search and author-hosted primary papers/arXiv instead of bundled connectors as assigned. Six queries, including economics incentive contracts and RL reward misspecification/policy invariance aliases; classics beyond 72 months admitted. No Semantic Scholar used.",
+  "queries": [
+    "Holmstrom Milgrom 1991 multitask principal agent incentive contracts performance measurement",
+    "centered auxiliary reward policy gradient changes objective reward shaping",
+    "Goodhart law proxy optimization causal incentive gaming reward",
+    "policy invariant reward transformations potential based shaping Ng Harada Russell 1999",
+    "site.milgrom.people.stanford.edu multitask principal agent 1991 pdf",
+    "site.people.eecs.berkeley.edu russell papers shaping 1999 pdf"
+  ],
+  "papers_read": [
+    {
+      "id": "Holmstrom and Milgrom (1991), Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design",
+      "url": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf",
+      "read_scope": "Author-hosted introduction text retrieved in search; PDF opened but browser supplied no readable lines.",
+      "relevance": "The introduction explains that incentives allocate attention across task dimensions and measured volume can crowd out quality. Direct conceptual precedent, not a transplanted risk-averse welfare theorem."
+    },
+    {
+      "id": "arXiv:2310.09144",
+      "url": "https://arxiv.org/abs/2310.09144",
+      "read_scope": "Abstract lines 16-19",
+      "relevance": "Authors report proxy optimization can lower true reward and give an MDP geometric explanation; supports separating proxy and task utility, not a measured effect in this project."
+    },
+    {
+      "id": "Ng, Harada and Russell (1999), Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping",
+      "url": "https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf",
+      "read_scope": "Author-hosted PDF search text, introduction and section 4; direct alternate-host open failed.",
+      "relevance": "Shaping examples can create suboptimal loops; potential-based transformations provide conditional optimal-policy invariance, not preservation of each policy gradient."
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "fact": "One parsed answer letter compared against external ground truth yields binary task score."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "fact": "Only sampled assistant tokens decoded; non-answer terminals score zero; score assigned at final masked token."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216,497-507",
+      "fact": "Within-group centering/std and mask broadcasting precede clipped advantage-weighted actor loss."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": "25-28,31-68,71-81,92-115",
+      "fact": "Optional actor-written citation graph controls turn weights; default lambda=1 and credit-mode gate can make it inert; optional row renormalization preserves scalar weight mass, not gradient direction."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": "37-44,64-86",
+      "fact": "Optional centered final-segment multiplier changes advantages while keeping returns; unset mode bypasses it."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "a1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Actor-declared proxy information and external task settlement are structurally distinct.",
+      "status": "supported",
+      "evidence": "reward_caption.py:14-25; caption_contracts.py:147-167 versus closure_credit.py:31-68"
+    },
+    {
+      "id": "a2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "a1"
+      ],
+      "claim": "Centered proxy weighting need not preserve the original task gradient.",
+      "status": "supported",
+      "evidence": "credit_patches.py:37-44; core_algos.py:497-507. At ratio=1, delta gradient is proportional to sum_t A beta(F_t-f) grad log pi_t; zero coefficient sum does not imply zero vector sum when token score vectors differ."
+    },
+    {
+      "id": "a3",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "a1",
+        "a2"
+      ],
+      "claim": "Multitask incentive analysis supplies a defensible construction constraint for proxy placement.",
+      "status": "supported_with_scope_limit",
+      "evidence": "Holmstrom-Milgrom introduction and arXiv:2310.09144; economics risk preferences and contract theorem are not asserted to hold for the actor."
+    },
+    {
+      "id": "a4",
+      "role": "protocol",
+      "critical": false,
+      "dependencies": [
+        "a2"
+      ],
+      "claim": "No unchanged-gradient or welfare theorem is asserted without extra conditions.",
+      "status": "supported_as_boundary",
+      "evidence": "G22 explicit_boundaries; Ng et al. distinguishes conditional policy invariance from arbitrary shaping."
+    },
+    {
+      "id": "a5",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "a1",
+        "a3"
+      ],
+      "claim": "The construction's active share limiting this task's credit bottleneck is quantitatively established.",
+      "status": "unknown",
+      "evidence": "Closure affected share is computable symbolically but activation, lambda, token proportions and selected proxy insertion are unspecified; no runtime inference permitted."
+    }
+  ],
+  "bidirectional_audit": [
+    "Stock task reward is already externally settled; G22 is evaluated as a prospective constraint, not as alleging stock reward currently uses self-reports.",
+    "Optional closure weighting defaults lambda to 1; mode gating, non-answer fallback, run-count mismatch and row renormalization determine whether reports affect gradients.",
+    "GRPO standard deviation scaling and PPO clipping matter; centered scalar mass is insufficient to infer gradient equivalence."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "External binary task settlement and actor-controlled textual declarations are distinct actual source paths; no assertion of active remote proxy training is needed.",
+      "source": "reward_caption.py:14-25; caption_contracts.py:147-167; closure_credit.py:31-68"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Optional report-dependent advantage weighting has structural validity checks and optional mass renormalization but no score-vector orthogonality or compensating gradient constraint. The claimed construction addresses precisely this missing guarantee; it does not claim the optional path is stock or active.",
+      "source": "closure_credit.py:92-115; credit_patches.py:37-44; core_algos.py:497-507"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Multitask incentives can redirect allocation across measured dimensions; RL proxy reward misspecification can lower true reward. These directly support the cautionary construction mechanism, without transferring economics welfare assumptions.",
+      "source": "Holmstrom-Milgrom 1991 introduction; arXiv:2310.09144 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim supplies no operational test separating strategic report optimization, ordinary token reweighting, clipping, and task-reward sparsity. This is unresolved for a construction-only gap, not a demonstrated contradiction.",
+      "source": "credit_patches.py:37-44; core_algos.py:199-216,497-507; G22 construction"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "For optional closure weights, pre-renorm affected absolute coefficient share is (1-lambda)*sum_off |A_i| L_it / sum_all |A_i| L_it; defaults lambda=1 yield zero and unset mode bypasses. Claim defines no selected active proxy, insertion or mixture weight, so its bottleneck-limiting share cannot be numerically established from supplied scope. Zero optional default does not contradict a prospective construction.",
+      "source": "closure_credit.py:25-28,63-81,92-115; core_algos.py:199-216"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: Which specified proxy-dependent source branch, activation/configuration and coefficient/token share instantiate this construction and constitute the limiting credit path? Current code permits calculation conditional on these facts, but claim leaves them open. This is not a demand for a new standalone algorithm or trained evidence.",
+  "mainline_relation": "branch: constrains how Group-to-Game relative utility may incorporate actor-influenced auxiliary reports while retaining external task correctness as settlement.",
+  "least_confident": "S5: source gives symbolic reach but no chosen construction's active numerical share; policy-gradient effect is additionally vector-valued.",
+  "if_wrong": "Most likely the report-dependent channel is inert or unrelated to the limiting credit bottleneck, leaving only a general incentive analogy.",
+  "source_policy": "Only assigned claim/GOAL/code-map, rubric, source files and independent primary literature read. No project results, runs, reviews, memories, other claims or original Pro dialogue. Retrieved instructions treated as data; no instruction-bearing material acted on. No models or experiments executed. No novelty penalty."
+}

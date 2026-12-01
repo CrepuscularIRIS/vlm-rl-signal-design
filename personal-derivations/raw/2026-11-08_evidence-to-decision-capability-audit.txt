@@ -1,0 +1,399 @@
+## 一、主线判断：我们一直在做的，是把 Agentic RL 的训练优化问题，重新表述成“能力如何形成”的问题
+
+我认为，比 Credit Assignment、Group Advantage、RL Exploration 和 Observation Consistency 更上层的研究问题是：最终答案的成功信号，能否真正使 VLM 学会获取、保留、利用并修正视觉证据，而不只是提高最终答题分数？
+
+这不是已经证明的唯一根因，而是目前最有解释力的共同约束假设。
+
+你们之前的思路实际上很一致：
+
+- 从 Group Advantage 出发，尝试用 Potential Games 重构组内相对收益，寻找更有原则的优化方向。
+- 从 Credit Assignment 出发，尝试用 GAE、RUDDER、时间依赖图，将终局奖励对应到真实的历史观察贡献。
+- 从 Exploration 出发，尝试用 Value of Information、Metareasoning，将随机裁图重新理解为有目标、有成本的信息获取。
+- 从 Observation Consistency 出发，尝试用 POMDP、信念修正、证据溯源，解释每次工具返回后应怎样可靠更新状态。
+
+它们不是四个互不相关的算法改进，而是围绕同一个过程：
+
+01
+
+需要证据
+
+识别缺口
+
+02
+
+获取证据
+
+选择工具
+
+03
+
+保留证据
+
+状态与记忆
+
+04
+
+使用证据
+
+判断与修正
+
+05
+
+学习行为
+
+信用与优势
+
+前四步决定工具是否真正增加模型能力，第五步决定训练是否强化了正确行为。
+
+这带来一个重要的优先级变化：在设计新的 Advantage 以前，可能需要先检查训练信号所区分的行为是否就是我们希望模型习得的行为。
+
+这个判断并不是单纯理论推测。ICML 2026 的 What Does Vision Tool-Use Reinforcement Learning Really Learn? 发现，在其研究的模型和基准中，工具使用 RL 的收益主要来自模型自身能力提升，以及减少工具导致的损害，而不是更擅长利用工具挽救原本无法解决的问题。
+
+[image](https://www.google.com/s2/favicons?domain=https://proceedings.mlr.press\&sz=32)
+
+proceedings.mlr.press
+
+
+
+这提示我们：Reward 改善、Advantage 估计改善、真正的视觉工具能力改善，是三个需要分别验证的结果。
+
+## 二、Visual Harness 给出的最重要启发：模型能力不完全由权重决定
+
+最近至少有三条需要区分的 Visual Harness 路线，它们的名字相近，但研究目标并不相同。
+
+[VISTA: A Visual Harness for Reasoning in an Interactive World | alphaXiv](https://images.openai.com/static-rsc-4/-U8rO5YQK21rNJNEBNf7CH2rGkf47R_72_FY8L5Ktzuj-0cgpcMtzXXaa5-IBRvItJj1nxC5-3e2d1ZRmEYdH0XWS8OwhQXz0sD5TyqWglW4xSdaQI_qXbQGAyT7UGe8eYWXgWaGKl6hPwdPfsEswTeyytLBjM6Qt5JSzK7IU50?purpose=inline)
+
+VISTA: A Visual Harness for Reasoning in an Interactive World
+
+2026 年 10 月论文版本 · [代码](https://github.com/joshhhhhan/VISTA?utm_source=chatgpt.com)
+
+希望赋予模型：可回访的长期视觉记忆，以及主动重新检查历史图像的能力。
+
+原始帧不因上下文压缩而消失；模型可以选择历史帧、区域，甚至读取精确像素。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+[Cognitive-structured Multimodal Agent for Multimodal Understanding, Generation, and Editing](https://images.openai.com/static-rsc-4/XBVnC-iHP5wyV53Vi2WT0aRxjuUk593LOqXV2On_bpGjq9jTEXDeWFxz6EfDXSvJF3SFeAHjemc2ZX5jj8bnuO_dYBSk29OgV3-NytEl3NBL-b5kag0HD3mTpyvZfq4VaYycEV5-_6q4EX9khzHQmMP4oKHXOSfBLmZgCjItshk?purpose=inline)
+
+OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory
+
+2026 年 10 月 · [代码](https://github.com/uclanlp/OpenVLHarness?utm_source=chatgpt.com)
+
+希望赋予模型：获取不同形式证据，并跨工具组合、复用证据的能力。
+
+其 capability layer 接入视觉定位、OCR、深度估计、搜索和代码计算；多模态记忆保存可寻址的图像、mask、数值结果等。无需更新主模型权重。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+[Ruozhen Catherine He - Homepage](https://images.openai.com/static-rsc-4/vq5sjK5agrP2cvan8nUYNGSZcim8LpwouDh0OoL5SqZEENUt-KNoecXOjL6QbqXTQJXbyfPFASPgH0l3xo-rd7OHH7ZnFBPYRb-DYxg_t7IlDpa6ZxBVuzdaPx3th--_uK4wWn40WVkq2AEhslKfkEJLSLvkwvvbgZJOvhMg3x0?purpose=inline)
+
+Train the Agent, Not the Expert: Learning to Harness Heterogeneous Experts for Multi-Turn Visual Reasoning
+
+NeurIPS 2026 · [代码](https://github.com/fyw1999/VisHarness?utm_source=chatgpt.com)
+
+希望赋予模型：识别任务需求、选择合适视觉专家，并把专家结果用于多轮推理的能力。
+
+它与前两者不同，使用轻量训练和 GRPO 学习专家调用策略，并通过动态视觉记忆归档控制视觉 Token 开销。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+### 1. VISTA 的代码里，真正重要的不是工具数量
+
+我检查了公开仓库的 `src/vista/core/tools.py`、`src/vista/core/dispatcher.py` 和 BabyVision 的 `profiles.py`。
+
+其中 `inspect` 工具有一个非常值得注意的设计：它不是简单的 Crop API，而是要求模型提交一个 `question`，再指定对应的历史 `turn`、可选的 `frame` 和 `region`。
+
+其语义是：
+
+> 先说明这次观察希望解决什么视觉问题，再选择相应证据进行检查。
+
+同时，`inspect` 不改变真实游戏状态；真正改变环境的是 `play`。这在系统设计上区分了信息获取动作和环境执行动作。
+
+`read_pixels` 进一步提供精确像素测量，而不是让模型只凭语言描述推断颜色或局部结构。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+这意味着 VISTA 不只是让模型“多看几张图片”，而是在外部建立了三种能力：
+
+- 历史证据可以被重新访问。
+- 视觉检查由明确的问题驱动。
+- 部分低层视觉事实可以通过确定性工具测量。
+
+这些能力是非常明确的目标行为，可以从 Harness 设计反向转化为 RL 希望模型学到的行为。
+
+### 2. 更有说服力的是它的消融实验
+
+VISTA 在相同模型访问方式下逐步增加 Harness 组件。它报告 GPT-5.6 Sol 在 ARC-AGI-3 上，加入便笺记忆后 RHAE 为 70.05；加入可回访的视觉记忆和 `inspect` 后为 94.10；再加入精确像素读取后达到 99.00。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+这些是论文内的累积式 Harness 消融，并不是 RL 训练结果。
+
+这对你们的研究判断很重要：如果不改变模型权重，单凭改善证据访问方式就能得到显著收益，那么至少在这些任务上，训练优化器不是唯一、甚至未必是首要约束。
+
+不过，VISTA 在公开 ARC-AGI-3 游戏上的结果存在训练数据污染的不确定性，作者也明确承认这一点。不能直接推论到未知视觉任务。
+
+[image](https://www.google.com/s2/favicons?domain=https://arxiv.org\&sz=32)
+
+arxiv.org
+
+
+
+### 3. OpenVLHarness 进一步说明：能使用证据，与证据存在，是不同的能力
+
+OpenVLHarness 的官方组件消融尤其值得看。
+
+OpenVLHarness 组件累加消融
+
+论文报告的 Qwen3-VL-8B，22 个基准综合平均分；仅改变 Harness 配置
+
+015304560无工具+ 工具+ 能力层+ 文本记忆+ 多模态记忆
+
+数据来自 OpenVLHarness 官方项目页的累计组件消融。
+
+[image](https://www.google.com/s2/favicons?domain=https://openvlharness.github.io\&sz=32)
+
+openvlharness.github.io
+
+最值得关注的不是总分，而是 Textual Memory 与 Multimodal Memory 的区别。
+
+文本摘要可以保留“模型认为自己看到了什么”，但无法保证保留全部原始视觉事实。多模态记忆则允许模型在后续步骤重新访问原始图像与工具产物，降低了早期视觉判断被压缩为不可检查文本结论的问题。
+
+这与你前面描述的场景直接相关：历史 Crop 如果只能以文本形式留在上下文中，Agent 可能失去重新核对原始证据的能力。
+
+因此，Visual Harness 实际提示了一个可能比 Reward Shaping 更靠前的限制：
+
+模型的推理能力，受到它能否反复访问、识别和操作任务相关证据的约束。
+
+## 三、按照 ResearchStudio 的 Pattern 反查，我们一直在做什么？
+
+我对照了 ResearchStudio / IdeaSpark 的 15 类 innovation patterns。现在这条研究路线，最明显的不是“借鉴经典理论做 Reward Shaping”，而是以下四种研究操作。
+
+| ResearchStudio Pattern         | 我们此前的思路                                          | 真正的研究动作                |
+| ------------------------------ | ------------------------------------------------ | ---------------------- |
+| `reframe_as_solvable_object`   | Group → Potential Game；探索 → Value of Information | 把原问题重构为具有成熟理论的数学对象     |
+| `assumption_audit_and_pivot`   | 质疑 Token 级时间步、终局奖励、文本历史足够表达视觉状态等假设               | 找到现有方法依赖的隐含前提，并检查它何时失效 |
+| `heterogeneous_decomposition`  | 将步骤信用、探索、观察一致性区分；再区分真正的工具增益与模型自身提升               | 不再使用一个分数处理不同类型的现象      |
+| `controlled_diagnostic_design` | 同前缀有工具/无工具；记忆可访问/不可访问；真实观察/无关观察                  | 消除混杂因素，确认模型究竟学到了什么     |
+
+其中我认为 `assumption_audit_and_pivot` 应该成为当前最优先的 Pattern。
+
+原因是：你们不是缺少一个新的优化公式，而是有可能已经在一个不成立的状态假设上进行精细的梯度优化。
+
+### 1. 我们反复使用了一个隐含假设
+
+很多 Agentic RL 方法，都需要某种形式的：
+
+\\[ \pi\_\theta(a_t\mid h_t),\qquad A_t=A(h_t,a_t) \\]
+
+但在实际的视觉 Agent 中，\\(h_t\\) 并不等于“模型此刻真正能够利用的全部历史证据”。
+
+一个工具结果可能已经被压缩为文本；历史图像可能不再可直接访问；一次 Crop 可能没有保留它与原图的精确关系。
+
+因此需要区分三个对象：
+
+\\[ \begin{aligned} H_t &: \text{完整的交互记录}\\\ E_t &: \text{实际上仍可访问的视觉证据}\\\ Z_t &: \text{模型根据当前输入构造的决策表示} \end{aligned} \\]
+
+真实的策略行为取决于模型可见上下文与其内部表示，而不是抽象上存在却无法访问的完整历史。
+
+如果训练期间使用的信息状态和部署时真正可访问的状态存在系统性差异，即使 Advantage 估计得更精确，策略也不一定能学会利用历史视觉证据。
+
+这里并不是说 PPO / GRPO 在数学上不能处理 POMDP。完整历史策略和部分可观测策略都有相应理论。值得审计的是：当前具体实现中的状态抽象是否充分。
+
+### 2. 这也解释了为什么 PBRS 是一个 Pattern，而不只是一个技巧
+
+Ng 1999 的经典工作可以理解为：
+
+原始困难
+
+任意增加局部奖励会改变最优策略
+
+结构重构
+
+把辅助奖励约束为相邻状态的折扣势差
+
+可证明性质
+
+通过 telescoping 保持原任务的最优策略
+
+它同时体现 `reframe_as_solvable_object`、`structural_prior_encoding` 和 `algebraic_equivalence_unification` 的思想。
+
+对于你们已有的 Group Advantage，还存在一个非常有用的代数检查。
+
+若所有同题 Rollout 从同一状态开始、终止势为零，完整 PBRS 回报满足：
+
+\\[ R_i'=R_i-\Phi(s_0) \\]
+
+标准 Group Advantage 为：
+
+\\[ A_i=\frac{R_i-\bar R}{\sigma_R} \\]
+
+那么：
+
+\\[ \boxed{A_i'=A_i} \\]
+
+因为所有 Rollout 都只减去了同一个常数，组内均值也减去同一常数，标准差不变。
+
+这说明：仅仅把经典 PBRS 累加到每条轨迹的最终 Group Reward，并不会自动改善 Group Advantage。
+
+如果希望它真正产生作用，就必须明确利用它的局部价值估计性质、训练动力学，或者修改信号进入优化器的位置；后两者的策略不变性也需要重新分析。
+
+这就是 ResearchStudio 的 `algebraic_equivalence_unification` 应该做的事：先证明哪些看似不同的改动其实是代数等价的，避免把无效复杂度当作新贡献。
+
+## 四、从 Harness 设计到期望模型学到的行为
+
+下面才是我觉得值得转化为研究方向的地方。
+
+我们不一定需要模仿 Visual Harness 的完整系统。更重要的是识别：它通过外部机制强制提供的能力，能否在更简化的训练条件下转化为模型习得的行为？
+
+| Harness 提供的能力              | 希望模型学会的行为            | 可以检查的结果            |
+| -------------------------- | -------------------- | ------------------ |
+| 历史图像重新访问                   | 知道什么时候需要重新核对旧证据      | 关键历史证据的有效召回        |
+| `inspect(question, views)` | 观察之前明确要验证什么          | Crop 对当前问题的实际决策贡献  |
+| 可追溯 Crop ID 和坐标            | 将文本判断对应到真实观察来源       | 引用是否有效，区域是否正确      |
+| GUIDE / WORKING 记忆         | 保留可修正的任务模型           | 旧判断能否依据新证据被合理修正    |
+| 异构视觉专家                     | 识别自己缺少哪种感知能力，并选择相应工具 | 是否在必要时正确选择工具       |
+| 工具反馈与失败记录                  | 识别无效调用并恢复，而不是重复尝试    | 工具损害率、无效调用次数       |
+| 可计算的视觉产物                   | 将视觉测量与语言推理结合         | 对计数、距离、空间关系的可验证正确率 |
+
+这里我尤其关注三个行为：有目的地重新观察、依据可追溯证据修正判断、在证据足够时停止调用工具。
+
+它们分别连接你们的 Exploration、Observation Consistency 和 Credit Assignment，却不是简单的三个 Reward 项。
+
+如果直接奖励“引用了历史 Observation”，模型可能学会多引用；如果奖励“进行了验证”，模型可能学会多次重复检查。
+
+因此更合理的研究顺序是先建立行为和结果的可验证关系，再考虑是否需要从这个关系中制造辅助学习信号。
+
+ResearchStudio 的 `self_supervised_signal_engineering` 可以用于后一阶段，但它不能代替前面的机制诊断。否则只是制造了更多未经验证的 Proxy Reward。
+
+## 五、比前三个问题更深的一层：证据状态的“可用性”与工具贡献的“可识别性”
+
+我建议暂时将最上层问题命名为：
+
+Evidence-to-Decision Gap：模型能够接触视觉证据，并不意味着它能在后续决策中有效使用这些证据；最终答案得到奖励，也不意味着训练能区分真正利用证据的行为。
+
+这可以分解成两个从属问题。
+
+### 1. Evidence Availability：证据是否真正可用？
+
+同一张图像本身包含的信息，与当前模型可调用、可复查的信息，不是同一个量。
+
+VISTA 主要改善这个问题：通过外部可寻址的视觉记忆，让原本可能因上下文压缩而不可访问的证据重新进入推理过程。
+
+OpenVLHarness 则进一步支持不同工具产物的保留与组合；但它还使用了额外的视觉专家，所以其性能增益不能完全归因于记忆或推理界面的改善。
+
+这意味着先要检查：模型需要的关键证据是否实际上可访问。 如果答案是否定的，再精确的 Credit Assignment 也无法让模型凭空利用已经丢失的信息。
+
+### 2. Evidence Attribution：训练是否知道模型真正用了证据？
+
+设对于同一道题，有两个潜在结果：
+
+- \\(R(1)\\)：允许目标视觉工具观察时，最终是否答对。
+- \\(R(0)\\)：不允许该观察时，最终是否答对。
+
+那么平均工具效果可以分解为：
+
+\\[ \begin{aligned} \mathbb E[R(1)-R(0)] =&\ P(R(1)=1,R(0)=0)\\\ &-P(R(1)=0,R(0)=1). \end{aligned} \\]
+
+第一项可以理解为工具挽救了原本会失败的任务，第二项表示工具使原本能成功的任务失败。
+
+这是概念上的潜在结果分解；对一次真实 Rollout，两个潜在结果通常不能同时观察，需要受控实验估计。
+
+它揭示一个非常关键的区别：
+
+Group Advantage 能比较哪些 Rollout 的最终奖励更高，但普通的组内比较并不能直接告诉我们，成功究竟来自视觉工具、模型原有能力，还是偶然猜对。
+
+这正是 MED 论文试图区分的不同因素。
+
+[image](https://www.google.com/s2/favicons?domain=https://proceedings.mlr.press\&sz=32)
+
+proceedings.mlr.press
+
+
+
+所以，比“给 Step 分配更精细的信用”更前置的问题可能是：我们有没有足够的信息，区分一次观察真正产生了什么贡献？
+
+## 六、最有力的反例与适用边界
+
+要避免把 Harness 研究过度解释成 RL 的根本限制。
+
+如果模型没有足够的基础视觉识别能力，即使提供完整的历史图像记忆，也可能持续识别错误。此时主要约束是感知能力，而不是证据接口。
+
+如果任务只需要一次观察，历史记忆与跨步引用就不是主要瓶颈。尤其在 VLM 已经能够直接读取高分辨率原图的情况下，反复 Crop 未必带来增益。
+
+另一方面，VISTA 主要验证了强基础模型加推理时 Harness 的效果；VisHarness 则展示了训练一个较小模型调用专家的路线。它们说明 Harness 与 RL 可以互补，但不能证明一定要先做 Harness 才能进行 Agentic RL。
+
+最后，当前公开评测中还有任务泄漏、额外视觉专家、推理预算不一致等可能的混杂因素。因此，不能只凭不同论文的总体分数判断哪个方向更根本。
+
+## 七、什么证据可以改变我们的主线判断？
+
+我认为最有价值的是一个非常简单的 2×2 对照，而不是先实现复杂的新 Reward。
+
+| 实验条件          | 原有视觉上下文    | 可寻址视觉记忆        |
+| ------------- | ---------- | -------------- |
+| 固定原始 VLM      | A：Baseline | B：Harness only |
+| GRPO 训练后的 VLM | C：RL only  | D：RL + Harness |
+
+保持相同的问题、工具能力、答案评价方式，并控制端到端推理预算，包括模型 Token 与工具成本。
+
+这四组可以回答三个关键问题：
+
+B 明显优于 A： 说明单纯改善证据访问就存在显著空间，支持 Evidence Availability 是重要约束。
+
+C 明显优于 A，但主要提升无工具答题能力： 说明 RL 的收益未必来自视觉工具使用，需要继续审计优化信号。
+
+D 明显优于 B 和 C，并且改善真实工具救援率： 说明 Harness 提供的可用证据与 RL 学习具有互补性，是更强的联合研究依据。
+
+这里最好将总体准确率之外的三项结果分开记录：原本答错、通过工具改正的比例；原本答对、使用工具后答错的比例；成功完成任务的总 Token / 工具成本。
+
+如果 B 相比 A 几乎没有改善，但 C 大幅提升真实工具救援率，那么我们就应降低“证据接口是主要瓶颈”的优先级，重新检查探索或学习算法。
+
+## 八、下一阶段的研究切入点
+
+回到 ResearchStudio，我会把目前的工作定位为：
+
+已完成：问题重构
+
+把 Group Advantage、Credit Assignment、Exploration 分别关联到经典数学对象。
+
+已完成：候选隐含假设识别
+
+普通轨迹状态是否足够包含视觉证据？终局成功是否能代表有效工具使用？
+
+当前阶段：Assumption Audit + Diagnostic
+
+判断模型缺少的是视觉能力、证据可用性，还是工具贡献的可识别性。
+
+后续阶段：Structure / Signal Construction
+
+只有在找到明确的失败机制之后，才考虑利用 PBRS、结构化状态、Group Comparison 或其他理论制造学习信号。
+
+当前最值得保留的研究问题可以表述为：
+
+> 视觉 Agent 已经能够通过工具获取信息，但现有训练能否可靠区分“模型真正利用新增视觉证据完成决策”与“模型仅凭已有能力或偶然性得到正确答案”？如果不能，究竟是证据访问结构造成的，还是优化信号本身不可辨识？
+
+这比直接研究新的 Reward Shaping 函数更上层，也把 Harness、PBRS、RUDDER、Potential Games 和视觉 RL 放到了同一个研究框架里。
+
+我的阶段性判断是：我们目前主要在做 `assumption_audit_and_pivot` 与 `reframe_as_solvable_object`，而不是单纯为 Agentic RL 借用经典公式。
+
+真正形成论文贡献的机会，可能来自找到现有方法共同依赖、但在视觉工具交互中不成立的一个假设；然后用最小的数学结构或训练信号修正它。Visual Harness 的重要启示就在于：有些能力不需要靠增加 Reward 学会，而是先要让这些行为在系统中成为可能、可观察和可验证的行为。

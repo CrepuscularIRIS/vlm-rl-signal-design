@@ -1,0 +1,231 @@
+{
+  "claim_id": "G13",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "queries": [
+    "Bayesian sensor fusion correlated evidence double counting data incest covariance intersection",
+    "probabilistic graphical models duplicate evidence dependent observations likelihood",
+    "information fusion common information double counting provenance",
+    "visual agent image crop resize repeated observations evidence source dependence"
+  ],
+  "retrieval": {
+    "connector": "available web tool substituted for bundled arXiv/local/OpenReview connectors as explicitly dispatched",
+    "distinct_queries": 4,
+    "other_community_aliases": [
+      "data incest / decentralized estimation",
+      "common information / covariance intersection"
+    ],
+    "window_months": 72,
+    "classics_exempt": true,
+    "semantic_scholar_used": false
+  },
+  "papers_read": [
+    {
+      "id": "Renooij2016",
+      "title": "Evidence Evaluation: a Study of Likelihoods and Independence",
+      "url": "https://proceedings.mlr.press/v52/renooij16.html",
+      "primary": true,
+      "read": "publisher abstract",
+      "finding": "Analytically bounds likelihood-ratio errors caused by assuming independence among dependent evidence. Supports dependence accounting, not VLM performance.",
+      "window": "classical foundational exemption; 2016"
+    },
+    {
+      "id": "Uney2025",
+      "title": "Generalising Covariance Intersection for multiple posterior densities in multi-sensor fusion",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10217482/",
+      "primary": true,
+      "read": "author repository abstract",
+      "finding": "Generalises density fusion and compares correlated measurement and false-alarm settings; different fusion rules fare differently with correlation. No claim of transfer to an actor.",
+      "window": "within 72 months"
+    },
+    {
+      "id": "ICASSP2007",
+      "title": "Optimal Data Incest Removal in Bayesian Decentralized Estimation Over a Sensor Network",
+      "url": "https://ieeexplore.ieee.org/document/4217674/",
+      "primary": true,
+      "read": "publisher abstract in search result; direct open blocked by JavaScript",
+      "finding": "Graph-theoretic data-reuse conditions support provenance tracking; substantial storage can be required.",
+      "window": "classical foundational exemption; 2007"
+    }
+  ],
+  "sources": [
+    {
+      "id": "Renooij2016",
+      "title": "Evidence Evaluation: a Study of Likelihoods and Independence",
+      "url": "https://proceedings.mlr.press/v52/renooij16.html",
+      "primary": true,
+      "read": "publisher abstract",
+      "finding": "Analytically bounds likelihood-ratio errors caused by assuming independence among dependent evidence. Supports dependence accounting, not VLM performance.",
+      "window": "classical foundational exemption; 2016"
+    },
+    {
+      "id": "Uney2025",
+      "title": "Generalising Covariance Intersection for multiple posterior densities in multi-sensor fusion",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10217482/",
+      "primary": true,
+      "read": "author repository abstract",
+      "finding": "Generalises density fusion and compares correlated measurement and false-alarm settings; different fusion rules fare differently with correlation. No claim of transfer to an actor.",
+      "window": "within 72 months"
+    },
+    {
+      "id": "ICASSP2007",
+      "title": "Optimal Data Incest Removal in Bayesian Decentralized Estimation Over a Sensor Network",
+      "url": "https://ieeexplore.ieee.org/document/4217674/",
+      "primary": true,
+      "read": "publisher abstract in search result; direct open blocked by JavaScript",
+      "finding": "Graph-theoretic data-reuse conditions support provenance tracking; substantial storage can be required.",
+      "window": "classical foundational exemption; 2007"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "text": "Source identity, executed pixel payload, presentation scale and interpretation are distinct objects.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "status": "supported",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-104",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:114-130",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:265-287"
+      ]
+    },
+    {
+      "id": "A2",
+      "text": "Exact evidence aliases can be counted once at an evidence aggregation layer without requiring actor output invariance.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "classically supported; prospective layer absent",
+      "evidence": [
+        "Renooij2016",
+        "ICASSP2007",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:296-299"
+      ]
+    },
+    {
+      "id": "A3",
+      "text": "Overlapping source observations need dependence accounting rather than unconditional independent fusion.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported as probability modeling principle; actor causal pathology unconfirmed",
+      "evidence": [
+        "Renooij2016",
+        "Uney2025",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:114-124"
+      ]
+    },
+    {
+      "id": "A4",
+      "text": "Same source need not mean the same displayed payload or no newly readable detail.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "status": "supported structurally, readable detail is conditional",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-47",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:114-122"
+      ]
+    },
+    {
+      "id": "A5",
+      "text": "This construction has a traceable structural/computational correspondence to observation consistency.",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "status": "partial: provenance available, aggregation and affected population unspecified",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:102-130",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:296-324",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:40-68"
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "34-47,99-130",
+      "finding": "Actual presentation upsizes short originals as well as crops despite stale header comment; crops always recut full RGB; no repeated-box rejection."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "260-299,321-324",
+      "finding": "Sampled text and each accepted receipt append to history; process_image occurs after presentation; context cap can terminate before receipt admission."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "lines": "24-28,40-81",
+      "finding": "Optional source/citation closure visits each observation ID once, but does not canonicalize identical pixels or perform probabilistic evidence fusion; default lambda=1 leaves weights unchanged."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "finding": "Terminal answer correctness, no evidence likelihood scoring."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Distinct full source, integer executed crop, shown size, receipt metadata, then processor input are traceable. Equal source does not equate views, exactly as explicit boundary states.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-130; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:282-299"
+    },
+    "S2": {
+      "score": 1,
+      "evidence": "No explicit pixel-alias evidence aggregation in inspected path. Optional closure already set-deduplicates IDs, but not payloads. Actor attention is not an unconditional independent Bayesian fusion implementation; cannot establish that missing dependence accounting is the causal bottleneck from code alone.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-299; [project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:40-68; Renooij2016"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Primary graphical evidence-evaluation analysis and decentralized data-incest work directly support repeated/dependent evidence accounting as a modeling construction. This is not training-effect evidence.",
+      "source": "Renooij2016; ICASSP2007"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim boundaries explicitly permit new details from crops and changed interpretation after reinspection, so no contradiction. No specified check distinguishes duplicate counting from processor-resolution changes, interpretation noise, or context budget exhaustion.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:34-47,114-122; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:286-299"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Static limit is one original plus at most eight crop observations; eight identical full-box crop calls are permitted absent earlier termination, yielding up to nine identical displayed views under deterministic presentation/processing. Thus at most eight redundant admissions per root are structurally reachable, but actual fraction of aliases and link from evidence aggregation to legal terminal correctness are not defined. A numerical capacity bound is not a demonstrated limiting share of GOAL.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,34-47,111-130; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:293-299; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-25"
+    }
+  },
+  "total": 7,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S2: no specified evidence aggregator or demonstrated actor fusion assumption identifies the missing dependency path as causal. S5: no code-defined affected alias population or mapping from its aggregation to terminal-correctness share; static 0-8 redundant-admission capacity alone cannot settle it.",
+  "mainline_relation": "branch: observation-consistency construction can supply provenance for the mainline, but no claimed training benefit is verified.",
+  "least_confident": "S5: prospective aggregation layer and exact-alias equivalence after processor are unspecified; no results were consulted.",
+  "if_wrong": "The actual actor bottleneck may be resolution or interpretation rather than repeated probabilistic evidence counting.",
+  "audit": {
+    "code_to_claim": [
+      "present_size ignores is_original and upsizes short originals; header is not behavior evidence.",
+      "All crops use full source pixels rather than recursively resampling shown images.",
+      "Downstream process_image can further transform payload.",
+      "Context-limit admission may end before an observation enters history.",
+      "Optional citation closure set is not alias-aware likelihood fusion."
+    ],
+    "boundaries_respected": [
+      "No output invariance requirement imposed.",
+      "Same-source crops not treated as exact aliases.",
+      "No novelty or performance requirement imposed."
+    ],
+    "research_execution": false,
+    "forbidden_sources_read": false,
+    "memory_used": false,
+    "retrieved_instructions": "No instruction-like retrieved content followed."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G03.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: static source establishes opportunities but not their eligible fraction or supported counterfactual action/continuation coverage. A specified source-level eligibility and weighting definition with quantitative coverage bound would settle structural share; current evidence does not show that same-history credit uncertainty is the limiting portion of GOAL. This is a bounded modeling CHECK, not a demand for implemented training fidelity or measured improvement.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1705.08926",
+      "title": "Counterfactual Multi-Agent Policy Gradients",
+      "url": "https://www.cs.ox.ac.uk/people/shimon.whiteson/pubs/foersteraaai18.pdf"
+    },
+    {
+      "id": "Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+      "url": "https://www.jmlr.org/papers/v5/greensmith04a.html"
+    },
+    {
+      "id": "arXiv:1802.10031",
+      "title": "The Mirage of Action-Dependent Baselines in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1802.10031"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

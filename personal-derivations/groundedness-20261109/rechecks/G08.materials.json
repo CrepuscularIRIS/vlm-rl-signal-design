@@ -1,0 +1,32 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G08.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: whether absent explicit temporal abstractions constitute the limiting exploration/credit path rather than merely an alternative representation. S5: a specified initiation/termination and option membership/duration mapping would determine structural support, but its affected mass and relevance to terminal correctness remain unknown; no code/literature evidence here establishes that causal link.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Sutton, Precup, Singh (1999), Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning",
+      "url": "https://people.cs.umass.edu/~barto/courses/cs687/Sutton-Precup-Singh-AIJ99.pdf"
+    },
+    {
+      "id": "arXiv:1506.05254",
+      "title": "Gradient Estimation Using Stochastic Computation Graphs",
+      "url": "https://arxiv.org/html/1506.05254"
+    },
+    {
+      "id": "arXiv:1609.05140",
+      "title": "The Option-Critic Architecture",
+      "url": "https://arxiv.org/abs/1609.05140"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

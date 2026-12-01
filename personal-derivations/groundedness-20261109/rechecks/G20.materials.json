@@ -1,0 +1,38 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G20.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S2: no identified valid surrogate/estimator spans discrete decisions, and no source/literature fact establishes missing pathwise credit as the limiting causal route. S5: no specified affected decision subset, horizon or gradient weight from which the share reaching original legal-correctness goal can be bounded. Missing specification is uncertainty, not a contradiction.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "arXiv:1506.05254",
+      "title": "Gradient Estimation Using Stochastic Computation Graphs",
+      "url": "https://arxiv.org/abs/1506.05254"
+    },
+    {
+      "id": "arXiv:1912.01603",
+      "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+      "url": "https://arxiv.org/abs/1912.01603"
+    },
+    {
+      "id": "arXiv:1703.07370",
+      "title": "REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",
+      "url": "https://arxiv.org/abs/1703.07370"
+    },
+    {
+      "id": "arXiv:1510.09142",
+      "title": "Learning Continuous Control Policies by Stochastic Value Gradients",
+      "url": "https://arxiv.org/abs/1510.09142"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

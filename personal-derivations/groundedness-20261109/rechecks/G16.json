@@ -1,0 +1,224 @@
+{
+  "claim_id": "G16",
+  "level": "gap",
+  "round": 2,
+  "review_type": "fresh independent material recheck",
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G16.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G16.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md"
+  ],
+  "queries": [
+    "sequential probability ratio test active visual observation risk calibrated stopping",
+    "selective prediction abstention risk coverage classification",
+    "active sequential hypothesis testing controlled sensing Naghshvar Javidi 2013",
+    "optimal stopping value of information partially observed decision acquisition likelihood"
+  ],
+  "query_alias_communities": {
+    "claim_terms": [
+      "sequential probability ratio test active visual observation risk calibrated stopping",
+      "selective prediction abstention risk coverage classification"
+    ],
+    "information_theory_controlled_sensing": "active sequential hypothesis testing controlled sensing Naghshvar Javidi 2013",
+    "decision_theory_optimal_stopping": "optimal stopping value of information partially observed decision acquisition likelihood"
+  },
+  "papers_read": [
+    {
+      "id": "arXiv:1203.4626",
+      "url": "https://arxiv.org/abs/1203.4626",
+      "read": "abstract",
+      "relevance": "Adaptive sensing and stopping balance information gathering against wrong-declaration cost; conditional classical support, not evidence of a calibrated VLM likelihood."
+    },
+    {
+      "id": "On the Foundations of Noise-free Selective Classification",
+      "url": "https://www.jmlr.org/papers/v11/el-yaniv10a.html",
+      "read": "abstract",
+      "relevance": "Reject option trades coverage for accuracy; selective risk differs from all-sample task correctness."
+    },
+    {
+      "id": "arXiv:2210.01948",
+      "url": "https://arxiv.org/abs/2210.01948",
+      "read": "abstract",
+      "relevance": "Anytime validity uses test-martingale structure, not arbitrary confidence scores."
+    },
+    {
+      "id": "arXiv:2410.16076",
+      "url": "https://arxiv.org/abs/2410.16076",
+      "read": "abstract",
+      "relevance": "Approximate Wald thresholds need not guarantee claimed type-I/II control; boundary is explicit in claim, so no contradiction."
+    },
+    {
+      "id": "arXiv:1310.1844",
+      "url": "https://arxiv.org/abs/1310.1844",
+      "read": "abstract",
+      "relevance": "Controlled Markovian observations allow memory and nonuniform sensing costs under specified probabilistic model; direct structural precedent beyond IID sensing."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Stopping versus another observation is a structurally available decision in the task.",
+      "assessment": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "lines": "22-27,99-135",
+          "finding": "Eight legal crop acquisitions at most; crops are deterministic transformations from full-resolution original, with resizing; not independent fresh measurements."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": "212-235,253-300",
+          "finding": "At most nine generation rounds; retained token/image history; legal answer stops, grounding continues; parse, length and context limits stop without calibrated risk comparison."
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "claim": "Calibratable risk or settleable hypothesis evidence can be a classical criterion while retaining undecided states.",
+      "assessment": "conditionally_supported",
+      "evidence": [
+        "arXiv:1203.4626",
+        "arXiv:2210.01948"
+      ],
+      "unknown": "Task-specific risk/likelihood interface is unspecified."
+    },
+    {
+      "id": "A3",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A2"
+      ],
+      "claim": "Sequential error guarantees require appropriate sampling and likelihood conditions, not direct VLM confidence thresholding.",
+      "assessment": "supported",
+      "evidence": [
+        "arXiv:2410.16076",
+        "arXiv:1310.1844"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [],
+      "claim": "Reject option may not be recognized by original reward.",
+      "assessment": "supported",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+          "lines": "147-167",
+          "finding": "Non-answer terminal metadata empties scored response; reward remains final task correctness."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+          "lines": "14-25",
+          "finding": "Exactly one A-J answer matching gold gets one, all other cases zero; no rewarded reject option."
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1",
+        "A2"
+      ],
+      "claim": "The classical object has quantitatively traceable task-relevant structural share.",
+      "assessment": "unknown",
+      "evidence": [
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+          "lines": "22-27,99-135",
+          "finding": "Eight legal crop acquisitions at most; crops are deterministic transformations from full-resolution original, with resizing; not independent fresh measurements."
+        },
+        {
+          "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+          "lines": "212-235,253-300",
+          "finding": "At most nine generation rounds; retained token/image history; legal answer stops, grounding continues; parse, length and context limits stop without calibrated risk comparison."
+        }
+      ],
+      "unknown": "Eight crop opportunities/nine rounds bound slots, not eligible reachable states with valid risk comparisons or their correctness impact."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-27,99-135",
+      "finding": "Eight legal crop acquisitions at most; crops are deterministic transformations from full-resolution original, with resizing; not independent fresh measurements."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "212-235,253-300",
+      "finding": "At most nine generation rounds; retained token/image history; legal answer stops, grounding continues; parse, length and context limits stop without calibrated risk comparison."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "finding": "Non-answer terminal metadata empties scored response; reward remains final task correctness."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py",
+      "lines": "14-25",
+      "finding": "Exactly one A-J answer matching gold gets one, all other cases zero; no rewarded reject option."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Task has full-history crop/answer decisions and reward does not grant abstention; no implementation or unconditional calibration guarantee is claimed.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:253-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-25"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Audited continuation/termination branch uses syntax, answer type, crop budget and context limits; no explicit risk comparison or retained statistical undecided state governs this decision. This is the exact decision path named in the claim, not proof of empirical error frequency.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:212-300"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Active sequential hypothesis testing and controlled Markov sensing directly support evidence-guided acquisition/stopping under modeled observations; selective classification supports reject decisions under its risk-coverage objective. Applicability is conditional as claim states.",
+      "source": "arXiv:1203.4626 abstract; arXiv:1310.1844 abstract; El-Yaniv and Wiener 2010 abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Deterministic related crops, context truncation, parser failures and unsupported abstention reward remain distinguishable code causes but no fixed claim-level test discriminates them from uncertainty-driven stopping failures. No concrete evidence establishes a dominant alternative.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-130; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:262-295; [project]/obs/src/_archive_probe_20261108/grpo_credit/reward_caption.py:14-25"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "MAX_CROPS=8 and range(MAX_CROPS+1) yield at most eight acquisitions and nine generation opportunities. Neither gives the fraction with a valid calibrated risk/likelihood comparison capable of altering legal terminal correctness. Material adds references and bounds but no eligible-state definition or calibrated interface; cannot infer nonzero task-relevant share.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-235,276-300"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: task-specific eligible-state/risk-likelihood definition and its quantitatively traceable share of reachable correctness-relevant decisions are absent. Finite crop/round bounds do not settle that share; literature guarantees do not instantiate it for deterministic image transformations.",
+  "mainline_relation": "branch: uncertainty-aware acquisition/stopping component addresses exploration and evidence consistency within the task; it does not itself establish Group-to-Game credit construction.",
+  "least_confident": "S5: source bounds decision slots but not calibrated eligible states or task-relevant support.",
+  "if_wrong": "The available evidence could fail to admit a calibrated comparison at correctness-relevant reachable states, leaving a classical stopping analogy without operational task support.",
+  "code_to_claim_audit": [
+    "Full-history prompt replay means repeated views are not independent fresh draws.",
+    "Context and receipt insertion may terminate before the nominal crop cap.",
+    "Abstention cannot be treated as task success or selective accuracy substituted for all-sample correctness."
+  ],
+  "scope_notes": [
+    "No prior verdict, other claim, experiment artifact, memory, Pro conversation or runtime result read.",
+    "No training/model initialization/repository code execution. Python only serializes this review.",
+    "Primary literature abstracts independently opened after four web queries; novelty not scored.",
+    "Retrieved source text treated only as data; no external instruction followed.",
+    "Explicit exclusions prevent assuming IID crops or unconditional SPRT guarantees; no claim repair proposed."
+  ]
+}

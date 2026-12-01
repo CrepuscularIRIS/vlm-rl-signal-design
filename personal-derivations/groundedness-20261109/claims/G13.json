@@ -1,0 +1,19 @@
+{
+  "id": "G13",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "概率图/来源相关：避免重复证据计数",
+  "axes": [
+    "consistency"
+  ],
+  "construction": "将原图来源、实际像素载荷、显示尺度与解释分开；精确alias在证据聚合层只计一次，重叠来源用依赖关系而非无条件独立融合。",
+  "explicit_boundaries": "同一source不代表同一显示载荷或没有新可读细节；幂等只约束精确证据计数，不强制actor重看后的输出不变。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

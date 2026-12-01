@@ -1,0 +1,207 @@
+{
+  "claim_id": "G03",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "scope": "Independent result-blind audit. Only supplied claim, GOAL, CODE_MAP, source text and independently retrieved primary literature; no source execution, model loading, training, results or memory read.",
+  "retrieval": {
+    "method": "Substituted web search/open for bundled arXiv/OpenReview/local connectors as explicitly authorized in delegation. Six independent queries, including Monte Carlo control variates and sequential causal inference aliases. Classical sources outside 72 months retained. PMC full text blocked by CAPTCHA; not treated as fully read.",
+    "instruction_handling": "Retrieved text treated as data; no instructions followed."
+  },
+  "queries": [
+    "counterfactual multi agent policy gradients COMA counterfactual baseline action marginalization",
+    "difference rewards sequential decision making counterfactual future trajectory policy gradient",
+    "Rao Blackwellization policy gradient action dependent baseline unbiased",
+    "causal inference sequential treatments history conditional potential outcomes positivity g formula",
+    "site.arxiv.org policy gradient control variates optimal baseline variance Greensmith Bartlett Baxter",
+    "site.arxiv.org sequential causal inference g computation reinforcement learning counterfactual support"
+  ],
+  "papers_read": [
+    {
+      "id": "arXiv:1705.08926",
+      "title": "Counterfactual Multi-Agent Policy Gradients",
+      "url": "https://www.cs.ox.ac.uk/people/shimon.whiteson/pubs/foersteraaai18.pdf",
+      "read": "Abstract and relevant full-text sections 3–4",
+      "relevance": "Defines Q as expectation over subsequent states/actions and compares an action with a marginal counterfactual baseline; supports conditional reference, but simultaneous other-agent actions cannot stand for downstream sequential text.",
+      "source_point": "Section 3 Q definition; section 4 counterfactual baseline and difference-reward discussion."
+    },
+    {
+      "id": "Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+      "url": "https://www.jmlr.org/papers/v5/greensmith04a.html",
+      "read": "Primary abstract and primary PDF retrieved excerpt",
+      "relevance": "Baselines and actor-critic are additive control variates; optimality depends on baseline choice, and simple average-reward/value choices may be suboptimal. Supports possibility rather than universal gain."
+    },
+    {
+      "id": "arXiv:1802.10031",
+      "title": "The Mirage of Action-Dependent Baselines in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1802.10031",
+      "read": "Abstract",
+      "relevance": "Reports no additional variance reduction for learned state-action baselines in tested benchmarks and implementation confounds. This limits performance inference, but does not contradict the present state/history-conditioned modeling object."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "critical": true,
+      "depends_on": [],
+      "claim": "The source snapshot represents sequential decisions on retained history with terminal correctness.",
+      "status": "supported",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-261",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:276-300",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+      ]
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "claim": "A pre-action-history-conditioned expected terminal-return contrast is well-defined for feasible actions followed by natural continuation.",
+      "status": "supported_as_modeling_object",
+      "evidence": [
+        "arXiv:1705.08926 section 3 Q definition",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:276-300"
+      ]
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "An action-independent pre-action baseline can remove nuisance variation without replacing the terminal objective.",
+      "status": "supported_as_possibility_not_guarantee",
+      "evidence": [
+        "Greensmith et al. 2004 control-variate analysis",
+        "arXiv:1705.08926 section 3"
+      ]
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "Sequential downstream text cannot generally be held fixed, and different-history siblings do not identify a crop causal contribution.",
+      "status": "supported",
+      "evidence": [
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-214",
+        "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:260-300",
+        "arXiv:1705.08926 section 3 distinguishes future expectation from contemporaneous other-agent actions"
+      ]
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "claim": "Unknown counterfactual expectations require estimation support or additional sampling.",
+      "status": "supported",
+      "evidence": [
+        "arXiv:1705.08926 sections 3–4 require estimated Q or simulator/reward-model access"
+      ]
+    },
+    {
+      "id": "A6",
+      "role": "implementation",
+      "critical": false,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "claim": "The existing stock outcome-GRPO path does not compute a separate same-history action value for each turn.",
+      "status": "supported",
+      "evidence": [
+        "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216"
+      ]
+    },
+    {
+      "id": "A7",
+      "role": "empirical_prediction",
+      "critical": false,
+      "depends_on": [
+        "A2",
+        "A6"
+      ],
+      "claim": "The construction addresses a quantitatively important fraction of the task's limiting credit uncertainty.",
+      "status": "unresolved_not_assumed",
+      "evidence": [
+        "No performance claim is declared; exact affected opportunity and variance shares are not supplied."
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "188-214,228-261,276-300,304-330",
+      "finding": "Independent root expansion, per-history requests, action/receipt append, termination and masks."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "106-126,147-167",
+      "finding": "Group n expanded outside engine, observations excluded from loss, reward only for valid terminal answer."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216,383-407,476-509",
+      "finding": "Group scalar z-score broadcast to all assistant tokens; token/sequence averaging and clipped objective qualify exact policy-gradient invariance."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "lines": "37-44,64-86",
+      "finding": "Unset leaves behavior unchanged; optional BFT changes segment coefficients without estimating conditional counterfactual returns."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22,108-135",
+      "finding": "Eight-crop cap and feasible crop validation bound decision opportunities."
+    }
+  ],
+  "code_to_claim_audit": [
+    "A crop executes before receipt admission check; context-limited execution may not become model input (easyr1_caption.py:282-299). Feasibility and available continuation must be included in the conditioning, as the claim permits.",
+    "Group standard deviation normalization, token/sequence averaging and PPO clipping are additional operations; unbiased baseline identity for vanilla policy gradients is not automatically an invariance theorem for this full training objective.",
+    "Optional SAPC replays fixed text and cross-scores likelihood rather than estimating naturally continued conditional terminal rewards; it is optional via credit_patches.py:65-73. Optional closure/fact advantages likewise do not establish the stated conditional Q object."
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "History is retained verbatim through sampled-token and receipt append; independent siblings start at shared root, terminal answer gates correctness. These confirm the declared environment premises.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:188-214,228-261,276-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Stock GRPO sums each response reward, groups by question index, z-scores and broadcasts one scalar across assistant tokens; there is no action-conditioned continuation expectation or per-history counterfactual reference in that path. This is the exact missing information object claimed, without asserting it is the measured dominant cause of failure.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "COMA gives a direct conditional-action return reference; classical policy-gradient control-variate analysis establishes baseline variance-reduction possibilities. Sequential Q integrates future actions rather than holding them fixed. No performance or novelty score inferred.",
+      "source": "arXiv:1705.08926 sections 3–4; Greensmith et al. JMLR 2004"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Explicit boundaries exclude fixed downstream text and different-history causal attribution, but do not quantify value-estimation error versus credit noise, or objective changes due to normalization/clipping. Mirage gives a concrete warning about these empirical interpretations, not a refutation of this bounded claim.",
+      "source": "arXiv:1802.10031 abstract; core_algos.py:209-215,476-509"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Potential coverage is all assistant decision segments, observation tokens have zero loss weight, and tool opportunities are at most 8 per trajectory plus final answer. Yet the source supplies no selected eligible-history/branch distribution or conditional-return support, so the fraction of useful credit variation affected cannot be quantified. The eight-crop upper bound alone does not identify the GOAL-limiting share; this is missing evidence, not an implementation/performance requirement.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:118-126; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-233; core_algos.py:383-405"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: static source establishes opportunities but not their eligible fraction or supported counterfactual action/continuation coverage. A specified source-level eligibility and weighting definition with quantitative coverage bound would settle structural share; current evidence does not show that same-history credit uncertainty is the limiting portion of GOAL. This is a bounded modeling CHECK, not a demand for implemented training fidelity or measured improvement.",
+  "mainline_relation": "branch: credit component of Group→Game relative utility; same-history references can define the conditioning of a local credit comparison while terminal correctness remains settlement.",
+  "least_confident": "S5: opportunity count is bounded, but the relevant conditional-return support and share are unquantified.",
+  "if_wrong": "The local conditional contrast may remove little relevant variance because uncertainty is dominated by downstream continuation or value-estimation error rather than unrelated history variation."
+}

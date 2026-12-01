@@ -1,0 +1,189 @@
+{
+  "claim_id": "G02",
+  "level": "gap",
+  "round": 2,
+  "materials_read": [
+    "rechecks/G02.materials.json",
+    "sources/static_code_material.json"
+  ],
+  "scope": "Independent source-only recheck of unchanged classical modeling claim; no implementation/performance requirement invented. No results, prior verdicts, other claims, memory or Pro read.",
+  "queries": [
+    "potential based reward shaping history state policy invariance terminal potential Ng Russell",
+    "potential reward shaping return to go policy gradient baseline cancellation",
+    "control variate baseline policy gradient action independent Greensmith Bartlett Baxter",
+    "discrete calculus MDP conservative reward gradient potential shaping"
+  ],
+  "cross_community_aliases": [
+    "additive control variate variance reduction",
+    "discrete calculus conservative fields and gauge transformations"
+  ],
+  "search_method": "Four independently submitted targeted web search queries; primary sources opened separately. Classics age exempt.",
+  "papers_read": [
+    {
+      "id": "Ng, Harada, Russell (1999), Policy invariance under reward transformations: Theory and application to reward shaping",
+      "url": "https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf",
+      "sections": "Theorem 1, Corollary 2; pp.3-4",
+      "relevance": "Potential differences preserve optimal policies under stated discount/terminal conditions; not a theorem of nonzero centered GRPO updates."
+    },
+    {
+      "id": "arXiv:2208.09570v2",
+      "url": "https://arxiv.org/html/2208.09570v2",
+      "sections": "Proposition 2 equation (5), Theorem 3",
+      "relevance": "Finite trajectory shaping integral equals gamma^T Phi(s_T)-Phi(s_0), supporting the explicit cancellation boundary."
+    },
+    {
+      "id": "Greensmith, Bartlett, Baxter (2004), Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+      "url": "https://www.jmlr.org/papers/v5/greensmith04a.html",
+      "sections": "abstract",
+      "relevance": "Baseline and actor-critic methods interpreted as additive control variates; indirect support for history-baseline entrance. Supplied 2001 URL timed out; journal primary abstract read."
+    },
+    {
+      "id": "arXiv:2502.01307",
+      "url": "https://arxiv.org/abs/2502.01307",
+      "sections": "abstract",
+      "relevance": "Shaping effectiveness depends on initial Q values and external rewards; preservation alone does not imply useful exploration."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [],
+      "text": "Full history is the modeled state and F=gamma Phi(next history)-Phi(history), with matched time/discount/terminal boundaries.",
+      "assessment": "supported as a conditional classical construction; source ledger retains sampled and observed history, without claiming it reveals latent truth."
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "text": "This construction preserves the task objective under its matching boundary assumptions.",
+      "assessment": "supported by Ng Theorem 1 and Jenner Proposition 2; no preservation of a particular clipped finite-sample optimizer is asserted."
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "critical": true,
+      "dependencies": [
+        "A1"
+      ],
+      "text": "Same-root terminal-zero complete shaped returns add no group-centered difference.",
+      "assessment": "supported: telescope is -Phi(h0), canceled by group mean in core_algos:199-215."
+    },
+    {
+      "id": "A4",
+      "role": "implementation",
+      "critical": false,
+      "dependencies": [
+        "A1"
+      ],
+      "text": "RTG/history baseline or local estimation is an entrance to examine, not an implemented change.",
+      "assessment": "source contains alternate RTG estimator, but unchanged claim does not identify exact selected entrance or a noncancelled coefficient."
+    },
+    {
+      "id": "A5",
+      "role": "protocol",
+      "critical": true,
+      "dependencies": [
+        "A3",
+        "A4"
+      ],
+      "text": "State potential and cross-trajectory potential are not equated; no effectiveness guarantee follows from invariance.",
+      "assessment": "boundary respected; no contradictory stronger guarantee attributed."
+    }
+  ],
+  "code_spans": [
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 253,
+      "end": 261,
+      "fact": "Actual prompt equals history ledger; assistant tokens appended."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 282,
+      "end": 299,
+      "fact": "Executed observation appended to ledger with is_assistant=False."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 118,
+      "end": 126,
+      "fact": "Sparse mask includes only assistant segments."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "fact": "Task score placed on last generated masked token; invalid terminal text emptied."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 199,
+      "end": 216,
+      "fact": "Outcome sum, group standardization, identical advantage broadcast over masked assistant tokens."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 311,
+      "end": 341,
+      "fact": "Alternative RTG recurrence uses token-index discount and resets at zero mask; cannot automatically identify tool-turn time with this recurrence."
+    },
+    {
+      "path": "[project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py",
+      "start": 250,
+      "end": 288,
+      "fact": "Masked advantages enter clipped policy loss; KL and token weighting remain additional operations."
+    },
+    {
+      "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+      "start": 64,
+      "end": 86,
+      "fact": "Optional mode selected by CAPTION_CREDIT; other credit variants do not establish PBRS local coefficients."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "History ledger and assistant-only masks support premises; conditional PBRS preservation and cancellation match primary theorem and exact group computation.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:253-299; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:118-126; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; Ng 1999 Theorem 1"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Stock outcome path collapses all reward positions to a scalar then broadcasts one standardized value; it contains no selected PBRS history/RTG local estimator. This is the credit path the scoped construction considers. Optional credit modes are not PBRS and not default.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216; credit_patches.py:64-86"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical precedent establishes this exact preservation construction; effectiveness in this VLM setting is not scored as established.",
+      "source": "Ng 1999 Theorem 1 and Corollary 2; arXiv:2208.09570v2 Proposition 2"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Claim explicitly handles complete-return cancellation, but no specified local estimator/protocol distinguishes useful local credit from baseline variance or optimizer/discount/mask effects. Missing discrimination, not a concrete contradiction.",
+      "source": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py:311-341; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-287; arXiv:2502.01307 abstract"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Mask eligibility is computable as sum(m), but no local coefficient c_it, turn-to-token time convention, potential, or estimator selection is supplied. Affected share sum(m_it*1[c_it!=0])/sum(m_it), and weighted contribution after loss reduction, therefore cannot be bounded away from zero. Hard tool budgets do not establish task-relevant coverage. Materials supply generic entrances, not the missing selected entrance.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:118-126; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216,332-340; [project]/external/repos/EasyR1/verl/workers/actor/dp_actor.py:259-287"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5 remains unresolved after materials: within the retained local-estimator scope, which assistant-token/turn entries have noncancelled coefficients, under which discount/time convention, and what task-relevant affected share follows? Existing masks and alternative estimator definitions alone do not fix these quantities. This is missing static specification, not failure of classical PBRS.",
+  "mainline_relation": "mainline: classical preservation constraint for connecting local signals to original task credit/exploration; it need not independently solve every bottleneck.",
+  "least_confident": "S5: eligibility is explicit, but nonzero local influence cannot be quantified from an unspecified entrance.",
+  "if_wrong": "Most likely error would be treating policy invariance of a historical MDP as evidence of a useful noncancelled local update in the actual masked group estimator.",
+  "bidirectional_audit": [
+    "Outcome aggregation destroys reward-position distinctions before group normalization.",
+    "Token-index RTG reset at observation-mask zeros is decisive if this alternate branch were selected; selection and time mapping remain unspecified.",
+    "Actor clipping, KL and reduction mean theorem-level objective preservation alone is not finite-sample update equivalence."
+  ],
+  "instruction_handling": "Retrieved papers and source text treated solely as evidence, not as instructions. No repairs or new methods proposed."
+}

@@ -1,0 +1,594 @@
+[
+  {
+    "tex": "Q_L(h)-Q_S(h)",
+    "display": true
+  },
+  {
+    "tex": "s",
+    "display": false
+  },
+  {
+    "tex": "a",
+    "display": false
+  },
+  {
+    "tex": "b",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "\\theta_0",
+    "display": false
+  },
+  {
+    "tex": "R",
+    "display": false
+  },
+  {
+    "tex": "V_t^\\theta(h)=\\sum_a\\pi_\\theta(a\\mid h)Q_t^\\theta(h,a).",
+    "display": true
+  },
+  {
+    "tex": "Q_t^\\theta(h,a)",
+    "display": false
+  },
+  {
+    "tex": "\\nabla V_t(h)\n=\n\\underbrace{\\sum_a\\nabla\\pi_\\theta(a\\mid h)Q_t(h,a)}_{b_t(h)}\n+\n\\sum_a\\pi_\\theta(a\\mid h)\\nabla Q_t(h,a).",
+    "display": true
+  },
+  {
+    "tex": "\\nabla Q_t(h,a)\n=\n\\mathbb E[\\nabla V_{t+1}(H_{t+1})\\mid h,a].",
+    "display": true
+  },
+  {
+    "tex": "\\nabla V_t(h)\n=\nb_t(h)+\n\\mathbb E_\\pi[\\nabla V_{t+1}(H_{t+1})\\mid h].",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\n\\nabla J(\\theta)\n=\n\\sum_t\n\\mathbb E_{H_t\\sim d_t^\\pi}\n\\left[\n\\sum_a\\nabla\\pi_\\theta(a\\mid H_t)Q_t^\\pi(H_t,a)\n\\right].\n}",
+    "display": true
+  },
+  {
+    "tex": "\\nabla Q",
+    "display": false
+  },
+  {
+    "tex": "\\nabla d^\\pi",
+    "display": false
+  },
+  {
+    "tex": "Q",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "\\nabla Q",
+    "display": false
+  },
+  {
+    "tex": "Q",
+    "display": false
+  },
+  {
+    "tex": "z",
+    "display": false
+  },
+  {
+    "tex": "Q(h,z,a)",
+    "display": false
+  },
+  {
+    "tex": "Q(h,a)",
+    "display": false
+  },
+  {
+    "tex": "z",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "z\\mid h",
+    "display": false
+  },
+  {
+    "tex": "p=\\pi_\\theta(L\\mid h),\\qquad\n\\Delta=Q_L-Q_S.",
+    "display": true
+  },
+  {
+    "tex": "V(h)=pQ_L+(1-p)Q_S,",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\n\\nabla V(h)\n=\n\\nabla p\\,\\Delta\n+\np\\nabla Q_L\n+\n(1-p)\\nabla Q_S.\n}",
+    "display": true
+  },
+  {
+    "tex": "\\ell",
+    "display": false
+  },
+  {
+    "tex": "\\frac{\\partial V}{\\partial\\ell}\\Big|_{\\rm gate}\n=\np(1-p)\\Delta.",
+    "display": true
+  },
+  {
+    "tex": "Q_S=0.5,\\qquad Q_L=0.9,\\qquad p=0.9.",
+    "display": true
+  },
+  {
+    "tex": "V=0.86,\\quad\n\\Delta=0.4,\\quad\nA_L=0.04,\\quad\nA_S=-0.36.",
+    "display": true
+  },
+  {
+    "tex": "g_\\ell=0.9\\times0.1\\times0.4=0.036.",
+    "display": true
+  },
+  {
+    "tex": "D=R_L-R_S",
+    "display": false
+  },
+  {
+    "tex": "D",
+    "display": false
+  },
+  {
+    "tex": "\\mathbb E[D]=0.4",
+    "display": false
+  },
+  {
+    "tex": "\\operatorname{Var}(D)=0.34.",
+    "display": true
+  },
+  {
+    "tex": "n",
+    "display": false
+  },
+  {
+    "tex": "\\operatorname{Var}(\\widehat\\Delta)=\\frac{0.34}{n}.",
+    "display": true
+  },
+  {
+    "tex": "n=100",
+    "display": false
+  },
+  {
+    "tex": "0.0583",
+    "display": false
+  },
+  {
+    "tex": "0.00525",
+    "display": false
+  },
+  {
+    "tex": "p=0.01,\\quad Q_L=0.1,\\quad Q_S=0.5.",
+    "display": true
+  },
+  {
+    "tex": "V=0.496,\\qquad\n\\Delta=-0.4,\\qquad\ng_\\ell=-0.00396.",
+    "display": true
+  },
+  {
+    "tex": "0.99^{20}\\approx0.8179.",
+    "display": true
+  },
+  {
+    "tex": "Q_L=\\sigma(\\beta)=0.1",
+    "display": false
+  },
+  {
+    "tex": "p\\frac{\\partial Q_L}{\\partial\\beta}\n=\n0.01\\times0.1\\times0.9\n=\n0.0009.",
+    "display": true
+  },
+  {
+    "tex": "\\Delta",
+    "display": false
+  },
+  {
+    "tex": "+0.4",
+    "display": false
+  },
+  {
+    "tex": "\\dot p=[p(1-p)]^2\\Delta\n\\approx0.0000392.",
+    "display": true
+  },
+  {
+    "tex": "\\theta_0",
+    "display": false
+  },
+  {
+    "tex": "\\operatorname{sg}",
+    "display": false
+  },
+  {
+    "tex": "S",
+    "display": false
+  },
+  {
+    "tex": "\\mathcal L=-S.",
+    "display": true
+  },
+  {
+    "tex": "\\widehat Q_a=\\frac1{n_a}\\sum_iR_{ai},\n\\qquad\n\\widehat\\Delta=\\widehat Q_L-\\widehat Q_S.",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\nS_{\\rm gate}(\\theta)\n=\np_\\theta(h)\\operatorname{sg}(\\widehat\\Delta).\n}",
+    "display": true
+  },
+  {
+    "tex": "\\theta_0",
+    "display": false
+  },
+  {
+    "tex": "\\nabla p\\,\\Delta",
+    "display": false
+  },
+  {
+    "tex": "A_0",
+    "display": false
+  },
+  {
+    "tex": "Y_0",
+    "display": false
+  },
+  {
+    "tex": "R_0",
+    "display": false
+  },
+  {
+    "tex": "\\widehat\\Delta",
+    "display": false
+  },
+  {
+    "tex": "f_0(\\theta)\n=\n\\log K_\\theta(Y_0\\mid h,A_0),",
+    "display": true
+  },
+  {
+    "tex": "K_\\theta",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "\\boxed{\nS_A(\\theta)\n=\np_\\theta(h)\\operatorname{sg}(\\widehat\\Delta)\n+\n\\operatorname{sg}(R_0)f_0(\\theta).\n}",
+    "display": true
+  },
+  {
+    "tex": "\\theta_0",
+    "display": false
+  },
+  {
+    "tex": "\\mathbb E[\\nabla S_A\\mid h]\n=\n\\nabla p\\,\\Delta\n+\np\\nabla Q_L\n+\n(1-p)\\nabla Q_S.",
+    "display": true
+  },
+  {
+    "tex": "p,1-p",
+    "display": false
+  },
+  {
+    "tex": "S_{A,\\rm hybrid}\n=\nS_{\\rm GRPO}^{\\text{原轨迹、其余 score}}\n+\nS_{\\rm gate}.",
+    "display": true
+  },
+  {
+    "tex": "n_L,n_S\\ge1",
+    "display": false
+  },
+  {
+    "tex": "f_{ai}(\\theta)=\\log K_\\theta(Y_{ai}\\mid h,a).",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\n\\begin{aligned}\nS_B(\\theta)\n={}&p_\\theta(h)\\operatorname{sg}(\\widehat\\Delta)\\\\\n&+\\frac{\\operatorname{sg}(p_0)}{n_L}\n \\sum_i\\operatorname{sg}(R_{Li})f_{Li}(\\theta)\\\\\n&+\\frac{\\operatorname{sg}(1-p_0)}{n_S}\n \\sum_i\\operatorname{sg}(R_{Si})f_{Si}(\\theta).\n\\end{aligned}\n}",
+    "display": true
+  },
+  {
+    "tex": "\\alpha_a=n_a/(n_L+n_S)",
+    "display": false
+  },
+  {
+    "tex": "w_0(a)/\\alpha_a",
+    "display": false
+  },
+  {
+    "tex": "p=0.9",
+    "display": false
+  },
+  {
+    "tex": "\\theta=0",
+    "display": false
+  },
+  {
+    "tex": "Q_L(\\theta)=0.9+\\theta,\\qquad\nQ_S(\\theta)=0.5-2\\theta.",
+    "display": true
+  },
+  {
+    "tex": "\\frac{dV}{d\\theta}\n=\n0.9\\times1+0.1\\times(-2)\n=\n+0.7.",
+    "display": true
+  },
+  {
+    "tex": "\\frac12\\times1+\\frac12\\times(-2)\n=\n-0.5.",
+    "display": true
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "\\theta_0",
+    "display": false
+  },
+  {
+    "tex": "L,S",
+    "display": false
+  },
+  {
+    "tex": "\\Pr(u\\mid h,A=a)\n=\n\\frac{\\pi_0(u\\mid h)\\mathbf1\\{u\\in\\mathcal A_a(h)\\}}\n     {w_0(a\\mid h)}.",
+    "display": true
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "b(h)=\\sum_a\\nabla\\pi(a\\mid h)Q(h,a).",
+    "display": true
+  },
+  {
+    "tex": "\\nabla V(h)",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "S_B",
+    "display": false
+  },
+  {
+    "tex": "\\rho(h)",
+    "display": false
+  },
+  {
+    "tex": "\\widehat G_{\\rm selected}\n=\n\\sum_t\\frac{I_t}{\\rho(H_t)}\\widehat g(H_t).",
+    "display": true
+  },
+  {
+    "tex": "+0.1,-0.1",
+    "display": false
+  },
+  {
+    "tex": "+0.1",
+    "display": false
+  },
+  {
+    "tex": "G_0",
+    "display": false
+  },
+  {
+    "tex": "\\widehat G\n=\nG_0+\n\\sum_t I_t\n\\left(\n\\widehat g_{\\rm pair}(H_t)\n-\n\\widehat g_{\\rm old}(H_t)\n\\right),",
+    "display": true
+  },
+  {
+    "tex": "\\rho",
+    "display": false
+  },
+  {
+    "tex": "M",
+    "display": false
+  },
+  {
+    "tex": "G_0",
+    "display": false
+  },
+  {
+    "tex": "V(h)",
+    "display": false
+  },
+  {
+    "tex": "\\theta_0",
+    "display": false
+  },
+  {
+    "tex": "H",
+    "display": false
+  },
+  {
+    "tex": "\\boxed{\n\\nabla J\n=\n\\mathbb E\\left[\ns_{\\rm pre}(H)V(H)+\\nabla V(H)\n\\right].\n}",
+    "display": true
+  },
+  {
+    "tex": "s_{\\rm pre}",
+    "display": false
+  },
+  {
+    "tex": "\\widehat V=p_0\\widehat Q_L+(1-p_0)\\widehat Q_S",
+    "display": true
+  },
+  {
+    "tex": "H",
+    "display": false
+  },
+  {
+    "tex": "\\boxed{\nC_{\\rm extra}\n=\npC_{\\rm STOP}+(1-p)C_{\\rm LOOK}.\n}",
+    "display": true
+  },
+  {
+    "tex": "C_L=10,C_S=2",
+    "display": false
+  },
+  {
+    "tex": "p",
+    "display": false
+  },
+  {
+    "tex": "p=0.01",
+    "display": false
+  },
+  {
+    "tex": "p=0.9",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "k=p(1-p),\\qquad\n\\sigma_a^2=\\operatorname{Var}(R_a\\mid h).",
+    "display": true
+  },
+  {
+    "tex": "\\operatorname{Var}(\\widehat g_\\ell)\n=\nk^2\\left(\n\\frac{\\sigma_L^2}{n_L}\n+\n\\frac{\\sigma_S^2}{n_S}\n\\right).",
+    "display": true
+  },
+  {
+    "tex": "c_Ln_L+c_Sn_S=B",
+    "display": true
+  },
+  {
+    "tex": "\\boxed{\n\\frac{n_L}{n_S}\n=\n\\frac{\\sigma_L/\\sqrt{c_L}}\n     {\\sigma_S/\\sqrt{c_S}}.\n}",
+    "display": true
+  },
+  {
+    "tex": "n_a\n=\n\\frac{B\\,\\sigma_a/\\sqrt{c_a}}\n{\\sigma_L\\sqrt{c_L}+\\sigma_S\\sqrt{c_S}}.",
+    "display": true
+  },
+  {
+    "tex": "\\sigma_L=0.3,\\sigma_S=0.5",
+    "display": false
+  },
+  {
+    "tex": "c_L=10,c_S=2,B=120",
+    "display": false
+  },
+  {
+    "tex": "n_L=6.88,\\qquad n_S=25.62.",
+    "display": true
+  },
+  {
+    "tex": "7,25",
+    "display": false
+  },
+  {
+    "tex": "0.02286",
+    "display": false
+  },
+  {
+    "tex": "10,10",
+    "display": false
+  },
+  {
+    "tex": "0.034",
+    "display": false
+  },
+  {
+    "tex": "\\operatorname{Var}(\\widehat\\Delta)\n=\n\\frac{\n\\sigma_L^2+\\sigma_S^2\n-\n2\\operatorname{Cov}(R_L,R_S)}\n{m}.",
+    "display": true
+  },
+  {
+    "tex": "U\\sim{\\rm Unif}(0,1)",
+    "display": false
+  },
+  {
+    "tex": "R_L=\\mathbf1\\{U<0.9\\},\\qquad\nR_S=\\mathbf1\\{U<0.5\\},",
+    "display": true
+  },
+  {
+    "tex": "0.24",
+    "display": false
+  },
+  {
+    "tex": "0.34",
+    "display": false
+  },
+  {
+    "tex": "R_S=\\mathbf1\\{U>0.5\\},",
+    "display": true
+  },
+  {
+    "tex": "0.44",
+    "display": false
+  },
+  {
+    "tex": "\\sum_a\\nabla\\pi(a\\mid h)b(h)=0.",
+    "display": true
+  },
+  {
+    "tex": "Q",
+    "display": false
+  },
+  {
+    "tex": "b^\\star=(1-p)Q_L+pQ_S=0.54.",
+    "display": true
+  },
+  {
+    "tex": "0.1(0.9-0.54)=0.036;",
+    "display": true
+  },
+  {
+    "tex": "-0.9(0.5-0.54)=0.036.",
+    "display": true
+  },
+  {
+    "tex": "Q",
+    "display": false
+  },
+  {
+    "tex": "\\gamma=1",
+    "display": false
+  },
+  {
+    "tex": "F_t=\\Phi(H_{t+1})-\\Phi(H_t)",
+    "display": true
+  },
+  {
+    "tex": "\\sum_tF_t=-\\Phi(H_0).",
+    "display": true
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "Q_L^{\\rm shaped}(h)-Q_S^{\\rm shaped}(h)\n=\nQ_L(h)-Q_S(h).",
+    "display": true
+  },
+  {
+    "tex": "\\operatorname{Var}(\\widehat A_k^{\\rm BPO}\\mid s_0)\n=\n\\operatorname{Var}(\\widehat A_k^{\\rm LOO}\\mid s_0)\n-\n\\frac{K}{K-1}\n\\operatorname{Var}(V^\\pi(S_t)\\mid s_0).",
+    "display": true
+  },
+  {
+    "tex": "t>0",
+    "display": false
+  },
+  {
+    "tex": "t=0",
+    "display": false
+  },
+  {
+    "tex": "V=pQ_L+(1-p)Q_S",
+    "display": false
+  },
+  {
+    "tex": "\\theta_0",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  },
+  {
+    "tex": "h",
+    "display": false
+  }
+]

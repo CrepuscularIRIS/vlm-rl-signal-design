@@ -1,0 +1,30 @@
+{
+  "claim": "personal-derivations/groundedness-20261109/claims/G23.json",
+  "scope": "一次材料补充；原claim字节不变。不给旧分数、判决或项目结果。",
+  "question_to_resolve": "S5: bounded rounds do not determine eligible controlled-prefix coverage or candidate/continuation settlement cost; the absent static protocol defining eligible prefixes, legal alternatives and budget accounting prevents calculating what fraction of the stated goal the diagnostic covers. S4 likewise remains underdetermined. No runtime result is required to identify this missing definition.",
+  "code_material": "personal-derivations/groundedness-20261109/sources/static_code_material.json",
+  "primary_literature_locations": [
+    {
+      "id": "Dudik, Langford, Li (2011), Doubly Robust Policy Evaluation and Learning; arXiv:1103.4601",
+      "url": "https://icml.cc/2011/papers/554_icmlpaper.pdf"
+    },
+    {
+      "id": "Kallus and Zhou (2020), Confounding-Robust Policy Evaluation in Infinite-Horizon Reinforcement Learning",
+      "url": "https://papers.neurips.cc/paper_files/paper/2020/hash/fd4f21f2556dad0ea8b7a5c04eabebda-Abstract.html"
+    },
+    {
+      "id": "Soderstrom, Gustavsson, Ljung (1975), Identifiability conditions for linear systems operating in closed loop; DOI:10.1080/00207177508921984",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00207177508921984"
+    }
+  ],
+  "additional_query_families": [
+    "完整历史相同条件下的估计/信息支持",
+    "动作与目标函数的可计算支撑份额"
+  ],
+  "boundaries": [
+    "源码快照不是运行结果",
+    "硬工具预算不能代替未知的任务相关覆盖率",
+    "未实现不判实现保真度；S5不足仍可CHECK，不能伪造数据补2分",
+    "这里只做groundedness阶段；不授权训练，不跑整个IdeaSpark"
+  ]
+}

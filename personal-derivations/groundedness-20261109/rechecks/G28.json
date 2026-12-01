@@ -1,0 +1,211 @@
+{
+  "claim_id": "G28",
+  "level": "gap",
+  "round": 2,
+  "review_type": "independent_material_recheck",
+  "claim_scope": "Classical causal problem definition only; no assumed oracle, implementation, novelty or performance guarantee. A6 records a rubric coverage question, not an extra asserted claim.",
+  "materials_read": [
+    "personal-derivations/groundedness-20261109/claims/G28.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G28.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json"
+  ],
+  "queries": [
+    "Halpern Pearl 2005 actual causation structural model interventions necessity",
+    "structural causal model causal ancestry no directed path intervention effect",
+    "program slicing control dependence data dependence causal necessity dynamic slicing",
+    "causal reinforcement learning counterfactual identification observational trajectories interventions partial observability"
+  ],
+  "cross_community_aliases": [
+    "program slicing / control and data dependence (program analysis)",
+    "causal transition model / deconfounding in POMDPs (reinforcement learning)"
+  ],
+  "papers_read": [
+    {
+      "id": "Halpern and Pearl (2005), Causes and Explanations: A Structural-Model Approach. Part I: Causes",
+      "url": "https://www.cs.cornell.edu/home/halpern/papers/actcaus.pdf",
+      "read": "abstract; pp.2,4-7",
+      "relevance": "Causes are relative to specified model/context; interventions replace structural equations; recursive models affect only descendants. Supports definition, not identification from terminal logs.",
+      "classic_age_exempt": true
+    },
+    {
+      "id": "Wasserrab (2008), Towards Certified Slicing",
+      "url": "https://isa-afp.org/entries/Slicing.html",
+      "read": "author-maintained abstract and formalization index",
+      "relevance": "Certified slicing separates control/data dependences and requires graph well-formedness; supports auditable dependency distinction without equating it to necessity.",
+      "classic_age_exempt": true
+    },
+    {
+      "id": "arXiv:2106.14421",
+      "url": "https://arxiv.org/abs/2106.14421",
+      "read": "abstract",
+      "relevance": "Causal RL under partial observability requires treatment of observational versus interventional regimes and hidden information, not an automatic terminal-log oracle."
+    },
+    {
+      "id": "arXiv:2211.04683",
+      "url": "https://arxiv.org/abs/2211.04683",
+      "read": "abstract",
+      "relevance": "Dynamic slicing explicitly tracks execution data/control dependence; re-execution is distinct from an observed single trace."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "claim": "Actions, observations, history and terminal answer have traceable computational counterparts.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "status": "supported",
+      "code_span_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "A2",
+      "claim": "Temporal order, declared source and control triggering are distinct from intervention-specific necessity.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "status": "supported",
+      "code_span_indices": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "A3",
+      "claim": "Deletion must specify whether downstream decisions are held fixed or regenerated.",
+      "role": "protocol",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "status": "supported",
+      "code_span_indices": [
+        1
+      ]
+    },
+    {
+      "id": "A4",
+      "claim": "In a correct recursive causal graph, no directed path implies no downstream causal effect.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [],
+      "status": "supported",
+      "code_span_indices": []
+    },
+    {
+      "id": "A5",
+      "claim": "Outcome logs alone do not supply the graph and counterfactual labels for free.",
+      "role": "mechanism",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "status": "supported",
+      "code_span_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "A6",
+      "claim": "The specified object has a quantitative limiting share of task correctness identifiable from provided code/materials.",
+      "role": "protocol",
+      "critical": false,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "status": "unknown",
+      "code_span_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "start": 87,
+      "end": 131,
+      "finding": "Source view supplies coordinate transform; actual pixels are recropped from full original. Source lineage is not a necessary-evidence relation."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "start": 208,
+      "end": 300,
+      "finding": "Independent state copies; full accumulated tokens/images feed subsequent generation; parsing, legal action, answer and budget branches control continuation."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "start": 147,
+      "end": 167,
+      "finding": "Legal answer terminal gates correctness; scalar score goes at last sampled position, not causal graph labels."
+    },
+    {
+      "file": "[project]/external/repos/EasyR1/verl/trainer/core_algos.py",
+      "start": 199,
+      "end": 216,
+      "finding": "Group-normalized outcome scalar is broadcast to response mask."
+    },
+    {
+      "file": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+      "start": 24,
+      "end": 81,
+      "finding": "Optional declared source/citation closure exists, default lambda=1; this is not a counterfactual structural model or necessity oracle."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Computational counterparts exist for every claimed kind of variable: source transform/pixels, full accumulated history, action gates, terminal correctness. No missing oracle was assumed.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:99-131; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:208-300; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "The concrete distinction is real: source index selects coordinate frame while pixels come from full original; all prior observations remain in policy input; optional citation closure merely traverses declarations. Thus neither source nor chronological/citation closure is the structural necessity relation. This establishes a definitional gap, not measured failure prevalence.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:111-125; [project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:228-229,296-299; [project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py:40-81"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical precedent for model-relative interventions and non-descendant null effect; certified dependence slicing supports separating computational relations. No novelty penalty.",
+      "source": "Halpern and Pearl (2005), pp.4-7; Wasserrab (2008), abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Model-relative formalism can express distinctions but no instantiated discriminating test in the claim/materials separates evidence necessity, policy continuation changes, coordinate mediation, and budget/context failures. No established competing explanation contradicts the scoped definition.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-233,262-295; Halpern and Pearl (2005), pp.2,7"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Finite crop/round/context bounds and scalar-broadcast support are computable, but not the fraction of terminal correctness limited by these relations. No task-specific structural equations, intervention domain or causal coverage denominator are supplied. All-history policy inputs make declared source closure insufficient for that fraction. No concrete impossibility follows.",
+      "source": "[project]/obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:213-233,296-299; [project]/obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:158-165; [project]/external/repos/EasyR1/verl/trainer/core_algos.py:199-216"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5 remains unknown: the supplied code establishes computational entry points and finite resource bounds, but not a quantitative causal support fraction relevant to legal-terminal correctness under a specified structural model and intervention domain. S4 also lacks an instantiated discriminating test. Supplementary classical references settle definitional soundness, not task-specific coverage.",
+  "mainline_relation": "branch: causal audit vocabulary for credit and observation consistency on Group-to-Game mainline; it is not itself a trained credit estimator.",
+  "least_confident": "S5: no quantitative task-relevant causal coverage can be inferred from static finite-budget bounds.",
+  "if_wrong": "The most likely failure is treating a correctly defined relation as sufficiently instantiated to cover task-relevant evidence despite unspecified policy counterfactuals.",
+  "reverse_audit": [
+    "Full history provides broad possible policy dependencies beyond the declared source graph.",
+    "Crop coordinate ancestry differs from pixel ancestry because crops are recut from the original.",
+    "Context, length and invalid-action terminals precede final correctness; these constraints can confound a removal comparison.",
+    "Optional source/citation closure and group-normalized outcome broadcast must not be mistaken for identified causal necessity."
+  ],
+  "instructional_content_handling": "Ignored instructional text in retrieved sources; no external instructions adopted. Source docstring historical reference was not followed.",
+  "execution": "Read-only source and primary literature; no models, GPU, training, repository execution, old review/results, memory or other claims accessed."
+}

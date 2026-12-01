@@ -1,0 +1,10 @@
+{
+  "soundness_gate": "[private-home]/Supermimic/repos/_gh/open-scientist/skills/soundness-gate/SKILL.md",
+  "verifier": "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+  "model_routing": "[private-home]/Supermimic/.open-scientist/model_routing.md",
+  "actual_model": "gpt-6.1-sol",
+  "mapping": "项目model_routing将sonnet席映射至6.1 Sol",
+  "customization": "只运行用户指定的groundedness阶段；fresh native agent替代插件agent；联网检索用现有web工具，允许经典来源超出72个月。",
+  "no_full_ideaspark_run": true,
+  "no_training_authorization_inferred": true
+}

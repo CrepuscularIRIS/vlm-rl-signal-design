@@ -1,0 +1,19 @@
+{
+  "id": "G05",
+  "level": "gap",
+  "proposal_stage": "classical_modeling_not_implementation_or_performance_claim",
+  "title": "Doob/GAE/条件baseline：动作与观察对齐",
+  "axes": [
+    "credit"
+  ],
+  "construction": "冻结策略，真实条件价值V(h)=E[R|h]；以动作前后合适过滤定义Q−V和创新；近似时保留实际MC终奖和残差，作为合法history baseline。",
+  "explicit_boundaries": "不把任意预测差分冒充真实鞅差，不把观察后的W−Q错配到动作score；没有免费Q或语义步骤真值。",
+  "target": "评估该经典对象与任务瓶颈是否有可追踪的结构/计算对应；不是新颖性或训练效果评分。",
+  "implementation_state": "未在本轮实现该候选；源码用于核对前提、潜在入口和可计算份额。",
+  "review_rules": [
+    "按S1–S5评分；0分须有可复查具体反例，缺先例或缺测量只给1",
+    "只判断本文实际声明，不能把explicit_boundaries明确排除的保证补成critical再KILL",
+    "独立评估；不得读取旧结果、旧评审、其他claim或原始Pro对话",
+    "不提出新方法、不自行修复原claim"
+  ]
+}

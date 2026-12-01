@@ -1,0 +1,777 @@
+{
+  "OPO": {
+    "path": "personal-derivations/opo-verifier-20261109/sources/opo-2611.04943v1.txt",
+    "sha256": "99e6a21dd14a426f3693b29f3b6909265f5c5ce17d3cb6a1d6f2e4bdcdb219ef",
+    "bytes": 122205,
+    "access": "primary_full_text_pdf_rendered",
+    "urls": [
+      "https://arxiv.org/abs/2611.04943",
+      "https://arxiv.org/html/2611.04943v1"
+    ],
+    "spans": [
+      {
+        "anchor": "F    Reward and Evidence Judge",
+        "start_line": 1035,
+        "end_line": 1043,
+        "excerpt": "cropping.\n\nF    Reward and Evidence Judge\nThe reward function has two parts: a trajectory-level final-answer reward and an event-local evidence\nreward. The final-answer reward first extracts the model’s answer from <answer>...</answer>\nafter the thinking segment. A judge then compares the extracted answer with the ground-truth answer\ngiven the original question and returns a binary correctness label. We denote this answer reward by\nracc ∈ {0, 1}. The implementation also includes a tool-use reward rtool , which is one only when\nthe trajectory uses the zoom-in tool and the final answer is correct, and a format reward rfmt , which"
+      },
+      {
+        "anchor": "Removing ELAA",
+        "start_line": 607,
+        "end_line": 615,
+        "excerpt": "                                                  9\n\nRemoving ELAA keeps the UOB branching mechanism but removes localized evidence attribution,\nso the evidence-sufficiency feedback is no longer applied specifically to observation-action tokens and\ninstead becomes a trajectory-level signal. This variant still shows consistent degradation compared\nwith the full method, indicating that outcome-level or trajectory-level supervision alone can cause\ncredit mismatch between observation actions and downstream reasoning. Meanwhile, w/o ELAA\nremains better than w/o UOB & ELAA, suggesting that UOB’s local branching itself is beneficial, but\nELAA is needed to more effectively convert local evidence quality into observation-action learning"
+      },
+      {
+        "anchor": "Comparison with outcome-level GRPO.",
+        "start_line": 572,
+        "end_line": 580,
+        "excerpt": "use of fine-grained visual evidence.\n\nComparison with outcome-level GRPO. Table 2 further provides a controlled comparison between\nOPO and DeepEyes-style outcome-level GRPO. The DeepEyes results in Table 1 are taken from the\noriginal paper, whereas the DeepEyes-style GRPO baselines in Table 2 are retrained by us under\nthe same backbone, training budget, and zoom-tool setup as OPO. DeepEyes-style GRPO relies\nonly on outcome-level rewards such as final-answer correctness, format quality, and tool-use signals.\nIn contrast, OPO further introduces uncertainty-guided local branching and evidence-localized\nattribution. Although DeepEyes-style GRPO performs better on a few subtasks, OPO is more"
+      }
+    ]
+  },
+  "OPO_PDF": {
+    "path": "personal-derivations/opo-verifier-20261109/sources/opo-2611.04943v1.pdf",
+    "sha256": "fcb8ebd730ced487e3c3590f890838bc9a38948aaa604d84b36aa3ffab937084",
+    "bytes": 2728197,
+    "access": "primary_pdf_visual_pages_6_7_9",
+    "urls": [],
+    "spans": []
+  },
+  "OPO_REPO": {
+    "path": "personal-derivations/opo-verifier-20261109/sources/opo-repository-README.md",
+    "sha256": "093335d9d2b55d211bd4372385aeb51bd13b564c9458ddb52ca8f4e1bd6c537d",
+    "bytes": 1571,
+    "access": "connector_pinned_commit_readme",
+    "urls": [
+      "https://github.com/Yann0122/Observation-Policy-Optimization/blob/d88ff343b4ee2326606166df4436b4814f37ceb4/README.md"
+    ],
+    "spans": [
+      {
+        "anchor": "Code coming soon.",
+        "start_line": 7,
+        "end_line": 15,
+        "excerpt": "## Code Release\n\n**Code coming soon.** Training and evaluation code will be released in this repository.\n\n## Overview\n\n[![Overview of OPO: uncertainty-guided observation branching and evidence-localized advantage attribution.](assets/architecture.png)](assets/architecture.png)\n\nOPO learns where to look when reasoning with images through two components:"
+      }
+    ]
+  },
+  "OPO_TREE": {
+    "path": "personal-derivations/opo-verifier-20261109/sources/opo-github-tree.json",
+    "sha256": "af01fe4d11dcc0194fe4bf8c75a29eee7a49ab7f4b43ab86f581077e0fc9c2c4",
+    "bytes": 2892,
+    "access": "connector_full_tree_snapshot",
+    "urls": [],
+    "spans": []
+  },
+  "VERIFIER_AGENTS.md": {
+    "path": "[private-home]/Supermimic/repos/Verifier/AGENTS.md",
+    "sha256": "e7c6854eed84476ac37a5cfbe4b9c30e631a787d9909db9743d93020f58b4993",
+    "bytes": 804,
+    "access": "rules_read_static",
+    "urls": [],
+    "spans": []
+  },
+  "VERIFIER_SKILL.md": {
+    "path": "[private-home]/Supermimic/repos/Verifier/SKILL.md",
+    "sha256": "58004f99ef610816f45ee49c49762b6ce92f00ea6bfa77c47e4d2b2028a5112f",
+    "bytes": 7396,
+    "access": "rules_read_static",
+    "urls": [],
+    "spans": []
+  },
+  "VERIFIER_WORKFLOW.md": {
+    "path": "[private-home]/Supermimic/repos/Verifier/WORKFLOW.md",
+    "sha256": "489f09acc15e2a9374b2fee4f79e6e23782cce268f3a3a3fb15db49fcd68603a",
+    "bytes": 7371,
+    "access": "rules_read_static",
+    "urls": [],
+    "spans": []
+  },
+  "VERIFIER_SA_BENCH_NOTES.md": {
+    "path": "[private-home]/Supermimic/repos/Verifier/SA_BENCH_NOTES.md",
+    "sha256": "78ed5b1794cc352354052bf968b86c55adb90f39a59595db15edcfeb21b2ce3e",
+    "bytes": 7510,
+    "access": "rules_read_static",
+    "urls": [],
+    "spans": []
+  },
+  "VERIFIER_SCICOQA_NOTES.md": {
+    "path": "[private-home]/Supermimic/repos/Verifier/SCICOQA_NOTES.md",
+    "sha256": "871fd087186c8de2f3a33fae6a222594c93542faf021eb08de0453f4e7b39dda",
+    "bytes": 7309,
+    "access": "rules_read_static",
+    "urls": [],
+    "spans": []
+  },
+  "ROUTE": {
+    "path": "[project]/obs/runs/_archive_probe_20261108/whatwhere_credit_20261106/ROUTE_CREDIT.zh.md",
+    "sha256": "36743f2fd1a25230fc3b1e1aac8313cf0c239a93c6550039b030ab89603be849",
+    "bytes": 9816,
+    "access": "historical_design_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "ANB",
+        "start_line": 40,
+        "end_line": 48,
+        "excerpt": "| 机制 | 作用的组/轮 | \"不看\"分支的取法 | 信号 | 写到哪 | 新超参 | 内置对照 | 代价 |\n|---|---|---|---|---|---|---|---|\n| rs-3 ANB（67）| **全部组、全部轮**（替换整条轨迹级 advantage）| 每轮起点 1 次 prefill：状态⊕强制作答前缀，读正确字母概率 p_t | A_t = R − (1−λN_t)·p_t | 每轮全部生成 token | 0（λ 沿用）| N2 固定错字母负对照 + K=4 采样估计器检验 | 每轮 1 prefill（可复用 KV 前缀）|\n| rs-5 ANB-RLOO（58）| 同 rs-3 | 单 token 读出，无采样 | 同式 | 同 | 0 | — | 同 |\n| rs-2 校准势能（58）| 同 + 每题留一收缩 | 强制作答 gold 概率 | Φ 校准偏移 | 势能差 | 收缩系数 | — | 同 |\n| E PGSC（67）| 全对组（GRPO A=0）| 各决策点 answer-now **argmax** 读数 r_j(k)，倒序扫出充分点 s_j | s_j 后的裁图请求 token −λ | 仅裁图请求 token | λ | s_j vs L1 首次覆盖一致率；读数 vs 采样一致率 | 每决策点 1 prefill |\n| B VNPC（67）| 全对组、被路由（提及可匹配）| 置空全部视图 1 次无梯度前向，答案内容提及的真−空对数似然差 | A = λ_v(v_i − 组均值)，v=max 提及增益截 ±c_max | 全对组全部生成 token | λ_v、c_max | 预训练前 AUROC（审计类）| 1 次前向/被路由轨迹 |\n| D VRC（67）| 全部组的 caption 轮 | 冻结 8B judge：Yes/No 首 token，引用视图 vs 对照图 | caption token + λ_cap·(s−s̄_G) | 仅 caption token | λ_cap | 400 条人工标注 AUROC 门 | 2 prefill/caption |\n| DECOMP_L1（我方）| 混合组、首轮 | 同组自然分叉（无探针）| A=[Q(s₀,d)−V]/σ + [Y−Q]/σ | 首轮决策 token / 其余 | 0 | 打乱零分布 | 0 |"
+      },
+      {
+        "anchor": "PGSC",
+        "start_line": 31,
+        "end_line": 39,
+        "excerpt": "|---|---|---|---|---|\n| DECOMP_L1 | 混合组 | 同组里没看那条路线的兄弟（自然分叉） | 0 | 方案已写，准入未做 |\n| E（PGSC 读数）| 全对组 | 策略自己在各决策点的 answer-now argmax（探针） | 每决策点 1 次 prefill；**机制已在 DAPO-SB 在线跑过** | 卡已写，准入未做 |\n| B（VNPC 增益）| 全对组 | 策略自己在置空视图下的似然（1 次无梯度前向） | ≈ old_log_probs pass × 全对组占比 | 卡已写，准入未做 |\n\nOPO 的分叉重采样是同一机制的第四种（贵）实例。导师的路线比较定义就是这条机制的名字。\n\n## 2.5 匹配机制的方法对照（含 rs-3，2026-11-06 补）\n"
+      },
+      {
+        "anchor": "VNPC",
+        "start_line": 32,
+        "end_line": 40,
+        "excerpt": "| DECOMP_L1 | 混合组 | 同组里没看那条路线的兄弟（自然分叉） | 0 | 方案已写，准入未做 |\n| E（PGSC 读数）| 全对组 | 策略自己在各决策点的 answer-now argmax（探针） | 每决策点 1 次 prefill；**机制已在 DAPO-SB 在线跑过** | 卡已写，准入未做 |\n| B（VNPC 增益）| 全对组 | 策略自己在置空视图下的似然（1 次无梯度前向） | ≈ old_log_probs pass × 全对组占比 | 卡已写，准入未做 |\n\nOPO 的分叉重采样是同一机制的第四种（贵）实例。导师的路线比较定义就是这条机制的名字。\n\n## 2.5 匹配机制的方法对照（含 rs-3，2026-11-06 补）\n\n| 机制 | 作用的组/轮 | \"不看\"分支的取法 | 信号 | 写到哪 | 新超参 | 内置对照 | 代价 |"
+      }
+    ]
+  },
+  "DECOMP": {
+    "path": "[project]/obs/runs/_archive_probe_20261108/whatwhere_credit_20261106/DECOMP_L1.zh.md",
+    "sha256": "240b5c1ff4e635e5b05660233499a1ca5019d09635ae2c10479099019812d056",
+    "bytes": 2867,
+    "access": "historical_design_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "Q",
+        "start_line": 20,
+        "end_line": 28,
+        "excerpt": "同题 8 条共享首状态 s₀。首轮决策类 d_i ∈ {直接作答、裁图且首裁覆盖 L1 目标、裁图未覆盖}（覆盖口径沿用 whatwhere_admission 的 hit）。\n\nA_i = (Y_i − V(s₀))/σ = [Q(s₀,d_i) − V(s₀)]/σ（给首轮决策 token） + [Y_i − Q(s₀,d_i)]/σ（给其余 token）\n\n- V = 组均值，Q = 同决策子组均值，σ = GRPO 组内样本 std。两项相加 = 原 A_i；两项各自组内零和。无人为系数、无新超参。\n- 本阶段只用 L1（看没看到目标），不做 L2 读值/绑定判断；“放对了却读错”不作为单独建模对象（用户）。\n- 无 L1 框的题（rl4k 中 L1 可判 3,077 题之外）不分解，沿用原 A_i。\n- 待定：子组只有 1 条时的处理；首轮决策 token 的范围（WORD + 坐标 + source，是否含首轮 think）；R 回放组用存储的 boxes 重算。\n"
+      },
+      {
+        "anchor": "V",
+        "start_line": 20,
+        "end_line": 28,
+        "excerpt": "同题 8 条共享首状态 s₀。首轮决策类 d_i ∈ {直接作答、裁图且首裁覆盖 L1 目标、裁图未覆盖}（覆盖口径沿用 whatwhere_admission 的 hit）。\n\nA_i = (Y_i − V(s₀))/σ = [Q(s₀,d_i) − V(s₀)]/σ（给首轮决策 token） + [Y_i − Q(s₀,d_i)]/σ（给其余 token）\n\n- V = 组均值，Q = 同决策子组均值，σ = GRPO 组内样本 std。两项相加 = 原 A_i；两项各自组内零和。无人为系数、无新超参。\n- 本阶段只用 L1（看没看到目标），不做 L2 读值/绑定判断；“放对了却读错”不作为单独建模对象（用户）。\n- 无 L1 框的题（rl4k 中 L1 可判 3,077 题之外）不分解，沿用原 A_i。\n- 待定：子组只有 1 条时的处理；首轮决策 token 的范围（WORD + 坐标 + source，是否含首轮 think）；R 回放组用存储的 boxes 重算。\n"
+      }
+    ]
+  },
+  "CA": {
+    "path": "[project]/obs/runs/_archive_pre_formal_20261108/credit_design_20261107/DESIGN.zh.md",
+    "sha256": "d13976ce5258840ebd10648b6e4ff41fdf3c7076e7f8d656ba24374ba4c3caba",
+    "bytes": 28310,
+    "access": "proposal_full_math_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "## 测试 1",
+        "start_line": 9,
+        "end_line": 17,
+        "excerpt": "人工限制是“只使用与前段实际配对的那一个终局样本”。必要限制是完整条件历史、匹配的生成分布、真实合法终止奖励，以及不能把尚未观测的未来信息当作已执行动作的输入。条件平均不是视觉事实验证，也不会凭空增加模型能力。\n\n## 测试 1：终点随机性的条件平均\n\n### 1. 推导：平均的是信用估计器，不是另造一个概率奖励\n\n记冻结 rollout 策略为 \\(b\\)，它包括实际 temperature、top-p/top-k、停止规则、剩余预算。当前 actor 参数为 \\(\\theta\\)。每条轨迹分为 \\(P_i\\) 与 \\(S_i\\)：前者到答案字母生成之前的真实 token 边界，后者包含答案字母、闭合标签和剩余终止过程。完整历史 \\(h_i\\) 包含原图、已展示视图、全部既有 caption、回执与执行状态。\n\n\\["
+      },
+      {
+        "anchor": "## 测试 2",
+        "start_line": 166,
+        "end_line": 174,
+        "excerpt": "最强反对理由：终点字母可能早已被caption决定，q接近0/1，方法几乎无作用空间；完整终止积分可能比预期昂贵；任务奖励本身仍会认可幸运猜对。更基础的条件Monte Carlo/Rao–Blackwell化是已知统计原理。本规格有可复算实现差异，尚无效果或新颖性通过结论。\n\n## 测试 2：同一决定之后，对完整续写作条件平均\n\n### 1. 推导：同一个算子，只把条件切点提前\n\n首版只选一个可辨认切点：**第一轮完整 assistant 决定执行完、首次观察回执已被模型接收之后**。令决定前为H，整轮caption+action为U，执行结果并入P。自然首轮answer/invalid/length保留为吸收状态，不强迫裁图、不补成8个可分叉父节点。\n\n\\["
+      },
+      {
+        "anchor": "固定前缀",
+        "start_line": 63,
+        "end_line": 71,
+        "excerpt": "\\mathbb E[\\ell(\\rho,a_i(\\mathbf Y))\\mid h_{1:8}]\n=\\ell(\\rho,c_i^+)+\\ell(\\rho,-c_i^-).\n\\tag{7:固定前缀ratio下的精确条件loss}\n\\]\n\n不能先算 \\(c_i^+-c_i^-\\) 再送进单个 clipped 分支；clip 激活时不等价。这是对原 clip 规则做积分，不是提出新的 clip/soft gate 方法。\n\n令 \\(M_{it}\\) 仅标记切点之前的有效 assistant token，观察回执、图像、padding 恒为 0。实际插入的逐 token 损失为：\n"
+      },
+      {
+        "anchor": "RLPR",
+        "start_line": 162,
+        "end_line": 170,
+        "excerpt": "### 5. 查重与自评\n\n“参考答案概率”本身不是新颖性；[RLPR](https://arxiv.org/abs/2506.18254)、[VeriFree](https://arxiv.org/abs/2505.21493) 是必须对照的近邻。当前设计与它们的待核差异是：估计原合法终止事件，只平均前段原GRPO信用，答案尾部保留真实结局，并对原std与正负clipped分支积分。不能靠“用了q”主张贡献。\n\n最强反对理由：终点字母可能早已被caption决定，q接近0/1，方法几乎无作用空间；完整终止积分可能比预期昂贵；任务奖励本身仍会认可幸运猜对。更基础的条件Monte Carlo/Rao–Blackwell化是已知统计原理。本规格有可复算实现差异，尚无效果或新颖性通过结论。\n\n## 测试 2：同一决定之后，对完整续写作条件平均\n\n### 1. 推导：同一个算子，只把条件切点提前"
+      }
+    ]
+  },
+  "ANF": {
+    "path": "[project]/ideaspark_run/vlm-rs-card-rs-4-zero-adv-groups/phase4/idea.std.zh.md",
+    "sha256": "c94346d767bd35d96074178a1ab318be6fab545176744fd2cdc8837b4012c03e",
+    "bytes": 19499,
+    "access": "historical_design_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "Answer",
+        "start_line": 1,
+        "end_line": 7,
+        "excerpt": "# Answer-Now 分叉：裁图工具强化学习中结果退化分组的路线收益基线\n\n**方法名称：** Answer-Now Fork Baselines (ANF)\n\n## 研究动机\n问题设定是多轮主动感知的强化学习（RL）：视觉语言模型（VLM）读一张图，写出观察，之后每一轮要么裁剪一块区域（`<grounding>`），要么作答（`<answer>`）。训练用基于验证器奖励的组内相对策略梯度。在用户的设定里，奖励是 `reward_caption.py` 给出的选项字母 0/1 正误，也可以按 R = Y(1 $-  \\lambda N)$ 给裁图定价（导师 10-16），其中 Y 是 0/1 正误，N 是裁图次数，$\\lambda $ 是每次裁图的价格。组内基线是把这个单一数值变成逐 token 信号的唯一途径，而一旦组内结果全部一致，它就没有信息量。用户已有运行的测量（obs/runs/group_stats_20261025）：B4 前 12 步里，22.9% 的组全对，8.0% 的组全错；B6（不使用工具）对应的数字是 38.7% 和 18.8%。这类组里各条轨迹裁了几次、在哪里停下仍然不同，但 $\\lambda  = 0$ 时没有任何东西能区分它们；$\\lambda  > 0$ 时，全对的组只得到按裁图次数排序的信号，全错的组什么也得不到。\n"
+      },
+      {
+        "anchor": "留一选择",
+        "start_line": 22,
+        "end_line": 30,
+        "excerpt": "1. 这一步放在 rollout worker 里，一道题的 16 条采样轨迹（rollout）全部结束后立即执行。对每条轨迹，用训练奖励同一个函数 `reward_caption.correct_one` 算出对错 $Y_{i}$（恰好一个合法的 `<answer>` 选项字母且与标准答案相同才算对；被截断或没有作答的轨迹算错），并记下实际执行的裁图次数 $N_{i}$。然后，当且仅当同题其余 15 条轨迹的对错全部相同时，令第 i 条轨迹被选中（$S_{i} = 1$）。判断时完全不看第 i 条自己的对错和奖励。由此只有三种情况：16 条全对或全错时 16 条都被选中；恰好一条与其余 15 条不同时，只选中这一条；其他情况一条都不选。为这三种情况写一个小的单元测试。把选中标记随每条轨迹一起保存，供后面的优势计算读取；每个训练步记录全对组、全错组、恰有一条异议的组所占比例，以及被选中的轨迹数。\n\n*留一选择：只有当同组其余 $G -  1$ 条轨迹结果全部相同时，第 i 条轨迹才使用分叉基线；判断时不看它自己的 $Y_{i}$ 与 $R_{i}$。*\n$$ S_i = \\mathbb{1}\\left[\\, Y_j = Y_k \\;\\; \\forall\\, j,k \\neq i \\,\\right] \\tag{1} $$\n\n   - _为什么：_ RLOO 基线（$j ≠ i$ 的 $R_{j}$ 的均值）恰好在其余 $G -  1$ 个结果全部相同时，对第 i 条轨迹不含任何结果对比。按其余轨迹的结果而不是整组结果来选择，使选择与该轨迹自己的结果无关，这是 Phase 3.2 审查的要求。\n\n### M2_fork_answer_now\n*重建被选中轨迹的每个观察状态和作答状态，在这些状态处采样短的强制作答，得到“现在作答”的收益 $Q_{ans}$。*"
+      }
+    ]
+  },
+  "SAPC_DESIGN": {
+    "path": "[project]/ideaspark_run/grpo-route-credit-redesign/phase4/idea.std.zh.md",
+    "sha256": "8c9d7b6cf7ac6a78ac7b2a7b9198488c58ea869a10bdff0a6a7d5f5b4d30c1d6",
+    "bytes": 10872,
+    "access": "design_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "top",
+        "start_line": 34,
+        "end_line": 42,
+        "excerpt": "*按分配概率平均两个独立裁剪分支。*\n\n4. 仅对通过检查的配对评分。按精确冻结行为规则计算原分配与交换分配概率，包含 temperature、按序 grammar/logit 处理、top-k/top-p 截断及重归一化、上下文和停止状态。采样结束标记及随机非 token 停止要计入真实概率；确定性工具转换、停止及硬截断计为1，不凭空补结束标记。分数、原分配概率 w 和偏好 h 都停止梯度。原分配日志只有精确记录该规则时才能复用；不能用当前策略、原始 actor 分数或长度归一化分数代替。原分配概率未知或不可能、交换不受支持、图像未解析、隐藏状态、溢出或非对称资格，均回退。对 C 分别计算原优势与交换优势的损失，沿用 baseline 非对称裁剪及负优势 dual-clip 界 c > 1，再按概率加权两个损失。保留原 actor ratio、U、KL 惩罚与优化器。采用实际累积后的有效权重；序列归一化保留两分支长度和 epsilon，不能默认 token 权重为1/N。不等长度虽可写出公式，仍可能被严格守卫拒绝。\n\n*使用含采样终止事件及 decoder 变换的完整事件概率，分数与权重停止梯度；原分配概率未知或交换不受支持时回退。*\n$$ \\ell_{ab}=\\log b(S_b\\mid P_a),\\quad w=\\sigma(\\ell_{ii}+\\ell_{jj}-\\ell_{ij}-\\ell_{ji}),\\quad h=2w-1 \\tag{2} $$\n\n\n*仅作用于通过 guard 的 C token，对 j 对称处理。保留两个独立 PPO/dual-clip 分支、原 actor ratio 分母及各分支真实归一化；U、KL 和优化器保持原样。*"
+      },
+      {
+        "anchor": "batch",
+        "start_line": 26,
+        "end_line": 34,
+        "excerpt": "*双向检查两种分配与整个训练器布局。*\n\n2. 用训练器本身的确定性函数追踪原批次：均衡、重排、rank 分派及 minibatch 切分；也可用经过验证的同版本等价实现。不做模型前向或优化器修改。返回每行所属 epoch、step、rank、minibatch；记录受影响步骤的全 rank 响应分母，以及微批归一化、梯度累积和分布式平均后的有效权重。均衡看 attention mask，损失归一化看 response mask。ID 不明、随机性隐藏或归一化不受支持时，标为不完整。\n   - _为什么：_ 只知道两条轨迹同属一个 minibatch，还不足以确定每个 token 实际进入哪次更新、使用什么分母。\n3. 逐对检查，每次都复制原始完整批次，只在验证副本中交换两个完整后半程，其他后半程固定。忠实回放，并用同一随机状态追踪原分配与交换分配。要求所有行的训练分配、受影响响应分母和有效前段权重一致。再交换回来，反向重复全部检查，并要求精确还原。缺失、未知或 NaN 信息均判失败。失败时保留原前段损失张量；后半程损失始终不变。假想批次不用于训练。\n   - _为什么：_ 交换可能移动第三条轨迹，也可能改变分母。只有双向完整检查，才能确认训练选择与归一化条件保持不变。\n\n### 概率加权前段损失\n*按分配概率平均两个独立裁剪分支。*"
+      }
+    ]
+  },
+  "SAPC_CODE": {
+    "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/sapc_patches.py",
+    "sha256": "9febbac79844ccbbe1c63b6cb14cd5d786259da4318ec8ed289af90a326e21db",
+    "bytes": 18139,
+    "access": "code_full_reachable_path_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "def apply",
+        "start_line": 172,
+        "end_line": 180,
+        "excerpt": "\n\ndef apply(data):\n    \"\"\"Adds sapc_alt_adv / sapc_alt_w to data.batch (zeros = baseline). Returns data.\"\"\"\n    global _CALL\n    from tensordict import TensorDict\n    from verl.protocol import DataProto, pad_dataproto_to_divisor, unpad_dataproto\n    from caption_contracts import lazy_mm, view_recipe\n    import credit_patches"
+      },
+      {
+        "anchor": "old_log_probs",
+        "start_line": 12,
+        "end_line": 20,
+        "excerpt": "   end with the same terminal kind. Any failure keeps both rows at baseline (no re-pairing).\n4. ell_ab = sum log b(S_b | P_a) over S_b assistant tokens, b = the actor at rollout weights with the rollout\n   temperature (the same law as old_log_probs). Diagonals use old_log_probs. w = sigmoid(ell_ii + ell_jj - ell_ij - ell_ji).\n5. Loss on C_i: (1 - alpha) * l(r, a_i) + alpha * l(r, a_j), alpha = 1 - w; each branch is the stock clipped (dual-clip)\n   loss; implemented as l(r, (1-alpha) a_i) + l(r, alpha a_j) (exact: the loss is positively homogeneous in A).\n   Token reduction is the stock mini-batch token mean, identical for both branches (no row moves). Suffix tokens unchanged.\nPer-call facts -> CAPTION_CREDIT_LOG.\n\"\"\"\nfrom __future__ import annotations"
+      },
+      {
+        "anchor": "mass_changed",
+        "start_line": 292,
+        "end_line": 300,
+        "excerpt": "        \"flipped\": int(sum(w < .5 for w in ws)), \"prefix_tokens_changed\": n_c,\n        \"prefix_mass_before\": {\"pos\": before_pos, \"neg\": before_neg}, \"prefix_mass_after_net\": {\"pos\": after_pos, \"neg\": after_neg},\n        \"mass_changed\": changed, \"mass_changed_over_prefix_base\": changed / base_abs if base_abs else None,\n        \"mass_changed_over_batch_abs\": changed / all_abs if all_abs else None,\n        \"diag_rescore_abs_err\": ({\"max\": max(diag_err), \"median\": float(np.median(diag_err)), \"n\": len(diag_err)}\n                                 if diag_err else None),\n        \"cross_rows\": len(cross_rows), \"cross_tokens\": cross_tokens, \"seconds\": round(time.time() - t0, 1)})\n    return data\n"
+      }
+    ]
+  },
+  "CREDIT_RUN": {
+    "path": "[project]/obs/runs/_archive_probe_20261108/credit_20261106/RUN.zh.md",
+    "sha256": "94a20e27b196987da74ac54e468c24cf7d3e358ef23f5c090146a6953f87736f",
+    "bytes": 2424,
+    "access": "implementation_differences_and_run_report",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "不是",
+        "start_line": 16,
+        "end_line": 24,
+        "excerpt": "- `credit_patches.py`：BFT。在 GRPO `compute_advantage` 之后、update ledger 之前把 advantages 换成 a·[1+β(F−f)]。F = response_mask 最后一段连续 1（回执 mask 为 0 且非空，所以连续段 = 助手回合）。新张量，returns 不动。CPU 自检：2,000 个随机行与设计参考 `core.py` 逐元素一致；行内 ΣA、Σ|A| 不变；β=0 与 R 相同。\n- `sapc_patches.py`：SAPC。规则见文件头。实现与设计卡的差异：\n  - ℓ 用 actor（rollout 权重、rollout 温度）的 log prob，与 old_log_probs 同一分布；vLLM 采样时的逐 token 概率没有记录，所以不是“解码器精确”的概率。第 1 步另把对角项重评分，与缓存 old_log_probs 对比（`diag_rescore_abs_err`）。\n  - 闭合检查：两分支作用在同一行同一批 token 上，没有行被移动，token 均值的分母相同，所以设计卡的“交换后 batch 映射一致”在这个实现里恒成立，没有单独实现 trace_layout。\n  - a_i = a_j 的配对不评分（任何 w 下混合系数都等于 a_i）。\n  - 第二个 clipped 分支：利用 default loss 对 A 的正齐次性，写成 l(r,(1−α)a_i) + l(r,αa_j)；CPU 自检数值与梯度一致。\n- `easyr1_patches.py`：CAPTION_CREDIT=sapc 时把 `sapc_patches.UPDATE_EDITS` 追加到 update_policy 的源码补丁；远端锚点已验证可打上。\n\n## 记录位置（远端）"
+      },
+      {
+        "anchor": "trace_layout",
+        "start_line": 17,
+        "end_line": 25,
+        "excerpt": "- `sapc_patches.py`：SAPC。规则见文件头。实现与设计卡的差异：\n  - ℓ 用 actor（rollout 权重、rollout 温度）的 log prob，与 old_log_probs 同一分布；vLLM 采样时的逐 token 概率没有记录，所以不是“解码器精确”的概率。第 1 步另把对角项重评分，与缓存 old_log_probs 对比（`diag_rescore_abs_err`）。\n  - 闭合检查：两分支作用在同一行同一批 token 上，没有行被移动，token 均值的分母相同，所以设计卡的“交换后 batch 映射一致”在这个实现里恒成立，没有单独实现 trace_layout。\n  - a_i = a_j 的配对不评分（任何 w 下混合系数都等于 a_i）。\n  - 第二个 clipped 分支：利用 default loss 对 A 的正齐次性，写成 l(r,(1−α)a_i) + l(r,αa_j)；CPU 自检数值与梯度一致。\n- `easyr1_patches.py`：CAPTION_CREDIT=sapc 时把 `sapc_patches.UPDATE_EDITS` 追加到 update_policy 的源码补丁；远端锚点已验证可打上。\n\n## 记录位置（远端）\n"
+      }
+    ]
+  },
+  "SAPC_RESULT": {
+    "path": "[project]/obs/runs/_archive_probe_20261108/credit_20261106/E1_sapc.zh.md",
+    "sha256": "eab628cffbeb7700290291105a4d95866819252ca6b98a5a45e8c81ee2ee6f42",
+    "bytes": 1637,
+    "access": "historical_result_report_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "1416",
+        "start_line": 7,
+        "end_line": 15,
+        "excerpt": "|---|---:|---:|---:|---:|---:|---:|\n| GRPO | 1411 | 66.4 | 84.4 | 33.5 | 31.4 | 53.92 |\n| SAPC | 1416 | 66.7 | 84.8 | 30.2 | 35.9 | 54.43 |\n\nSAPC − GRPO [95%]：MME +0.3 [−2.1, +2.7]，V* +0.4 [−3.6, +4.5]，WorldBench −3.2 [−10.5, +3.6]，MMMU-Pro +4.5 [−2.6, +11.5]，不加权 +0.50 [−2.26, +3.21]。区间均含 0：未分辨。\n\n成本（E1 每条均值）：SAPC 裁图 2.533、零裁图 1.7%、生成 301 token、处理 prompt 10,635 token、无预测 23；GRPO 1.905 / 4.3% / 261 / 7,864 / 19。\n\n训练期信用日志（outputs/credit_sapc32/credit.jsonl，32 次调用）：eligible 共 26,147 条轨迹，accepted 5,811 对，回退 0；前缀信用改变量 / 前缀原质量：第 2、10、16、23 步约 1%（1.1e-2、9.5e-3、8.3e-3、8.9e-3），其余 28 步 < 4e-3；改变量 / 全 batch 质量 平均 3.3e-4、最大 2.7e-3；softness 均值 0–0.026；SAPC 额外计算共 5,185 s，交叉评分 4,223 万 token。"
+      },
+      {
+        "anchor": "3.3e-4",
+        "start_line": 13,
+        "end_line": 17,
+        "excerpt": "成本（E1 每条均值）：SAPC 裁图 2.533、零裁图 1.7%、生成 301 token、处理 prompt 10,635 token、无预测 23；GRPO 1.905 / 4.3% / 261 / 7,864 / 19。\n\n训练期信用日志（outputs/credit_sapc32/credit.jsonl，32 次调用）：eligible 共 26,147 条轨迹，accepted 5,811 对，回退 0；前缀信用改变量 / 前缀原质量：第 2、10、16、23 步约 1%（1.1e-2、9.5e-3、8.3e-3、8.9e-3），其余 28 步 < 4e-3；改变量 / 全 batch 质量 平均 3.3e-4、最大 2.7e-3；softness 均值 0–0.026；SAPC 额外计算共 5,185 s，交叉评分 4,223 万 token。\n\n未弄清的问题：训练期 SAPC 改变的信用占全 batch 平均 3.3e-4，E1 上 SAPC 的平均裁图（2.53）与 GRPO（1.91）不同——这个差别来自哪里？"
+      }
+    ]
+  },
+  "SAPC_LOG": {
+    "path": "[project]/obs/runs/_archive_probe_20261108/conditional_credit_20261107/data/sapc32_credit.jsonl",
+    "sha256": "61ea87a39961a89b2df7fc1c051a8950eb402cc317129ddf17c4e69e1be175a6",
+    "bytes": 21274,
+    "access": "raw_32_records_reaggregated",
+    "urls": [],
+    "spans": []
+  },
+  "A_DESIGN": {
+    "path": "[project]/obs/runs/_archive_pre_formal_20261108/credit_design_20261107/DESIGN_A.zh.md",
+    "sha256": "9c6384460c771d8de513843ef069e07393ce5142ccde877f6e13e387a2df9096",
+    "bytes": 8356,
+    "access": "design_full_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "闭包",
+        "start_line": 11,
+        "end_line": 19,
+        "excerpt": "| 现象 | 数字 | 出处 |\n|---|---|---|\n| 轨迹内：不少裁图不在答案的依赖链上，但照样拿结局信用 | GRPO step32：18.5%（宽闭包）–39.7%（窄闭包）的裁图在链外 | `verify_ab2.json` |\n| 模型自己画的依赖链对得上真实证据位置 | V\\*：链上裁图覆盖目标 .774，链外 .427（宽闭包） | 同上 |\n| “找到了但没用上” | 链外裁图里约 35–40% 其实覆盖了目标 | 同上 |\n| 组内：结局不一致的兄弟对，多数是看了不同地方 | GRPO：64.2% 依赖的证据区域不同（搜索），16.6% 相同（读取 / 绑定）；A-SFT 为 33.1% / 2.9% | `af_group.json` |\n| 组内：首决策对比在训练中消失 | 8 条都正常作答的混合组，首动作同类 30.5% → 76.1% | GAP_REGISTRY §九 G |\n\n## 3. 针对探索还是信用分配"
+      },
+      {
+        "anchor": "λ_off",
+        "start_line": 42,
+        "end_line": 50,
+        "excerpt": "```\nw_u = 1          若 u 是最终作答回合，或 u 产生的视图在闭包 Cl_i 内\nw_u = λ_off      若 u 产生的视图在闭包外\ntoken 的 advantage = w_u · A_i        （A_i 的正负都按同一规则）\n```\n\n- **一个超参数** λ_off ∈ [0, 1]【用户定】；λ_off = 1 时逐 token 等于 GRPO。\n- **符号不变**：w_u ≥ 0，只改各回合之间的相对权重，不翻符号。\n- **退化**：零裁图轨迹不受影响；最终轮不引用任何裁图时，全部裁图回合都在闭包外。"
+      }
+    ]
+  },
+  "A_CODE": {
+    "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/closure_credit.py",
+    "sha256": "c95d3e7fc4ef015128cf29af210a3e68a2ccc06fcb1b883826f1d966923d7327",
+    "bytes": 4986,
+    "access": "code_full_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "def",
+        "start_line": 7,
+        "end_line": 15,
+        "excerpt": "(invalid / length / context_limit) keep GRPO weights. Token advantage = w_u * A_i on response_mask runs.\n\nEnv (read at call time): CAPTION_CLOSURE_LAMBDA (lambda_off, default 1.0 = GRPO), CAPTION_CLOSURE_WIDE (1|0, default 1),\nCAPTION_CLOSURE_RENORM (1|0, default 0: no per-row renormalisation).\nReference: obs/runs/credit_design_20261107/derive_A/seat_A/a_credit.py (12 CPU tests) and REPORT_A.zh.md.\n\"\"\"\nfrom __future__ import annotations\n\nimport os"
+      },
+      {
+        "anchor": "wide",
+        "start_line": 2,
+        "end_line": 10,
+        "excerpt": "\nturn weight w_u = 1 if turn u is the final answer turn or produced a view inside the closure of the final answer's\ncitations, else lambda_off. Closure 'wide' follows crop `source` edges AND the citations written in the turn that\nproduced each view; 'narrow' follows `source` only. Citations = every observation_k inside any [...] group (covers\n\"[observation_1, observation_2]\"); only citations of views that already existed are kept (DAG). Non-answer terminals\n(invalid / length / context_limit) keep GRPO weights. Token advantage = w_u * A_i on response_mask runs.\n\nEnv (read at call time): CAPTION_CLOSURE_LAMBDA (lambda_off, default 1.0 = GRPO), CAPTION_CLOSURE_WIDE (1|0, default 1),\nCAPTION_CLOSURE_RENORM (1|0, default 0: no per-row renormalisation)."
+      }
+    ]
+  },
+  "A_PATCH": {
+    "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit_a/credit_patches.py",
+    "sha256": "6bd0418237839d502e749ea884da3d4818c56870785bb1ed4ddeb6e553d09ee9",
+    "bytes": 8109,
+    "access": "reachable_driver_wrapper_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "closure",
+        "start_line": 17,
+        "end_line": 25,
+        "excerpt": "import torch\n\nMODES = (\"bft\", \"sapc\", \"closure\")\n\n\ndef segment_ids(mask: torch.Tensor) -> torch.Tensor:\n    \"\"\"[B,T] 0/1 -> [B,T] long: index of the contiguous mask==1 run each token belongs to (0-based), -1 off-mask.\"\"\"\n    m = mask.bool()\n    starts = m & ~torch.nn.functional.pad(m, (1, 0))[:, :-1]"
+      },
+      {
+        "anchor": "advantages",
+        "start_line": 35,
+        "end_line": 43,
+        "excerpt": "\n\ndef bft_advantages(adv: torch.Tensor, mask: torch.Tensor, beta: float) -> tuple[torch.Tensor, torch.Tensor]:\n    \"\"\"New tensor (never in place). Returns (A, f).\"\"\"\n    m = mask.to(adv.dtype)\n    F = final_segment(mask).to(adv.dtype)\n    L = m.sum(dim=1, keepdim=True)\n    f = torch.where(L > 0, (F * m).sum(dim=1, keepdim=True) / L.clamp(min=1), torch.zeros_like(L))\n    w = 1.0 + beta * (F - f)"
+      }
+    ]
+  },
+  "A_RUN": {
+    "path": "[project]/obs/runs/_archive_pre_formal_20261108/credit_a_20261107/RUN.zh.md",
+    "sha256": "a55a9f11031bc1189439b6c49225ef987a79210994968e28b1f89938bd175a5d",
+    "bytes": 7498,
+    "access": "historical_run_and_result_report",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "## 结果",
+        "start_line": 45,
+        "end_line": 53,
+        "excerpt": "- 首步（credit.jsonl call 1）：两臂 weighted 1016、none 8、run_mismatch 0、sign_flips 0、touched 48；|A| 64,898 → a0w32 58,813 / a5w32 61,855；off_abs_before 6,084.5（份额 .094）；正负比 .894 → .865 / .881。call 1 改写前正负质量与 bft32 call 1 相同。\n\n## 结果（2026-11-08 远端）\n\n- 训练：a0w32 19:30:38 → 02:54:41 exit 0；a5w32 → 03:04:29 exit 0（两路并行，anon 峰值约 318 GiB）。合并 exit 0（`remote_run/evidence/e1_*/merged_sha256.txt`），E1 exit 0，各 2,208 条。\n- 评分：`python e1_by_bench_20261106/e1_by_bench.py --scorer sapo_vlm_20261101/eval_code/summarize.py --conditions credit_a_20261107/conditions_a.private.json --out credit_a_20261107/e1_by_bench_a.json`（来源内按题 bootstrap 10,000 次，seed 20261105）。\n\n| 条件 | 合并 /2,208 | MME-RW | V* | WorldBench | MMMU-Pro | 不加权 | 相对 GRPO（不加权）[95%] |\n|---|---:|---:|---:|---:|---:|---:|---|"
+      },
+      {
+        "anchor": "1383",
+        "start_line": 53,
+        "end_line": 61,
+        "excerpt": "|---|---:|---:|---:|---:|---:|---:|---|\n| GRPO | 1411 | 66.4 | 84.4 | 33.5 | 31.4 | 53.92 | — |\n| a0w32（λ_off 0） | 1383 | 65.1 | 82.4 | 31.0 | 34.6 | 53.29 | −0.64 [−3.53, +2.27] |\n| a5w32（λ_off .5） | 1406 | 66.4 | 85.5 | 32.7 | 26.9 | 52.86 | −1.06 [−4.19, +2.04] |\n\n分源差：a0w32 MME −1.3、V* −2.0、World −2.4、MMMU +3.2；a5w32 MME −0.1、V* +1.1、World −0.8、MMMU −4.5；均含 0。\n\n成本（E1 每条均值）：a0w32 裁图 2.073、零裁图 1.0%、生成 267、处理 prompt 8,792、无预测 22；a5w32 2.529 / 4.1% / 316 / 10,850 / 18；GRPO 1.905 / 4.3% / 261 / 7,864 / 19。\n"
+      }
+    ]
+  },
+  "A_METRICS": {
+    "path": "[project]/obs/runs/_archive_pre_formal_20261108/credit_a_20261107/e1_by_bench_a.json",
+    "sha256": "b9ce44cc1bbdb9727e56fae7dbb45dec087a6545d96159aa09486bfebd9fc121",
+    "bytes": 3634,
+    "access": "saved_scoring_receipt_not_rescored",
+    "urls": [],
+    "spans": []
+  },
+  "AF_CODE": {
+    "path": "[project]/obs/runs/_archive_pre_formal_20261108/credit_design_20261107/af_group.py",
+    "sha256": "0aad5802f22708278dfd09f4ec0f2cee4884d5c40e40bc6ef362a5bc31dc8bb1",
+    "bytes": 2796,
+    "access": "code_full_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "cls = \"same_evidence\"",
+        "start_line": 50,
+        "end_line": 58,
+        "excerpt": "                cls = \"one_original_only\"\n            else:\n                cls = \"same_evidence\" if max(iou(a, b) for a in bi for b in bj) >= IOU else \"diff_evidence\"\n            c[cls] += 1\n            c[cls + \"_agree\"] += yi == yj\n            if yi != yj:\n                c[\"discordant\"] += 1\n                c[\"discordant_\" + cls] += 1\n    out = {}"
+      }
+    ]
+  },
+  "CD_REPORT": {
+    "path": "[project]/obs/runs/_archive_pre_formal_20261108/credit_admission_cd_20261107/REPORT.zh.md",
+    "sha256": "d19dadcbd4e2c99856bbb283049d13e1c00efde1db69c9ce7a987d0bca7f6150",
+    "bytes": 5352,
+    "access": "historical_probe_report_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": ".741",
+        "start_line": 20,
+        "end_line": 28,
+        "excerpt": "|---|---:|---:|---:|---:|---:|---:|\n| 混合组 / 配对 | 233 / 771 | | | 279 / 914 | | |\n| AUC 最后回合 | .741 | .722 | .603 | .695 | .695 | .617 |\n| AUC 第 0 回合（前缀相同） | .500 | .500 | .500 | .499 | .498 | .500 |\n| q_gt 均值（全部回合） | .438 | .334 | .349 | .418 | .281 | .301 |\n| letter_mass 均值 | .990 | .835 | .721 | .981 | .740 | .668 |\n| 最后回合 argmax = 记录终答 | .686 | .664 | .612 | .610 | .561 | .535 |\n| 相邻回合 Δq 均值 [p10, p50, p90] | +.079 [−.143, .013, .451] | +.161 [−.090, .055, .631] | +.087 [−.049, .016, .395] | +.090 [−.194, .018, .557] | +.203 [−.090, .074, .766] | +.107 [−.040, .016, .460] |\n"
+      },
+      {
+        "anchor": "24.5",
+        "start_line": 40,
+        "end_line": 48,
+        "excerpt": "| 决策点 / 兄弟行 | 4,207 / 12,304 | | 2,195 / 4,810 | |\n| Δ 均值 [p10, p50, p90] | +.002 [−.128, .000, .129] | −.000 [−.137, .000, .128] | +.018 [−.142, .000, .199] | +.019 [−.143, .001, .210] |\n| \\|Δ\\|>.1 / >.3 | 24.5% / 8.4% | 25.9% / 7.5% | 30.0% / 11.2% | 30.6% / 11.6% |\n| 原框 q_gt：轨迹错 / 对 | .242 / .629 | .215 / .553 | .231 / .644 | .184 / .552 |\n\n按（本轨迹对错, 框主轨迹对错）的 Δ 均值（行数）：\n- GRPO a：00 +.003（3,428），01 +.037（1,789），10 −.032（1,762），11 +.002（5,325）。\n- A-SFT a：00 +.012（1,265），01 +.120（821），10 −.063（708），11 +.009（2,016）。\n"
+      }
+    ]
+  },
+  "CD_CODE": {
+    "path": "[project]/obs/runs/_archive_pre_formal_20261108/credit_admission_cd_20261107/probe_cd.py",
+    "sha256": "d0c099cba7bcbe06c73e5675ac4c874e190a2f72539d5bea636f745b2f642be1",
+    "bytes": 14722,
+    "access": "read_rebuild_and_probe_request_path",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "SUFFIX_A =",
+        "start_line": 242,
+        "end_line": 250,
+        "excerpt": "\n\nSUFFIX_A = \"<think>\\nStep {n} | commit\\n</think>\\n<answer\"\nby_uid = defaultdict(list)\nfor tr in trajs:\n    by_uid[tr[\"uid\"]].append(tr)\nuids = list(by_uid)\n# resume: a question counts as done only after its chunk wrote BOTH files (done_uids file); other rows are dropped\n_donef = out / f\"done_uids_{a.tag}.txt\""
+      },
+      {
+        "anchor": "cands =",
+        "start_line": 283,
+        "end_line": 291,
+        "excerpt": "                env = _snap(s)\n                hist = t.get(\"text_in_history\", t[\"text\"])\n                cands = [(\"orig\", tr[\"sample_idx\"], tr[\"ok\"], t[\"box_abs\"])]\n                for sj in sibs:\n                    if sj[\"sample_idx\"] == tr[\"sample_idx\"] or len(sj[\"boxes_abs\"]) < 2:\n                        continue\n                    jb = sj[\"boxes_abs\"][crop_ord] if len(sj[\"boxes_abs\"]) > crop_ord else sj[\"boxes_abs\"][1]\n                    cands.append((\"sib\", sj[\"sample_idx\"], sj[\"ok\"], jb))\n                for kind, sidx, sok, box in cands:"
+      }
+    ]
+  },
+  "D0_CODE": {
+    "path": "[private-home]/vlm-rl-signal-design/results/diag_d0_20261105/d0_within_group.py",
+    "sha256": "379e28b4320abb8f0bf260d42f49c59cc6af83a6fb29d392f1ef56051dc78b9b",
+    "bytes": 13737,
+    "access": "geometry_pair_algorithm_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "def",
+        "start_line": 14,
+        "end_line": 22,
+        "excerpt": "import statistics as st\nimport sys\nfrom collections import Counter, defaultdict\nfrom pathlib import Path\n\nH = Path(__file__).parent\nR = H.parent\nANN = R.parent / \"notes/rl_pool_annotation_20261101/out/final/rl4k\"\nsys.path.insert(0, str(R.parent / \"notes/rereview_20261104\"))"
+      }
+    ]
+  },
+  "D0_RESULT": {
+    "path": "[private-home]/vlm-rl-signal-design/results/diag_d0_20261105/D0_REPORT.zh.md",
+    "sha256": "549db709456e2b47126b128837368d01a2b2b4bb9cd846a0c378b72f8480b21a",
+    "bytes": 8261,
+    "access": "historical_diagnostic_report_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "**51%**",
+        "start_line": 60,
+        "end_line": 68,
+        "excerpt": "|---|---:|---:|---:|---:|---:|---:|---:|\n| A-SFT | **45%** | 15% | 37% | 3% | .58 | .94 | .63 |\n| GRPO | 29% | **51%** | 14% | 7% | .84 | .90 | .56 |\n| DAPO | 22% | **53%** | 21% | 4% | .86 | .92 | .58 |\n| DTPO | 14% | **74%** | 4% | 8% | .89 | .90 | .56 |\n| A+B | 37% | 36% | 24% | 3% | .81 | .92 | .49 |\n| GRPO+A | 20% | **74%** | 3% | 2% | .93 | .89 | .37 |\n| DAPO-SB | 36% | 31% | 24% | 9% | .79 | .91 | .53 |\n"
+      },
+      {
+        "anchor": "AUC",
+        "start_line": 70,
+        "end_line": 78,
+        "excerpt": "\n## F3 组内能区分对错的信号都很弱\n可判题的混合组内，以“答对的分数高于答错”计的 AUC（DAPO-SB 账本，全程）：\n\n| 信号 | AUC |\n|---|---:|\n| 停止探针 b_last | .611 |\n| b_max | .603 |\n| 证据尺度 phi | .571 |"
+      }
+    ]
+  },
+  "G1_CODE": {
+    "path": "[private-home]/vlm-rl-signal-design/code/methods/g1_rread/v1/reward_rread.py",
+    "sha256": "22b28fc3def6ebc1e2c1964f1d2a338b1a9eb2888424d3a618240a7f2d24d99d",
+    "bytes": 4837,
+    "access": "code_full_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "def match_num",
+        "start_line": 36,
+        "end_line": 44,
+        "excerpt": "\n\ndef match_num(text: str, target: str) -> bool:\n    nt = norm_num(target)\n    if nt is None:\n        return False\n    for m in re.finditer(r\"-?[\\d][\\d,.]*\\d\", text):\n        if norm_num(m.group()) != nt or _negated(text, m.start()):\n            continue"
+      },
+      {
+        "anchor": "def process_score",
+        "start_line": 72,
+        "end_line": 80,
+        "excerpt": "\n\ndef process_score(qid: str, full_response: str):\n    \"\"\"返回 (m, phi)。m=0 → 不适用(题不在索引/资格不符), 奖励回落 V*Y。\"\"\"\n    entry = _index().get(qid)\n    if not entry or entry.get(\"m\") != 1:\n        return 0, 0.0\n    text = commit_text(full_response or \"\")\n    zs = [1.0 if (match_num(text, f[\"value\"]) if f[\"kind\"] == \"number\" else match_txt(text, f[\"value\"]))"
+      }
+    ]
+  },
+  "G1_CALL": {
+    "path": "[private-home]/vlm-rl-signal-design/code/methods/g1_rread/v1/caption_contracts.py",
+    "sha256": "39157c1057b3e3cb342a89049ad14a723ba9be99ebba129703f702e7bf608edd",
+    "bytes": 19110,
+    "access": "reward_invocation_and_scalar_write_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "process_score",
+        "start_line": 148,
+        "end_line": 156,
+        "excerpt": "    \"\"\"D2 (frozen 2026-11-02): R = V*(Y + 0.25*m*Phi_read), Phi_read = commit-text vs L2 reading index (R-read frozen 2026-11-03).\"\"\"\n    from reward_caption import compute_score\n    from reward_rread import process_score\n    responses = data.batch[\"responses\"]\n    mask = data.batch[\"response_mask\"].bool()\n    reward = torch.zeros_like(responses, dtype=torch.float32)\n    inputs, last, texts = [], [], []\n    metadata = data.non_tensor_batch.get(\"multi_modal_data\")\n    for i in range(responses.shape[0]):"
+      },
+      {
+        "anchor": "0.25",
+        "start_line": 146,
+        "end_line": 154,
+        "excerpt": "\ndef assistant_reward_batch(manager, data):\n    \"\"\"D2 (frozen 2026-11-02): R = V*(Y + 0.25*m*Phi_read), Phi_read = commit-text vs L2 reading index (R-read frozen 2026-11-03).\"\"\"\n    from reward_caption import compute_score\n    from reward_rread import process_score\n    responses = data.batch[\"responses\"]\n    mask = data.batch[\"response_mask\"].bool()\n    reward = torch.zeros_like(responses, dtype=torch.float32)\n    inputs, last, texts = [], [], []"
+      }
+    ]
+  },
+  "G1_RESULT": {
+    "path": "[private-home]/vlm-rl-signal-design/results/g1_rread_20261103/RESULTS.zh.md",
+    "sha256": "2a475bf1014d120a22a1ad5941855cb27ca008b461f90a454b89cd7ffde9af86",
+    "bytes": 3078,
+    "access": "historical_result_report_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "1412",
+        "start_line": 32,
+        "end_line": 40,
+        "excerpt": "| 指标 | G1 (R-read) | G0 (k8 GRPO) | Δ |\n|---|---:|---:|---|\n| **E1（552×4）** | **.6395** (1412/2208) | .6390 | +0.05pp（净 +1 题） |\n| 逐题配对 | 仅G1对 256 | 仅G0对 255 | 对称，共同对 1156 |\n| 裁图/条 | 2.308 | 1.905 | +21% |\n| E1 分源 | mme .6645 / vstar .8527 / wb .3266 / mmmu .3077 | 同量级 | — |\n\n**同题同设置读取探针**（256 题 × 8，与准入探针完全同题同参数；题属训练池）：\n"
+      },
+      {
+        "anchor": ".5518",
+        "start_line": 13,
+        "end_line": 21,
+        "excerpt": "| 池/步数 | 4k 池 × 8 rollouts，128 题/步 × 32 步，mini 32 |\n| 唯一变量 vs G0 (k8 GRPO) | 奖励加 0.25·m·Φ_read 项；其余逐项相同 |\n| 事故 | attempt1 phi 日志半改 NameError；attempt2 `text` 循环泄漏（步 1–2 奖励污染作废）；attempt3 干净全程。step1 验收 phi=0.5579 对齐离线探针 0.5518 |\n| 中途 | 无暂停（bsftc 侧减载时 G1 独跑） |\n\n## 二、定性 + 定量\n\n### Case: mme_14131（门牌号读取，字段真值 3840）\n"
+      }
+    ]
+  },
+  "G1_RAW": {
+    "path": "[private-home]/vlm-rl-signal-design/results/g1_rread_20261103/e1_traj_g1_rread.jsonl",
+    "sha256": "aecb2cd08de7b8f29ec1a6ce0cf9543f7619b310613fcc31b5083df37b71e08b",
+    "bytes": 6495607,
+    "access": "raw_2208_counts_reaggregated_not_pixels_reaudited",
+    "urls": [],
+    "spans": []
+  },
+  "L2_CODE": {
+    "path": "[project]/obs/src/_archive_probe_20261108/grpo_sgv4/l2fact_adv.py",
+    "sha256": "411a912a0341e0b2f274ed9047df642207fd589ebaf50ce3ac4d907ee67c5ff1",
+    "bytes": 5664,
+    "access": "full_advantage_wrapper_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "def l2_advantage",
+        "start_line": 56,
+        "end_line": 64,
+        "excerpt": "\n\ndef l2_advantage(ay, P, lam):\n    if not 0 <= lam < 1:\n        raise ValueError(\"lambda must be in [0, 1)\")\n    return [a + lam * abs(a) * p for a, p in zip(ay, P)]\n\n\ndef install_advantage():"
+      },
+      {
+        "anchor": "P = pair_potential",
+        "start_line": 100,
+        "end_line": 108,
+        "excerpt": "        if dev > 1e-3:\n            raise ValueError(f\"stock GRPO advantage differs from A^Y by {dev}\")\n        P = pair_potential(b, y, uids)\n        A = l2_advantage(ay, P, lam)\n        new = torch.tensor(A, dtype=stock.dtype, device=stock.device).unsqueeze(-1) * data.batch[\"response_mask\"]\n        data.batch[\"advantages\"] = new\n        data.batch[\"returns\"] = new.clone()\n        calls[\"n\"] += 1\n        if log_path:"
+      }
+    ]
+  },
+  "L2_RESULT": {
+    "path": "[private-home]/vlm-rl-signal-design/results/l2fact_20261105/ADMISSION.zh.md",
+    "sha256": "7235f0038a352ec1b70e017a4857462c962797f1d31f9666d0b654052a6e06f7",
+    "bytes": 11099,
+    "access": "historical_rule_admission_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "105",
+        "start_line": 61,
+        "end_line": 69,
+        "excerpt": "|---|---:|---:|---:|---:|\n| 轨迹数 | 1,694 | 930 | 2,624 | 5,832 |\n| P_i≠0 | 48（.028） | 13（.014） | 61（.023） | 105（.018） |\n| \\|P_i\\|（非零）均值 | .344 | .413 | .359 | .323 |\n| \\|P_i\\|（非零）十分位 | .17 .17 .17 .20 .25 .33 .33 .50 .76 | .20 .20 .25 .30 .33 .50 .50 .52 .84 | .17 .17 .19 .24 .25 .33 .50 .50 .73 | .14 .14 .17 .17 .25 .29 .33 .50 .71 |\n\n非零 |P_i| 的取值分布见 `admission_stats.json: P_*.abs_P_hist`。全部组的 105 条里有 44 条在同质组，那里 A^Y=0，A^L2 不变。\n\n含 count 版：混合组 P_i≠0 107 / 3,688（.029），答对层 79 / 2,075，答错层 28 / 1,613；混合组答对层 D_ij≠0 53 / 4,635。"
+      },
+      {
+        "anchor": "独立抽检",
+        "start_line": 83,
+        "end_line": 91,
+        "excerpt": "| count | b=1 | 10 | 10 | 0 |\n\n- 终轮之后的修改：HEDGE 加入 need / verify / whether / exceeds / not listed；count 的 `CALC: 2 = 1 + 1` 不再读作 1。在终轮 80 条上重跑，状态改变的只有上表的 table #6 和 count #33（都变为 None）。这次修改之后没有再做独立抽检。\n- 终轮 table b=0 中有几条依赖标注才能判断：#16 轨迹明确把 195.00 赋给 Layer Feed Costs（v* 206.88 被说成 Grower Feed Costs 的值）；#25 标注 n2 说明 $7,405 属于改造前 Annual Potential Rent，轨迹把它赋给 Annual Rent；#9 轨迹写 “2026 = Year 7” 并读了那一列。\n\n## 6. 答对层 D_ij≠0 的 15 对\n\n抽样：混合组、两条都答对、D_ij≠0，种子 20261108，抽于含 count 版本（当时池 57 对）。记录在 `audit_b.json: pairs_correct_stratum_D_nonzero`。\n"
+      }
+    ]
+  },
+  "BFT_CODE": {
+    "path": "[project]/obs/src/_archive_probe_20261108/grpo_credit/credit_patches.py",
+    "sha256": "2ed0adb8cf81e880b33a5339e8818541dd08def08909d070c4391ce143756aee",
+    "bytes": 5718,
+    "access": "full_bft_wrapper_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "def bft_advantages",
+        "start_line": 35,
+        "end_line": 43,
+        "excerpt": "\n\ndef bft_advantages(adv: torch.Tensor, mask: torch.Tensor, beta: float) -> tuple[torch.Tensor, torch.Tensor]:\n    \"\"\"New tensor (never in place). Returns (A, f).\"\"\"\n    m = mask.to(adv.dtype)\n    F = final_segment(mask).to(adv.dtype)\n    L = m.sum(dim=1, keepdim=True)\n    f = torch.where(L > 0, (F * m).sum(dim=1, keepdim=True) / L.clamp(min=1), torch.zeros_like(L))\n    w = 1.0 + beta * (F - f)"
+      },
+      {
+        "anchor": "new, f = bft_advantages",
+        "start_line": 83,
+        "end_line": 91,
+        "excerpt": "        data = original(data, *args, **kwargs)\n        adv, mask = data.batch[\"advantages\"], data.batch[\"response_mask\"]\n        new, f = bft_advantages(adv, mask, beta)\n        data.batch[\"advantages\"] = new  # returns keep the original tensor\n        _CALL += 1\n        F = final_segment(mask)\n        live = mask.sum(1) > 0\n        multi = live & (segment_ids(mask).max(1).values > 0) & (adv.abs().sum(1) > 0)\n        _log({\"call\": _CALL, \"mode\": mode, \"beta\": beta, \"rows\": int(mask.shape[0]), \"multi_seg_nonzero\": int(multi.sum()),"
+      }
+    ]
+  },
+  "BFT_RESULT": {
+    "path": "[project]/obs/runs/_archive_probe_20261108/credit_20261106/E1_bft.zh.md",
+    "sha256": "0fd27d9e54dc988f9fc7e5ad3a7d1605f71ac51bfd552d77e79b6b22ab78a65e",
+    "bytes": 1800,
+    "access": "historical_result_report_read",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "1421",
+        "start_line": 9,
+        "end_line": 17,
+        "excerpt": "| GRPO | 1411 | 66.4 | 84.4 | 33.5 | 31.4 | 53.92 |\n| R | 1450 | 67.8 | 86.6 | 38.7 | 29.5 | 55.66 |\n| R+BFT | 1421 | 67.1 | 83.5 | 34.7 | 32.7 | 54.49 |\n\n| 配对差 [95%] | MME-RW | V* | WorldBench | MMMU-Pro | 不加权 |\n|---|---|---|---|---|---|\n| R+BFT − R（主对照） | −0.7 [−3.0, +1.6] | −3.1 [−7.1, +0.9] | −4.0 [−10.1, +2.4] | +3.2 [−3.8, +10.3] | −1.17 [−3.82, +1.47] |\n| R+BFT − GRPO | +0.7 [−1.8, +3.2] | −0.9 [−5.6, +3.3] | +1.2 [−6.0, +8.5] | +1.3 [−5.1, +7.7] | +0.57 [−2.22, +3.34] |\n| R − GRPO（参照） | +1.4 [−1.3, +4.0] | +2.2 [−1.8, +6.0] | +5.2 [−1.2, +11.7] | −1.9 [−9.0, +5.1] | +1.74 [−0.97, +4.36] |"
+      },
+      {
+        "anchor": "−1.17",
+        "start_line": 13,
+        "end_line": 21,
+        "excerpt": "| 配对差 [95%] | MME-RW | V* | WorldBench | MMMU-Pro | 不加权 |\n|---|---|---|---|---|---|\n| R+BFT − R（主对照） | −0.7 [−3.0, +1.6] | −3.1 [−7.1, +0.9] | −4.0 [−10.1, +2.4] | +3.2 [−3.8, +10.3] | −1.17 [−3.82, +1.47] |\n| R+BFT − GRPO | +0.7 [−1.8, +3.2] | −0.9 [−5.6, +3.3] | +1.2 [−6.0, +8.5] | +1.3 [−5.1, +7.7] | +0.57 [−2.22, +3.34] |\n| R − GRPO（参照） | +1.4 [−1.3, +4.0] | +2.2 [−1.8, +6.0] | +5.2 [−1.2, +11.7] | −1.9 [−9.0, +5.1] | +1.74 [−0.97, +4.36] |\n\n所有区间含 0：未分辨。\n\n成本（E1 每条均值）："
+      }
+    ]
+  },
+  "R_CODE": {
+    "path": "[project]/obs/src/_archive_probe_20261108/grpo_entry/entry_patches.py",
+    "sha256": "d6d83956945f9b235eab9e7dae0b8cef9bd7a228cbd20d0104ee18463220241c",
+    "bytes": 10726,
+    "access": "read_replay_selection_and_batch_path",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "def plan_replay",
+        "start_line": 45,
+        "end_line": 53,
+        "excerpt": "\n\ndef plan_replay(fresh_order: list, fresh_mixed: list, pool_order: list, target: int) -> tuple[list, list]:\n    \"\"\"Keep all fresh groups except the last r zero-variance ones; append r pool groups. Total stays target.\"\"\"\n    mixed = set(fresh_mixed)\n    zero = [u for u in fresh_order if u not in mixed]\n    r = max(0, min(len(zero), len(pool_order), target - len(fresh_mixed)))\n    drop = set(zero[len(zero) - r:]) if r else set()\n    keep = [u for u in fresh_order if u not in drop]"
+      },
+      {
+        "anchor": "if mode == \"replay\"",
+        "start_line": 133,
+        "end_line": 141,
+        "excerpt": "    record = {\"step\": self.global_step, \"mode\": mode, \"fresh_groups\": len(order), \"fresh_mixed\": len(fresh_mixed)}\n\n    if mode == \"replay\":\n        pool = getattr(self, \"_entry_pool\", None)\n        pool_order = unique_in_order(pool.non_tensor_batch[\"uid\"]) if pool is not None else []\n        keep, replay = plan_replay(order, fresh_mixed, pool_order, target)\n        out = select(batch, keep)\n        if replay:\n            out = DataProto.concat([out, select(pool, replay)])"
+      }
+    ]
+  },
+  "CL_01": {
+    "path": "personal-derivations/classical-objects-20261109/reports/01-control-variates.review.zh.md",
+    "sha256": "9b39044219d5e57fcb157ac6df1b269e55b4b014d96a135e8088c3196ba8f1d1",
+    "bytes": 3063,
+    "access": "previous_pro_report_and_codex_review_not_behavior_evidence",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "##",
+        "start_line": 5,
+        "end_line": 13,
+        "excerpt": "独立 Chrome 对话已实际完成，页面显示 `Response complete`，有最终复制/分享控件，Stop 消失。模式为页面可见 Pro。完整可见回复 DOM 分块保存，原文 Markdown 由 DOM 转换；不是剪贴板旧内容。\n\n## 本次比上一轮更具体的部分\n\n1. 给了有误差的三动作代理，而不只假设真实 Q。R=(0,1,2)，q=(0,1,1)，原始总方差 8/9，控制后 4/27；该参数化下最佳标量 baseline 方差 2/9。反向 q=−R 仍不偏，但方差升至 32/9。Codex 抽查这些均值/平方范数算术一致。\n2. 明确补偿向量 E[sq] 与 surrogate 中的标量 E[q] 是不同层次：后者对策略概率求导才产生前者。冻结小头参数不够；必须阻断经 q 回流到 actor 的导数。\n3. 穷尽 token 类别分区的候选写到了梯度与成本：已有 logits 时，类别汇总 O(N|V|)，小表 O(NK)；可并入同次 backward，但朴素实现可能增加 O(N|V|) 显存。未测量实际 trainer 成本。\n4. 部分支持也可以成为合法代理：定义 qᴷ=q·1[a∈K]，扣除与补偿两处一致使用原策略概率，尾部代理明确为零；它不同于扣完整 q 却只补 top-k，更不同于擅自重归一化。\n"
+      }
+    ]
+  },
+  "CL_02": {
+    "path": "personal-derivations/classical-objects-20261109/reports/02-potential-shaping.review.zh.md",
+    "sha256": "1b00bd6569a157baf1b48f088c973469e1c672de1ee956a7f6db37b6fac78fcc",
+    "bytes": 2407,
+    "access": "previous_pro_report_and_codex_review_not_behavior_evidence",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "##",
+        "start_line": 5,
+        "end_line": 13,
+        "excerpt": "独立 Pro 对话已完成，实际完成证据及可见回复 DOM 已保存。\n\n## 最有用的构造启示\n\n值得复刻的是“先规定保留性质→设计抵消与边界→再学习其中的代理”。PBRS 以路径上的势差抵消保留完整回报排序；控制变量以期望下的抵消保留梯度均值。二者的保证不相同。\n\n报告给出循环、折扣、终点势、同题完整回报、RTG、动态势、截断、逐步 clipping 的数值例子。Codex 抽查三步循环在 gamma=0.9 时的辅助折扣和为 2，以及逐步 clip 后从零和变为 0.3 的算术一致。\n\n## 对当前 Group Advantage 的含义"
+      }
+    ]
+  },
+  "CL_03": {
+    "path": "personal-derivations/classical-objects-20261109/reports/03-metareasoning.review.zh.md",
+    "sha256": "71331cedf9a860cd041ec0b6144a84ff505ed6d1a14727d054b48ac78d48f58e",
+    "bytes": 2750,
+    "access": "previous_pro_report_and_codex_review_not_behavior_evidence",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "##",
+        "start_line": 5,
+        "end_line": 13,
+        "excerpt": "独立 Pro 对话已完成，原文、公式、数值表和完成证据均已回收。\n\n## 最贴切的对应\n\n经典问题是“继续计算/搜索会不会改善最终实际行动，值得花多少资源”。视觉定位、裁剪、读取在固定图像任务中，可以对应改变可访信息与内部状态的计算动作；最终答案对应对象层行动。这比笼统奖励信息增益更直接贴近“值得继续看吗”。\n\n报告重新构造了一个定位门控例子：先验 A/B 为 0.6/0.4；定位成功概率 0.5、成本 0.02；成功后才能读取一个 0.9 准确的固定标记，读取成本 0.04。\n\n定位后立即答题仍为 0.6，所以定位的单步毛收益为零、净收益 −0.02；如果单步选择允许 STOP，则最优单步净增益是零。条件计划“失败停止、成功读取”正确率 0.75，期望成本 0.04，净增益 0.11。Codex 抽查三分支概率、正确率贡献和成本算术一致。"
+      }
+    ]
+  },
+  "CL_04": {
+    "path": "personal-derivations/classical-objects-20261109/reports/04-mobius-credit.review.zh.md",
+    "sha256": "dbd1ec56d23d28333938b547bc1eb2623dba66739c89b345ed221b4c1fc17983",
+    "bytes": 2717,
+    "access": "previous_pro_report_and_codex_review_not_behavior_evidence",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "##",
+        "start_line": 5,
+        "end_line": 13,
+        "excerpt": "独立 Pro 对话已完成并归档。原网页中的 Mermaid 仍是加载占位，DOM 保留了其复制用源码；本地原文恢复该源码为 Mermaid 代码块，未自行补画图。\n\n## 从原问题到视觉程序\n\n原问题是偏序上的累计量与基本增量互相转换。视觉程序选择对象为固定依赖图的 order ideals：∅、u、uv、ur、uvr，其中 u 为定位，v/r 为两个仅依赖定位的读取槽。\n\n这个选择要求 v、r 的交换不改变相关执行/读出分布。真实 VLM 若对消息顺序敏感，就不能把两种顺序合并成同一节点；如果 r 依赖 v 的输出，也须补边。依赖结构是建模假设，不是从术语自动得到的事实。\n\n## 得到什么具体数学性质"
+      }
+    ]
+  },
+  "CL_05": {
+    "path": "personal-derivations/classical-objects-20261109/reports/05-atms-consistency.review.zh.md",
+    "sha256": "ce28221885d26a91cbcef42e3004dbbd152b47ec58a3211c94d18a8dd11c1dda",
+    "bytes": 2957,
+    "access": "previous_pro_report_and_codex_review_not_behavior_evidence",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "##",
+        "start_line": 5,
+        "end_line": 13,
+        "excerpt": "独立 Pro 对话已完成并归档。报告定位明确：这是相对于已登记假设与规则的状态维护，不能判断像素中的事实真假。\n\n## 这次推导最重要的修正\n\n全局标签保存“在哪组假设下可推出”，当前假设集 X 决定“这次采用哪些支持”。暂时撤回 a 通常不删除全局标签；如果冲突规则已登记，激活 d 是当前 X 命中已知 nogood，而不是直到此时系统才推导出全局冲突。\n\n对 a∧b⇒q、c⇒q、q⇒r、d⇒¬q、q∧¬q⇒⊥：\n\n- q、r 的标签是 {{a,b},{c}}，¬q 的标签是 {{d}}。"
+      }
+    ]
+  },
+  "CL_06": {
+    "path": "personal-derivations/classical-objects-20261109/reports/06-doob-step-credit.review.zh.md",
+    "sha256": "ee4f7dd99889e2e1b5cd7888239fc211349f8513e0f8afda4fc85087da1bddc3",
+    "bytes": 3377,
+    "access": "previous_pro_report_and_codex_review_not_behavior_evidence",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "##",
+        "start_line": 5,
+        "end_line": 13,
+        "excerpt": "独立 Pro 对话已完整完成，回收八分支数值表、逐项证明、反例与成本说明。Codex 小例子在报告生成期间独立写成，没有提供给该网页对话。\n\n## 比前一个信用候选更直接的建模\n\n固定策略，定义 M_t=E[R|F_t]。相邻增量不仅望远镜相加，还满足动作发生前的条件零均值。将动作 score 与过滤的时序对齐后，可严格得到 E[s_tR]=E[s_tΔM_t]。\n\n过去增量的交叉项消失，用的是 score 在动作前条件均值为零；未来增量的交叉项消失，用的是真实创新条件均值为零。总分守恒没有提供这两项条件。\n\nPro 的三阶段例子分开路线动作 A、工具观察 O 和终局 R。Codex 抽查八条分支概率和为一、初始成功率 1/2、路线 a/b 的成功率 5/8 与 3/8；p=1/2 时路线 logit 梯度 1/16 与动作创新配对一致。"
+      }
+    ]
+  },
+  "CV_TUTORIAL": {
+    "path": "personal-derivations/classical-objects-20261109/CONTROL_VARIATES_TUTORIAL.zh.md",
+    "sha256": "ac0c9a4c797962e05b4f6a3916361c598a720858112a79e911e34faaed72dc0e",
+    "bytes": 10485,
+    "access": "previous_local_derivation",
+    "urls": [],
+    "spans": [
+      {
+        "anchor": "q",
+        "start_line": 17,
+        "end_line": 25,
+        "excerpt": "同一历史 h 下，策略选择动作 A。用 s(A)=∇logπ(A|h) 表示增加这个动作概率会推动参数的方向。普通更新是 s(A)R，而不是单独的 R。\n\n辅助模型 q(h,a) 可以预测各动作的回报。直接把更新改成 s(A)[R−q(h,A)]，通常会把一部分真实学习方向也减掉。正确补回的是：\n\n\\[\n\\mu_q(h)=\\sum_a\\pi(a|h)s(a)q(h,a),\\qquad\ng_q=s(A)[R-q(h,A)]+\\mu_q(h).\n\\]\n"
+      },
+      {
+        "anchor": "GRPO",
+        "start_line": 66,
+        "end_line": 74,
+        "excerpt": "b 是对当前动作无依赖的合法参考，q 是动作相关代理；b 的 score 期望为零，q 的不为零，所以后者需要补偿。其他轨迹的最终回报可以作为信息来源，但拟合时需要排除整条目标轨迹；不能拿当前轨迹的最终 R 拟合 q，再以 stop-gradient 宣称不存在泄漏。冻结求导并不等于消除了统计依赖。\n\n这首先是未裁剪 on-policy 梯度恒等式。加上随机样本标准差、轨迹长度归一化、off-policy 多轮训练或 PPO/GRPO clipping 后，必须按真实目标重新推导。不能凭这行公式宣称可以原样插入现有 trainer。\n\n## 5. 它怎样帮助步骤信用，又在哪里止步？\n\n设一条路径为：定位标签 → 放大读取标签 → 再看相同标签 → 回答正确。只有终局奖励时，四步都可能收到同一个正更新。\n\n一个好 q 能解释各历史和动作中可预测的回报部分，留下较小的随机残差，同时补回平均贡献。它可能让“重复查看恰好与成功同时发生”的采样噪声少一些。但正确补偿的含义绝不是把重复查看的真实期望梯度随意置零。"
+      }
+    ]
+  }
+}

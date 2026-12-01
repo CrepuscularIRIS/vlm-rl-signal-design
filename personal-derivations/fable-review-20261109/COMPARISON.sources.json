@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-09",
+  "scope": "Comparison of two user-supplied reports; conditional mathematical review; no new literature search, model submission, implementation or experiment in this comparison.",
+  "sources": [
+    {
+      "path": "personal-derivations/fable-review-20261109/REPORT.fable.en.md",
+      "sha256": "6489f8fc2759f9886aaa4dd2afce67c0ae660546b43abdcab189e578c0cd66aa",
+      "lines": 266
+    },
+    {
+      "path": "personal-derivations/fable-review-20261109/Agentic VLM RL Modeling Independent Reassessment.md",
+      "sha256": "702199cfd6de3af8bd6faf4acf3f6a46f238d15e70d55f6ac5c7db9ae6f569a3",
+      "lines": 620
+    }
+  ],
+  "comparison_sha256": "ef9b089bf61540223a2aa78120cef3121417ec27bbcfaeeda580d9f5be4db14a"
+}

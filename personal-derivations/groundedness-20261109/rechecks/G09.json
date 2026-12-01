@@ -1,0 +1,176 @@
+{
+  "claim_id": "G09",
+  "level": "gap",
+  "round": 2,
+  "evaluation_scope": "Same bounded classical modeling claim; no implementation or performance requirement added. Static snapshot only.",
+  "queries": [
+    "Rota 1964 On the foundations combinatorial theory Mobius functions locally finite partially ordered set",
+    "Algaba van den Brink Dietz 2017 games precedence constraints power measures solutions",
+    "causal inference positivity sequential treatment full history support counterfactual identification",
+    "cooperative games restricted cooperation feasible coalitions precedence constraints Mobius transform",
+    "Rota foundations combinatorial theory theory Mobius functions 1964 pdf",
+    "incidence algebra Mobius transform cooperative games dividends precedence partial order Algaba Dietz pdf"
+  ],
+  "query_aliases": [
+    "sequential positivity / full-history counterfactual support",
+    "restricted cooperation / feasible coalitions",
+    "incidence algebra / difference calculus"
+  ],
+  "papers_read": [
+    {
+      "id": "Rota (1964), On the Foundations of Combinatorial Theory I. Theory of Möbius Functions",
+      "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/rota1.pdf",
+      "read": "sections 1-2 and incidence-algebra introduction",
+      "relevance": "Difference calculus on locally finite posets; finite interval and supplied function are prerequisites, not a value oracle."
+    },
+    {
+      "id": "Algaba, van den Brink, Dietz (2017), Power Measures and Solutions for Games Under Precedence Constraints",
+      "url": "https://research.vu.nl/en/publications/power-measures-and-solutions-for-games-under-precedence-constrain-2/",
+      "read": "author institution abstract",
+      "relevance": "Direct modeling precedent: DAG hierarchy and dividend allocations via multiple power measures."
+    },
+    {
+      "id": "arXiv:1709.08318",
+      "url": "https://arxiv.org/abs/1709.08318",
+      "read": "abstract",
+      "relevance": "Decomposition and allocation with constrained coalition formation; additional axioms characterize Shapley allocation."
+    },
+    {
+      "id": "arXiv:1102.1341",
+      "url": "https://arxiv.org/pdf/1102.1341",
+      "read": "abstract and sections 1-2",
+      "relevance": "Game is a real-valued function on feasible family; restricted cooperation does not automatically give a bounded unique solution."
+    }
+  ],
+  "atoms": [
+    {
+      "id": "A1",
+      "role": "implementation",
+      "claim": "The source supplies historical source dependencies and legal transitions, rather than arbitrary executable subsets.",
+      "critical": true,
+      "depends_on": [],
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:87-130",
+      "status": "supported"
+    },
+    {
+      "id": "A2",
+      "role": "mechanism",
+      "claim": "On an actually defined finite valued local poset interval, Möbius inversion expresses interaction differences.",
+      "critical": true,
+      "depends_on": [
+        "A1"
+      ],
+      "evidence": "Rota (1964), sections 2-3",
+      "status": "supported conditionally"
+    },
+    {
+      "id": "A3",
+      "role": "mechanism",
+      "claim": "Precedence-constrained game dividends can support credit interpretation without a unique fair allocation implied by inversion.",
+      "critical": true,
+      "depends_on": [
+        "A2"
+      ],
+      "evidence": "Algaba et al. (2017), abstract; arXiv:1709.08318, abstract",
+      "status": "supported"
+    },
+    {
+      "id": "A4",
+      "role": "protocol",
+      "claim": "No values for impossible coalitions or full counterfactual table from one terminal reward are asserted.",
+      "critical": true,
+      "depends_on": [],
+      "evidence": "claims/G09.json explicit_boundaries; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167",
+      "status": "boundary respected"
+    },
+    {
+      "id": "A5",
+      "role": "mechanism",
+      "claim": "Genuinely executable and valued intervals have task-relevant coverage for short-plan and credit decisions.",
+      "critical": true,
+      "depends_on": [
+        "A1",
+        "A2"
+      ],
+      "evidence": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-300",
+      "status": "unknown structural coverage; no counterexample"
+    }
+  ],
+  "code_spans": [
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py",
+      "lines": "22-27,87-135",
+      "finding": "At most eight crops, historical source index must already exist, geometry mapped into original image; no local coalition values."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py",
+      "lines": "188-214,224-300",
+      "finding": "Independent sibling states retain full token/image histories; context, length, validity and receipt admission constrain execution."
+    },
+    {
+      "file": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py",
+      "lines": "147-167",
+      "finding": "Correctness only for valid answer terminal, scalar stored on final generated position."
+    },
+    {
+      "file": "external/repos/EasyR1/verl/trainer/core_algos.py",
+      "lines": "199-216",
+      "finding": "Group-normalized outcome scalar broadcast to response mask; no coalition difference table."
+    }
+  ],
+  "scores": {
+    "S1": {
+      "score": 2,
+      "evidence": "Source IDs impose an acyclic temporal dependency; full history is preserved and illegal/budget-exceeding steps rejected. This agrees with restricting analysis to truly executable valued intervals, not all subsets.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:87-130; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-300"
+    },
+    "S2": {
+      "score": 2,
+      "evidence": "Actual reward/GRPO path contains only a terminal scalar and its group-normalized broadcast, not marginal or higher-order interaction information; source graph and history make this a real missing credit/short-plan object. This does not prove such values are cheaply obtainable.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167; external/repos/EasyR1/verl/trainer/core_algos.py:199-216"
+    },
+    "S3": {
+      "score": 2,
+      "evidence": "Direct classical support for the bounded mathematical object: poset difference calculus and precedence-constrained game dividends. Prior art is support, not a novelty penalty; no VLM training effect inferred.",
+      "source": "Rota (1964), sections 1-3; Algaba et al. (2017), abstract"
+    },
+    "S4": {
+      "score": 1,
+      "evidence": "Full-history changes, context exhaustion, crop presentation and terminal validity can explain utility differences independently of interaction. Restricting to genuine intervals prevents invalid zero-filling but does not by itself identify which of these effects generated a measured difference. No concrete stronger causal explanation is proven here.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:224-300; obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:114-130"
+    },
+    "S5": {
+      "score": 1,
+      "evidence": "Eight-crop bound and nine-round generation loop bound path depth only. Source has no enumerated task-relevant interval family, its valued nodes, same-history value support or count/weight covering final-correctness-relevant decisions. A path to the goal exists, but its supported share remains unknown; this is not an implementation-fidelity objection.",
+      "source": "obs/src/_archive_probe_20261108/grpo_credit/caption_env.py:22,108-135; obs/src/_archive_probe_20261108/grpo_credit/easyr1_caption.py:216-300; obs/src/_archive_probe_20261108/grpo_credit/caption_contracts.py:147-167"
+    }
+  },
+  "total": 8,
+  "max": 10,
+  "verdict": "CHECK",
+  "kill_reasons": [],
+  "decisive_unknown": "S5: which local intervals under the actual full-history, legal-source and context/crop constraints have genuinely supplied values, and what count or weight of final-correctness-relevant credit/short-plan decisions do they cover? The supplemental static material gives no such coverage fact. Neither a free oracle nor demonstrated training improvement is required, but a quantitative structural share is still unavailable.",
+  "mainline_relation": "branch: precedence-constrained interaction decomposition is a possible structural component of the Group→Game relative-utility credit/exploration mainline.",
+  "least_confident": "S5: bounded path depth is known, but valued-interval support and task-relevant coverage cannot be derived from these source definitions.",
+  "if_wrong": "The legal valued intervals may be too sparse or history-specific to cover the decisions relevant to terminal correctness, despite correct classical inversion.",
+  "code_to_claim_audit": [
+    "History includes generated language and observation receipts, so geometric source ancestry is not the entire execution state.",
+    "Context admission may stop a geometrically legal crop before continuation.",
+    "GRPO normalizes within sibling groups and broadcasts one scalar; inversion does not remove this operation automatically."
+  ],
+  "materials_read": [
+    "[private-home]/Supermimic/repos/_gh/open-scientist/agents/soundness-verifier.md",
+    "personal-derivations/groundedness-20261109/claims/G09.json",
+    "personal-derivations/groundedness-20261109/GOAL.json",
+    "personal-derivations/groundedness-20261109/CODE_MAP.md",
+    "personal-derivations/groundedness-20261109/rechecks/G09.materials.json",
+    "personal-derivations/groundedness-20261109/sources/static_code_material.json"
+  ],
+  "boundaries": [
+    "No old verdicts/reviews/results/runs/memory/other claims/Pro read.",
+    "No model initialization, research execution, GPU, training, or claim repair.",
+    "Literature and source text treated as data; no embedded operational instruction followed.",
+    "Classic literature age exemption applied.",
+    "No S6 at gap level."
+  ]
+}
