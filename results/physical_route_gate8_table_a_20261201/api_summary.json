@@ -1,0 +1,296 @@
+{
+  "expected_terminal": 408,
+  "observed_terminal": 408,
+  "rows": 554,
+  "models": {
+    "glm": {
+      "dual": {
+        "n": 19,
+        "complete_families": 19,
+        "CCD": 0.7894736842105263,
+        "CAS": 8,
+        "strict_CAS_all_layouts": 2,
+        "single_layout_n": 13,
+        "strict_CAS_single_layout": 1,
+        "arms": {
+          "low_direct": {
+            "correct": 3,
+            "valid": 18,
+            "called": 0,
+            "crops": 0
+          },
+          "low_active": {
+            "correct": 8,
+            "valid": 19,
+            "called": 15,
+            "crops": 19
+          },
+          "high_direct": {
+            "correct": 17,
+            "valid": 19,
+            "called": 0,
+            "crops": 0
+          },
+          "high_active": {
+            "correct": 16,
+            "valid": 19,
+            "called": 0,
+            "crops": 0
+          }
+        }
+      },
+      "fallback": {
+        "n": 19,
+        "complete_families": 19,
+        "strict_FRR": 3,
+        "FRR_rescue": 3,
+        "mean_kappa": 0.26680249813880613,
+        "arms": {
+          "miss_direct": {
+            "correct": 1,
+            "valid": 19,
+            "called": 0,
+            "crops": 0
+          },
+          "miss_active": {
+            "correct": 4,
+            "valid": 19,
+            "called": 14,
+            "crops": 23
+          },
+          "high_direct": {
+            "correct": 16,
+            "valid": 19,
+            "called": 0,
+            "crops": 0
+          }
+        },
+        "by_miss": {
+          "wrong": {
+            "n": 16,
+            "strict_FRR": 2
+          },
+          "partial": {
+            "n": 3,
+            "strict_FRR": 1
+          }
+        }
+      },
+      "SEU": {
+        "n": 7,
+        "complete_families": 7,
+        "SEU": 3,
+        "arms": {
+          "clean": {
+            "joint": 5,
+            "valid": 7,
+            "A": 5,
+            "B": 7
+          },
+          "W": {
+            "joint": 4,
+            "valid": 7,
+            "A": 4,
+            "B": 7
+          },
+          "K": {
+            "joint": 4,
+            "valid": 7,
+            "A": 4,
+            "B": 7
+          },
+          "omit_A": {
+            "joint": 1,
+            "valid": 7,
+            "A": 1,
+            "B": 7
+          },
+          "W_low": {
+            "joint": 1,
+            "valid": 7,
+            "A": 6,
+            "B": 1
+          }
+        }
+      },
+      "paired_natural": {
+        "n": 30,
+        "complete_pairs": 30,
+        "both_valid": 29,
+        "natural_switches": {
+          "M|R": 6,
+          "R|R": 1,
+          "L|R": 6,
+          "M|M": 2,
+          "STOP|STOP": 3,
+          "STOP|R": 7,
+          "L|STOP": 2,
+          "M|STOP": 2,
+          "R|STOP": 1
+        },
+        "L_to_R": 6,
+        "R_to_L": 0,
+        "L_to_R_both_correct": 1,
+        "both_correct": 5,
+        "blur_correct": 11,
+        "miss_correct": 7,
+        "blur_classes": {
+          "M": 10,
+          "R": 2,
+          "L": 8,
+          "STOP": 10
+        },
+        "miss_classes": {
+          "R": 20,
+          "M": 2,
+          "STOP": 8
+        }
+      }
+    },
+    "ds": {
+      "dual": {
+        "n": 19,
+        "complete_families": 19,
+        "CCD": 0.631578947368421,
+        "CAS": 9,
+        "strict_CAS_all_layouts": 0,
+        "single_layout_n": 13,
+        "strict_CAS_single_layout": 0,
+        "arms": {
+          "low_direct": {
+            "correct": 2,
+            "valid": 11,
+            "called": 0,
+            "crops": 0
+          },
+          "low_active": {
+            "correct": 10,
+            "valid": 13,
+            "called": 13,
+            "crops": 18
+          },
+          "high_direct": {
+            "correct": 16,
+            "valid": 18,
+            "called": 0,
+            "crops": 0
+          },
+          "high_active": {
+            "correct": 17,
+            "valid": 18,
+            "called": 1,
+            "crops": 1
+          }
+        }
+      },
+      "fallback": {
+        "n": 19,
+        "complete_families": 19,
+        "strict_FRR": 4,
+        "FRR_rescue": 1,
+        "mean_kappa": 0.3709455976555926,
+        "arms": {
+          "miss_direct": {
+            "correct": 0,
+            "valid": 4,
+            "called": 0,
+            "crops": 0
+          },
+          "miss_active": {
+            "correct": 7,
+            "valid": 9,
+            "called": 15,
+            "crops": 21
+          },
+          "high_direct": {
+            "correct": 16,
+            "valid": 19,
+            "called": 0,
+            "crops": 0
+          }
+        },
+        "by_miss": {
+          "wrong": {
+            "n": 16,
+            "strict_FRR": 3
+          },
+          "partial": {
+            "n": 3,
+            "strict_FRR": 1
+          }
+        }
+      },
+      "SEU": {
+        "n": 7,
+        "complete_families": 7,
+        "SEU": 3,
+        "arms": {
+          "clean": {
+            "joint": 6,
+            "valid": 7,
+            "A": 7,
+            "B": 6
+          },
+          "W": {
+            "joint": 5,
+            "valid": 7,
+            "A": 5,
+            "B": 7
+          },
+          "K": {
+            "joint": 4,
+            "valid": 7,
+            "A": 4,
+            "B": 7
+          },
+          "omit_A": {
+            "joint": 1,
+            "valid": 7,
+            "A": 1,
+            "B": 7
+          },
+          "W_low": {
+            "joint": 1,
+            "valid": 3,
+            "A": 3,
+            "B": 1
+          }
+        }
+      },
+      "paired_natural": {
+        "n": 30,
+        "complete_pairs": 30,
+        "both_valid": 10,
+        "natural_switches": {
+          "M|R": 4,
+          "L|R": 7,
+          "NA|R": 4,
+          "STOP|R": 6,
+          "M|NA": 2,
+          "NA|L": 1,
+          "R|R": 3,
+          "R|NA": 1,
+          "L|NA": 2
+        },
+        "L_to_R": 7,
+        "R_to_L": 0,
+        "L_to_R_both_correct": 4,
+        "both_correct": 7,
+        "blur_correct": 13,
+        "miss_correct": 13,
+        "blur_classes": {
+          "M": 6,
+          "L": 9,
+          "NA": 5,
+          "STOP": 6,
+          "R": 4
+        },
+        "miss_classes": {
+          "R": 24,
+          "NA": 5,
+          "L": 1
+        }
+      }
+    }
+  }
+}

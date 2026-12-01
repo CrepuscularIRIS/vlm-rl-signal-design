@@ -1,0 +1,189 @@
+{
+  "local_arm_checks": {
+    "Qwen3-VL-4B-Instruct": {
+      "strict_arms": 168,
+      "compat_arms": 168,
+      "replayed_original_rejected_action": 0,
+      "replayed_legal_terminal": 0,
+      "rescued_correct": 0,
+      "unchanged_arms": 168,
+      "strict_valid": 168,
+      "compat_valid": 168,
+      "strict_ledger_sha256": "4803a94c2c8e5a3508b91e294ef816aa53c0e7a9c16367e8cdda1b18bbf88988",
+      "compat_ledger_sha256": "0bdf89713ce605fb36712d69db6882078c3472ca83c8cbb606c95f4e34beec80"
+    },
+    "SFT4K": {
+      "strict_arms": 168,
+      "compat_arms": 168,
+      "replayed_original_rejected_action": 13,
+      "replayed_legal_terminal": 13,
+      "rescued_correct": 3,
+      "unchanged_arms": 155,
+      "strict_valid": 155,
+      "compat_valid": 168,
+      "strict_ledger_sha256": "e6f3827fa9170f44548454fce28c6cc5e7544330d89ca08a2d267498591cca6c",
+      "compat_ledger_sha256": "3303197eb2f704f95640aaa1ed37f57ca447e6647817f92a72685b8cca979669"
+    },
+    "StandardGRPO": {
+      "strict_arms": 168,
+      "compat_arms": 168,
+      "replayed_original_rejected_action": 41,
+      "replayed_legal_terminal": 41,
+      "rescued_correct": 12,
+      "unchanged_arms": 127,
+      "strict_valid": 127,
+      "compat_valid": 168,
+      "strict_ledger_sha256": "77c02d3a526de22ebb6d0f4dfe402975c11707aae92cf459704a07e468cd889e",
+      "compat_ledger_sha256": "f289f7c6334731a4814b32d16cc166d2d775c46cbd25569d98e7538e4598d165"
+    },
+    "Shadow": {
+      "strict_arms": 168,
+      "compat_arms": 168,
+      "replayed_original_rejected_action": 30,
+      "replayed_legal_terminal": 30,
+      "rescued_correct": 8,
+      "unchanged_arms": 138,
+      "strict_valid": 128,
+      "compat_valid": 158,
+      "strict_ledger_sha256": "5a08f5bf0477b2dff5f67de19d9f39f898245c601e4fc4f58057381e2623c92a",
+      "compat_ledger_sha256": "d47f40f9588b0af2a4622e7ff1f99685f0525bc404e7741f21816c38ef63e948"
+    },
+    "Paired8": {
+      "strict_arms": 168,
+      "compat_arms": 168,
+      "replayed_original_rejected_action": 18,
+      "replayed_legal_terminal": 18,
+      "rescued_correct": 6,
+      "unchanged_arms": 150,
+      "strict_valid": 150,
+      "compat_valid": 168,
+      "strict_ledger_sha256": "badb4c6bbe5ee50ea4b490fe6ac25b6f7e640fc035415de8866296a32fdc6e9f",
+      "compat_ledger_sha256": "bcc5faba17f9cf9fd8630277f4bc1a3891e121f99fd35127d55454b526ce5fdb"
+    }
+  },
+  "strict_and_compat_tables_recomputed_from_aggregate": true,
+  "gate_pair_integer_class_recheck": {
+    "overall": {
+      "candidate": 1423,
+      "eligible": 974,
+      "nonzero": 336,
+      "same_L_or_R": 505,
+      "physical_LR": 102,
+      "physical_nonzero": 35,
+      "same_source_physical": 60,
+      "L_win": 20,
+      "M_involved": 367,
+      "tie": 67,
+      "R_win": 15
+    },
+    "by_step": {
+      "1": {
+        "candidate": 173,
+        "eligible": 110,
+        "nonzero": 36,
+        "same_L_or_R": 57,
+        "physical_LR": 11,
+        "physical_nonzero": 4,
+        "same_source_physical": 7,
+        "L_win": 3,
+        "M_involved": 42,
+        "tie": 7,
+        "R_win": 1
+      },
+      "2": {
+        "candidate": 187,
+        "eligible": 128,
+        "nonzero": 45,
+        "physical_LR": 14,
+        "physical_nonzero": 6,
+        "same_source_physical": 4,
+        "tie": 8,
+        "same_L_or_R": 69,
+        "M_involved": 45,
+        "R_win": 4,
+        "L_win": 2
+      },
+      "3": {
+        "candidate": 184,
+        "eligible": 132,
+        "nonzero": 53,
+        "same_L_or_R": 63,
+        "M_involved": 52,
+        "physical_LR": 17,
+        "physical_nonzero": 5,
+        "same_source_physical": 10,
+        "tie": 12,
+        "L_win": 4,
+        "R_win": 1
+      },
+      "4": {
+        "candidate": 176,
+        "eligible": 115,
+        "nonzero": 37,
+        "same_L_or_R": 62,
+        "physical_LR": 19,
+        "physical_nonzero": 7,
+        "same_source_physical": 10,
+        "L_win": 6,
+        "tie": 12,
+        "M_involved": 34,
+        "R_win": 1
+      },
+      "5": {
+        "candidate": 169,
+        "eligible": 115,
+        "nonzero": 40,
+        "M_involved": 47,
+        "same_L_or_R": 62,
+        "physical_LR": 6,
+        "physical_nonzero": 2,
+        "same_source_physical": 4,
+        "tie": 4,
+        "R_win": 1,
+        "L_win": 1
+      },
+      "6": {
+        "candidate": 179,
+        "eligible": 127,
+        "nonzero": 42,
+        "same_L_or_R": 60,
+        "M_involved": 56,
+        "physical_LR": 11,
+        "physical_nonzero": 4,
+        "same_source_physical": 6,
+        "L_win": 3,
+        "tie": 7,
+        "R_win": 1
+      },
+      "7": {
+        "candidate": 172,
+        "eligible": 118,
+        "nonzero": 38,
+        "same_L_or_R": 62,
+        "physical_LR": 15,
+        "physical_nonzero": 5,
+        "same_source_physical": 13,
+        "tie": 10,
+        "M_involved": 41,
+        "R_win": 5
+      },
+      "8": {
+        "candidate": 183,
+        "eligible": 129,
+        "nonzero": 45,
+        "same_L_or_R": 70,
+        "M_involved": 50,
+        "physical_LR": 9,
+        "physical_nonzero": 2,
+        "same_source_physical": 6,
+        "tie": 7,
+        "R_win": 1,
+        "L_win": 1
+      }
+    },
+    "source_ledger_sha256": "fed0a88e833d68d28adbe42d7a98f5b77231b6d1c9f928056e4c3f3a53f76e36",
+    "actor_step_audits_passed": 8
+  },
+  "weight_receipts_verified_count": 3,
+  "raw_cases_images_and_weights_published": false
+}

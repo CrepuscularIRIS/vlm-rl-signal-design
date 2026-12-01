@@ -1,0 +1,10 @@
+{
+  "source_panel_sha": "d5d3f94bbd9abeb3ffab51f77499076569b6363f9a3bf24ed21d5e6ad0f550b5",
+  "reserve_sha": "9d9b054357a43109335abfe030208d6a0f97982a111a446095dff5da1a1c109d",
+  "bundle_panel_sha": "3c91cc2bee41c97c6337b46273c3a48ac39af4d23590627bbb35aa0946987526",
+  "jobs": 168,
+  "families": 45,
+  "assets": 215,
+  "asset_bytes": 195590367,
+  "scoring": "copied exact API scoring/prompt; paths only remapped"
+}

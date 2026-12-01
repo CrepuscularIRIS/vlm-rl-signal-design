@@ -1,5 +1,7 @@
 # Condition Continue：双实验总况与 LOO 定量分析（2026-11-30 EST）
 
+> **2026-12-01 更新：** [Gate8 已结算及本地45家族严格/兼容 Table A](../physical_route_gate8_table_a_20261201/REPORT.zh.md)。下文11-30时点仍作为历史快照。
+
 统一固定评测口径 **Formal B11**（8296 唯一题，9榜，不复用 B5 记录）。[两个实验实际设计与公式](EXPERIMENTS.zh.md) · [LOO 51步定量复算](LOO_AUDIT.zh.md)。
 
 ## 1. 总况与实验 1 的 Formal B11

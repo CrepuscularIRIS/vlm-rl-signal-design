@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "step": 6,
+  "funnel": {
+    "groups": 256,
+    "mixed": 183,
+    "candidate": 179,
+    "dual_valid": 174,
+    "different_window": 127,
+    "different_reward": 42,
+    "natural_win": 19,
+    "fallback_win": 24,
+    "changed_tokens": 4415,
+    "tie": 85,
+    "aux_win": 23,
+    "re_examine_win": 18
+  },
+  "by_actual_source_and_first_box": {
+    "re=observation_1|fb=original_image|re_inside_first=True|fb_inside_first=False": {
+      "dual_valid": 26,
+      "different_window": 26,
+      "changed_tokens": 1509,
+      "fallback_win": 9,
+      "re_examine_win": 5,
+      "tie": 12
+    },
+    "re=original_image|fb=original_image|re_inside_first=True|fb_inside_first=True": {
+      "dual_valid": 42,
+      "different_window": 20,
+      "tie": 14,
+      "changed_tokens": 655,
+      "fallback_win": 4,
+      "re_examine_win": 2
+    },
+    "re=observation_1|fb=original_image|re_inside_first=True|fb_inside_first=True": {
+      "dual_valid": 33,
+      "different_window": 22,
+      "tie": 17,
+      "changed_tokens": 541,
+      "fallback_win": 3,
+      "re_examine_win": 2
+    },
+    "re=original_image|fb=original_image|re_inside_first=False|fb_inside_first=True": {
+      "dual_valid": 5,
+      "different_window": 5,
+      "tie": 5
+    },
+    "re=original_image|fb=original_image|re_inside_first=False|fb_inside_first=False": {
+      "dual_valid": 48,
+      "different_window": 34,
+      "changed_tokens": 796,
+      "fallback_win": 4,
+      "tie": 26,
+      "re_examine_win": 4
+    },
+    "re=observation_1|fb=original_image|re_inside_first=False|fb_inside_first=False": {
+      "dual_valid": 2,
+      "different_window": 2,
+      "tie": 1,
+      "changed_tokens": 103,
+      "fallback_win": 1
+    },
+    "re=original_image|fb=observation_1|re_inside_first=True|fb_inside_first=True": {
+      "dual_valid": 4,
+      "different_window": 4,
+      "tie": 4
+    },
+    "re=original_image|fb=original_image|re_inside_first=True|fb_inside_first=False": {
+      "dual_valid": 13,
+      "different_window": 13,
+      "changed_tokens": 724,
+      "re_examine_win": 5,
+      "tie": 6,
+      "fallback_win": 2
+    },
+    "re=original_image|fb=observation_1|re_inside_first=False|fb_inside_first=True": {
+      "dual_valid": 1,
+      "different_window": 1,
+      "changed_tokens": 87,
+      "fallback_win": 1
+    }
+  },
+  "total_policy_tokens": 865616,
+  "second_tokens": 192688,
+  "changed_ratio": 0.005100414040405907,
+  "changed_second_ratio": 0.02291268786847131,
+  "seq_outer_abs_addon": 0.004666469331822256
+}

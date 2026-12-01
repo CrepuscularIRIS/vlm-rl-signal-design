@@ -1,0 +1,125 @@
+{
+  "status": "complete_gate8",
+  "n": 82,
+  "C": {
+    "SFT": 1.5438293963700713,
+    "GRPO51": 1.6358754360172378,
+    "Paired8": 1.5374763703266197
+  },
+  "delta_C_vs_SFT": -0.0063530260434516705,
+  "delta_ci95": [
+    -0.13323457970481864,
+    0.13629637312439705
+  ],
+  "reference_sides": {
+    "re_examine_reference_better": {
+      "n": 5,
+      "mean_q": {
+        "SFT": 0.8039053136595669,
+        "GRPO51": 0.7999241496005942,
+        "Paired8": 0.8012437910714242
+      },
+      "paired_q_delta_vs_sft": -0.0026615225881429262
+    },
+    "fallback_reference_better": {
+      "n": 18,
+      "mean_q": {
+        "SFT": 0.6980134489404638,
+        "GRPO51": 0.5995891950603001,
+        "Paired8": 0.6917439481617588
+      },
+      "paired_q_delta_vs_sft": -0.006269500778705193
+    },
+    "reference_tie": {
+      "n": 59,
+      "mean_q": {
+        "SFT": 0.8348324265987414,
+        "GRPO51": 0.7389836889658307,
+        "Paired8": 0.8213590141269744
+      },
+      "paired_q_delta_vs_sft": -0.013473412471766876
+    }
+  },
+  "mean_two_word_mass": {
+    "SFT": 0.7670023923429212,
+    "GRPO51": 0.8737920962540076,
+    "Paired8": 0.7922254014561232
+  },
+  "actual_natural_behavior": {
+    "SFT": {
+      "n": 82,
+      "behavior": {
+        "re_examine": 50,
+        "fallback": 16,
+        "locate": 3,
+        "commit": 13
+      },
+      "actual_sources": {
+        "re_examine:original_image": 38,
+        "first_switch": 23,
+        "first_repeat_iou90": 0,
+        "fallback:original_image": 16,
+        "re_examine:observation_1": 12,
+        "locate:original_image": 2,
+        "locate:observation_1": 1
+      },
+      "natural_correct": 36,
+      "mean_crops": 2.402439024390244
+    },
+    "GRPO51": {
+      "n": 82,
+      "behavior": {
+        "fallback": 23,
+        "re_examine": 46,
+        "locate": 6,
+        "commit": 7
+      },
+      "actual_sources": {
+        "fallback:original_image": 23,
+        "first_switch": 24,
+        "first_repeat_iou90": 0,
+        "re_examine:observation_1": 29,
+        "re_examine:original_image": 17,
+        "locate:original_image": 3,
+        "locate:observation_1": 3
+      },
+      "natural_correct": 46,
+      "mean_crops": 2.902439024390244
+    },
+    "Paired8": {
+      "n": 82,
+      "behavior": {
+        "re_examine": 47,
+        "fallback": 18,
+        "commit": 9,
+        "locate": 8
+      },
+      "actual_sources": {
+        "re_examine:original_image": 30,
+        "first_switch": 21,
+        "first_repeat_iou90": 0,
+        "fallback:original_image": 18,
+        "re_examine:observation_1": 17,
+        "locate:original_image": 6,
+        "locate:observation_1": 2
+      },
+      "natural_correct": 41,
+      "mean_crops": 2.682926829268293
+    }
+  },
+  "cumulative_training_funnel": {
+    "groups": 2048,
+    "mixed": 1439,
+    "candidate": 1423,
+    "dual_valid": 1382,
+    "different_window": 974,
+    "different_reward": 336,
+    "natural_win": 170,
+    "re_examine_win": 168,
+    "changed_tokens": 35174,
+    "tie": 638,
+    "fallback_win": 168,
+    "aux_win": 166
+  },
+  "scope": "No matched standard GRPO@8 available; GRPO51 is historical reference only; fixed 82 family panel; no automatic continuation to 51"
+}

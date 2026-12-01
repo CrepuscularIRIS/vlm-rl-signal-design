@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL：学习信号设计
 
+**2026-12-01 · Gate8 与本地 Table A 已结算：** [完整报告](results/physical_route_gate8_table_a_20261201/REPORT.zh.md) · [严格表](results/physical_route_gate8_table_a_20261201/table_A.csv) · [坐标兼容诊断](results/physical_route_gate8_table_a_20261201/table_A_compat_sensitivity.csv)。45家族、5个本地权重840臂；102个坐标请求复放合法、29救回正确。Paired8物理 L/R 102/974（10.47%），非零35/336，固定82家族ΔC=−0.00635（95%CI[−0.1332,0.1363]）；第8步结束。
+
 **2026-11-30 · Personal Derivations 全集：** [统一阅读正文：发现、定理、公式及训练设计（11月8–19日、31项对象）](personal-derivations/CORE_DERIVATIONS.zh.md) · [原始材料索引](personal-derivations/INDEX.zh.md) · [Condition Continue 设计复盘与门/执行公式](personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。保留历史相反方案及所有原31项登记；结合真实Exp1/2数据，区分理论恒等式、实际观测、待证伪解释和备选设计。
 
 

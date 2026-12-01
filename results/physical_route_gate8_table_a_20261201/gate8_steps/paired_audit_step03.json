@@ -1,0 +1,82 @@
+{
+  "status": "pass",
+  "step": 3,
+  "funnel": {
+    "groups": 256,
+    "mixed": 187,
+    "candidate": 184,
+    "dual_valid": 181,
+    "different_window": 132,
+    "different_reward": 53,
+    "natural_win": 29,
+    "fallback_win": 25,
+    "changed_tokens": 5471,
+    "tie": 79,
+    "re_examine_win": 28,
+    "aux_win": 24
+  },
+  "by_actual_source_and_first_box": {
+    "re=original_image|fb=original_image|re_inside_first=False|fb_inside_first=False": {
+      "dual_valid": 61,
+      "different_window": 45,
+      "changed_tokens": 2263,
+      "fallback_win": 13,
+      "tie": 22,
+      "re_examine_win": 10
+    },
+    "re=original_image|fb=original_image|re_inside_first=True|fb_inside_first=True": {
+      "dual_valid": 31,
+      "different_window": 18,
+      "tie": 11,
+      "changed_tokens": 781,
+      "re_examine_win": 4,
+      "fallback_win": 3
+    },
+    "re=observation_1|fb=original_image|re_inside_first=True|fb_inside_first=False": {
+      "dual_valid": 23,
+      "different_window": 22,
+      "tie": 18,
+      "changed_tokens": 454,
+      "re_examine_win": 3,
+      "fallback_win": 1
+    },
+    "re=observation_1|fb=original_image|re_inside_first=True|fb_inside_first=True": {
+      "dual_valid": 42,
+      "different_window": 23,
+      "tie": 13,
+      "changed_tokens": 1061,
+      "fallback_win": 6,
+      "re_examine_win": 4
+    },
+    "re=original_image|fb=original_image|re_inside_first=True|fb_inside_first=False": {
+      "dual_valid": 14,
+      "different_window": 14,
+      "changed_tokens": 797,
+      "re_examine_win": 7,
+      "tie": 6,
+      "fallback_win": 1
+    },
+    "re=original_image|fb=original_image|re_inside_first=False|fb_inside_first=True": {
+      "dual_valid": 7,
+      "different_window": 7,
+      "tie": 6,
+      "changed_tokens": 115,
+      "fallback_win": 1
+    },
+    "re=original_image|fb=observation_1|re_inside_first=True|fb_inside_first=True": {
+      "dual_valid": 2,
+      "different_window": 2,
+      "tie": 2
+    },
+    "re=observation_1|fb=observation_1|re_inside_first=True|fb_inside_first=True": {
+      "dual_valid": 1,
+      "different_window": 1,
+      "tie": 1
+    }
+  },
+  "total_policy_tokens": 862103,
+  "second_tokens": 192731,
+  "changed_ratio": 0.006346109455598693,
+  "changed_second_ratio": 0.02838671516258412,
+  "seq_outer_abs_addon": 0.006235316256368882
+}

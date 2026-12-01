@@ -1,0 +1,49 @@
+{
+  "models": {
+    "Shadow_step51": {
+      "manifest_sha256": "fcbc191d56626a1fe64b84b7d8dca75c927f753b56890496293ef1757dc6b885",
+      "verified_files": 14,
+      "weight_files": [
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors"
+      ],
+      "weight_bytes": 9653631840,
+      "method": "lossless bf16 XOR delta from exact SFT FP32 parent, full source SHA match",
+      "parent_sha256": "8091d85020b788bccb88190c0df55e39148d34de771b8cdd9c134d298eba51c7",
+      "verified_at": "2026-12-01T05:49:58.523534+00:00",
+      "delta_bytes": 1545312494,
+      "source_receipt_sha256": "e05427bacb39abc0e43b2f1cb7d4a4c45cf08baa5cef2a62b6a6634c212fe997"
+    },
+    "Qwen3-VL-4B-Instruct": {
+      "manifest_sha256": "977de4de045e6d85dd1a4953dfef2dc9b457db201aeb7ddbf5424f1b1df3a5d3",
+      "verified_files": 14,
+      "weight_files": [
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors"
+      ],
+      "weight_bytes": 8875719344,
+      "method": "lossless bf16 XOR delta from exact SFT FP32 parent, full source SHA match",
+      "parent_sha256": "8091d85020b788bccb88190c0df55e39148d34de771b8cdd9c134d298eba51c7",
+      "verified_at": "2026-12-01T06:05:03.905406+00:00",
+      "delta_bytes": 2950357540,
+      "source_receipt_sha256": "ea6210fcb44c418dd0f830bd525646d2f2e2be3b6bbcc881d5ae7e068fb9fed8"
+    },
+    "Paired_step8": {
+      "manifest_sha256": "508c1f7374cb5445faa532873413d31c9b23c925d642449e7a690a9b314e2b91",
+      "verified_files": 14,
+      "weight_files": [
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors"
+      ],
+      "weight_bytes": 9653631840,
+      "method": "lossless bf16 XOR delta from exact SFT FP32 parent, full source SHA match",
+      "parent_sha256": "8091d85020b788bccb88190c0df55e39148d34de771b8cdd9c134d298eba51c7",
+      "verified_at": "2026-12-01T05:53:12.039573+00:00",
+      "delta_bytes": 1037151722,
+      "source_receipt_sha256": "a99b3df4c1d7cc3f7d82ccf78e8015f54df322a44d24500d8f29fd93bb85a9b4"
+    }
+  },
+  "total_weight_bytes": 28182983024,
+  "total_delta_bytes": 5532821756,
+  "transfer_note": "Source SHA-256 matched at transfer verification; current publication checked receipt and local shard sizes, not fresh full hash."
+}

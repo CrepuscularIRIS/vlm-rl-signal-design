@@ -1,0 +1,11 @@
+--- paired_rollout.py
++++ paired_rollout.py
+@@ -46,7 +46,7 @@
+             if not nat_delivered or not p['nat_terminal_valid']:p['skip']='natural_not_eligible';break
+             h=copy.copy(s['env']);h.boxes=list(h.boxes[:2]);h.images=list(h.images[:2]);h.available=list(h.available[:2]);h.crops=1
+             ids=list(s['ids'][:s['initial_length']+a]);imgs=list(s['images'][:2]);grid=copy.deepcopy(s['grid'][:2]);validate_images(ids,grid,proc)
+-            p.update(prefix_sha256=sha(ids),position_sha256=sha(positions_for_sequence(proc,ids,grid,axes=4).tolist()),grid=grid,view_hashes=[pixel_sha(im) for im in imgs],available=list(h.available),remaining=h.remaining,nat_box_source=parsed.get('source'),first_box=list(h.boxes[1]))
++            p.update(prefix_sha256=sha(ids),position_sha256=sha(positions_for_sequence(proc,ids,grid,axes=4).tolist()),grid=copy.deepcopy(grid),view_hashes=[pixel_sha(im) for im in imgs],available=list(h.available),remaining=h.remaining,nat_box_source=parsed.get('source'),first_box=list(h.boxes[1]))
+             assert h.remaining==4
+             first=list(s['ids'][s['initial_length']+sp[0][0]:s['initial_length']+sp[0][1]])
+             jobs.append(dict(i=i,key=key,p=p,env=h,ids=ids,images=imgs,grid=grid,cap=s['cap'],assistant=first,terminal=None,turns=[],proc_tokens=0))
