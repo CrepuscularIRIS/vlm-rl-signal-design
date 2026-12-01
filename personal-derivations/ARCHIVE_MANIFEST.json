@@ -596,18 +596,18 @@
       "source_bytes": 40356,
       "source_sha256": "f4d814cdedff4756a3eafd8a27037124455bc53625092e480087984fb3b945f1",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 40929,
-      "published_sha256": "06ec31633c5a68d518bacfc428d426675ed4ebd98df9c4bd63bf2a1c725ce636"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
+      "published_bytes": 40935,
+      "published_sha256": "dd993a4393767e7f1efbea50f3b89a7c31152a48cb32e5d918589e4c2cfa2cb6"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-A.report.md",
       "source_bytes": 34085,
       "source_sha256": "4f0be9d72bde6f08384d0bd3c2bcf0aae00b8c63d513a0fa060abc9dfb2a1bb2",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 34393,
-      "published_sha256": "4fb22c028b2336b249fb6cf36504c6e3f94e8aec4021fa5bd00d466cfd78b015"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
+      "published_bytes": 34396,
+      "published_sha256": "8165755fc98b4ebf54f3cebc6aee59480c05743bd1091fb5fddee4626edf87b1"
     },
     {
       "path": "analogy-pro-20261108/raw/R1-B.md",
@@ -1845,9 +1845,9 @@
       "source_bytes": 14750,
       "source_sha256": "07a10008e615b64c1fa900e183ca553ec50327c843d787b2b44c6a4147026fbe",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 14823,
-      "published_sha256": "cc8266660b6ed7758c89bb644363c2651b28cc7d444e9173f774a4f628a5c4aa"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
+      "published_bytes": 14826,
+      "published_sha256": "2df04fd90445c75feac9c5fede4c9159cfc7acfc549aa653b613d63d633710f1"
     },
     {
       "path": "distilled/README.md",
@@ -4091,9 +4091,9 @@
       "source_bytes": 29915,
       "source_sha256": "c06d4e380068ea50654923147106751730da01fc797bb62f98e83c465d5273dc",
       "disposition": "published_public_text",
-      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting",
-      "published_bytes": 30656,
-      "published_sha256": "b9b2fb2d63503368aaa9f41fff39fc13cbecd40457dd208ef6f704f95266be14"
+      "reason": "substantive derivation, authored report, review or index; GitHub MathJax delimiter formatting (formula body preserved); GitHub inline HTML escaping normalized to equivalent LaTeX; GitHub-restricted LaTeX macros replaced with equivalent text formatting; explicit binomial macro argument braces for GitHub renderer",
+      "published_bytes": 30662,
+      "published_sha256": "e3be28161921ddb77b6777f70f63f3742aa5de6312f0a21d7f999625640a0e80"
     },
     {
       "path": "matched-prefix-pro-20261109/EXTRACTION.json",

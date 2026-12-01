@@ -81,7 +81,7 @@ Wassily Hoeffding，1948：
 重构为对称核的平均。对独立同分布的 $`Z_1,\ldots,Z_G`$，定义
 
 ```math
-U_G=\binom G2^{-1}\sum_{i<j}h(Z_i,Z_j).
+U_G=\binom{G}{2}^{-1}\sum_{i<j}h(Z_i,Z_j).
 ```
 
 若 $`h`$ 对称、可积，则它无偏估计
@@ -502,7 +502,7 @@ h=g+h_1(Z)+h_1(Z')+h_2(Z,Z'),
 
 这揭示：
 
-- $`\binom G2`$ 个 pair 不是同数独立样本；
+- $`\binom{G}{2}`$ 个 pair 不是同数独立样本；
 
 - 主要波动通常仍为 $`O(1/G)`$；
 

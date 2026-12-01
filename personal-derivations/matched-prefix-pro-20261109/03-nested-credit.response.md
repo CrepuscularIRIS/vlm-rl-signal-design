@@ -439,12 +439,12 @@ E_0=M\sigma_w^2.
 
 ```math
 C=
-\binom G2^{-1}
+\binom{G}{2}^{-1}
 \sum_{i<j}
 \frac12(S_i-S_j)(Y_i-Y_j).
 ```
 
-这些样本对共享索引，不能视为 $`\binom G2`$ 个独立观测。令
+这些样本对共享索引，不能视为 $`\binom{G}{2}`$ 个独立观测。令
 
 ```math
 H_1(Z)=\frac12[S(Y-\mu)-g_c],

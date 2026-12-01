@@ -34,7 +34,7 @@ Game 视角关注效用与优化结构；U-statistics / control variates 视角�
 ```math
 \widehat g_{\mathrm{center}}=\frac1G\sum_i S_i(R_i-\bar R),\qquad
 k_{ij}=\frac12(S_i-S_j)(R_i-R_j),\qquad
-U_G=\binom G2^{-1}\sum_{i<j}k_{ij}.
+U_G=\binom{G}{2}^{-1}\sum_{i<j}k_{ij}.
 ```
 
 展开可得
