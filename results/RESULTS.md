@@ -1,5 +1,8 @@
 # 结果索引
 
+**2026-11-30 · Shadow Commit LOO-PBRS（Formal B11，51步完整训练）：** [方法、训练与正式 B11 汇总](shadow_commit_loo_b11_20261130/REPORT.zh.md) · [公式](shadow_commit_loo_b11_20261130/METHOD.zh.md) · [B11 九榜对照](shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md)。Shadow Commit Micro 53.13%、Macro 56.64%、4.950 裁/题；标准 GRPO 53.87%、57.80%、4.248 裁/题；同题净 −61，未获得总体收益。
+
+
 **2026-11-28 · [LOOK/STOP 研究主线汇报](4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)**：仅介绍 Oracle 2 同首裁 Commit/Re-examine、Oracle 6 历史前缀强制 Commit、Oracle 3 自然八抽的具体行为及实测结果；不新增训练或推理。
 
 **2026-11-28 · [Oracle 1–8 零训练诊断](4b_history_20261128/ORACLE_1_8.zh.md)**：360 个不同题目、3,301 个完整请求；固定图栈历史文本、首裁行为切换、自然八抽、8B 读栈、官方参考窗、Best-Prefix、视图剪枝及空间 overlay。附配对、分层和验收回执；与 B5/B11 正式成绩分开。
