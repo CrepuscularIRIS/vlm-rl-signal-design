@@ -1,0 +1,228 @@
+{
+  "metric": "CER",
+  "version": 1,
+  "mode": "strict",
+  "scope": "reference-relative presented-pixel gap closure; not semantic evidence or reward",
+  "panel_sha256": "d5d3f94bbd9abeb3ffab51f77499076569b6363f9a3bf24ed21d5e6ad0f550b5",
+  "sources": {
+    "new_results.jsonl": "92606c4a1934417ff42ebdd4bc4dbfc6c1664b389c19e5fa09de6fc3a0f6ad9d",
+    "reused_results.jsonl": "b338923d23307ff88823a53e556a6fceb2316daae83f1c19a1e094bde9a3b48d",
+    "Qwen3-VL-4B-Instruct.jsonl": "4803a94c2c8e5a3508b91e294ef816aa53c0e7a9c16367e8cdda1b18bbf88988",
+    "SFT4K.jsonl": "e6f3827fa9170f44548454fce28c6cc5e7544330d89ca08a2d267498591cca6c",
+    "StandardGRPO.jsonl": "77c02d3a526de22ebb6d0f4dfe402975c11707aae92cf459704a07e468cd889e",
+    "Shadow.jsonl": "5a08f5bf0477b2dff5f67de19d9f39f898245c601e4fc4f58057381e2623c92a",
+    "Paired8.jsonl": "badb4c6bbe5ee50ea4b490fe6ac25b6f7e640fc035415de8866296a32fdc6e9f"
+  },
+  "models": {
+    "Paired8": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 1,
+        "valid": 10
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 0,
+        "valid": 13
+      },
+      "CER": 0.0,
+      "CER_exact": "0",
+      "family_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 38
+    },
+    "Qwen3-VL-4B-Instruct": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 2,
+        "valid": 19
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 0,
+        "valid": 19
+      },
+      "CER": 0.0,
+      "CER_exact": "0",
+      "family_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 38
+    },
+    "SFT4K": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 1,
+        "valid": 12
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 0,
+        "valid": 15
+      },
+      "CER": 0.0,
+      "CER_exact": "0",
+      "family_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 38
+    },
+    "Shadow": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 1,
+        "valid": 2
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 0,
+        "valid": 2
+      },
+      "CER": 0.0,
+      "CER_exact": "0",
+      "family_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 38
+    },
+    "StandardGRPO": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 1,
+        "valid": 1
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 0,
+        "valid": 2
+      },
+      "CER": 0.0,
+      "CER_exact": "0",
+      "family_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 38
+    },
+    "ds": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.2628115665134493,
+        "CER_first": 0.20751136079280658,
+        "positive_gain_calls": 18,
+        "calls": 18,
+        "NPR": 1.0,
+        "correct": 10,
+        "valid": 13
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.3217023924022768,
+        "CER_first": 0.27895107016226667,
+        "positive_gain_calls": 10,
+        "calls": 21,
+        "NPR": 0.47619047619047616,
+        "correct": 7,
+        "valid": 9
+      },
+      "CER": 0.29225697945786305,
+      "CER_exact": "2614279828460039875415638070389928023870852407115523041676240093039684393793704781040521118218489513993597599/8945140791195239001963098505218310183691327032470553630285547398998713656772067739860326266536679885188623200",
+      "family_bootstrap_95": [
+        0.18889698850523845,
+        0.4003529795456369
+      ],
+      "n": 38
+    },
+    "glm": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.3688925825133254,
+        "CER_first": 0.30258896913375855,
+        "positive_gain_calls": 17,
+        "calls": 19,
+        "NPR": 0.8947368421052632,
+        "correct": 8,
+        "valid": 19
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.21477033672703222,
+        "CER_first": 0.17150704998381858,
+        "positive_gain_calls": 9,
+        "calls": 23,
+        "NPR": 0.391304347826087,
+        "correct": 4,
+        "valid": 19
+      },
+      "CER": 0.2918314596201788,
+      "CER_exact": "2448749832284758622624389615089875000238051743484606911048494342127129073675971243414373717014451148767082823728831561668301451/8390972774051940191823751005981359240106565041615276534050009734749925706113206185561292967413077115185531361113365756110662400",
+      "family_bootstrap_95": [
+        0.1901977164510161,
+        0.3916377996255936
+      ],
+      "n": 38
+    }
+  }
+}

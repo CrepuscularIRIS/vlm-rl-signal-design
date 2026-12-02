@@ -1,0 +1,16 @@
+test_cap (__main__.CER.test_cap) ... ok
+test_invalid_box (__main__.CER.test_invalid_box) ... ok
+test_multi_layout_equal (__main__.CER.test_multi_layout_equal) ... ok
+test_no_call (__main__.CER.test_no_call) ... ok
+test_partial_and_disjoint_union (__main__.CER.test_partial_and_disjoint_union) ... ok
+test_partial_density (__main__.CER.test_partial_density) ... ok
+test_reference (__main__.CER.test_reference) ... ok
+test_repeat (__main__.CER.test_repeat) ... ok
+test_state_balance (__main__.CER.test_state_balance) ... ok
+test_wrong_region (__main__.CER.test_wrong_region) ... ok
+test_zero_gap (__main__.CER.test_zero_gap) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

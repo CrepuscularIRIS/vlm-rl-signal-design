@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "queries": 256,
+    "mixed_queries": 178,
+    "negative_all_crop_groups": 70,
+    "negative_later_crop_groups": 75
+  },
+  "round_credit": {
+    "first_crop": {
+      "positive": 137.44506378348257,
+      "negative": 154.35365606094405,
+      "count": 1393,
+      "tokens": 141832,
+      "net": -16.90859227746148,
+      "net_per_mixed_group": -0.09499209144641281
+    },
+    "later_crop": {
+      "positive": 291.63976904134125,
+      "negative": 255.18587104539708,
+      "count": 3686,
+      "tokens": 394776,
+      "net": 36.453897995944175,
+      "net_per_mixed_group": 0.20479717975249537
+    },
+    "terminal": {
+      "positive": 118.65690780474112,
+      "negative": 138.20221352322403,
+      "count": 1422,
+      "tokens": 119744,
+      "net": -19.545305718482908,
+      "net_per_mixed_group": -0.10980508830608375
+    }
+  },
+  "scope": "standard GRPO formula replay on 256 frozen SFT G8 groups, seq row weighting, delivered crop-round policy spans not grounding-only token masks"
+}

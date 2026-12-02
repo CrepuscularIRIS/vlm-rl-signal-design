@@ -1,5 +1,7 @@
 # 结果索引
 
+**2026-12-02 · Conditional Continue 最终能力指标与七模型 Gap：** [五项指标组与实测汇总](conditional_continue_metrics_20261202/REPORT.zh.md)。固定45家族＋30同题配对独立诊断；CER-miss（GRPO 0.42%，API 21.48%/32.17%）、CRS/CSR、Late-G、SEU 分项、严格/兼容表均保留。180新增本地臂、120原臂复用，零训练。
+
 **2026-11-30 · Behavior Testbeds：** [v1–v5 设计、实测与冻结状态](behavior_testbeds_20261130/REPORT.zh.md)。v5 148候选（SEU43、Dual50、Fallback55），Dual/Fallback固定参考151次读数已结算，分别18/50、4/55符合本轮数值资格；SEU待核、正式面板未冻结。
 
 

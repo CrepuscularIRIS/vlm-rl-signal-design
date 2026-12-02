@@ -1,0 +1,228 @@
+{
+  "metric": "CER",
+  "version": 1,
+  "mode": "compat",
+  "scope": "reference-relative presented-pixel gap closure; not semantic evidence or reward",
+  "panel_sha256": "d5d3f94bbd9abeb3ffab51f77499076569b6363f9a3bf24ed21d5e6ad0f550b5",
+  "sources": {
+    "new_results.jsonl": "92606c4a1934417ff42ebdd4bc4dbfc6c1664b389c19e5fa09de6fc3a0f6ad9d",
+    "reused_results.jsonl": "b338923d23307ff88823a53e556a6fceb2316daae83f1c19a1e094bde9a3b48d",
+    "Qwen3-VL-4B-Instruct_compat.jsonl": "0bdf89713ce605fb36712d69db6882078c3472ca83c8cbb606c95f4e34beec80",
+    "SFT4K_compat.jsonl": "3303197eb2f704f95640aaa1ed37f57ca447e6647817f92a72685b8cca979669",
+    "StandardGRPO_compat.jsonl": "f289f7c6334731a4814b32d16cc166d2d775c46cbd25569d98e7538e4598d165",
+    "Shadow_compat.jsonl": "d47f40f9588b0af2a4622e7ff1f99685f0525bc404e7741f21816c38ef63e948",
+    "Paired8_compat.jsonl": "bcc5faba17f9cf9fd8630277f4bc1a3891e121f99fd35127d55454b526ce5fdb"
+  },
+  "models": {
+    "Paired8_compat": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.05329035101456179,
+        "CER_first": 0.05329035101456179,
+        "positive_gain_calls": 8,
+        "calls": 9,
+        "NPR": 0.8888888888888888,
+        "correct": 4,
+        "valid": 19
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0.0,
+        "positive_gain_calls": 0,
+        "calls": 6,
+        "NPR": 0.0,
+        "correct": 0,
+        "valid": 19
+      },
+      "CER": 0.026645175507280894,
+      "CER_exact": "235165287489685540901923992137368621422055129767949574894851/8825811165155423642737767424542985611398320780209454518731520",
+      "family_bootstrap_95": [
+        0.008624093991148047,
+        0.04958678468424534
+      ],
+      "n": 38
+    },
+    "Qwen3-VL-4B-Instruct_compat": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 2,
+        "valid": 19
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0,
+        "positive_gain_calls": 0,
+        "calls": 0,
+        "NPR": null,
+        "correct": 0,
+        "valid": 19
+      },
+      "CER": 0.0,
+      "CER_exact": "0",
+      "family_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 38
+    },
+    "SFT4K_compat": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.03482964382961924,
+        "CER_first": 0.03482964382961924,
+        "positive_gain_calls": 6,
+        "calls": 7,
+        "NPR": 0.8571428571428571,
+        "correct": 2,
+        "valid": 19
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.0,
+        "CER_first": 0.0,
+        "positive_gain_calls": 0,
+        "calls": 4,
+        "NPR": 0.0,
+        "correct": 0,
+        "valid": 19
+      },
+      "CER": 0.01741482191480962,
+      "CER_exact": "340604060446992169992057861787/19558285586448713958507114394710",
+      "family_bootstrap_95": [
+        0.0038042423996787725,
+        0.0369741059929835
+      ],
+      "n": 38
+    },
+    "Shadow_compat": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.1645462285497569,
+        "CER_first": 0.15600884892227954,
+        "positive_gain_calls": 12,
+        "calls": 14,
+        "NPR": 0.8571428571428571,
+        "correct": 3,
+        "valid": 15
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.004189578423671118,
+        "CER_first": 0.004189578423671118,
+        "positive_gain_calls": 1,
+        "calls": 17,
+        "NPR": 0.058823529411764705,
+        "correct": 2,
+        "valid": 15
+      },
+      "CER": 0.08436790348671401,
+      "CER_exact": "420843962607114650778800828704191584733886449449/4988199839212406801276925844754113607385068527500",
+      "family_bootstrap_95": [
+        0.03512427081198722,
+        0.14739396257659526
+      ],
+      "n": 38
+    },
+    "StandardGRPO_compat": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.1888174140927952,
+        "CER_first": 0.1888174140927952,
+        "positive_gain_calls": 16,
+        "calls": 22,
+        "NPR": 0.7272727272727273,
+        "correct": 6,
+        "valid": 19
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.004189578423671118,
+        "CER_first": 0.004189578423671118,
+        "positive_gain_calls": 1,
+        "calls": 25,
+        "NPR": 0.04,
+        "correct": 1,
+        "valid": 19
+      },
+      "CER": 0.09650349625823315,
+      "CER_exact": "11968405211086170359004454278773593898708151400033684727847452038223769038832827/124020431125728159414257709364764760448276951182847879917496784833621826228150000",
+      "family_bootstrap_95": [
+        0.04725903617742929,
+        0.16202530135724166
+      ],
+      "n": 38
+    },
+    "ds": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.2628115665134493,
+        "CER_first": 0.20751136079280658,
+        "positive_gain_calls": 18,
+        "calls": 18,
+        "NPR": 1.0,
+        "correct": 10,
+        "valid": 13
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.3217023924022768,
+        "CER_first": 0.27895107016226667,
+        "positive_gain_calls": 10,
+        "calls": 21,
+        "NPR": 0.47619047619047616,
+        "correct": 7,
+        "valid": 9
+      },
+      "CER": 0.29225697945786305,
+      "CER_exact": "2614279828460039875415638070389928023870852407115523041676240093039684393793704781040521118218489513993597599/8945140791195239001963098505218310183691327032470553630285547398998713656772067739860326266536679885188623200",
+      "family_bootstrap_95": [
+        0.18889698850523845,
+        0.4003529795456369
+      ],
+      "n": 38
+    },
+    "glm": {
+      "status": "complete",
+      "blur": {
+        "n": 19,
+        "CER": 0.3688925825133254,
+        "CER_first": 0.30258896913375855,
+        "positive_gain_calls": 17,
+        "calls": 19,
+        "NPR": 0.8947368421052632,
+        "correct": 8,
+        "valid": 19
+      },
+      "miss": {
+        "n": 19,
+        "CER": 0.21477033672703222,
+        "CER_first": 0.17150704998381858,
+        "positive_gain_calls": 9,
+        "calls": 23,
+        "NPR": 0.391304347826087,
+        "correct": 4,
+        "valid": 19
+      },
+      "CER": 0.2918314596201788,
+      "CER_exact": "2448749832284758622624389615089875000238051743484606911048494342127129073675971243414373717014451148767082823728831561668301451/8390972774051940191823751005981359240106565041615276534050009734749925706113206185561292967413077115185531361113365756110662400",
+      "family_bootstrap_95": [
+        0.1901977164510161,
+        0.3916377996255936
+      ],
+      "n": 38
+    }
+  }
+}

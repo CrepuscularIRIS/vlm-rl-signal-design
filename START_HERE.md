@@ -1,5 +1,7 @@
 # 从这里开始
 
+**2026-12-02 · Conditional Continue 最终能力指标与七模型 Gap：** [五项指标组与实测汇总](results/conditional_continue_metrics_20261202/REPORT.zh.md)。固定45家族＋30同题配对独立诊断；CER-miss（GRPO 0.42%，API 21.48%/32.17%）、CRS/CSR、Late-G、SEU 分项、严格/兼容表均保留。180新增本地臂、120原臂复用，零训练。
+
 **2026-12-01 · POMDP 信念更新驱动的 Conditional Continue：** [完整构造与最新审计](personal-derivations/BELIEF_CONDITIONED_CONTINUE_20261201.zh.md)。物理清晰度场、目标/答案信念、同前缀条件决策梯度与 Physical-LCA 分离；4×2已部署基线与后续候选明确区分。
 
 **2026-12-01 · Gate8 与本地 Table A 已结算：** [完整报告](results/physical_route_gate8_table_a_20261201/REPORT.zh.md) · [严格表](results/physical_route_gate8_table_a_20261201/table_A.csv) · [坐标兼容诊断](results/physical_route_gate8_table_a_20261201/table_A_compat_sensitivity.csv)。45家族、5个本地权重840臂；102个坐标请求复放合法、29救回正确。Paired8物理 L/R 102/974（10.47%），非零35/336，固定82家族ΔC=−0.00635（95%CI[−0.1332,0.1363]）；第8步结束。

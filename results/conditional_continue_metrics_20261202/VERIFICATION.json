@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "scoring": {
+    "strict": {
+      "models": 7,
+      "families_each": 30,
+      "paired_family_records": 210,
+      "reused_open_arms": 120,
+      "new_open_arms": 180,
+      "primary_CER_unchanged": true
+    },
+    "compat": {
+      "models": 7,
+      "families_each": 30,
+      "paired_family_records": 210,
+      "reused_open_arms": 120,
+      "new_open_arms": 180,
+      "primary_CER_unchanged": true
+    }
+  },
+  "API_CSR_matches_prior": true,
+  "primary_unchanged": true,
+  "additional_calls_model_only": true,
+  "sources": {
+    "StandardGRPO_receipt.json": "528a7630e715cf01851c67e43a821c1ebffb0e58ee4e570aa6c9c7f8cfb2dadb",
+    "SFT4K_receipt.json": "d6945c216b219dc7436e3ecf464a5e9eca7a77d58fe0e292b92133db75aa32d3",
+    "Shadow_receipt.json": "18a46a292bc849cdc112edd50e76b225ed57791c6196a92056cf2767953ff15f",
+    "Paired8_receipt.json": "2f8183413cf7f5ed6a28da3905693a83f71459602222e631d03e9b09177e64fe",
+    "Qwen3-VL-4B-Instruct_receipt.json": "e8263edbe6d22aeedd4758edfdafe1326a0e5198ff9e362ae4ba59d79444e1a7",
+    "gap_strict.json": "725c7160cd0daa9b8e330b96833a8cd32341824b0ee70ee6a0b4d4e15237efd5",
+    "gap_compat.json": "63d349c55e64601e9ce90bbb8cf0ddc205fe4366a782fb265411d28d51ba96c8"
+  }
+}
