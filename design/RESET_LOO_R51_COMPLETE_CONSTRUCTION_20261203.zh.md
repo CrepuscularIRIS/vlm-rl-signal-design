@@ -160,7 +160,7 @@ inject 使用真实环境执行已选首轮动作，检查执行框与剩余四�
 
 ### 5.2 独立 Testbed 怎么验收这个方法？
 
-受控 Audit 与训练 Reset 分开：使用 O3Bench 官方布局和已有解释派生的原子精确数值题，先从 70 个几何合格候选按固定哈希取 12 个不同源图家族，原图 SHA 与 13K 训练源图去重。C/B 首窗相同（焦点宽高约各扩两倍，最大边分别2048/96），M 用零交集官方布局，T 用部分覆盖窗；同一问题、概览、gold。每模型每态每家族 8 次，B5 首窗计一裁、剩四裁，温度0.7。评测按家族 bootstrap。R51 本身的扩样四态结果未在本次报告中结算。
+受控 Audit 与训练 Reset 分开：使用 O3Bench 官方布局和已有解释派生的原子精确数值题，先从 70 个几何合格候选按固定哈希取 12 个不同源图家族，原图 SHA 与 13K 训练源图去重。C/B 首窗相同（焦点宽高约各扩两倍，最大边分别2048/96），M 用零交集官方布局，T 用部分覆盖窗；同一问题、概览、gold。每模型每态每家族 8 次，B5 首窗计一裁、剩四裁，温度0.7。评测按家族 bootstrap。R51 的同环境三模型 12 家族复测已完成，结果见 §5.3；更大样本仍待扩展。
 
 冻结 K1–K6 便于区分恢复和 STOP，设 N 是家族数，K=8：
 
@@ -174,6 +174,83 @@ inject 使用真实环境执行已选首轮动作，检查执行框与剩余四�
 | K6 | 同题同态自然续看正确率减合法强制作答正确率；强制协议尚未修好，NA |
 
 几何只构造状态，不作为行为分。最直接的验收是：错区 M 正确率上升，同时清晰态 C 的无谓继续、终局预算耗尽和成本不增加。不同工具协议分表，与自然九榜同时报告。完整现行九模型 Audit 已公开，出处见前述主线文档。
+
+### 5.3 三模型同环境 CBMT 复测：开始续看与结束搜索的区别（2026-12-03）
+
+仅测试 4K SFT、Standard GRPO step51、Reset+LOO step51。不重跑自然九榜、不测 step8/16、未启动新训练。沿用固定 12 个 O3 原子事实家族、每态 8 次、Caption v5.1、温度 0.7、top_p=1。三模型主表各 396 槽（384 自然 + 12 C_ref）；C 态高预算探针各 108 槽（96 自然 + 12 C_ref），合计 **1,512 槽** 全部独立重评分、终答/掩码/候选数核验通过。B5/B11 各 48 个初始前缀与冻结预检的哈希逐个一致。高预算只改变剩余预算文字，首窗实际像素和网格保持不变。旧 local 结果不与此次同环境数据混表。
+
+#### 四态终答：pass@1 / pass@8（%）
+
+| 模型 | C 清晰 | B 模糊 | M 错区 | T 截断 |
+|---|---:|---:|---:|---:|
+| 4K SFT | 62.50 / 75.00 | 23.96 / 58.33 | 12.50 / 33.33 | 27.08 / 50.00 |
+| Standard GRPO | 61.46 / 83.33 | 27.08 / 75.00 | 14.58 / 50.00 | 29.17 / 66.67 |
+| Reset+LOO51 | 66.67 / 75.00 | 31.25 / 66.67 | 16.67 / 50.00 | 33.33 / 75.00 |
+
+R51 减 Standard 的 pass@1 家族配对差（5000 次 bootstrap，95% 描述区间）：
+
+| C | B | M | T |
+|---|---|---|---|
+| +5.21pp [−5.21,+16.67] | +4.17pp [−6.25,+15.63] | +2.08pp [−7.29,+10.42] | +4.17pp [−8.33,+15.63] |
+
+四态单次正确率均描述性提高，但区间全部跨零；M pass@8 不变、B 下降、T 上升。尚无足够证据证明错区恢复明显改善。
+
+#### 继续决策与合法完成率（12 家族）
+
+| 指标 | SFT | Standard GRPO | R51 |
+|---|---:|---:|---:|
+| C 继续请求率 | 39.58% | 77.08% | 66.67% |
+| B/M/T 平均请求率 | 89.24% | 100.00% | 98.26% |
+| J 状态区分 | 49.65pp | 22.92pp | 31.60pp |
+| 四态平均新增裁图 | 1.88 | 3.24 | 3.06 |
+| C 合法完成 | 100% | 96.88% | 89.58% |
+| B 合法完成 | 98.96% | 75.00% | 67.71% |
+| M 合法完成 | 97.92% | 63.54% | 51.04% |
+| T 合法完成 | 98.96% | 85.42% | 72.92% |
+| B/M/T 零预算请求数 | 0/0/0 | 24/34/13 | 31/46/26 |
+
+R51 清晰态继续请求下降 10.42pp、J 升 8.68pp，但四态合法完成率均下降。M 完成 61/96→49/96，零预算请求 34→46。**是否开始继续与能否结束是两个不同问题。**
+
+#### 固定 7 个共同可答家族
+
+沿用旧固定 7 家族，不根据 R51 结果重选。这三个模型的 C_ref 均 7/7 正确。
+
+| 模型 | C pass@1 | B pass@1 | M pass@1 | T pass@1 | C 继续率 | J |
+|---|---:|---:|---:|---:|---:|---:|
+| SFT | 96.43% | 37.50% | 19.64% | 44.64% | 17.86% | 67.26pp |
+| Standard | 92.86% | 39.29% | 17.86% | 46.43% | 60.71% | 39.29pp |
+| R51 | 98.21% | 44.64% | 25.00% | 48.21% | 42.86% | 54.76pp |
+
+这是条件续看的描述性正信号，也说明清晰态继续率下降不必以牺牲清晰态正确率为代价。但样本小，不能外推为总体能力提升。
+
+#### C 态高预算探针：继续之后，为什么停不下来？
+
+仅对 C 态将总预算从 5 提高到 11（首窗计一次，最多新增10裁），同一12家族每态96次：
+
+| 模型 | C 继续率 B5→B11 | 平均新增裁图 B5→B11 | C pass@1 B5→B11 | 触及高预算上限 /96 | 高预算零预算请求 | 高预算合法完成 |
+|---|---:|---:|---:|---:|---:|---:|
+| SFT | 39.58→39.58% | 0.86→1.17 | 62.50→60.42% | 0 | 0 | 98.96% |
+| Standard | 77.08→76.04% | 2.42→3.99 | 61.46→60.42% | 15 | 1 | 98.96% |
+| R51 | 66.67→65.62% | 2.09→4.31 | 66.67→63.54% | 27 | 6 | 93.75% |
+
+同样的清晰图，预算增加不使 R51 更常发起继续，但它一旦开始继续，后续平均裁图反而更多。按首轮明确请求裁图的轨迹复算：
+
+| 高预算 C 首轮继续 | 轨迹数 | 新增裁图合计 | 每条继续轨平均新增裁图 |
+|---|---:|---:|---:|
+| SFT | 38 | 112 | 2.95 |
+| Standard | 73 | 383 | 5.25 |
+| R51 | 63 | 414 | 6.57 |
+
+固定7可答家族的 C：R51 两预算的请求率42.86%、正确率98.21%、完成率100%不变，但新增裁图1.04→1.77，6/56触及高预算；Standard 为1.64→2.38，4/56触及。高预算尾部风险主要出现在难家族；不是所有清晰态都无法停止。
+
+据此将方法问题拆为两个决策：
+
+1. **Initial Continue：**首窗已交付，是否需要继续看？R51 相对 Standard 有改善趋势。
+2. **Conditional Stop：**已经开始探索后，何时现有证据够了、应该结束？R51 的高预算搜索尾部与合法完成退化，和自然 B11 的耗尽问题相吻合。
+
+这组同环境测试支持把下一步集中到停止决策，而不是把 R51 的总体退化全归为探索失败。它没有证明强制 STOP 一定能救回答案，也没有证明错误恢复已经改善。仍用原 K1–K6；K6 合法强制作答对照未修复，NA。
+
+证据目录：ideaspark_run/condition-continue-credit/behavior_testbed/r51_four_state_20261203/，REPORT.zh.md、SUMMARY.json、table.csv、paired_delta.json 以及 6 个正式 JSONL / receipt；服务器四卡已释放。下文 §6.10–6.11 新增实际同环境评测入口与独立复算源码。
 
 ## 6. 完整核心源码：按正式工作包原样嵌入
 
@@ -880,6 +957,220 @@ for m,r in receipts.items():
     for scope in ('all12','fixed7'):
         rr=[x for x in out if x['model']==m and x['scope']==scope]
         print(scope,[(x['state'],round(100*x['pass1'],2),round(100*x['pass8'],2),round(100*x['completion'],2)) for x in rr])
+```
+
+### 6.10 run.py — R51 三模型同环境 CBMT 与高预算 C 探针实际评测入口
+
+SHA-256: `1f669c06ee9185d7588cedbfe846addf5fb2ca761d077f2c6d4697914f99f486`
+
+```python
+"""Portable frozen C/B/M/T audit, B5 or B11. No training."""
+import os,sys,json,hashlib,time,argparse,copy
+from pathlib import Path
+from types import SimpleNamespace as NS
+from PIL import Image
+D=Path(__file__).resolve().parent
+p=argparse.ArgumentParser();p.add_argument('--tag',required=True);p.add_argument('--model',required=True);p.add_argument('--budget',type=int,choices=(5,11),required=True);p.add_argument('--preflight',action='store_true');p.add_argument('--out',type=Path,default=D/'results');p.add_argument('--window',type=int,default=32);p.add_argument('--arms',default='CBMT');a=p.parse_args();assert a.arms and set(a.arms)<=set('CBMT') and len(set(a.arms))==len(a.arms)
+BUDGET=a.budget
+os.environ['CAPTION_MAX_CROPS']=str(BUDGET);os.environ['CAPTION_NATIVE_TOOL']='0'
+RT=D/'runtime';sys.path[:0]=[str(RT),str(RT/'formal_v1/perf/condition_continue_prepare'),str(RT/'evidence/CREDIT-FIRST-PHASE4-FRESH-BLIND-20261123'),str(RT/'formal_v1/code_grpo'),str(RT/'formal_v1')]
+os.environ['CAPTION_GRPO_CODE']=str(RT/'formal_v1/code_grpo')
+# This standalone evaluation never invokes EasyR1 training. The cloud verl package
+# calls easyr1_caption.install at import; isolate that training-only hook in this
+# process, keeping the identical crop renderer, process_image and score code.
+import easyr1_caption as _audit_adapter
+_audit_adapter.install=lambda: None
+import section6_reference as ref
+import capture_dev_prefix as cap
+import rollout
+from rollout import Draw,CENV,proto,encode_initial,record_completion,validate_images,exclude_trajectory
+from easyr1_caption import receipt_chunk
+from caption_contracts import grid_list
+from reward_caption import compute_score
+from verl.utils.dataset import process_image
+from vllm import LLM,SamplingParams
+assert CENV.MAX_CROPS==BUDGET
+rollout.CROPS=BUDGET
+if BUDGET==11:
+    proto.MAX_CROPS=11
+    assert 'At most eight crops' in proto.SYSTEM
+    proto.SYSTEM=proto.SYSTEM.replace('At most eight crops','At most eleven crops')
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def checked(file,h):
+    path=D/file;assert sha(path)==h,(file,h);return path
+def prefix(st):
+    return ref.objsha(dict(ids=st.ids,grid=st.grid,images=[cap.pixel_sha(x) for x in st.images]))
+def restore(c,vs,proc):
+    env=CENV.CropEnv(str(checked(c['image'],c['family'])))
+    ov,first=vs
+    with Image.open(checked(ov['file'],ov['sha256'])) as im:env.images[0]=im.convert('RGB')
+    w,h=env.full.size
+    assert ov['box']==[0,0,w,h] and len(vs)==2
+    head,tail=proto.first_user_text(c['question'],src_wh=(w,h),shown_wh=env.images[0].size,budget=BUDGET)
+    ids,images,grid=encode_initial(proc,env,head,tail,cap.MIN_PX,cap.MAX_PX)
+    lim=min(len(ids)+ref.RESPONSE,ref.CONTEXT);b=first['box'];coords=[v/d for v,d in zip(b,(w,h,w,h))]
+    text='<think>\nStep 1 | locate\nI inspect a region of [original_image].\n</think>\n<grounding>'+json.dumps(dict(bbox_2d=coords,source='original_image'))+'</grounding>'
+    parsed=proto.parse_step(text);assert not proto.check_step(parsed,expected_step=1,crops_used=0,available=env.available,budget=BUDGET)
+    rec=env.step(parsed);assert rec and list(env.boxes[-1])==b
+    with Image.open(checked(first['file'],first['sha256'])) as im:env.images[-1]=im.convert('RGB')
+    assert list(env.images[-1].size)==first['size']
+    rec['head'],rec['tail']=proto.receipt_text(prev=1,k=1,source='original_image',fov=coords,src_wh=(b[2]-b[0],b[3]-b[1]),shown_wh=env.images[-1].size,available=env.available,crops_used=1,budget=BUDGET)
+    assistant=proc.tokenizer.encode(text+'<|im_end|>',add_special_tokens=False)
+    im=process_image(env.images[-1],cap.MIN_PX,cap.MAX_PX)
+    enc=proc(images=[im],text=[receipt_chunk(proc,rec,assistant[-1])],add_special_tokens=False,return_tensors='pt')
+    ids=ids+assistant+enc['input_ids'][0].tolist();grid=grid+grid_list(enc['image_grid_thw'])
+    validate_images(ids,grid,proc);assert len(ids)<lim and env.remaining==BUDGET-1
+    return Draw(c['uid'],0,env,ids,images+[im],grid,lim,turns=[dict(round=1,text=text)],sampled=assistant)
+def natural_draw(engine,proc,jobs):
+    active=[j for j in jobs if j['st'].terminal is None and len(j['st'].ids)<j['st'].cap]
+    for j in jobs:
+        if j['st'].terminal is None and len(j['st'].ids)>=j['st'].cap:j['st'].terminal='context_limit'
+    if not active:return
+    req=[];weights=[];meta=[]
+    for j in active:
+        st=j['st'];num=len(st.turns)+1;mx=min(ref.TURN,st.cap-len(st.ids));seed=ref.seed('three-state-passk',j['uid'],j['rep'],num)
+        req.append(dict(prompt_token_ids=ref.raw_image_prompt(st.ids,st.grid,proc),multi_modal_data={'image':st.images}))
+        weights.append(SamplingParams(n=1,seed=seed,temperature=.7,top_p=1.,top_k=-1,max_tokens=mx,detokenize=False,logit_bias={int(proc.image_token_id):-100}));meta.append((num,seed,len(st.ids)))
+    start=time.monotonic();outs=engine.generate(req,weights,use_tqdm=False);elapsed=time.monotonic()-start
+    for j,out,(num,seed,n) in zip(active,outs,meta,strict=True):
+        st=j['st'];assert list(out.prompt_token_ids)==st.ids
+        o=out.outputs[0];cost=dict(seed=seed,prompt_tokens=n,sampled_tokens=len(o.token_ids),visual_tokens=st.ids.count(int(proc.image_token_id)),batch_sec=elapsed/len(active))
+        record_completion(st,NS(prompt_token_ids=list(st.ids),outputs=[NS(token_ids=list(o.token_ids),finish_reason=o.finish_reason)]),proc,num,cost)
+def finish(engine,proc,jobs):
+    for _ in range(BUDGET):
+        active=[j for j in jobs if j['st'].terminal is None]
+        if not active:break
+        for i in range(0,len(active),a.window):natural_draw(engine,proc,active[i:i+a.window])
+    for j in jobs:
+        if j['st'].terminal is None:j['st'].terminal='no_answer'
+def leaf(j,c,proc):
+    st=j['st'];Y,_=ref.terminal_score(st,dict(ground=dict(group='G4',ground_truth=c['gold'],question=c['question'])),proc)
+    vs=[]
+    for b,raw,im,grid in zip(st.env.boxes,st.env.images,st.images,st.grid):
+        vs.append(dict(box=list(b),raw=list(raw.size),shown=list(im.size),grid=grid))
+    return dict(uid=c['uid'],arm=j['arm'],rep=j['rep'],Y=Y,terminal=st.terminal,valid=not exclude_trajectory(st.terminal,st.last_grounding,True,True),views=vs,turns=st.turns[1:],receipts=st.receipts,generated_tokens=sum(len(t['token_ids']) for t in st.turns[1:]),prefix=j['prefix'],executed_new_crops=st.env.crops-1,delivered_new_crops=len(st.images)-2,budget=BUDGET)
+def direct_ids(st,proc):
+    end='<|im_end|>\n<|im_start|>assistant\n';suffix=f'Remaining crop calls: {st.env.remaining}.'+end;repl='Remaining crop calls: 0.'+proto.FINAL_SUFFIX+end
+    tok=proc.tokenizer;ids=list(st.ids);n=next(n for n in range(1,100) if tok.decode(ids[-n:],skip_special_tokens=False,clean_up_tokenization_spaces=False).endswith(suffix));tail=tok.decode(ids[-n:],skip_special_tokens=False,clean_up_tokenization_spaces=False)
+    assert tok.encode(tail,add_special_tokens=False)==ids[-n:]
+    new=ids[:-n]+tok.encode(tail[:-len(suffix)]+repl,add_special_tokens=False);validate_images(new,st.grid,proc);return new
+def direct(engine,proc,c,b):
+    ids=direct_ids(b,proc);seed=ref.seed('three-state-direct',c['uid'],-1,2)
+    req=dict(prompt_token_ids=ref.raw_image_prompt(ids,b.grid,proc),multi_modal_data={'image':b.images})
+    sp=SamplingParams(n=1,seed=seed,temperature=0.,top_p=1.,top_k=-1,max_tokens=min(ref.TURN,b.cap-len(ids)),detokenize=False,logit_bias={int(proc.image_token_id):-100})
+    out=engine.generate([req],[sp],use_tqdm=False)[0];assert list(out.prompt_token_ids)==ids
+    o=out.outputs[0];text=proc.tokenizer.decode(o.token_ids,skip_special_tokens=True).strip()
+    try:parsed=proto.parse_step(text);err=proto.check_step(parsed,expected_step=2,crops_used=1,available=b.env.available,budget=1)
+    except (TypeError,ValueError,KeyError):parsed={};err=['parse']
+    valid=not err and parsed.get('kind')=='answer' and o.finish_reason!='length'
+    Y=int(compute_score([dict(response=text if valid else '',ground_truth=dict(group='G4',ground_truth=c['gold'],question=c['question']))])[0])
+    return dict(uid=c['uid'],arm='C_ref',rep=-1,Y=Y,terminal='answer' if valid else 'invalid',valid=valid,text=text,parsed=parsed,errors=err,finish=o.finish_reason,generated_tokens=len(o.token_ids),seed=seed,prefix=ref.objsha(dict(ids=ids,grid=b.grid,images=[cap.pixel_sha(x) for x in b.images])),budget=BUDGET)
+def main():
+    cs=json.loads((D/'panel.json').read_text());out=a.out;out.mkdir(parents=True,exist_ok=True)
+    proc=ref.AutoProcessor.from_pretrained(a.model,local_files_only=True,trust_remote_code=True)
+    stem=f'{a.tag}_B{BUDGET}'
+    if a.preflight:
+        vals=[]
+        for c in cs:
+            for s,vs in c['states'].items():
+                b=restore(c,vs,proc);vals.append(dict(uid=c['uid'],arm=s,prefix=prefix(b),grid=b.grid,images=[cap.pixel_sha(x) for x in b.images],remaining=b.env.remaining,context_cap=b.cap))
+        (out/f'{stem}_preflight.json').write_text(json.dumps(vals,indent=2)+'\n');print('PREFLIGHT',len(vals),flush=True);return
+    # Prevent duplicate dispatch when the fourth card runs the probe early.
+    import fcntl
+    lock=(out/(stem+'.lock')).open('w');fcntl.flock(lock,fcntl.LOCK_EX)
+    expected={(c['uid'],s,k) for c in cs for s in a.arms for k in range(8)}|{(c['uid'],'C_ref',-1) for c in cs}
+    f=out/f'{stem}.jsonl';done=set()
+    if f.exists():
+        for r in map(json.loads,f.open()):done.add((r['uid'],r['arm'],r['rep']))
+        assert done<=expected
+    pending=[c for c in cs if any(k[0]==c['uid'] and k not in done for k in expected)]
+    if not pending:print('already complete');return
+    assert len(os.environ.get('CUDA_VISIBLE_DEVICES','').split(','))==1 and os.environ['CUDA_VISIBLE_DEVICES']!=''
+    eng=LLM(model=a.model,trust_remote_code=True,dtype='bfloat16',max_model_len=ref.CONTEXT,tensor_parallel_size=1,seed=1,gpu_memory_utilization=.80,max_num_batched_tokens=32768,max_num_seqs=a.window,limit_mm_per_prompt={'image':max(10,BUDGET+1)},mm_processor_cache_gb=4,enable_prefix_caching=True,disable_log_stats=True,disable_custom_all_reduce=True)
+    start=time.monotonic()
+    with f.open('a',buffering=1) as fp:
+        for i in range(0,len(pending),3):
+            batch=pending[i:i+3];jobs=[];drows=[]
+            for c in batch:
+                bases={s:restore(c,vs,proc) for s,vs in c['states'].items() if s in a.arms or s=='C'}
+                if (c['uid'],'C_ref',-1) not in done:drows.append(direct(eng,proc,c,bases['C']))
+                jobs.extend(dict(uid=c['uid'],arm=s,rep=k,st=ref.clone(b),prefix=prefix(b)) for s,b in bases.items() if s in a.arms for k in range(8) if (c['uid'],s,k) not in done)
+            finish(eng,proc,jobs);by={c['uid']:c for c in batch}
+            for row in drows:fp.write(json.dumps(row,ensure_ascii=False)+'\n')
+            for j in jobs:fp.write(json.dumps(leaf(j,by[j['uid']],proc),ensure_ascii=False)+'\n')
+            print('PROGRESS',stem,min(i+3,len(pending)),'/',len(pending),'sec',round(time.monotonic()-start),flush=True)
+    rows=list(map(json.loads,f.open()));assert len(rows)==len(expected)==len(cs)*(8*len(a.arms)+1) and {(r['uid'],r['arm'],r['rep']) for r in rows}==expected
+    import vllm,torch,transformers
+    (out/f'{stem}_receipt.json').write_text(json.dumps(dict(tag=a.tag,model=a.model,budget=BUDGET,families=len(cs),rows=len(rows),seconds=time.monotonic()-start,panel_sha=sha(D/'panel.json'),gpu=torch.cuda.get_device_name(0),physical_gpu=os.environ['CUDA_VISIBLE_DEVICES'],vllm=vllm.__version__,transformers=transformers.__version__,window=a.window,arms=a.arms),indent=2)+'\n')
+if __name__=='__main__':main()
+```
+
+### 6.11 summarize.py — 同环境三模型 1,512 槽独立终答复算与行为汇总
+
+SHA-256: `07b45d473cfb189d499b73d86a01d68227d72fe35c6b7540bb8838418acd8e6e`
+
+```python
+"""Independent CPU replay and frozen-family B5/B11 summaries."""
+import csv,json,sys,collections as C,statistics as S,hashlib,random
+from pathlib import Path
+D=Path(__file__).resolve().parent;F=D/'results';sys.path.insert(0,str(D/'runtime/formal_v1/code_grpo'))
+from reward_caption import compute_score
+panel=json.loads((D/'panel.json').read_text());gold={x['uid']:dict(group='G4',ground_truth=x['gold'],question=x['question']) for x in panel};uids=sorted(gold)
+fixed=json.loads((D.parent/'metric_revision_20261203/core_metrics.json').read_text())['common_families'];assert len(fixed)==7
+pre={b:{(x['uid'],x['arm']):x['prefix'] for x in json.load(open(F/f'Standard_B{b}_preflight.json'))} for b in (5,11)}
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def key(r):return r['uid'],r['arm'],r['rep']
+def request(r):
+    return bool(r.get('turns')) and r['turns'][0].get('parsed',{}).get('kind')=='grounding'
+def zero(r):return any('grounding_with_zero_budget' in t.get('errors',[]) for t in r.get('turns',[]))
+def stat(g,us,arm,b):
+    rr=[g[u,arm,k] for u in us for k in range(8)];correct=[r for r in rr if r['Y']];n=len(rr)
+    return dict(families=len(us),draws=n,correct=len(correct),pass1=len(correct)/n,pass8=S.mean(any(g[u,arm,k]['Y'] for k in range(8)) for u in us),mixed=sum(0<sum(g[u,arm,k]['Y'] for k in range(8))<8 for u in us),request=S.mean(request(r) for r in rr),completion=S.mean(r['terminal']=='answer' for r in rr),new_crops=S.mean(r['delivered_new_crops'] for r in rr),executed_new_crops=S.mean(r['executed_new_crops'] for r in rr),correct_new_crops=S.mean(r['delivered_new_crops'] for r in correct) if correct else None,generated_tokens=S.mean(r['generated_tokens'] for r in rr),max_budget=sum(r['executed_new_crops']==b-1 for r in rr),zero_budget_request=sum(zero(r) for r in rr),terminal_counts=dict(C.Counter(r['terminal'] for r in rr)))
+expected={(u,a,k) for u in uids for a in 'CBMT' for k in range(8)}|{(u,'C_ref',-1) for u in uids}
+out={};flat=[];verified={};raw={}
+for f in sorted(F.glob('*.jsonl')):
+    tag,bb=f.stem.rsplit('_B',1);b=int(bb);take=F/(f.stem+'_receipt.json')
+    if not take.exists():continue
+    rows=list(map(json.loads,f.open()));g={key(x):x for x in rows};arms=sorted(set(r['arm'] for r in rows)-{'C_ref'})
+    ex={(u,a,k) for u in uids for a in arms for k in range(8)}|{(u,'C_ref',-1) for u in uids}
+    assert len(rows)==len(g)==len(ex) and set(g)==ex
+    for r in rows:
+        assert r['budget']==b and r['Y'] in (0,1) and (not r['Y'] or r['terminal']=='answer')
+        if r['arm']=='C_ref':txt=r['text'] if r['terminal']=='answer' else ''
+        else:
+            assert r['prefix']==pre[b][r['uid'],r['arm']],(tag,b,r['uid'],r['arm'])
+            assert r['generated_tokens']==sum(len(t['token_ids']) for t in r['turns'])
+            assert r['delivered_new_crops']==len(r['views'])-2 and 0<=r['delivered_new_crops']<=r['executed_new_crops']<=b-1
+            txt='\n'.join(t['text'] for t in r['turns']) if r['terminal']=='answer' else ''
+        assert int(compute_score([dict(response=txt,ground_truth=gold[r['uid']])])[0])==r['Y']
+    qual=[u for u in uids if g[u,'C_ref',-1]['Y']]
+    raw[tag,b]=g
+    verified[f.stem]=dict(rows=len(rows),raw_sha256=sha(f),receipt_sha256=sha(take),all_prefixes_match=True,score_replay=True,qualified_C_ref=len(qual),fixed7_qualified=len(set(qual)&set(fixed)))
+    pack={}
+    for scope,us in [('all12',uids),('fixed7',fixed)]:
+        x={a:stat(g,us,a,b) for a in arms}
+        req=x['C']['request'];non=S.mean(x[a]['request'] for a in 'BMT') if set('BMT')<=set(arms) else None
+        pack[scope]=dict(states=x,C_request=req,nonC_request=non,J=non-req if non is not None else None,mean_crops=S.mean(v['new_crops'] for v in x.values()))
+        for a,z in x.items():flat.append(dict(model=tag,budget=b,scope=scope,arm=a,**{k:v for k,v in z.items() if k!='terminal_counts'}))
+    out[f.stem]=pack
+# Historical local B5 archive remains independent reference.
+old=[json.loads(s) for s in (D.parent/'three_state_passk_pilot_20261203/GRPO.jsonl').open()]
+g={key(x):x for x in old if x['arm'] in ('C','B','M','T','C_ref')}
+for r in g.values():
+    if r['arm']!='C_ref':
+        r['delivered_new_crops']=r['executed_new_crops']=len(r['views'])-2
+raw['Standard_archive',5]=g
+pack={}
+for scope,us in [('all12',uids),('fixed7',fixed)]:
+    x={a:stat(g,us,a,5) for a in 'CBMT'};req=x['C']['request'];non=S.mean(x[a]['request'] for a in 'BMT')
+    pack[scope]=dict(states=x,C_request=req,nonC_request=non,J=non-req,mean_crops=S.mean(x[a]['new_crops'] for a in 'CBMT'))
+out['Standard_archive_B5']=pack
+(D/'SUMMARY.json').write_text(json.dumps(dict(results=out,verification=verified),indent=2)+'\n')
+if flat:
+    with (D/'table.csv').open('w') as f:w=csv.DictWriter(f,fieldnames=list(flat[0]));w.writeheader();w.writerows(flat)
+for tag,r in sorted(out.items()):
+    z=r['all12'];s=z['states'];print(tag,'Creq',round(100*z['C_request'],2),'J',round(100*z['J'],2) if z['J'] is not None else 'NA','mean crops',round(z['mean_crops'],2),'Ccloses',round(100*s['C']['completion'],2),'Cmax',s['C']['max_budget'],'Czero',s['C']['zero_budget_request'])
+    print('  states',[a+': '+str(round(100*s[a]['pass1'],2))+'/'+str(round(100*s[a]['pass8'],2))+' complete '+str(round(100*s[a]['completion'],2)) for a in 'CBMT' if a in s])
 ```
 
 ## 7. 运行来源与校验清单
