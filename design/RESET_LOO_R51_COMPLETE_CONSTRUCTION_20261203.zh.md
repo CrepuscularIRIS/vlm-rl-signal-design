@@ -1,4 +1,4 @@
-# Reset+LOO R51：完整构造、公式、正式代码与实验结果
+# Reset+GRPO R51：完整构造、公式、正式代码与实验结果
 
 2026-12-03 · 单文件复现说明
 
@@ -50,7 +50,7 @@ b_{-i}(h)=\frac1{n-1}\sum_{j\ne i}Y_j.
 Y_i-b_{-i}(h)=\frac{n}{n-1}(Y_i-\widehat V(h)).
 ```
 
-**正式 R51 实际用的是 stock GRPO 而不是显式 LOO 张量。** “Reset+LOO”是同状态价值基线的研究解释。具体优势：
+**正式 R51 实际用的是标准 GRPO（algorithm.adv_estimator=grpo），而不是显式 LOO。** 本实验统一命名为 Reset+GRPO（共享 Reset 起点的标准 GRPO）。LOO 只作为公式对照，不参与本轮优势计算。具体优势：
 
 ```math
 A_i=\frac{Y_i-\widehat V(h)}{s_h+10^{-6}},
@@ -138,7 +138,7 @@ inject 使用真实环境执行已选首轮动作，检查执行框与剩余四�
 
 8,296 题完整配对，所有未完成题保留正式零分。
 
-| 榜单 | Standard GRPO | Reset+LOO | 净正确题 |
+| 榜单 | Standard GRPO | Reset+GRPO | 净正确题 |
 |---|---:|---:|---:|
 | VP-Hard | 43.40% | 40.57% | −3 |
 | V* | 94.24% | 94.24% | 0 |
@@ -177,7 +177,7 @@ inject 使用真实环境执行已选首轮动作，检查执行框与剩余四�
 
 ### 5.3 三模型同环境 CBMT 复测：开始续看与结束搜索的区别（2026-12-03）
 
-仅测试 4K SFT、Standard GRPO step51、Reset+LOO step51。不重跑自然九榜、不测 step8/16、未启动新训练。沿用固定 12 个 O3 原子事实家族、每态 8 次、Caption v5.1、温度 0.7、top_p=1。三模型主表各 396 槽（384 自然 + 12 C_ref）；C 态高预算探针各 108 槽（96 自然 + 12 C_ref），合计 **1,512 槽** 全部独立重评分、终答/掩码/候选数核验通过。B5/B11 各 48 个初始前缀与冻结预检的哈希逐个一致。高预算只改变剩余预算文字，首窗实际像素和网格保持不变。旧 local 结果不与此次同环境数据混表。
+仅测试 4K SFT、Standard GRPO step51、Reset+GRPO step51。不重跑自然九榜、不测 step8/16、未启动新训练。沿用固定 12 个 O3 原子事实家族、每态 8 次、Caption v5.1、温度 0.7、top_p=1。三模型主表各 396 槽（384 自然 + 12 C_ref）；C 态高预算探针各 108 槽（96 自然 + 12 C_ref），合计 **1,512 槽** 全部独立重评分、终答/掩码/候选数核验通过。B5/B11 各 48 个初始前缀与冻结预检的哈希逐个一致。高预算只改变剩余预算文字，首窗实际像素和网格保持不变。旧 local 结果不与此次同环境数据混表。
 
 #### 四态终答：pass@1 / pass@8（%）
 
@@ -185,7 +185,7 @@ inject 使用真实环境执行已选首轮动作，检查执行框与剩余四�
 |---|---:|---:|---:|---:|
 | 4K SFT | 62.50 / 75.00 | 23.96 / 58.33 | 12.50 / 33.33 | 27.08 / 50.00 |
 | Standard GRPO | 61.46 / 83.33 | 27.08 / 75.00 | 14.58 / 50.00 | 29.17 / 66.67 |
-| Reset+LOO51 | 66.67 / 75.00 | 31.25 / 66.67 | 16.67 / 50.00 | 33.33 / 75.00 |
+| Reset+GRPO51 | 66.67 / 75.00 | 31.25 / 66.67 | 16.67 / 50.00 | 33.33 / 75.00 |
 
 R51 减 Standard 的 pass@1 家族配对差（5000 次 bootstrap，95% 描述区间）：
 
@@ -746,7 +746,7 @@ for k,v in summary['by_benchmark'].items():print(k,v['baseline']['n'],v['baselin
 
 ### 6.7 stock GRPO 核心（设计仓库原已归档版本）
 
-来源：设计仓库 code/data/easyr1_runtime/core_algos.py（原 Apache-2.0 文件；HuggingFace Team / Bytedance）。该摘录说明实际包装器调用的标准计算逻辑；未逐字核验云端第三方包本体。
+来源：设计仓库 code/data/easyr1_runtime/core_algos.py（原 Apache-2.0 文件；HuggingFace Team / Bytedance）。该摘录说明实际包装器调用的标准计算逻辑；已重新核对服务器 /root/EasyR1/verl/trainer/core_algos.py 第 195–217 行，组内含自身均值、样本标准差及 response mask 计算与下列核心逻辑一致。
 
 ```python
 @register_adv_estimator(AdvantageEstimator.GRPO)
