@@ -33,7 +33,7 @@ n=8，temperature=.7，top_p=1，B5；重复采样按家族归组，不把96条�
 
 **归档的旧指标：**L/R/other、联合行为pass、状态动作响应、CRS/CSR、言行几何一致、到达证据、CER及其衍生、FRR/κ、Strict-CAS/CAS、NPR/Late-G、RL/GR/SI/SRR。原因是同一目的可能由多种形状实现，参考布局不是最小充分证据；这些几何代理不能定义能力。CCD由K2替代。SEU/信念更新属下一阶段。旧报告中“局部细化退化”“特定回退能力提升”和“CER-miss证明找不到证据”的主张撤回。
 
-## 3. 四模型实测（每格 pass@1 / pass@8，百分比）
+## 3. 初始四模型实测（每格 pass@1 / pass@8，百分比）
 
 全12家族，每态每模型96条。
 
@@ -66,7 +66,12 @@ n=8，temperature=.7，top_p=1，B5；重复采样按家族归组，不把96条�
 
 原始核验：本地2模型各684槽（包含直接作答控制），API2模型各396槽（含C_ref）；792/792 API槽全部完成，服务429缺测按原槽续测而非重抽，11个已执行图像前缀原样复放。K6尚不可算；本地GRPO在零预算模糊/概览对照的合法完成率极低，不能把它当纯猜测地板。
 
-## 4. 复算与边界
+## 4. 追加实测与自然九榜
+- [九模型同面板结果](EXTRA_MODELS.zh.md) · [扩展 CSV](table_core_extended.csv) · [追加核验](EXTRA_VERIFICATION.json)：追加原生 Qwen JSON、Shadow51、Paired8、Natwin18、StratifiedS1 step8；另保留 Qwen 原生 Caption 接口失败的诊断，**不将它作为模型视觉能力零分**。六个额外模型-接口条件合计2376槽，均完成。
+- [Table B 自然九榜](table_natural.csv) · [逐榜表](table_natural_by_benchmark.csv)：VisualProbe-Hard、V*、TreeBench、O3Bench、HRBench-4K/8K、MME-Lite、MMMU-Pro、WorldBench，完整每预算8296题。它与12家族派生 O3 原子诊断不是同一个 benchmark。对于未完成预算，正式 macro 与 MCY 留空；逐榜文件仅作已有各榜回执账本。
+- 扩展 CSV 的 fixed7 指原始4模型共同可答的固定家族；own_C_ref 是各模型自己的资格分母，不用于不同家族间直接排名。
+
+## 5. 复算与边界
 
 - [聚合 CSV](table_core.csv)：全12、公共7、每个模型的协议标识、四状态终答和直接可观察过程读数。
 - [纯CPU指标实现](core_metrics.py) 与 [合成测试](test_core_metrics.py)：不依赖参考框/几何，不含私有轨迹、题目、答案、图片、权重或机器路径。真实回执在项目内部已独立核对；公开聚合不能用于声称重新检查了图像。

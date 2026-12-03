@@ -1,0 +1,91 @@
+{
+  "panel_sha256": "bc872eba2911a46fca4ccd224a29aea111fb3f77f2ab550951971da6d68decb1",
+  "panel_identical": true,
+  "models": {
+    "Qwen3-VL-4B-Instruct": {
+      "raw_sha256": "ca55fbf9eb9e908b91dcf3cf557cb167aa19332edd2a99d1f765d8fb293366ff",
+      "receipt_sha256": "89207351f58acf013f6b7a4952388a3d43fcd09a30d5bd0447ef2464d8b87188",
+      "rows": 396,
+      "correct": 0,
+      "C_ref_qualified": 0,
+      "fixed7_C_ref_qualified": 0,
+      "wall_s": 191.432721338002,
+      "score_replay": true,
+      "terminal_counts": {
+        "invalid": 322,
+        "length": 74
+      }
+    },
+    "Shadow51": {
+      "raw_sha256": "be8766539a1c0acc9e35717481e133515f59d87712f1bbc006d5f4d852d60489",
+      "receipt_sha256": "a7ecb4f4e4a26e6689c4623fab6ffc3b9909e12a3961efdfc0a04b99592de820",
+      "rows": 396,
+      "correct": 163,
+      "C_ref_qualified": 8,
+      "fixed7_C_ref_qualified": 7,
+      "wall_s": 506.3275507070066,
+      "score_replay": true,
+      "terminal_counts": {
+        "answer": 392,
+        "invalid": 4
+      }
+    },
+    "Paired8": {
+      "raw_sha256": "b1eb725c998d7c7d3e95bd2df4f00539fa722d9530a7dd74f3805944005f8a91",
+      "receipt_sha256": "0f4c73ebf94c394f3f6a334f3786c3eb880dd8f85a6e2b5662d720bce9035138",
+      "rows": 396,
+      "correct": 147,
+      "C_ref_qualified": 8,
+      "fixed7_C_ref_qualified": 7,
+      "wall_s": 262.43519289500546,
+      "score_replay": true,
+      "terminal_counts": {
+        "answer": 395,
+        "invalid": 1
+      }
+    },
+    "Natwin18": {
+      "raw_sha256": "b6421d880d0400f203419a555c42ee920d0b507a8aaef74245e969c446de03ba",
+      "receipt_sha256": "61aa1ab44cf55bac1eb3c0c986891dbfd132f26723d2828167308001fc354fb1",
+      "rows": 396,
+      "correct": 126,
+      "C_ref_qualified": 7,
+      "fixed7_C_ref_qualified": 7,
+      "wall_s": 337.7155519930093,
+      "score_replay": true,
+      "terminal_counts": {
+        "answer": 388,
+        "invalid": 8
+      }
+    },
+    "StratifiedS1_8": {
+      "raw_sha256": "367cbdd1ab4808824d1b78b8c953d634fec72bd6e40c324ba9194e3da7615654",
+      "receipt_sha256": "2633412b920469aff89de91f946f4cd2619a3f3f7232572f776406144eab440a",
+      "rows": 396,
+      "correct": 155,
+      "C_ref_qualified": 7,
+      "fixed7_C_ref_qualified": 7,
+      "wall_s": 278.7609073700005,
+      "score_replay": true,
+      "terminal_counts": {
+        "answer": 394,
+        "invalid": 1,
+        "length": 1
+      }
+    },
+    "Qwen3-VL-4B-Instruct_JSON": {
+      "raw_sha256": "f13f75be020faeb59c0997afa97ac31bcb983714dc2c34b4146a8be401a5672a",
+      "receipt_sha256": "9e9d6db53b6034454a48a3ff318f1ef505d74195b1d5ca5f5077af094f6a7a21",
+      "rows": 396,
+      "correct": 80,
+      "C_ref_qualified": 7,
+      "fixed7_C_ref_qualified": 6,
+      "wall_s": 109.93987002500216,
+      "score_replay": true,
+      "terminal_counts": {
+        "answer": 394,
+        "invalid": 2
+      }
+    }
+  }
+}

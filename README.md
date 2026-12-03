@@ -1,6 +1,6 @@
 # VLM 多轮裁图 RL：学习信号设计
 
-**2026-12-03 · Conditional Continue 核心行为 Audit（现行）：** [构造、指标与四模型实测](results/core_behavior_testbed_20261203/REPORT.zh.md) · [聚合表](results/core_behavior_testbed_20261203/table_core.csv)。O3官方布局原子事实，12同题C/B/M/T家族，n=8；只保留终答、继续请求、完成、成本；不同接口分报。旧几何代理从主指标撤回。
+**2026-12-03 · Conditional Continue 核心行为 Audit（现行）：** [构造、指标与初始四模型实测](results/core_behavior_testbed_20261203/REPORT.zh.md) · [九模型扩展表](results/core_behavior_testbed_20261203/EXTRA_MODELS.zh.md) · [自然九榜](results/core_behavior_testbed_20261203/table_natural.csv)。O3官方布局原子事实，12同题C/B/M/T家族，n=8；只保留终答、继续请求、完成、成本；不同接口分报。旧几何代理从主指标撤回。
 
 **2026-12-02 · 历史代理指标（已停用为能力主表）：** [旧记录](results/conditional_continue_metrics_20261202/REPORT.zh.md)。原数据保留；当前定义与结论以下一日核心 Audit 为准。
 
