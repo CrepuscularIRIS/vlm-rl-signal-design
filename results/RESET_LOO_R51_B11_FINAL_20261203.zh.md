@@ -1,12 +1,12 @@
-# Reset+LOO R51：全量 B11 结果与 STOP 瓶颈（2026-12-03）
+# Reset+GRPO R51：全量 B11 结果与 STOP 瓶颈（2026-12-03）
 
-**核心发现：Reset+LOO 已经完成了 51 步训练，但模型还没有学会什么时候该停止。** 全量自然 B11 总分下降；同时出现大量裁够 11 刀后仍继续请求裁图、最终未交卷的轨迹。两模型都走到作答结束的题上，R51 有小幅净改善。下一步需要将“找证据”和“证据够了就作答”分开检验。
+**核心发现：Reset+GRPO 已经完成了 51 步训练，但模型还没有学会什么时候该停止。** 全量自然 B11 总分下降；同时出现大量裁够 11 刀后仍继续请求裁图、最终未交卷的轨迹。两模型都走到作答结束的题上，R51 有小幅净改善。下一步需要将“找证据”和“证据够了就作答”分开检验。
 
 ## 1. 九榜全量配对结果
 
-标准 SFT+GRPO step51 与 Reset+LOO R51（`cc_directR51_20261202T181445Z`），相同 8,296 个 UID，B11，温度 0.7，固定 seed 和评测题单。下表从本地标准轨迹账本及云端已完成的全部新轨迹终答回执重新配对复算；不删除未完成题、不修改官方严格评分。
+标准 SFT+GRPO step51 与 Reset+GRPO R51（`cc_directR51_20261202T181445Z`），相同 8,296 个 UID，B11，温度 0.7，固定 seed 和评测题单。下表从本地标准轨迹账本及云端已完成的全部新轨迹终答回执重新配对复算；不删除未完成题、不修改官方严格评分。
 
-| 榜单 | N | 标准正确题 | R51 正确题 | Standard SFT+GRPO | Reset+LOO | 净正确题 |
+| 榜单 | N | 标准正确题 | R51 正确题 | Standard SFT+GRPO | Reset+GRPO | 净正确题 |
 |---|---:|---:|---:|---:|---:|---:|
 | VP-Hard | 106 | 46 | 43 | 43.40% | 40.57% | −3 |
 | V* | 191 | 180 | 180 | 94.24% | 94.24% | 0 |
@@ -85,6 +85,6 @@ Reset 将同一首裁历史固定后采八条后缀，改变的是观察状态�
 - 本地原始目录：`ideaspark_run/condition-continue-credit/r51_failure_audit_20261203/`；新增 `final_B11_minimal_rows.jsonl`、`final_B11_recompute.py`、`final_B11_summary.json`。源快照和此前审计不被覆盖。
 - R51 完整训练回执：`ideaspark_run/condition-continue-credit/direct_reset_preflight_20261202/r51/FINAL_ACCEPTANCE.json`。
 
-[Reset-LOO 理论与九模型 Core Audit](../design/RESET_LOO_AND_CORE_AUDIT_20261203.zh.md) · [冻结 Core Audit 及指标合同](core_behavior_testbed_20261203/REPORT.zh.md)
+[Reset-GRPO 理论与九模型 Core Audit](../design/RESET_LOO_AND_CORE_AUDIT_20261203.zh.md) · [冻结 Core Audit 及指标合同](core_behavior_testbed_20261203/REPORT.zh.md)
 
 本次仅整理和发布已完成结果，没有修改训练或启动新实验。
