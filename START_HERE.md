@@ -1,6 +1,8 @@
 # 从这里开始
 
-**2026-12-02 · Conditional Continue 最终能力指标与七模型 Gap：** [五项指标组与实测汇总](results/conditional_continue_metrics_20261202/REPORT.zh.md)。固定45家族＋30同题配对独立诊断；CER-miss（GRPO 0.42%，API 21.48%/32.17%）、CRS/CSR、Late-G、SEU 分项、严格/兼容表均保留。180新增本地臂、120原臂复用，零训练。
+**2026-12-03 · Conditional Continue 核心行为 Audit（现行）：** [构造、指标与四模型实测](results/core_behavior_testbed_20261203/REPORT.zh.md) · [聚合表](results/core_behavior_testbed_20261203/table_core.csv)。O3官方布局原子事实，12同题C/B/M/T家族，n=8；只保留终答、继续请求、完成、成本；不同接口分报。旧几何代理从主指标撤回。
+
+**2026-12-02 · 历史代理指标（已停用为能力主表）：** [旧记录](results/conditional_continue_metrics_20261202/REPORT.zh.md)。原数据保留；当前定义与结论以下一日核心 Audit 为准。
 
 **2026-12-01 · POMDP 信念更新驱动的 Conditional Continue：** [完整构造与最新审计](personal-derivations/BELIEF_CONDITIONED_CONTINUE_20261201.zh.md)。物理清晰度场、目标/答案信念、同前缀条件决策梯度与 Physical-LCA 分离；4×2已部署基线与后续候选明确区分。
 
