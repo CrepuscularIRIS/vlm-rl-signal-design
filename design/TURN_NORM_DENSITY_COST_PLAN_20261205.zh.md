@@ -26,69 +26,346 @@
 
 所以冗余至少有两个来源：一是聚合方式让决策权重依赖轨迹轮数（可以用信用修正去掉）；二是纯 Y 目标在已解态没有停止的理由（只能改目标）。G 对应第一个来源，G+D 对应第二个。
 
-## 2. 四种聚合下每一轮决策的权重
+## 2. G：从原版 GRPO 的归约方式推导按轮归一
 
-记 $A_i$ 为轨迹 i 的优势（无局部成本时），$K_i$ 为它的助手轮数，$\ell_{i,k}$ 为第 k 轮的有效策略 token 数，$L_i=\sum_k\ell_{i,k}$，$N$ 为对应 optimizer minibatch 压缩前的有效序列数，$T$ 为全批有效 token 数。
+### 2.1 原始终答优势与 mask
 
-| 聚合方式 | 第 k 轮的总权重 | 随轮数 $K_i$ 变化 | 随轮长 $\ell_{i,k}$ 变化 |
+对题目 x，原始自然组 $\mathcal N_x$ 有八条轨迹，$Y_i\in\{0,1\}$ 是严格终答奖励。$V_x$ 是排除规则后仍参与组统计的成员，$m_x$ 是其数目。A、G、G+D 使用相同 mask：overturn-off 使零预算违规申请以 0 分进入组内比较；生成截断仍被排除。
+
+实际 stock GRPO 使用含自身的均值与样本标准差（不是 LOO）：
+
+```math
+\mu_x=\frac{1}{m_x}\sum_{j\in V_x}Y_j,
+\qquad
+s_x=\sqrt{\frac{1}{m_x-1}\sum_{j\in V_x}(Y_j-\mu_x)^2}.
+```
+
+```math
+a_i^{\mathrm{base}}=\frac{Y_i-\mu_x}{s_x+10^{-6}}.
+```
+
+有效成员不足两条，或全对、全错时，现有包装规则令优势为 0；排除成员也没有有效策略优势。二值奖励下样本方差可化简为
+
+```math
+s_x^2=\frac{m_x}{m_x-1}\mu_x(1-\mu_x).
+```
+
+例如八条有效轨迹四对四错，均值 0.5，样本标准差为 $\sqrt{2/7}\approx0.53452$，答对轨迹优势约 +0.93541，答错约 −0.93541。标准 GRPO 将这个标量广播到整条轨迹的所有有效策略 token。
+
+### 2.2 助手轮、轨迹长度及共同归一常数
+
+第 i 条轨迹有 $K_i$ 个非空有效助手轮，$\Omega_{i,k}$ 表示第 k 轮有效策略 token 的位置集合，$m_{i,t}$ 为 response mask。定义
+
+```math
+\ell_{i,k}=\sum_{t\in\Omega_{i,k}}m_{i,t},\qquad
+L_i=\sum_{k=1}^{K_i}\ell_{i,k}.
+```
+
+一轮包含 think 与一个动作（grounding 或 answer）；合法保留的 invalid 终止轮也算一轮。工具回执、视觉输入、padding 不计策略 token。正常的 C 裁轨迹一般有 C+1 轮，但代码以实际非空助手 span 为准，不推测边界。
+
+设 S 是本 rollout step 中 response mask 非空的所有序列（**包括零优势但 mask 有效的序列**），定义步级固定的平均轮数：
+
+```math
+N_S=\lvert S\rvert,\qquad
+\bar K=\frac{1}{N_S}\sum_{i\in S}K_i.
+```
+
+再定义 optimizer minibatch b 的有效序列集合 $S_b$、数目 $N_b$ 和有效 token 总量 $T_b=\sum_{i\in S_b}L_i$。实际实现使用 minibatch 的 $N_b$ 和整个 step 的 $\bar K$。二者均按零优势 compaction 之前的有效样本计算，排除全 mask 行。
+
+### 2.3 原版 PPO token loss（保留实际 dual-clip）
+
+令 $\pi_{\mathrm{old}}$ 为采样策略，$\pi_\theta$ 为当前训练策略，$u_{i,t}$ 是采到的 token，$h_{i,t}$ 是其条件上下文。新旧 logprob 差与比率为
+
+```math
+z_{i,t}=\log\pi_\theta(u_{i,t}\mid h_{i,t})
+-\log\pi_{\mathrm{old}}(u_{i,t}\mid h_{i,t}),
+```
+
+```math
+\rho_{i,t}=\exp(\mathrm{clip}(z_{i,t},-20,20)),
+\qquad
+\tilde\rho_{i,t}=\exp(\mathrm{clip}(z_{i,t},\log0.8,\log1.3)).
+```
+
+实际 EasyR1 默认 policy loss 使用以下负 surrogate：
+
+```math
+q(\rho,\tilde\rho,a)=\max(-\rho a,-\tilde\rho a).
+```
+
+```math
+\phi(\rho,\tilde\rho,a)=
+\begin{cases}
+\min(q(\rho,\tilde\rho,a),-ca), & a\lt0,\\
+q(\rho,\tilde\rho,a), & a\ge0.
+\end{cases}
+```
+
+其中 c 是原有 dual-clip 系数（源码配置默认 3，启动时核对与 A 一致）。外部不再加负号，因为 $\phi$ 是直接最小化的 loss。这对应 EasyR1 的 compute_policy_loss 中 pg_loss、pg_loss2、pg_loss3 与 torch.where；A、G、G+D 不改变比率、clip、KL 设置、官方 Y。下文用 $\phi_{i,t}(a)$ 简写。
+
+### 2.4 四种归约方式：单轮信用到底是多少？
+
+先令同轨所有有效 token 均使用 $a_i=a_i^{\mathrm{base}}$。
+
+**A：seq-mean，先除以整轨 token 长度，再平均序列。**
+
+```math
+\mathcal L_A^{(b)}=\frac1{N_b}\sum_{i\in S_b}\frac1{L_i}
+\sum_{k=1}^{K_i}\sum_{t\in\Omega_{i,k}}\phi_{i,t}(a_i).
+```
+
+**T：token-mean，所有有效 token 等权。**
+
+```math
+\mathcal L_T^{(b)}=\frac1{T_b}\sum_{i\in S_b}
+\sum_{k=1}^{K_i}\sum_{t\in\Omega_{i,k}}\phi_{i,t}(a_i).
+```
+
+**TurnWise 型：先平均单轮，再在该轨迹自己的轮数上平均。**
+
+```math
+\mathcal L_{\mathrm{TW}}^{(b)}=\frac1{N_b}\sum_{i\in S_b}\frac1{K_i}
+\sum_{k=1}^{K_i}\frac1{\ell_{i,k}}
+\sum_{t\in\Omega_{i,k}}\phi_{i,t}(a_i).
+```
+
+**G：用整个 step 的共同平均轮数替代轨迹自身轮数。**
+
+```math
+\mathcal L_G^{(b)}=\frac1{N_b\bar K}\sum_{i\in S_b}
+\sum_{k=1}^{K_i}\frac1{\ell_{i,k}}
+\sum_{t\in\Omega_{i,k}}\phi_{i,t}(a_i).
+```
+
+令 w 表示有效 token 在 loss 中的外部归约系数。把同一轮各 token 的系数乘标量优势 a 后求和，可得到下面的比较（是优势系数，不是实际梯度范数）。
+
+| 归约方式 | 单 token 系数 | 单轮总系数 | 整轨总系数 |
 |---|---|---|---|
-| seq-mean（A，当前） | $A_i\,\ell_{i,k}/(NL_i)\approx A_i/(NK_i)$ | 是 | 是 |
-| token-mean / Dr. GRPO | $A_i\,\ell_{i,k}/T$ | 否 | 是 |
-| TurnWise（2026-11-04） | $A_i/(NK_i)$ | 是 | 否 |
-| **本方案（G）** | $A_i/(N\bar K)$ | 否 | 否 |
+| A（seq-mean） | $a/(N_b L_i)$ | $a\ell_{i,k}/(N_b L_i)$ | $a/N_b$ |
+| T（token-mean） | $a/T_b$ | $a\ell_{i,k}/T_b$ | $a L_i/T_b$ |
+| TurnWise 型 | $a/(N_b K_i\ell_{i,k})$ | $a/(N_b K_i)$ | $a/N_b$ |
+| **G** | $a/(N_b\bar K\ell_{i,k})$ | **$a/(N_b\bar K)$** | $aK_i/(N_b\bar K)$ |
 
-- **和 TurnWise 的区别：** TurnWise 去掉了轮长的影响，但保留了 $1/K_i$。我们找到的机制恰好来自轮数：零裁失败只有 1 轮，五裁失败有 6 轮，在 TurnWise 下前者每轮仍挨 6 倍的罚。本方案用全批常数 $\bar K$ 代替 $K_i$，去掉了这个不对称。
-- **和 token-mean 的区别：** token-mean 让推理写得长的那一轮权重更大，而多裁的轨迹往往写得更长，这种轮长依赖需要区分于轮数权重；目前仅有账本证据，未实测 token-mean 的端到端性能。G 不需要任何额外工具奖励；G+D 另加局部成本。
-- TurnWise 的出处由用户提供，写论文前需要核对原文公式与发表信息。
+- A 的每轮系数随整轨 token 长度变化；长轨内又受该轮文本长度影响。
+- T 消除整轨分母差异，但一轮写得越长，权重越大。
+- TurnWise 型去掉轮长依赖，却仍把每条轨迹固定的总优势分给自身 K 轮。
+- **G 同时消除轮长与轨迹自身轮数对每轮系数的影响。** 但整轨总信用随 K 增加。G 保留二值终答奖励、改变 surrogate 归约，不能称原目标的无偏梯度或保证训练一定减少裁图。
 
-## 3. 构造
+这里 TurnWise 型仅指写明的数学归约；具体论文出处与完整方法仍需核对。T 也不是完整 Dr. GRPO。本轮不训练两者。
 
-### 3.1 损失
+### 2.5 具体算例：为什么短轨迹错误提交被重罚？
 
-```math
-\mathcal L=-\frac{1}{N_b\bar K}\sum_{i\in S_b}\sum_{k=1}^{K_i}\frac{1}{\ell_{i,k}}\sum_{t\in k}\mathcal J_{\mathrm{PPO}}\big(\rho_{i,t},A_{i,t}\big),
-\qquad
-\bar K=\frac1{N_S}\sum_{i\in S}K_i,\qquad N_S=\lvert S\rvert .
-```
+为了单独比较归约，假设两条失败轨迹有相同的原优势 −1。一条直接错误提交，1 轮、60 token；另一条五裁后失败，6 轮，长度分别 80、60、40、50、30、40，总长 300。令示例步的平均轮数为 3.5。
 
-- $S$ 为本步所有 response mask 非空的序列（含零优势有效轨迹，排除全 mask 行），$S_b$ 为对应 optimizer minibatch 中的有效序列集合，$N_b$ 为其数目。$\bar K$ 是 step-wide 常数；实际分母在零优势 compaction 前确定。该式描述现有 minibatch 实现，不把它声称为整 rollout batch 精确全局轮平均。
-- 一轮就是一条助手消息：推理加一个动作。回执 token 原本就被 mask，不计入 $\ell_{i,k}$。
-- PPO 项与 A 相同（low 0.2、high 0.3，保留实际 dual-clip 实现）；普通 clip 部分的 surrogate 如下，外部负号对应最小化 loss：
+| 轨迹 | A 平均每轮系数（乘 $N_b$） | TurnWise 每轮（乘 $N_b$） | G 每轮（乘 $N_b$） |
+|---|---:|---:|---:|
+| 零裁、1 轮 | −1.0000 | −1.0000 | −0.2857 |
+| 五裁、6 轮 | −0.1667 | −0.1667 | −0.2857 |
 
-```math
-\mathcal J_{\mathrm{PPO}}(\rho,A)=\min\{\rho A,\mathrm{clip}(\rho,1-0.2,1+0.3)A\}.
-```
+从 A/TW 到 G，固定优势下的轮均惩罚比从 6 降到 1。A 的长轨第一轮（80 token）与第五轮（30 token）系数分别为 −0.2667 和 −0.1000（均乘 $N_b$）；G 下都为 −0.2857。
 
-### 3.2 优势
+这就是 G 希望修复的短轨失败重罚不对称。它不会额外给早停奖励，只改变终答信用如何进入各决策轮。该例是固定 A 的数学对照，真实样本的优势、clip 和参数 Jacobian 会改变实际梯度。
 
-```math
-A_{i,t}=Z_{\mathcal N}(Y_i)-\alpha\,g_x\,\mathbf 1\big[k(t)\in\mathcal D_i\big],\qquad \alpha=0.0353553 .
-```
+## 3. D：在成功轨迹中定位到密度饱和的那一轮
 
-- $Z_{\mathcal N}(Y_i)$：按原 mask 保留成员计算的 stock GRPO 优势（`torch.std` 样本标准差，$\epsilon=10^{-6}$）。
-- $g_x$：原始 8 条全对，被排除的成员也计入（与 `density_cost.py` 一致）。
-- $\mathcal D_i$：密度饱和的重看轮，即请求了 D 类裁图的那一轮助手消息；由 `density_cost.flags()` 根据回执中的执行框、交付尺寸和网格确定性计算，不使用可调 IoU 或信念阈值。
-- G 组不加成本项（$\alpha$ 项为 0），但照常计算并记录 D。
+### 3.1 G 还缺少什么？
 
-**密度饱和判据 D。** 令 $B_k$ 为在原图坐标中的实际执行窗，$w_k,h_k$ 是其源像素宽高，$u_k,v_k$ 是实际显示尺寸与网格可表示尺寸取较小值。定义有效标称密度以及同等或更高密度的历史覆盖：
+全对组的 stock 优势为零。即便 G 将每轮归约完全对齐，零乘任何系数仍为零。因此 G 自身不创造“证据已经够了还继续看”的成本信号。D 专门为原始八轨全对组中的密度饱和观察增加局部负优势。
+
+### 3.2 密度饱和 D 的严格计算
+
+令 $B_{i,0}$ 为初始概览在原图的区域，后续 j 为成功交付的第 j 张视图。所有执行框都变换至原图坐标：
 
 ```math
-s_k=\min\left(1,\frac{u_k}{w_k},\frac{v_k}{h_k}\right),
-\qquad
-D_k=\mathbf 1\left[B_k\subseteq\bigcup_{\substack{0\le j\lt k\\s_j\ge s_k}}B_j\right].
+B_{i,j}=[x^{(1)}_{i,j},y^{(1)}_{i,j},x^{(2)}_{i,j},y^{(2)}_{i,j}],
 ```
-
-初始概览记为历史 0。只计成功交付的裁图，覆盖为确定的矩形并集判定，源码用有理数比较；没有新的标注、Judge 或外部信念探针。D 是密度饱和，不是严格 Blackwell 可重建证书。既有独立 D=1 的 44 个合法 F4 前后配对，正确率增加 2.84pp（95% 区间 −4.55 至 +10.80pp）；训练源 20 对增加 6.25pp。原始 8/8 全对也不是每一步动作前都确定已解。因而必须通过恢复、预算曲线与终答护栏验收 D 成本。
-
-每个重看轮的局部优势系数为 $\alpha/(N_b\bar K)$（实际 PPO 梯度仍取决于 ratio、clip 和参数 Jacobian），与这一轮写多长无关。这同时解决了 token 模式下"惩罚与轮长成正比"的问题。
-
-### 3.3 在 seq 模式下的实现
 
 ```math
-A'_{i,t}=A_{i,t}\cdot\frac{L_i}{\ell_{i,k(t)}\,\bar K}.
+w_{i,j}=x^{(2)}_{i,j}-x^{(1)}_{i,j},\qquad
+h_{i,j}=y^{(2)}_{i,j}-y^{(1)}_{i,j}.
 ```
 
-seq-mean 会再除以 $L_i$，于是每个 token 的实际权重是 $A_{i,t}/(\ell_{i,k}\bar K)$，每一轮的总权重是 $A_{i,t}/\bar K$，正是 §3.1。PPO 的 clip 项 $\min(\rho A,\mathrm{clip}(\rho)A)$ 对正的系数是线性的，所以等价是精确的。G 的正缩放保持零优势不变；D 会按设计激活原全对组中的局部负优势，须先计算 D 再缩放及压缩。
+真实回执的交付宽高为 W、H，视觉处理器网格为 $(1,g^h,g^w)$，patch size 为 p。按 density_cost.flags() 的实际实现，取交付尺寸与网格可表示尺寸较小的一方：
+
+```math
+u_{i,j}=\min(W_{i,j},p\,g^w_{i,j}),\qquad
+v_{i,j}=\min(H_{i,j},p\,g^h_{i,j}).
+```
+
+标称源像素密度为两轴较低的一侧，封顶为 1：
+
+```math
+s_{i,j}=\min\left(1,\frac{u_{i,j}}{w_{i,j}},
+\frac{v_{i,j}}{h_{i,j}}\right).
+```
+
+新视图 j 与**所有密度不低于它的历史视图**比较，不局限上一框：
+
+```math
+U_{i,j}=\bigcup_{\substack{0\le r\lt j\\s_{i,r}\ge s_{i,j}}}B_{i,r}.
+```
+
+```math
+D_{i,j}=\mathbf 1\left[
+\mathrm{area}(B_{i,j}\cap U_{i,j})=\mathrm{area}(B_{i,j})
+\right].
+```
+
+D=1 表示新框完全被历史同等或更高标称密度视图的并集覆盖。实现以有理数比较密度，将相交矩形在 x 边界分段、计算各条带 y 区间并集面积；覆盖允许由多个旧窗共同提供。没有额外 IoU、信念阈值、目标框标签或外部 Judge。只计算实际交付回执，未成功交付的请求无 D。
+
+**算例：** 假设原图 3200×1600、概览 1600×800，密度 0.5；有效显示尺寸等于例中的显示尺寸。
+
+| 实际新窗 | 源宽高 | 有效显示宽高 | 密度 | D | 解释 |
+|---|---|---|---:|---:|---|
+| 首裁 A | 800×400 | 800×400 | 1 | 0 | 概览只有 0.5 密度 |
+| A 内再次放大 | 400×200 | 800×400 | 1 | 1 | A 已完全覆盖且源密度为 1 |
+| A 外新的区域 | 800×400 | 800×400 | 1 | 0 | 该区只有低清概览，获得新密度覆盖 |
+
+D 是密度饱和代理，并非严格 Blackwell 可重建证书。回宽视图若密度与概览一致，也可能 D=1；不能仅从 D 断言无有效读出价值。既有独立 D=1 的 44 个合法 F4 前后配对正确率增加 2.84pp（95% 区间 −4.55 至 +10.80pp），训练源 20 对增加 6.25pp。因此需用恢复、正确率及预算曲线验收局部成本。
+
+### 3.3 局部优势与原始 8/8 全对门控
+
+将每个成功交付的第 j 张裁图映射回发出该请求的助手轮 $k(i,j)$。第 k 轮的 D 标记为
+
+```math
+d_{i,k}=\sum_{j=1}^{C_i}D_{i,j}\,\mathbf 1[k(i,j)=k],
+\qquad d_{i,k}\in\{0,1\}.
+```
+
+每轮最多一次裁图，终答或未交付请求的轮均为 0。原始全对门控为
+
+```math
+g_x=\prod_{j\in\mathcal N_x}Y_j
+=\mathbf 1\left[\sum_{j\in\mathcal N_x}Y_j=8\right].
+```
+
+强调原始 8 条而非过滤后的有效成员；任一条原样本失败，D 整组关闭。原始 8/8 是有限样本的题级成功条件，不等于每个中间历史已充分。
+
+成本尺度沿用上一轮固定值，不做 sweep：
+
+```math
+\alpha=\frac{1}{2\sqrt8\,C_{\max}},\qquad
+C_{\max}=5,\qquad \alpha=0.0353553.
+```
+
+局部轮优势：
+
+```math
+a_{i,k}^{G+D}=a_i^{\mathrm{base}}-\alpha g_xd_{i,k}.
+```
+
+| 原始组别／当前轮 | 原 GRPO 优势 | D 修正 | 最终轮优势 |
+|---|---|---|---|
+| 混合组：任意轮 | 按 Y 正负 | 0 | 原 stock |
+| 全错组：任意轮 | 0 | 0 | 0 |
+| 原始全对：D=0、终答或未交付请求 | 0 | 0 | 0 |
+| 原始全对：D=1 的裁图轮 | 0 | $-\alpha$ | $-\alpha$ |
+
+D 不改官方 Y、不重新做均值和标准差、不中心化成本，直接对指定轮的有效助手 token 减 α。其它取证轮及终答不获得这项扣分；也不额外给 STOP token 正奖励。这与之前 B 的整轨中心化成本不同。
+
+### 3.4 合并 G+D：实际送入 actor 的公式
+
+保持 actor 的 seq-mean，不改原 optimizer minibatch 分割。对第 k 轮每个有效 token，把局部优势乘正缩放系数
+
+```math
+f_{i,k}=\frac{L_i}{\ell_{i,k}\bar K}\gt0.
+```
+
+**最终的实际优势张量：**
+
+```math
+A_{i,t}^{\mathrm{actor}}
+=\frac{L_i}{\ell_{i,k(t)}\bar K}
+\left[a_i^{\mathrm{base}}-\alpha g_xd_{i,k(t)}\right],
+\qquad m_{i,t}=1.
+```
+
+若 mask 为 0，则实际优势直接置 0，不需要求轮索引。G 令 α 项为 0；A 既不扣 D 也不缩放。
+
+**为何乘 advantage 就足够？** 对固定比率、任意正缩放 f，原 PPO 的 max/min 运算对优势是正齐次的：
+
+```math
+q(\rho,\tilde\rho,fa)
+=\max(-\rho fa,-\tilde\rho fa)=f q(\rho,\tilde\rho,a).
+```
+
+```math
+\phi(\rho,\tilde\rho,fa)=f\phi(\rho,\tilde\rho,a),
+\qquad f\gt0.
+```
+
+正缩放保持优势正负，从而 dual-clip 的分支也不改变。代回原 seq-mean，得到：
+
+```math
+\begin{aligned}
+\mathcal L_{G+D}^{(b)}
+&=\frac1{N_b}\sum_{i\in S_b}\frac1{L_i}
+  \sum_k\sum_{t\in\Omega_{i,k}}
+  \phi_{i,t}(f_{i,k}a_{i,k}^{G+D})\\
+&=\frac1{N_b}\sum_{i\in S_b}\frac1{L_i}
+  \sum_k\frac{L_i}{\ell_{i,k}\bar K}
+  \sum_{t\in\Omega_{i,k}}\phi_{i,t}(a_{i,k}^{G+D})\\
+&=\frac1{N_b\bar K}\sum_{i\in S_b}\sum_{k=1}^{K_i}
+  \frac1{\ell_{i,k}}
+  \sum_{t\in\Omega_{i,k}}
+  \phi_{i,t}(a_i^{\mathrm{base}}-\alpha g_xd_{i,k}).
+\end{aligned}
+```
+
+L 正好抵消。等价性针对实际 minibatch 中的策略 loss（浮点与数值保护误差除外），不是整个 rollout batch 都严格同一轮平均，也不是无偏性证明。
+
+在全对组的 D 轮，累加该轮所有有效 token 的优势系数得到
+
+```math
+\frac1{N_b L_i}\sum_{t\in\Omega_{i,k}}A_{i,t}^{\mathrm{actor}}
+=-\frac{\alpha}{N_b\bar K}.
+```
+
+这意味着 D 的局部负信用系数不依赖该轮文本的长短。
+
+### 3.5 算例：正确轨迹只扣第二轮
+
+假设原始组八条全部正确；其中一条轨迹为首裁、重看、终答三轮，长度 80、100、60，总长 L=240，当前步 $\bar K=3.5$。第 2 轮满足 D，另两轮不满足。
+
+| 助手轮 | token 数 | D | 原优势 | D 后轮优势 | 缩放 f | actor token 优势 |
+|---|---:|---:|---:|---:|---:|---:|
+| 首次有效取证 | 80 | 0 | 0 | 0 | 0.857143 | 0 |
+| 密度饱和重看 | 100 | 1 | 0 | −0.0353553 | 0.685714 | −0.0242436 |
+| 正确终答 | 60 | 0 | 0 | 0 | 1.142857 | 0 |
+
+第 2 轮含原 seq-mean 除数 L 的总优势系数（尚未乘 $1/N_b$）为
+
+```math
+\frac{100(-0.0242436)}{240}\approx
+-\frac{0.0353553}{3.5}=-0.0101015.
+```
+
+如果第 2 轮写成 200 token，总长变为 340；使用相同 $\bar K$ 时仍有相同的单轮总系数 −0.0101015。只有第二轮承担 D 成本。
+
+反过来，若组内任何一条原始轨迹失败，g=0，D 全部关闭，G 仅根据原二值奖励的 stock 优势缩放各轮。首裁、终答、必要继续均不会接收到 D 的局部扣分；但 G 的信用重权、共享参数的泛化仍需难题护栏实测。
+
+### 3.6 对应代码、分母及验收恒等式
+
+实际 workbench 候选接口对应：
+
+| 顺序 | 模块 | 公式操作 |
+|---|---|---|
+| 1 | stock GRPO 包装 | 原始 Y、原 mask、有效成员均值和样本标准差 |
+| 2 | density_cost.flags() / metadata() | 真实回执中执行窗、显示尺寸、grid、D 标记及助手/回执 spans |
+| 3 | density_cost.apply() | 原始八轨全对门控，并对 D 轮有效策略 token 减 α |
+| 4 | turn_norm.layouts() / scale_row() | 计算压缩前有效序列的 $K_i,\bar K,L_i,\ell_{i,k}$，按实际 span 正缩放 |
+| 5 | 原 actor | 同步 advantages/returns 后做零优势压缩，保留原 minibatch 全 rank 分母和 seq-mean dual-clip |
+
+压缩之前由所有 rank 的有效序列数求和得到 $N_b$；零优势有效样本仍计入分母。G 的正缩放不激活零优势；D 会主动激活全对组中的 D 轮，但不应新增 optimizer minibatch 或悄然改变分母。
+
+启动前按每条轨迹每一轮验收：
+
+```math
+\frac1{L_i}\sum_{t\in\Omega_{i,k}}A_{i,t}^{\mathrm{actor}}
+=\frac{a_{i,k}^{G+D}}{\bar K}.
+```
+
+同时核对所有有效 token 恰属于一个助手 span、回执和 padding 的 mask 不变、最后作答及保留 invalid 轮均纳入、G/D 都关闭时同一批数据逐元素等于 A。需要检查正负优势 dual-clip 正齐次性、跨 rank 与微批的原始分母、零优势压缩前后 loss/梯度等价、全 mask 及尾批边界。真实第 2 步仍需有限非零更新、视觉冻结及实际开关验收；这里的公式不替代 GPU 运行验收。
 
 ## 4. 信用分配在这里做的是什么
 
@@ -104,7 +381,7 @@ seq-mean 会再除以 $L_i$，于是每个 token 的实际权重是 $A_{i,t}/(\e
 | # | 文件 | 改动 | 验收 |
 |---|---|---|---|
 | 1 | `density_cost.py`（`metadata`） | 记录所有助手轮的 span，包括最后的作答轮；旧版只记录了成功裁图请求轮；本地 workbench 已有候选 span 实现，待完整验收 | 断言：每个有效策略 token 恰好属于一个助手 span；span 数等于 $K_i$ |
-| 2 | 本地候选 `turn_norm.py` | 按 §3.3 重缩放优势；$\bar K$ 用本步保留轨迹计算；开关 `CAPTION_TURN_NORM=1` | 每轮总权重 $\sum_{t\in k}A'_{i,t}/L_i=A_{i,t}/\bar K$，误差小于 1e-6 |
+| 2 | 本地候选 `turn_norm.py` | 按 §3.4 重缩放优势；$\bar K$ 用本步保留轨迹计算；开关 `CAPTION_TURN_NORM=1` | 每轮总权重 $\sum_{t\in k}A'_{i,t}/L_i=A_{i,t}/\bar K$，误差小于 1e-6 |
 | 3 | `update_ledger.py` | 顺序：stock 优势 → `density_cost.apply`（G+D 时扣成本，G 时只记录）→ `turn_norm.apply` → 零优势压缩 | 开关全关时与 A 逐元素一致 |
 | 4 | `launch_arm.sh` | 去掉 `worker.actor.loss_avg_mode=token`，保持 seq；G 组 `CAPTION_TURN_NORM=1 CAPTION_DENSITY_COST=0`，G+D 组两者都为 1 | A→G 只开按轮归一；G→G+D 只开密度成本，其他设置一致 |
 | 5 | `stage_gate.py` | 第 2 步回执写明 turn-norm 与 density-cost 的实际开关值；G+D 第 2 步激活组为 0 时报错（沿用现有逻辑） | 回执字段齐全 |
