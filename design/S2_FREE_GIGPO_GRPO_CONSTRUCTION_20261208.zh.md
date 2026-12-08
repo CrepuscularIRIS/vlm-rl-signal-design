@@ -37,7 +37,7 @@ S2-free 沿用 GiGPO 的“轨迹级 + 行为级”思想，不是原版 GiGPO �
 
 ```math
 A_i^0=\frac{Y_i-\mu_x}{s_x+\epsilon},\qquad
-\mu_x=\frac1{|V_x|}\sum_{j\in V_x}Y_j,\qquad
+\mu_x=\frac{1}{|V_x|}\sum_{j\in V_x}Y_j,\qquad
 s_x=\sqrt{\frac{\sum_{j\in V_x}(Y_j-\mu_x)^2}{|V_x|-1}}.
 ```
 
@@ -45,9 +45,9 @@ s_x=\sqrt{\frac{\sum_{j\in V_x}(Y_j-\mu_x)^2}{|V_x|-1}}.
 
 ```math
 A_i^{\mathrm{B0}}=
-A_i^0+\alpha\,\mathbf 1[m_x=8]\,(\bar J_{V_x}-J_i),
+A_i^0+\alpha\,\mathbf{1}[m_x=8]\,(\bar{J}_{V_x}-J_i),
 \qquad
-\bar J_{V_x}=\frac1{|V_x|}\sum_{j\in V_x}J_j,\qquad
+\bar{J}_{V_x}=\frac{1}{|V_x|}\sum_{j\in V_x}J_j,\qquad
 \alpha=0.0353553.
 ```
 
@@ -66,22 +66,21 @@ A_i^0+\alpha\,\mathbf 1[m_x=8]\,(\bar J_{V_x}-J_i),
 从每条已经自然完成的轨迹中重建**当时尚未生成新行为**的真实历史。仅取已交付至少一次裁图且尚有裁图预算的决策点：
 
 ```math
-\mathcal P_x=\{(i,t):i\in\{1,\ldots,8\},
-\ t\ge1,\ B-t>0,\ \text{a recorded decision is present}\}.
+\mathcal{P}_x=\{(i,t): i\in\{1,\ldots,8\},\ t\ge 1,\ B-t\gt 0,\ D_{i,t}=1\}.
 ```
 
-B5 下为深度 1–4。根部不加行为级信用，以保留初始搜索；预算用尽后的决策也不加，因为继续裁图已不可行。混合组的合格点均作为参照候选，包括较小深度格；不再要求同深度至少四人。
+其中 $D_{i,t}=1$ 表示该决策点在自然轨迹中有真实记录。B5 下为深度 1–4。根部不加行为级信用，以保留初始搜索；预算用尽后的决策也不加，因为继续裁图已不可行。混合组的合格点均作为参照候选，包括较小深度格；不再要求同深度至少四人。
 
 实际 worker 在自然 rollout 后根据记录的 assistant 分段及已交付观察数建点，排除规则用于最终 loss 写入：即便某条轨迹最终被屏蔽，它当时已记录的点仍可参与参照和系数拟合。这与根部 GRPO 的有效组统计不同，见代码 `training/anchor_train.py`。某轮行为头不可解析则不写该轮 token，但该点仍可用于基线。
 
 ### 3.2 Gold 评分公式
 
-$y^\ast$ 是 RL 任务已有的标准终答，$a^\ast=(a_1^\ast,\ldots,a_L^\ast)$ 为完整包装答案序列（包括 answer 开闭标签）。在当前历史后加固定中性 commit 文本 $p(h)$，teacher forcing 读取整个序列：
+$y^{\ast}$ 是 RL 任务已有的标准终答，$a^{\ast}=(a_1^{\ast},\ldots,a_L^{\ast})$ 为完整包装答案序列（包括 answer 开闭标签）。在当前历史后加固定中性 commit 文本 $p(h)$，teacher forcing 读取整个序列：
 
 ```math
-G_{i,t}=\log p_{\theta_{\mathrm{old}}}(a^\ast\mid h_{i,t},p(h_{i,t}))
+G_{i,t}=\log p_{\theta_{\mathrm{old}}}(a^{\ast}\mid h_{i,t},p(h_{i,t}))
 =\sum_{\ell=1}^{L}\log p_{\theta_{\mathrm{old}}}
-(a_\ell^\ast\mid h_{i,t},p(h_{i,t}),a^\ast_{<\ell}).
+(a_\ell^{\ast}\mid h_{i,t},p(h_{i,t}),a^{\ast}_{\lt \ell}).
 ```
 
 这里是 logprob **求和**，不是答案长度均值或单 token 熵。固定提示包含当前 Step 编号、commit 和中性 I will answer. 文本。采用 log 值比较避免概率下溢。Gold 分数由旧策略前向读取、detach，不作为奖励或监督 loss。自然采样始终不输入标准答案。
@@ -92,37 +91,39 @@ G_{i,t}=\log p_{\theta_{\mathrm{old}}}(a^\ast\mid h_{i,t},p(h_{i,t}))
 
 ### 4.1 参照集合
 
-给定目标点 $(i,t)\in\mathcal P_x$，对每条其他兄弟轨迹 $j\ne i$，若其存在至少一个合格点，则在其**所有**合格点中按 Gold 绝对距离选一个，并以深度差、深度编号依次打破平局：
+给定目标点 $(i,t)\in\mathcal{P}_x$，对每条其他兄弟轨迹 $j\ne i$，若其存在至少一个合格点，则在其**所有**合格点中按 Gold 绝对距离选一个，并以深度差、深度编号依次打破平局：
 
 ```math
-u_j^\star(i,t)=
-\arg\min_{u:(j,u)\in\mathcal P_x}^{\mathrm{lex}}
-\bigl(|G_{j,u}-G_{i,t}|,\ |u-t|,\ u\bigr).
+D_j(u;i,t)=\left(|G_{j,u}-G_{i,t}|,\ |u-t|,\ u\right).
 ```
 
-设实际有参照的兄弟集合为 $\mathcal J_{i,t}$，$K_{i,t}=|\mathcal J_{i,t}|$。每条兄弟只贡献一次，即使它有多个决策点，因此轨迹长的兄弟不会因轮数多而重复加权。没有参照时不加步级信用。
+在满足 $(j,u)\in\mathcal{P}_x$ 的所有 $u$ 中，取使上式三元组按字典序最小的 $u_j^{\star}(i,t)$。设实际有参照的兄弟集合为 $\mathcal{J}_{i,t}$，$K_{i,t}=|\mathcal{J}_{i,t}|$。每条兄弟只贡献一次，即使它有多个决策点，因此轨迹长的兄弟不会因轮数多而重复加权。没有参照时不加步级信用。
 
 其终答均值为
 
 ```math
-\bar Y^{\mathrm{free}}_{i,t}
-=\frac1{K_{i,t}}\sum_{j\in\mathcal J_{i,t}}Y_j .
+\bar{Y}^{\mathrm{free}}_{i,t}
+=\frac{1}{K_{i,t}}\sum_{j\in\mathcal{J}_{i,t}}Y_j .
 ```
 
 同一条兄弟的终答 $Y_j$ 与选它的哪个深度无关。所以参照集合一旦固定，**Gold 最近点不会改变这一项的数值，只改变后面的秩修正**。相比 Depth，允许跨深度的直接收益是让此前到不了目标深度的兄弟也可能参与基线。
 
 ### 4.2 同题全决策点秩
 
-令 $N_x=|\mathcal P_x|$。在同题所有合格决策点上对 Gold 排秩（从低到高，平局取平均秩）：
+令 $N_x=|\mathcal{P}_x|$。在同题所有合格决策点上对 Gold 排秩（从低到高，平局取平均秩）：
 
 ```math
-\begin{aligned}
-R_{i,t}&=\sum_{(j,u)\in\mathcal P_x}
-\left(\mathbf 1[G_{j,u}<G_{i,t}]
-+\tfrac12\mathbf 1[G_{j,u}=G_{i,t}]\right)-\tfrac12,\\
-q_{i,t}&=\frac{R_{i,t}}{\max(N_x-1,1)}-\tfrac12,\\
-d_{i,t}&=q_{i,t}-\frac1{K_{i,t}}\sum_{j\in\mathcal J_{i,t}}q_{j,u_j^\star}.
-\end{aligned}
+R_{i,t}=\sum_{(j,u)\in\mathcal{P}_x}
+\left(\mathbf{1}[G_{j,u}\lt G_{i,t}]
++\frac{1}{2}\mathbf{1}[G_{j,u}=G_{i,t}]\right)-\frac{1}{2}.
+```
+
+```math
+q_{i,t}=\frac{R_{i,t}}{\max(N_x-1,1)}-\frac{1}{2}.
+```
+
+```math
+d_{i,t}=q_{i,t}-\frac{1}{K_{i,t}}\sum_{j\in\mathcal{J}_{i,t}}q_{j,u_j^{\star}}.
 ```
 
 $q$ 落在 $[-0.5,0.5]$，$d$ 为当前点与已选兄弟参照的相对 Gold 秩差。较大的 $d$ 表示当前点相对选定参照具有更强的 Gold 支持；它估计的是相对答案支持，而非直接观察价值。
@@ -130,20 +131,15 @@ $q$ 落在 $[-0.5,0.5]$，$d$ 为当前点与已选兄弟参照的相对 Gold �
 ### 4.3 完整软 Anchor 基线与步级优势
 
 ```math
-\boxed{
-b_{i,t}^{\mathrm{free}}
-=\mathrm{clip}_{[0,1]}
-\left(\bar Y^{\mathrm{free}}_{i,t}+\beta d_{i,t}\right).
-}
+b_{i,t}^{\mathrm{free}}=
+\min\left(1,\max\left(0,\bar{Y}_{i,t}^{\mathrm{free}}+\beta d_{i,t}\right)\right).
 ```
 
 ```math
-\boxed{
-A_{i,t}^{\mathrm{step}}=Y_i-b_{i,t}^{\mathrm{free}} .
-}
+A_{i,t}^{\mathrm{step}}=Y_i-b_{i,t}^{\mathrm{free}}.
 ```
 
-其中 $\mathrm{clip}_{[0,1]}(z)=\min(1,\max(0,z))$。给定正的 $\beta$，若当前历史相对更支持正确答案，则提升基线，答对的额外信用相对减小，答错的额外负信用增大；低支持历史若最终答对则可能得到更强正信用。$\beta$ 由数据拟合，不预设其符号。
+基线通过最小值和最大值运算截断至 [0,1]。给定正的 $\beta$，若当前历史相对更支持正确答案，则提升基线，答对的额外信用相对减小，答错的额外负信用增大；低支持历史若最终答对则可能得到更强正信用。$\beta$ 由数据拟合，不预设其符号。
 
 例如：某失败历史的可用兄弟终答均值为 0.6，目标点秩比参照均值高 0.2，假设 $\beta=0.25$，则基线为 0.65。该轨迹若最终答错，步级项为 −0.65；若另一采样在该基线下答对，步级项为 +0.35。这一例仅说明幅度计算，不是同历史的反事实估计。
 
@@ -151,45 +147,42 @@ A_{i,t}^{\mathrm{step}}=Y_i-b_{i,t}^{\mathrm{free}} .
 
 ### 4.4 如何估计一个全池系数
 
-设 $e_v=Y_v-\bar Y_v$，$d_v$ 为相应秩残差。回归调整先对未截断的线性基线做最小二乘，再在预测时截断：
+设 $e_v=Y_v-\bar{Y}_v$，$d_v$ 为相应秩残差。回归调整先对未截断的线性基线做最小二乘，再在预测时截断：
 
 ```math
-\widehat\beta=
-\frac{\sum_{v\in\mathcal T}d_v e_v}
-{\sum_{v\in\mathcal T}d_v^2}.
+\widehat{\beta}=
+\frac{\sum_{v\in\mathcal{T}}d_v e_v}
+{\sum_{v\in\mathcal{T}}d_v^2}.
 ```
 
-离线审计按家族留一：目标家族完全排除在拟合数据 $\mathcal T$ 外。线上训练是前一步拟合，而不是用本步结局现场拟合本步的系数：
+离线审计按家族留一：目标家族完全排除在拟合数据 $\mathcal{T}$ 外。线上训练是前一步拟合，而不是用本步结局现场拟合本步的系数：
 
 ```math
 \beta_1=0,\qquad
-\beta_{k+1}=
-\begin{cases}
-\displaystyle\frac{\sum_{v\in\mathcal P_k}d_v e_v}{\sum_{v\in\mathcal P_k}d_v^2},&\sum d_v^2>0,\\
-0,&\text{otherwise}.
-\end{cases}
+\beta_{k+1}=\frac{\sum_{v\in\mathcal{P}_k}d_v e_v}{\sum_{v\in\mathcal{P}_k}d_v^2}.
 ```
 
-$\mathcal P_k$ 指第 $k$ 步混合组内具有参照的决策点。实际实现确认相邻步的题目 UID 不相交，逐步写入 `anchor_XX.json`。第一步学习率为零，用于建立 $\beta$ 初值。由于基线只包含其他兄弟的终答，$Y_i$ 不在终答均值中；但同题全轨迹秩、混合组门控和参照可用性依赖本次整体采样结果，因此完整经验算法不具备严格动作无关基线证明。
+当分母为零时，直接令 $\beta_{k+1}=0$。$\mathcal{P}_k$ 指第 $k$ 步混合组内具有参照的决策点。实际实现确认相邻步的题目 UID 不相交，逐步写入 `anchor_XX.json`。第一步学习率为零，用于建立 $\beta$ 初值。由于基线只包含其他兄弟的终答，$Y_i$ 不在终答均值中；但同题全轨迹秩、混合组门控和参照可用性依赖本次整体采样结果，因此完整经验算法不具备严格动作无关基线证明。
 
 ## 5. 与 Depth、同深度 S2 的统一比较
 
-令 $\mathcal J^D_{i,t}=\{j\ne i:(j,t)\in\mathcal P_x\}$。Depth 只对能到达相同深度的兄弟平均：
+令 $\mathcal{J}^D_{i,t}=\{j\ne i:(j,t)\in\mathcal{P}_x\}$。Depth 只对能到达相同深度的兄弟平均：
 
 ```math
-b_{i,t}^D=\frac1{|\mathcal J^D_{i,t}|}
-\sum_{j\in\mathcal J^D_{i,t}}Y_j,\qquad
+b_{i,t}^D=\frac{1}{|\mathcal{J}^D_{i,t}|}
+\sum_{j\in\mathcal{J}^D_{i,t}}Y_j,\qquad
 A_{i,t}^{D}=Y_i-b_{i,t}^D.
 ```
 
 同深度 S2 在这批参照上使用深度格内的 Gold 秩及独立拟合的系数：
 
 ```math
-b_{i,t}^{S2}=
-\mathrm{clip}_{[0,1]}
-\left(b_{i,t}^D+\widehat\beta_D
-\left(q^D_{i,t}
--\frac{\sum_{j\in\mathcal J^D_{i,t}}q^D_{j,t}}{|\mathcal J^D_{i,t}|}\right)\right).
+d_{i,t}^{D}=q_{i,t}^{D}
+-\frac{\sum_{j\in\mathcal{J}_{i,t}^{D}}q_{j,t}^{D}}{|\mathcal{J}_{i,t}^{D}|}.
+```
+
+```math
+b_{i,t}^{S2}=\min\left(1,\max\left(0,b_{i,t}^{D}+\widehat{\beta}_{D}d_{i,t}^{D}\right)\right).
 ```
 
 S2-free 与 Depth 的差有两个独立来源：
@@ -208,16 +201,14 @@ Free-no-Gold 是审计中的分解对照；$\beta=0$ 时 S2-free 退化为 Free-
 令 $\Omega_{i,t}$ 是自然生成中第 $t$ 个合格决策点的实际行为词 token 位置，$M_{i,\tau}$ 为原有效策略 token mask。最终 actor 优势：
 
 ```math
-\boxed{
-\widetilde A_{i,\tau}
-=M_{i,\tau}\left(
-A_i^{\mathrm{B0}}+
-\omega\,\mathbf 1[1\le m_x\le7]
-\sum_{t:(i,t)\in\mathcal P_x}
-\mathbf 1[\tau\in\Omega_{i,t}]\,
-A_{i,t}^{\mathrm{step}}
-\right),\qquad\omega=1.
-}
+g_x=\mathbf{1}[1\le m_x\le 7],\qquad \omega=1.
+```
+
+```math
+\widetilde{A}_{i,\tau}=M_{i,\tau}
+\left(A_i^{\mathrm{B0}}+\omega g_x
+\sum_{t:(i,t)\in\mathcal{P}_x}\mathbf{1}[\tau\in\Omega_{i,t}]
+A_{i,t}^{\mathrm{step}}\right).
 ```
 
 无可用兄弟的点视为零步级项。行为级项加在原 GRPO/B0 之后、零优势压缩之前，不改自然组统计，不增加附加样本，不重写原回报标签。
@@ -242,7 +233,7 @@ r_{i,\tau}(\theta)=
 -\log\pi_{\mathrm{old}}(a_{i,\tau}\mid h_{i,\tau})\right).
 ```
 
-只把原 actor 所用的优势换为上述 $\widetilde A$，保留原 optimizer、clip、KL 等设置；不修改 loss 归约或引入独立 critic。有效策略行本身仍来自 8 条自然轨迹。
+只把原 actor 所用的优势换为上述 $\widetilde{A}$，保留原 optimizer、clip、KL 等设置；不修改 loss 归约或引入独立 critic。有效策略行本身仍来自 8 条自然轨迹。
 
 ## 7. 预测审计：跨深度参照与 Gold 各自带来了什么
 
@@ -254,11 +245,11 @@ r_{i,\tau}(\theta)=
 - 补齐：81 个混合家族有 2,090 个点；S2-free 有参照的 2,087 个点；两法均可计算的配对主集为 80 个家族、2,073 个点。
 - 全部 free 参照共 14,598 次，其中不同深度 9,269 次（63.49%）。
 
-定义同一配对点集 $\mathcal C$ 上的预测误差：
+定义同一配对点集 $\mathcal{C}$ 上的预测误差：
 
 ```math
 \mathrm{MSE}(b)=
-\frac1{|\mathcal C|}\sum_{(i,t)\in\mathcal C}(Y_i-b_{i,t})^2.
+\frac{1}{|\mathcal{C}|}\sum_{(i,t)\in\mathcal{C}}(Y_i-b_{i,t})^2.
 ```
 
 每个方法的系数按家族留一拟合，以各自可用的训练点估计，在共同目标点集上计算平方误差。家族为 bootstrap 单位（5,000 次），区间按重采样后损失和除以点数计算。误差差值为新方法减旧方法，越负越好。
@@ -329,7 +320,7 @@ f_{\mathrm{Gold},k}=
 {4\,T_{\mathrm{step},k}^{\mathrm{wall}}}.
 ```
 
-这是当前工程记账口径。若任一步 $f_{\mathrm{Gold},k}>0.30$ 或任一题源自然合法率低于 95%，记录 protocol_stop 并停止；串行队列需主臂正常完成且无 protocol_stop 才进入 Depth。原训练器梯度和非有限检查保持不变。无额外 rollout 不等于无额外计算，首步实际开销仍待回执。
+这是当前工程记账口径。若任一步 $f_{\mathrm{Gold},k}\gt 0.30$ 或任一题源自然合法率低于 95%，记录 protocol_stop 并停止；串行队列需主臂正常完成且无 protocol_stop 才进入 Depth。原训练器梯度和非有限检查保持不变。无额外 rollout 不等于无额外计算，首步实际开销仍待回执。
 
 ### Step16 冻结评测
 
