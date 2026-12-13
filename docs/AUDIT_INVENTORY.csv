@@ -1,0 +1,376 @@
+scope,topic,path,title
+github,behavior_or_credit,design/ANNOTATION_TESTBED.md,标注 testbed｜部分视觉线索和 hint 值不值得学？
+github,behavior_or_credit,design/BEHAVIOR_AND_BELIEF_LOGPROB_FORWARD_20261208.zh.md,Conditional Continue：行为概率与 Gold 信念代理的前向计算
+github,behavior_or_credit,design/BELIEF_DECISION_ALIGNMENT_20261208.zh.md,信念与停续决策对齐：诊断闭环与 B0 + BDR 实验
+github,behavior_or_credit,design/EXPLORATION_RECOVERY_CURRICULUM_20261202.zh.md,零标注探索与恢复：物理重置、逐刀信用与条件继续课程
+github,behavior_or_credit,design/RESET_GRPO_STOP_AND_MONTE_CARLO_PBRS_MAINLINE_20261203.zh.md,Conditional Continue 主线：Reset+GRPO、预算停止与 Reset-MC PBRS
+github,behavior_or_credit,design/RESET_LOO_AND_CORE_AUDIT_20261203.zh.md,Conditional Continue：重置观察历史的 Reset-GRPO 构造与核心 Audit
+github,behavior_or_credit,design/RESET_LOO_R51_COMPLETE_CONSTRUCTION_20261203.zh.md,Reset+GRPO R51：完整构造、公式、正式代码与实验结果
+github,behavior_or_credit,docs/README_before_stage_20261104.md,VLM RL Signal Design
+github,behavior_or_credit,docs/README_stage_20261104.md,VLM 多轮裁图 RL：阶段性汇报（2026-11-04 版，已被 11-05 版取代）
+github,behavior_or_credit,docs/README_stage_20261106.md,阶段汇报全文快照（2026-11-06，README 重写前）
+github,behavior_or_credit,personal-derivations/BELIEF_CONDITIONED_CONTINUE_20261201.zh.md,信念更新驱动的 Conditional Continue：从物理清晰度到条件决策信用
+github,behavior_or_credit,personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md,Conditional Continue｜模型走错后，能否回到合适的视图重新判断？
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/raw/R1-A.report.md,一 经典理论候选比较
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/Q01.zh.md,Q01 — Group Advantage 的共同结构
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/Q02.zh.md,Q02 — 组内参照与比较尺度：初轮记录
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R1-A.zh.md,R1-A — 经典理论中的组比较、步骤信用与颗粒度
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R1-B.zh.md,R1-B — 视觉依赖、可靠修正与状态可比性
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R1-C.zh.md,R1-C — 互补观察、主动探索与停止
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R1-D.zh.md,R1-D — 辅助信号、闭环测量与轻量代理
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R2-A.zh.md,R2-A — 组比较、信用对象与颗粒度：第二轮评审
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R2-B.zh.md,R2-B — 视觉依赖、修订与可比性：第二轮评审
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R2-C.reading.md,R2-C：互补计划、计算价值与停止的可操作重构
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R2-C.zh.md,R2-C — 互补计划、计算价值与停止：第二轮评审
+github,behavior_or_credit,personal-derivations/analogy-pro-20261108/reports/R2-D.zh.md,R2-D — 激励、度量与轻量代理：第二轮评审
+github,behavior_or_credit,personal-derivations/classical-objects-20261109/reports/01-control-variates.review.zh.md,控制变量：回收与评审
+github,behavior_or_credit,personal-derivations/classical-objects-20261109/reports/02-potential-shaping.review.zh.md,PBRS：回收与评审
+github,behavior_or_credit,personal-derivations/classical-objects-20261109/reports/03-metareasoning.review.zh.md,探索：元层选择与停止
+github,behavior_or_credit,personal-derivations/classical-objects-20261109/reports/04-mobius-credit.review.zh.md,依赖信用：Möbius 反演的适用位置
+github,behavior_or_credit,personal-derivations/classical-objects-20261109/reports/05-atms-consistency.review.zh.md,观察一致性：支持、撤回与冲突的维护
+github,behavior_or_credit,personal-derivations/classical-objects-20261109/reports/06-doob-step-credit.review.zh.md,步骤信用：Doob 创新与策略动作的时序
+github,behavior_or_credit,personal-derivations/distilled/2026-11-08_evidence-to-decision-capability-audit.md,PD-006：从优化分数到证据使用能力的形成
+github,behavior_or_credit,personal-derivations/distilled/2026-11-08_reliable-belief-updates-evidence-dependence.md,PD-004：基于证据的状态更新与修正
+github,behavior_or_credit,personal-derivations/fable-review-20261109/REPORT.fable.en.md,"Independent reassessment: potential constructions, candidate ranking, and what is left to contribute"
+github,behavior_or_credit,personal-derivations/game-potential-credit-20261114/REPORT.zh.md,势能方程 / 博弈论视角下的信用分配：方法论综合报告（2026-11-14）
+github,behavior_or_credit,personal-derivations/groundedness-20261109/REPORT.zh.md,个人推导的 Groundedness 筛选
+github,behavior_or_credit,personal-derivations/methodology/2026-11-08_audit-access-attribution-and-signal-effect.md,能力归因前，先检查证据可达性与信号作用
+github,behavior_or_credit,personal-derivations/opo-verifier-20261109/REPORT.zh.md,OPO 对照后，我们还剩什么？
+github,behavior_or_credit,personal-derivations/raw/2026-11-08_evidence-to-decision-capability-audit.source.md,Source Record: Evidence-to-Decision Capability Audit
+github,behavior_or_credit,personal-derivations/raw/2026-11-08_reliable-belief-updates-evidence-dependence.source.md,Source Record: Reliable Belief Updates and Evidence Dependence
+github,results,design/TRAINING_PLAN_20261210.zh.md,最终训练方案：B0 + G2-Cov / R-Gold 的历史条件化信用（2026-12-10）
+github,results,personal-derivations/distilled/2026-11-08_decision-relevant-surrogates-value-equivalence.md,PD-005：决策相关的简化模型与可检验信号
+github,results,personal-derivations/raw/2026-11-08_decision-relevant-surrogates-value-equivalence.source.md,Source Record: Decision-Relevant Surrogates and Value Equivalence
+github,results,results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md,B4/B1 行为诊断：取证与用证的联合样本库（2026-11-28）
+github,results,results/4b_history_20261128/B5_BEHAVIOR.zh.md,4B B5 关键词与实际工具行为全量对照
+github,results,results/4b_history_20261128/CROSSBENCH_GAP.zh.md,待验证的研究 Gap：分散视觉证据搜集与整合（CrossBench-100）
+github,results,results/4b_history_20261128/DESIGNS.zh.md,设计标识和运行对应表（4B）
+github,results,results/4b_history_20261128/FORMAL_B11.zh.md,Formal B11：严格全量九项评测（2026-11-28）
+github,results,results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md,研究主线：When to Stop vs Continue
+github,results,results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md,4B 主线的设计谱系、行为协议与 Recover（2026-11-28）
+github,results,results/4b_history_20261128/ORACLE_1_8.zh.md,Oracle 1–8：冻结 4B GRPO 零训练机制诊断（已完成）
+github,results,results/4b_history_20261128/QUICK_MIXED_B11.zh.md,4B 四组 GRPO 快速混合 B11 补评（2026-11-28）
+github,results,results/4b_history_20261128/REPORT.zh.md,Qwen3-VL-4B 历史实验、SFT 与 13K RL 原始数值日志汇总（2026-11-28）
+github,results,results/4b_history_20261128/formal_b11_source_report.zh.md,Formal B11 严格全量九榜单（真实 B11 轨迹）
+github,results,results/4b_history_20261128/oracle_1_8_details.zh.md,4B 标准 GRPO：八项零训练 Oracle 诊断报告
+github,results,results/4b_history_20261128/oracle_1_8_plan.zh.md,4B GRPO Oracle 1–8：服务器零训练审计工作包（2026-11-28）
+github,results,results/ALGORITHM_CURVE_AUDIT.md,六算法：训练阶段、实际配置与预算
+github,results,results/C1_E1_51_FORMAL_B11_AND_ALIGNMENT_20261210.zh.md,C1（E1，固定 omega=1）：step51 正式 B11 与停续机制结果
+github,results,results/CONDITIONS.md,历史条件目录
+github,results,results/FINAL_B11_OVERTURN_UNMASK_20261204.zh.md,Reset+GRPO：解除末轮裁图屏蔽后的 B11 九榜结果（2026-12-04）
+github,results,results/FORMAL_B11_FOUR_ARM_COMPARISON_20261205.zh.md,Formal B11：两组标准 GRPO 与两组 Reset+GRPO 四模型对照（2026-12-05）
+github,results,results/PAIRED_RESULTS.md,固定E1同题得失复算
+github,results,results/RESET_LOO_R51_B11_FINAL_20261203.zh.md,Reset+GRPO R51：全量 B11 结果与 STOP 瓶颈（2026-12-03）
+github,results,results/RESULTS.md,结果索引
+github,results,results/SUCCESS_COST_B51_FORMAL_B11_20261206.zh.md,Success-Cost B51：全对组成功成本 GRPO 的正式 B11 结果（2026-12-06）
+github,results,results/TRAINING_SIGNALS.md,训练信号：已有记录汇总
+github,results,results/_superseded_20261106/design/PERCEPTION_GAP_BRIEF.zh.md,感知差距设计简报（给云端 Pro，2026-11-03）
+github,results,results/_superseded_20261106/oracle_g1_20261103/RESULTS.zh.md,G1 后 audit：gap 核心判别（2026-11-04）
+github,results,results/_superseded_20261106/oracle_probes_20261103/RESULTS.zh.md,Oracle 探针：五层失败分解（2026-11-03）
+github,results,results/audit_signal_20261105/AUDIT_SIGNAL.zh.md,各方法的学习信号审计：进入更新的数据 / 奖励 / 组内 advantage / 信用分配（2026-11-05）
+github,results,results/baseline_classes_20261031/REPORT.md,三类基础 baseline：已有结果重新展示
+github,results,results/behavior_20261104/BEHAVIOR_TABLE.zh.md,期待行为清单的实测表（DAPO step 32，rl4k 训练题，2026-11-04）
+github,results,results/behavior_20261104/BIND_AUDIT.zh.md,Design_PH 执行记录：测量口径修正 + B1（Φ_bind）准入审查（2026-11-04）
+github,results,results/behavior_20261104/evfact/README.zh.md,evfact：可核验证据事实评分器（DAPO 失败组辅助线，草稿 v0，未冻结）
+github,results,results/behavior_testbeds_20261130/REPORT.zh.md,Condition Continue Behavior Testbeds：设计、实测与冻结状态
+github,results,results/bsftc_grpo_20261103/RESULTS.zh.md,bsftc（因果 SFT + GRPO）训练报告（三部分格式）
+github,results,results/condition_continue_two_experiments_20261130/EXPERIMENTS.zh.md,Condition Continue：两个独立训练实验的实际设计与公式
+github,results,results/condition_continue_two_experiments_20261130/LOO_AUDIT.zh.md,Shadow Commit：LOO 的影响有多大？
+github,results,results/condition_continue_two_experiments_20261130/REPORT.zh.md,Condition Continue：双实验总况与 LOO 定量分析（2026-11-30 EST）
+github,results,results/condition_continue_two_experiments_20261130/VP25_REPORT.zh.md,VP25 换图栈与旧think固定作答诊断
+github,results,results/conditional_continue_metrics_20261202/REPORT.zh.md,Conditional Continue · 最终能力指标与七模型 Gap（2026-12-02）
+github,results,results/core_behavior_testbed_20261203/EXTRA_MODELS.zh.md,核心 Testbed · 追加模型复测（2026-12-03）
+github,results,results/core_behavior_testbed_20261203/REPORT.zh.md,Conditional Continue · 核心行为 Audit / Testbed（2026-12-03）
+github,results,results/d1_b_offline_20261102/PROTOCOL.zh.md,D1-B 冻结协议与四关判据（运行离线测量前写入）
+github,results,results/d1_b_offline_20261102/RESULTS.zh.md,D1-B 离线结果 · 2026-11-02
+github,results,results/d2_offline_20261102/PROTOCOL.zh.md,D2 冻结协议：覆盖 + 引用（2026-11-02）
+github,results,results/d2_offline_20261102/RESULTS.zh.md,D2 离线结果 · 2026-11-02
+github,results,results/diag_d0_20261105/AUDIT_PSI.zh.md,S 奖励的 psi 审计与 v2 改写（2026-11-05）
+github,results,results/diag_d0_20261105/D0_REPORT.zh.md,D0 组内对比诊断（2026-11-05）
+github,results,results/dtpo_e1_20261103/RESULTS.zh.md,DTPO 最终 32 步 · E1 与训练记录
+github,results,results/e1_by_bench_20261106/table.md,table
+github,results,results/entry_ab_20261106/DESIGN.zh.md,进入更新拆解：两组并行设计（草案，待用户确认后冻结）
+github,results,results/entry_ab_20261106/REPORT.zh.md,进入更新拆解：R（回放补满）与 P（混合题追加一组），32 步报告
+github,results,results/formal_v1_grpo_diagnosis_20261114/REPORT.zh.md,formal_v1 标准 GRPO 两臂（SFT 起点 / Base 起点）与问题诊断（2026-11-14）
+github,results,results/formal_v1_rl_20261110/REPORT.zh.md,正式 RL 训练设定（formal_v1，2026-11-10）
+github,results,results/g1_rread_20261103/RESULTS.zh.md,G1 (R-read) 训练报告（三部分格式）
+github,results,results/htau_training_20261102/PROTOCOL.zh.md,Hτ 训练臂冻结与启动（2026-11-02）
+github,results,results/ideaspark_b4_b1_b2_20261123/REPORT.zh.md,IdeaSpark 过程信号探索阶段报告与路线请示：B4 逐步塑形全量评测、B1 信息差审计与 B2 控制读出（2026-11-23）
+github,results,results/l2fact_20261105/ADMISSION.zh.md,L2 事实抽取器 b_if 离线准入（2026-11-05）
+github,results,results/main_table/main_table.md,main_table
+github,results,results/native_zoom_normalized_20261031/REPORT.md,Native Zoom：坐标归一化与生成 token 上限对照
+github,results,results/physical_route_gate8_table_a_20261201/REPORT.zh.md,Condition Continue · Gate8 最终审计与本地 Table A（2026-12-01 EST）
+github,results,results/po_diagnostic_20261031/RESULTS.md,PO轨迹对照：本轮结果记录
+github,results,results/po_final32_20261031/REPORT.md,PO最终32步E1：统一评分与定向逐图审查
+github,results,results/po_review_20261030/REPORT.md,PO两方法阶段性审查：恢复至32步与算法曲线对照
+github,results,results/rereview_20261104/RESULTS.zh.md,重审：11-03 以来 oracle 探针 / V* 分解 / G1 audit 链（2026-11-04）
+github,results,results/rread_admission_20261103/RESULTS.zh.md,R-read 离线准入结果（2026-11-03）
+github,results,results/sapo_vlm_20261102/REPORT.md,SAPO-VLM 固定第 32 步 E1 结果
+github,results,results/sb_20261104/CREDIT_FACTS.zh.md,DAPO-SB 训练中 advantage 的实际分配（离线复算，2026-11-05）
+github,results,results/sb_20261104/FREEZE.zh.md,DAPO-SB 训练冻结记录（2026-11-04）
+github,results,results/sb_20261104/REPORT.zh.md,DAPO vs DAPO-SB（Advantage.md 的停止相对 advantage）：三部分报告（2026-11-05）
+github,results,results/sg_20261104/FREEZE.zh.md,SG 双臂冻结记录（Design_New 算法，2026-11-04）
+github,results,results/sg_20261104/REPORT_sg_a.zh.md,GRPO vs GRPO+A（单 A：只加 S 奖励）：三部分报告（2026-11-05）
+github,results,results/sg_20261104/RESULTS.zh.md,GRPO vs A+B vs A+B+C（Design_New 两种改动）：三部分报告（2026-11-04）
+github,results,results/sg_20261104/audit/AUDIT.zh.md,行为审计：DAPO / A+B / A+B+C（GRPO 作参照）（2026-11-04）
+github,results,results/sgv2_max2_20261105/REPORT.zh.md,max2：GRPO + 终点式 S v2，32 步报告
+github,results,results/sgv3_20261105/CASE_REVIEW.zh.md,两例逐图审查
+github,results,results/sgv3_20261105/REPORT.zh.md,strat：同结果层中心化的过程 advantage（2026-11-05）
+github,results,results/shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md,Formal B11：Shadow Commit LOO-PBRS 完整评测
+github,results,results/shadow_commit_loo_b11_20261130/METHOD.zh.md,Shadow Commit LOO-PBRS：正式运行机制
+github,results,results/shadow_commit_loo_b11_20261130/REPORT.zh.md,Shadow Commit LOO-PBRS · Formal B11（2026-11-30 EST）
+github,results,results/shadow_commit_loo_b11_20261130/TRAINING.zh.md,Shadow Commit LOO-PBRS：51 步训练完成回执
+github,results,results/step16_comparison_20261213/REPORT.zh.md,Step16｜固定首裁的短训结果
+github,results,results/step51_comparison_20261213/REPORT.zh.md,Conditional Continue｜51 步训练与 B11 九榜结果
+github,server,docs/SERVER_TRAINING_AUDIT.zh.md,服务器训练 Audit｜实际配置、信用写入与恢复
+local_evidence,behavior_or_credit,AUDIT_PRIOR_SAMPLING_ALLOCATION_20261206.zh.md,审计方案：用先验分配续写采样预算（信念、Think、兄弟组）（2026-12-06）
+local_evidence,behavior_or_credit,AUDIT_PRIOR_SHORTLIST_20261206.zh.md,先验短名单审计：信念与兄弟组能否可靠地分配采样预算（2026-12-06）
+local_evidence,behavior_or_credit,C2C_ROUTER_AUDIT_PLAN_20261206.zh.md,"Continue → Continue：继续之后""怎么继续""的信用问题（审计方案，2026-12-06）"
+local_evidence,behavior_or_credit,CAPABILITY_AUDIT_AND_SIDE_EFFECT_MATRIX_20261201.zh.md,全仓实验时间线清盘、能力全景对账与 RL `Conditional Continue` 副作用推演总纲
+local_evidence,behavior_or_credit,DECISION_BRIEF_FOR_ASTRA_20261207.zh.md,Conditional Continue：可靠先验、构造与待定事项（2026-12-07，供 Astra 定夺）
+local_evidence,behavior_or_credit,GITHUB_TWO_EXPERIMENTS_TESTBEDS_20261130.zh.md,双实验、LOO和Behavior Testbed发布回执
+local_evidence,behavior_or_credit,GOAL_CREDIT_CONSTRUCTION_AUDIT_LOOP_20261212.zh.md,GOAL：围绕导师问题，循环审计 Gold 信用构造，产出候选构造清单（CPU 审计，不训练）
+local_evidence,behavior_or_credit,GOAL_NECESSARY_VS_REDUNDANT_OBSERVATION_AUDIT_20261205.zh.md,GOAL：只用自然成功轨迹与真实观察历史，区分必要观察与潜在多余观察（审计诊断，不训练）
+local_evidence,behavior_or_credit,POMDP_CLASSICAL_THEORY_AND_TESTBED_SYNTHESIS_20261201.zh.md,Conditional Continue：高置信度实证结论、POMDP 全阶段解剖与经典理论重构（IdeaSpark 与方法研究基座）
+local_evidence,behavior_or_credit,RESET_LOO_AND_CORE_AUDIT_20261203.zh.md,Conditional Continue：重置观察历史的 Reset-GRPO 构造与核心 Audit
+local_evidence,behavior_or_credit,TASK_AUDIT_AND_REMAINING_GAPS_20261204.zh.md,Conditional Continue：审计总账与剩余缺口（2026-12-04）
+local_evidence,behavior_or_credit,TRIGGERS_AND_TESTBED_METRICS_20261206.zh.md,训练触发条件与跨模型 Testbed 指标（2026-12-06）
+local_evidence,behavior_or_credit,acquisition_precision_20261210/REPORT.zh.md,从裁图请求到终答：E1@51 取证链路诊断
+local_evidence,behavior_or_credit,allwrong_trajectory_audit_20261207/REPORT.zh.md,B16 训练源全错组：实际裁图与 Think 逐图诊断
+local_evidence,behavior_or_credit,answer_readiness_trigger_audit_20261207/REPORT.zh.md,首次正确 argmax / 已可答点：既有证据和部分 CPU 检验（2026-12-07）
+local_evidence,behavior_or_credit,b51_conditional_stop_cpu_20261208/REPORT.zh.md,A51/B51 固定同历史 Conditional Continue CPU 复算（2026-12-08）
+local_evidence,behavior_or_credit,behavior_testbed/CONDITIONAL_CONTINUE_METRIC_ATLAS_20261201.zh.md,Conditional Continue：行为指标公式、文献依据与全模型跑分总表（2026-12-01）
+local_evidence,behavior_or_credit,behavior_testbed/CONDITIONAL_CONTINUE_METRIC_ATLAS_20261202.zh.md,Conditional Continue：行为指标公式、文献依据与全模型跑分总表（2026-12-02 更新版）
+local_evidence,behavior_or_credit,behavior_testbed/FINAL_CONDITIONAL_CONTINUE_METRICS_20261202.zh.md,Conditional Continue · 最终能力指标与七模型 Gap（2026-12-02）
+local_evidence,behavior_or_credit,behavior_testbed/FINAL_TESTBED_METRIC_CONTRACT.zh.md,Testbed 指标合同（现行，2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/PLAN.zh.md,本地 Behavior Testbed 与主动视觉效率评估
+local_evidence,behavior_or_credit,behavior_testbed/TRAJECTORY_SEMANTICS_REVIEW.zh.md,从 Caption v5.1 行为到 Testbed：轨迹语义和论文对照
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/CONDITIONAL_CONTINUE_METRIC_ATLAS_20261201.zh.md,Conditional Continue：行为指标公式、文献依据与全模型跑分总表（2026-12-01）
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/CONDITIONAL_CONTINUE_METRIC_ATLAS_20261202.zh.md,Conditional Continue：行为指标公式、文献依据与全模型跑分总表（2026-12-02 更新版）
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/FINAL_CONDITIONAL_CONTINUE_METRICS_20261202.zh.md,Conditional Continue · 最终能力指标与七模型 Gap（2026-12-02）
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/FINAL_TESTBED_METRIC_CONTRACT.zh.md,Testbed 指标最终锁定（2026-11-30）
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/README.zh.md,2026-12-03 前旧指标归档
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/cave_evidence_progress_diagnostic_20261201/CER_METRIC.zh.md,CER v1 — Conditional Evidence Recovery
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/cave_evidence_progress_diagnostic_20261201/gap_panel/REPORT.zh.md,七模型 Conditional Continue 全能力差距诊断
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/second_crop_route_audit_20261130/predictive_validity/REPORT.zh.md,空间细化指标：CPU 效度验证与封板回执
+local_evidence,behavior_or_credit,behavior_testbed/archive/metric_contract_before_20261203/three_state_passk_pilot_20261203/REPORT.zh.md,导师汇总 §2 · 三态 + pass@k Testbed 小规模实测（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/cave_evidence_progress_diagnostic_20261201/CER_METRIC.zh.md,CER v1 — Conditional Evidence Recovery
+local_evidence,behavior_or_credit,behavior_testbed/cave_evidence_progress_diagnostic_20261201/EXTENDED_METRIC_COMPARISON.zh.md,Conditional Continue：其余文献机制 → 可测诊断（不改正式表）
+local_evidence,behavior_or_credit,behavior_testbed/cave_evidence_progress_diagnostic_20261201/REPORT.zh.md,CAVE × Conditional Continue：参考呈现缺口恢复诊断（CPU 探索版）
+local_evidence,behavior_or_credit,behavior_testbed/cave_evidence_progress_diagnostic_20261201/gap_panel/REPORT.zh.md,七模型 Conditional Continue 全能力差距诊断
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/COMPREHENSIVE_TESTBED.zh.md,Conditional Continue 综合行为 Testbed：方案与首次复算
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/CONDITIONAL_SUCCESS_METRIC.zh.md,一个可解释的 Conditional Continue 能力指标：PCSR（辅助诊断）
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/CONSTRUCTION_REPORT.zh.md,CBMT v2 综合行为 Testbed：真实面板构造验收（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/DECISION_METRIC.zh.md,状态条件决策指标：BDA 与决策遗憾（辅助诊断）
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/OBSERVATION_CONSISTENCY.zh.md,观察一致性：头词与动作、头词与状态（辅助诊断）
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/PLAN.zh.md,CBMT v2：多轮历史、末次预算与完成感知评测（修订版）
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/PROCESS_BEHAVIOR_TABLE.zh.md,导师行为表（11-29）的状态诊断版：不读 think，只用状态、动作与终答
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/RECOVERY_MEASUREMENT.zh.md,恢复能力的测量：同一未解历史上的挽救与损害
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/archive/original_20261203/PLAN.zh.md,CBMT v2：二阶历史、低预算起点与综合指标
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/trajectory_metric_reliability_20261203/PASS8_CORE.zh.md,轨迹可信度审计后的八抽口径（2026-12-04）
+local_evidence,behavior_or_credit,behavior_testbed/cbmt_v2_extension_20261203/trajectory_metric_reliability_20261203/REPORT.zh.md,CBMT 指标可信度：真实轨迹反查（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/conditional_route_validation_20261130/PROTOCOL.zh.md,Conditional Continue：同题双状态路线验证（API 开发诊断）
+local_evidence,behavior_or_credit,behavior_testbed/conditional_route_validation_20261130/REPORT.zh.md,同题双状态 Conditional Continue：API 实测回执
+local_evidence,behavior_or_credit,behavior_testbed/crossbench_reset_audit_20261203/REPORT.zh.md,Reset 主线的跨榜证据复核（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/crossbench_reset_audit_20261203/cloud_recovery_F4K8_20261204/REPORT.zh.md,云端统一四模型 F4/K8 恢复诊断（2026-12-04）
+local_evidence,behavior_or_credit,behavior_testbed/crossbench_reset_audit_20261203/matched_recovery_20261204/REPORT.zh.md,真实自然未解历史：SFT / Standard / Reset 八抽对照（2026-12-04）
+local_evidence,behavior_or_credit,behavior_testbed/crossbench_reset_audit_20261203/matched_recovery_20261204/recovery_measurement_F4/REPORT.zh.md,真实历史 F4 / K8 恢复测量正式补齐（2026-12-04）
+local_evidence,behavior_or_credit,behavior_testbed/five_model_cbmt_20261203/FIVE_MODEL_CBMT_SUMMARY_20261203.zh.md,Conditional Continue · 五模型 CBMT Audit 汇总
+local_evidence,behavior_or_credit,behavior_testbed/formal_20261130/RUN_PROTOCOL.zh.md,150 家族本地评测（2026-11-30）
+local_evidence,behavior_or_credit,behavior_testbed/metric_revision_20261203/CORE_METRIC_CONTRACT.zh.md,Conditional Continue · 唯一现行 Audit / Testbed 指标合同（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/metric_revision_20261203/METRIC_REVISION.zh.md,Testbed 指标修订：砍掉几何代理，只留可直接观测的量（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/paper_review_20261130/PAPER_TESTBED_REVIEW.zh.md,视觉 Agent 的 Testbed 与过程指标：本地论文配置拆解
+local_evidence,behavior_or_credit,behavior_testbed/physical_route_api_20261201/REPORT.zh.md,物理选路：45 家族 API + 30 交集 + Paired Gate 已完成步审计
+local_evidence,behavior_or_credit,behavior_testbed/physical_route_api_20261201/table_a_open_20261201/REPORT.zh.md,本地双卡 Table A 全量评估与权重回传回执（2026-12-01 EST）
+local_evidence,behavior_or_credit,behavior_testbed/pilot/REPORT.zh.md,本地 Behavior Testbed 小样本先导（2026-11-30）
+local_evidence,behavior_or_credit,behavior_testbed/r51_four_state_20261203/REPORT.zh.md,Reset+LOO51 与 SFT/Standard GRPO · CBMT 核心 Audit（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/second_crop_route_audit_20261130/REPORT.zh.md,B11 实际裁图路线、几何与 Testbed 缺口复核
+local_evidence,behavior_or_credit,behavior_testbed/second_crop_route_audit_20261130/predictive_validity/REPORT.zh.md,空间细化指标：CPU 效度验证与封板回执
+local_evidence,behavior_or_credit,behavior_testbed/three_state_api_20261203/REPORT.zh.md,GLM 5.4 / DeepSeek v4.1 Flash · 核心 Testbed 实测（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/three_state_passk_extra_20261203/REPORT.zh.md,核心 Testbed · 追加模型复测（2026-12-03）
+local_evidence,behavior_or_credit,behavior_testbed/three_state_passk_pilot_20261203/REPORT.zh.md,三态 Testbed pilot（2026-12-03）：原始运行与修订结果入口
+local_evidence,behavior_or_credit,behavior_testbed/v2_metrics/BEHAVIOR_FORMULAS_V2.zh.md,Behavior Testbed v2：基于固定状态与证据转移的行为指标（设计稿）
+local_evidence,behavior_or_credit,behavior_testbed/v2_screen_20261130/SCREENING_REPORT.zh.md,Behavior Testbed v2：CPU 筛样与小面板体验准备
+local_evidence,behavior_or_credit,behavior_testbed/v2_screen_20261130/api_run_20261130/REPORT.zh.md,Behavior Testbed v2：42 家族 API 开发面板完整实测
+local_evidence,behavior_or_credit,behavior_testbed/v2_strict_20261130/CPU_SCREEN.zh.md,三王牌 Strict-v2：CPU 候选储备与 20 家族开发实验
+local_evidence,behavior_or_credit,behavior_testbed/v2_strict_20261130/api_run_20261130/REPORT.zh.md,Strict-v2 20家族验毒：完整 API 结果与冻结闸门
+local_evidence,behavior_or_credit,behavior_testbed/v3_atomic_20261130/REPORT.zh.md,v3 Atomic Evidence：先验真高清，再测行为（2026-11-30）
+local_evidence,behavior_or_credit,behavior_testbed/v4_selective_update_20261130/PLAN.zh.md,第二个 Behavior Testbed 指标：Selective Evidence Update（SEU）
+local_evidence,behavior_or_credit,behavior_testbed/v5_formal_candidate_20261130/REPORT.zh.md,Behavior Testbed 向正式规模扩容：SEU 11家族验毒与148家族候选储备
+local_evidence,behavior_or_credit,behavior_testbed/v6_symmetric_final_20261130/REPORT.zh.md,Behavior Testbed 收束回执（2026-11-30）
+local_evidence,behavior_or_credit,belief_decision_alignment_cpu_20261208/REPORT.zh.md,信念—停续对齐度：CPU 可识别性审计（2026-12-08）
+local_evidence,behavior_or_credit,belief_sufficiency_audit_20261204/REPORT.zh.md,Gold teacher-forcing 信念充分点：V1–V4 冻结预检（2026-12-04）
+local_evidence,behavior_or_credit,belief_threshold_audit_20261204/REPORT.zh.md,阈值式信念充分点：V4′ CPU审计（2026-12-04）
+local_evidence,behavior_or_credit,blackwell_redundancy_audit_20261204/REPORT.zh.md,无标注信息冗余与历史文字依赖审计（2026-12-04）
+local_evidence,behavior_or_credit,box_signal_audit_20261204/REPORT.zh.md,事实框监督重新准入审计：充分点、几何势与 CoordFull (2026-12-04)
+local_evidence,behavior_or_credit,box_signal_audit_20261204/formal_source_report.md,Formal B11 严格全量九榜单（真实 B11 轨迹）
+local_evidence,behavior_or_credit,budget_extrapolation_audit_20261205/REPORT.zh.md,B5→B11 深度外推：预算提示、历史支持与 Mini-o3 的协议差异
+local_evidence,behavior_or_credit,c1_c2_c3_construction_review_20261208/REPORT.zh.md,Conditional Continue：POMDP、C1/C2/C3 构造审查（2026-12-08）
+local_evidence,behavior_or_credit,c2c_deep_stagnation_audit_20261206/CONTRACT.zh.md,P0（计算前冻结）
+local_evidence,behavior_or_credit,c2c_deep_stagnation_audit_20261206/P4_PROTOCOL.zh.md,P4 深层停滞反事实探针（待用户批准，未执行）
+local_evidence,behavior_or_credit,c2c_deep_stagnation_audit_20261206/REPORT.zh.md,C2C 深层停滞、成功兄弟互补与取景多样性（P1a–P3a，2026-12-06）
+local_evidence,behavior_or_credit,c2c_p4_probe_20261206/REPORT.zh.md,P4：VP 深层停滞的同历史重选路审计
+local_evidence,behavior_or_credit,c2c_router_audit_20261206/REPORT.zh.md,Continue→Continue Router A1–A3 CPU审计（2026-12-06）
+local_evidence,behavior_or_credit,c2c_router_stage2_20261206/REPORT.zh.md,C2C Router 第二阶段 A6–A9 审计（2026-12-06）
+local_evidence,behavior_or_credit,conditional_paths_20261212/REPORT.zh.md,Conditional Continue 的跨轨取证和恢复
+local_evidence,behavior_or_credit,conditional_paths_20261212/detail/REPORT.zh.md,一刀是否解决了当前的歧义
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/CANDIDATES.md,Gold 信用构造登记 · R03
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/FINAL_CONSTRUCTIONS.zh.md,Gold 信用构造审计结论 · R01–R03
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/logs/round_1_20261212_074323.last.md,round_1_20261212_074323.last
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/logs/round_1_20261212_074352.last.md,round_1_20261212_074352.last
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/logs/round_2_20261212_074708.last.md,round_2_20261212_074708.last
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/logs/round_3_20261212_074902.last.md,round_3_20261212_074902.last
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/rounds/R01.md,R01 · Q1 首刀符号与恢复对比供给
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/rounds/R02.md,R02 · Q2 裁前 Gold 与异号排序
+local_evidence,behavior_or_credit,construction_audit_loop_20261212/rounds/R03.md,R03 · ADV-P0 对立面复核
+local_evidence,behavior_or_credit,continue_probability_20261212/REPORT.zh.md,Conditional Continue 的下一次概率读出
+local_evidence,behavior_or_credit,corpus_benchmark_coverage_audit_20261205/REPORT.zh.md,4K SFT / 13K RL 实际语料与九榜覆盖审计（2026-12-05）
+local_evidence,behavior_or_credit,cov_gold_trajectory_audit_20261211/REPORT.zh.md,G2-Cov 与整轮 R-Gold 第 16 步逐轨迹审计
+local_evidence,behavior_or_credit,dual_node_baseline_review_20261205/REPORT.zh.md,拉格朗日约束、Reset 配对、同历史 MC 基线与停止对偶复核（2026-12-05）
+local_evidence,behavior_or_credit,evidence_coverage_audit_20261204/REPORT.zh.md,官方证据区域覆盖与终答错误的 CPU 审计
+local_evidence,behavior_or_credit,first_update/REPORT.zh.md,Condition Continue 第一版探索短训
+local_evidence,behavior_or_credit,fr_loo_20261207/coverage_credit_audit_20261207/REPORT.zh.md,FR-LOO：Coverage Credit / NSR 架构审计（2026-12-07）
+local_evidence,behavior_or_credit,fr_loo_20261207/natural_exploration_audit_20261207/FOUR_ARM_REPORT.zh.md,A / B / History / Mixed 四臂探索账本对照
+local_evidence,behavior_or_credit,fr_loo_20261207/natural_exploration_audit_20261207/REPORT.zh.md,History FR-LOO vs B：自然训练失败轨迹探索强度（Step1–16）
+local_evidence,behavior_or_credit,free_feature_residual_audit_20261205/REPORT.zh.md,首裁分层 S1 与免费状态残差：CPU 闸门（2026-12-05）
+local_evidence,behavior_or_credit,future_cost_replay_audit_20261205/REPORT.zh.md,G+C 逐轮未来裁图成本：公式与真实账本预检（2026-12-05）
+local_evidence,behavior_or_credit,gold_condition_20261212/REPORT.zh.md,Conditional Continue 的 Gold 信号，2026-12-12
+local_evidence,behavior_or_credit,gold_construction_search_20261212/cross_trajectory/REPORT.zh.md,跨轨迹 Gold 能识别什么？
+local_evidence,behavior_or_credit,gold_construction_search_20261212/extrema/REPORT.zh.md,Gold 的峰谷、增量与跨轨比较
+local_evidence,behavior_or_credit,gold_path_hypothesis_20261212/REPORT.zh.md,Conditional Continue 的可检验假设 · 2026-12-12
+local_evidence,behavior_or_credit,gold_transition_cpu_20261208/REPORT.zh.md,Gold 跨档转移：CPU 复算（2026-12-08）
+local_evidence,behavior_or_credit,gold_visual_20261212/REPORT.zh.md,新回图是否带来了与答案有关的视觉增益
+local_evidence,behavior_or_credit,group_b_rc_audit_20261205/REPORT.zh.md,B+RC 撤回续写审计（2026-12-05/06）
+local_evidence,behavior_or_credit,group_rc_rs_audit_20261206/REPORT.zh.md,B + RC + RS 审计（2026-12-06）
+local_evidence,behavior_or_credit,group_signal_v2_audit_20261206/REPORT.zh.md,GROUP_SIGNAL_COMPLETE_CONSTRUCTION v2 审计（2026-12-06）
+local_evidence,behavior_or_credit,group_signal_v5_audit_20261206/REPORT.zh.md,GROUP_SIGNAL v5 训练前审计（2026-12-06）
+local_evidence,behavior_or_credit,h51_followup_20261213/AUDIT_PLAN.zh.md,H51 后续检验登记 · 2026-12-13
+local_evidence,behavior_or_credit,h51_followup_20261213/DECISION.zh.md,开训决定 · 2026-12-13 · 仅 Soft16
+local_evidence,behavior_or_credit,h51_followup_20261213/REPORT.zh.md,H51 与条件恢复 · 2026-12-13
+local_evidence,behavior_or_credit,history_conditioned_credit_20261209/acquisition_ranking_audit/REPORT.zh.md,取证排序开训前 CPU 审计
+local_evidence,behavior_or_credit,history_conditioned_credit_20261209/b4_view_choice/REPORT.zh.md,B4 同历史取证动作比较
+local_evidence,behavior_or_credit,history_conditioned_credit_20261209/c3_gold_delta_replay/REPORT.zh.md,B4：Gold Δ 能否定位值得给信用的一裁
+local_evidence,behavior_or_credit,history_conditioned_credit_20261209/measurement_replay/REPORT.zh.md,可靠测量清单逐项复核
+local_evidence,behavior_or_credit,history_conditioned_credit_20261209/variable_audit/REPORT.zh.md,§8 候选变量可靠性复核
+local_evidence,behavior_or_credit,information_similarity_pbrs_audit_20261202/REPORT.zh.md,组内信息相似势 PBRS：C0–C4 CPU 审计（2026-12-02）
+local_evidence,behavior_or_credit,joint_state_baseline_audit_20261205/REPORT.zh.md,根部 LOO + 金标信念联合基线审计（2026-12-05）
+local_evidence,behavior_or_credit,kstar_mixed_trigger_audit_20261207/REPORT.zh.md,B-k* 初步验证：混合组可答性（2026-12-07）
+local_evidence,behavior_or_credit,late_reset_cpu_audit_20261203/REPORT.zh.md,Conditional Continue · 后移 Reset 起点 CPU Audit（2026-12-03）
+local_evidence,behavior_or_credit,length_normalization_audit_20261205/REPORT.zh.md,Seq mean vs Token mean：裁图倾向的训练账本审计（2026-12-05）
+local_evidence,behavior_or_credit,longitudinal_audit_20261210/PROTOCOL.zh.md,冻结纵向审计
+local_evidence,behavior_or_credit,longitudinal_audit_20261210/REPORT.zh.md,R-看暂停后的纵向冻结审计
+local_evidence,behavior_or_credit,mentor_trajectory_audit_20261204/MENTOR_REPLY_20261204.zh.md,导师 Conditional Continue：当前问题逐项回答（2026-12-04）
+local_evidence,behavior_or_credit,mentor_trajectory_audit_20261204/REPORT.zh.md,导师12-04要求：可复用轨迹、耗尽后作答与真恢复案例
+local_evidence,behavior_or_credit,mentor_trajectory_audit_20261204/STANDARD_UNSEEN_AUDIT.zh.md,Standard GRPO 在 unseen env 的真实恢复与停止（2026-12-04）
+local_evidence,behavior_or_credit,mmmu_sft_regression_audit_20261207/REPORT.zh.md,MMMU-Pro：Base / SFT / GRPO 的逐题退化审计（2026-12-07）
+local_evidence,behavior_or_credit,ndc_decision_audit_20261205/REPORT.zh.md,NDC 决策位置、真实 token mask 与信用剂量审计（2026-12-05）
+local_evidence,behavior_or_credit,necessary_observation_audit_20261205/FORWARD_REQUEST.zh.md,补数说明 · 双端读数能否支持选择性效率偏好
+local_evidence,behavior_or_credit,necessary_observation_audit_20261205/REPORT.zh.md,Conditional Continue 审计：哪些已交付的观察可以计入效率成本？
+local_evidence,behavior_or_credit,necessary_observation_audit_20261205/STAGE0.zh.md,阶段 0 · 冻结方案
+local_evidence,behavior_or_credit,necessary_observation_audit_20261205/STAGE0_TEXT.zh.md,阶段 0 · 自然文字见证（独立的零前向备选）
+local_evidence,behavior_or_credit,necessary_observation_audit_20261205/commit_threshold/REPORT.zh.md,固定 gold logprob 阈值与自然提交
+local_evidence,behavior_or_credit,necessary_observation_audit_20261205/paired_decision/DESIGN.zh.md,同题同深度的 Stop / Continue 相对偏好
+local_evidence,behavior_or_credit,necessary_observation_audit_20261205/reset_first_decision/DESIGN.zh.md,Reset 后第一步的成功效率信用
+local_evidence,behavior_or_credit,observation_decision_coupling_audit_20261206/INTERNVL_COMPATIBILITY.zh.md,InternVL3.5 兼容性核查（CPU）
+local_evidence,behavior_or_credit,observation_decision_coupling_audit_20261206/REPORT.zh.md,观察—决策耦合：零训练可识别性与现有数据预检（2026-12-06）
+local_evidence,behavior_or_credit,prior_shortlist_audit_20261206/REPORT.zh.md,Conditional Continue 先验短名单审计（2026-12-06）
+local_evidence,behavior_or_credit,prior_signal_map_20261207/REPORT.zh.md,先验 → 信号对照，以及一个不分叉的失败信用构造（2026-12-07）
+local_evidence,behavior_or_credit,privileged_state_baseline_audit_20261205/REPORT.zh.md,特权状态基线（校准 gold 似然）C1 审计（2026-12-05）
+local_evidence,behavior_or_credit,probability_stop_value_audit_20261208/REPORT.zh.md,Probability Stop Value：历史数据 CPU 初筛（2026-12-08）
+local_evidence,behavior_or_credit,problem_taxonomy_20261207/REPORT.zh.md,按组与成败区分四类问题（2026-12-07）
+local_evidence,behavior_or_credit,r51_failure_audit_20261203/FINAL_B11_STOP_AUDIT.zh.md,Reset+GRPO R51：全量 B11 结果与 STOP 瓶颈（2026-12-03）
+local_evidence,behavior_or_credit,r51_failure_audit_20261203/REPORT.zh.md,Reset+LOO R51 · B11 退化专项审计（2026-12-03）
+local_evidence,behavior_or_credit,r_gold_c1_16_20261211/AUDIT.zh.md,B0 主对照与裁图诊断
+local_evidence,behavior_or_credit,rc_continue_probe_20261206/e6b_archive_audit/REPORT.zh.md,E6a–E6d 新判据复验（2026-12-06）
+local_evidence,behavior_or_credit,rc_continue_probe_20261206/header_revision_receipts/REPORT.zh.md,RC 正式探针前的同历史复验
+local_evidence,behavior_or_credit,reader_efficiency/REPORT.zh.md,Condition Continue 冻结读出的复现、提速与方向抽审
+local_evidence,behavior_or_credit,recent_conditional_continue_papers_20261205/REPORT.zh.md,Conditional Continue：近期五篇直接相关工作与五篇理论/预算参照
+local_evidence,behavior_or_credit,recovery_depth_k32_audit_20261204/REPORT.zh.md,Recovery depth K32：最新 Mask-off 回传与同历史深采样（2026-12-04）
+local_evidence,behavior_or_credit,recovery_methods_audit_20261207/REPORT.zh.md,恢复方法全量审计（2026-12-07）
+local_evidence,behavior_or_credit,recovery_methods_audit_20261207/SGR_FIVE_ARM_FREEZE.zh.md,SGR 五臂冻结（2026-12-07）
+local_evidence,behavior_or_credit,recovery_methods_audit_20261207/sgr_extended/SGR_CONSTRUCTION.zh.md,SGR 扩展诊断与训练构造（2026-12-07）
+local_evidence,behavior_or_credit,recovery_support_k64_20261207/REPORT.zh.md,恢复采样支撑实验
+local_evidence,behavior_or_credit,reliable_signal_design_20261207/REPORT.zh.md,Conditional Continue 的中间信用：在同一历史上比较继续与作答
+local_evidence,behavior_or_credit,round_gold_cpu_20261210/REPORT.zh.md,R-Gold 整轮写入的 CPU 核对
+local_evidence,behavior_or_credit,scc_stagnation_credit_audit_20261205/REPORT.zh.md,SCC 停滞门控信用重加权：真实回执 CPU 审计（2026-12-05）
+local_evidence,behavior_or_credit,sft_a51_behavior_audit_20261205/REPORT.zh.md,SFT -> Standard GRPO -> A51: 全量自然B11及 Think-工具执行对账（2026-12-05）
+local_evidence,behavior_or_credit,sft_standard_grpo_error_audit_20261205/REPORT.zh.md,SFT → 标准 GRPO：自然 B11 错误轨迹、Think 与取景的配对审计
+local_evidence,behavior_or_credit,sft_teacher_think_audit_20261208/REPORT.zh.md,现行 DS 4K SFT 示范与实际 Think 行为复核（2026-12-08）
+local_evidence,behavior_or_credit,sibling_sufficiency_reward_20261205/source_density_reaudit/REPORT.zh.md,组别分治（成功像素成本 / 失败新增观察量）：源受限密度复审
+local_evidence,behavior_or_credit,signal_search_rank_20261210/REPORT.zh.md,搜索、放大与恢复的同轨排序审计
+local_evidence,behavior_or_credit,signal_search_within_20261210/REPORT.zh.md,同轨取证排序的冻结验证
+local_evidence,behavior_or_credit,source_chain_cpu_20261210/REPORT.zh.md,图源链与延迟取证信用的 CPU 回放
+local_evidence,behavior_or_credit,stop_fork_care_audit_20261204/AUDIT.zh.md,STOP-Fork-CARE：训练前综合审计（2026-12-04）
+local_evidence,behavior_or_credit,stop_mechanism_audit_20261204/REPORT.zh.md,STOP 机制诊断：正式训练账本 + 已解真实历史稳健性（2026-12-04）
+local_evidence,behavior_or_credit,stop_stop_pair_cpu_20261208/REPORT.zh.md,同题同深度 Stop–Stop 异果配对：CPU审计（2026-12-08）
+local_evidence,behavior_or_credit,stop_value_baseline_audit_20261208/AUDIT.zh.md,停续决策的 Stop 价值基线：候选构造审计（2026-12-08）
+local_evidence,behavior_or_credit,stop_value_baseline_audit_20261208/c4_gpu/REPORT.zh.md,B16 冻结历史上的 Stop 价值读出
+local_evidence,behavior_or_credit,stop_value_reliability_audit_20261208/REPORT.zh.md,同历史 Stop 价值基线可靠性审计（2026-12-08）
+local_evidence,behavior_or_credit,stopping_regret_soft_cost_audit_20261205/REPORT.zh.md,停止遗憾、信念软成本、拉格朗日约束审计（2026-12-05）
+local_evidence,behavior_or_credit,stratified_behavior_audit_20261202/REPORT.zh.md,2026-12-02 原生 8×1 状态剂量审计（D1）
+local_evidence,behavior_or_credit,success_cost_replay_20261204/REPORT.zh.md,成功轨迹中心化线性成本：Mask-off全训练账本CPU回放（2026-12-04）
+local_evidence,behavior_or_credit,successful_behavior_audit_20261208/REPORT.zh.md,成功轨迹的真实视觉行为（2026-12-08）
+local_evidence,behavior_or_credit,text_failure_trigger_audit_20261207/PROTOCOL.zh.md,两种文本触发预注册（CPU阶段）
+local_evidence,behavior_or_credit,text_failure_trigger_audit_20261207/REPORT.zh.md,最终 Think 否定存在 / 视觉参照绑定：冻结规则审计（2026-12-07）
+local_evidence,behavior_or_credit,text_trigger_audit_20261206/MATCH_CONTRACT.zh.md,CPU文本触发冻结规则（2026-12-06）
+local_evidence,behavior_or_credit,text_trigger_audit_20261206/REPORT.zh.md,文本/兄弟早停触发审计（2026-12-06）
+local_evidence,behavior_or_credit,think_behavior_ab16_audit_20261205/REPORT.zh.md,A16 / B16：拆解证据 caption 与实际取景（2026-12-05）
+local_evidence,behavior_or_credit,think_behavior_ab16_audit_20261205/extended/REPORT.zh.md,A16/B16 错题行为拆解：未取证、错误确认、条件恢复（2026-12-05）
+local_evidence,behavior_or_credit,think_content_capability_audit_20261206/REPORT.zh.md,Think 内部能力拆解：B11 全量与同历史 K8（2026-12-06）
+local_evidence,behavior_or_credit,think_interference_f4_audit_20261204/REPORT.zh.md,历史 Think 干扰扩样 F4 审计（2026-12-04）
+local_evidence,behavior_or_credit,think_recovery_20261212/REPORT.zh.md,继续取证和恢复的 CPU 复核 · 2026-12-12
+local_evidence,behavior_or_credit,trajectory_failure_audit_20261210/REPORT.zh.md,E1@51 与 B51 的逐轮失败审计
+local_evidence,behavior_or_credit,treebench_competing_explanations_audit_20261204/REPORT.zh.md,TreeBench 三种竞争解释：自然账本、逐图、同历史读出分叉（2026-12-04）
+local_evidence,behavior_or_credit,treebench_competing_explanations_audit_20261204/VISUAL_REVIEW.zh.md,12个固定样本逐图核查（Standard GRPO B5历史合法错答）
+local_evidence,behavior_or_credit,trigger_design_audit_20261206/REPORT.zh.md,触发时机 R1–R5 审计（2026-12-06）
+local_evidence,behavior_or_credit,trigger_design_audit_20261206/T3_RECHECK.zh.md,T3 冻结阈值复查（2026-12-06）
+local_evidence,behavior_or_credit,two_experiments/physical_pair/combined_audit/REPORT.zh.md,Conditional Continue 合并审计
+local_evidence,behavior_or_credit,v6_min_test_20261206/REPORT.zh.md,v6-min 测试结果
+local_evidence,behavior_or_credit,v6_protocol_compatibility_audit_20261206/REPORT.zh.md,v6 §12：开放题、token 边界与协议冲突审计（2026-12-06）
+local_evidence,behavior_or_credit,visual_dependence_audit_20261205/REPORT.zh.md,P3 / P4：裁图内容依赖性与内在能力分解（2026-12-05）
+local_evidence,behavior_or_credit,within_outcome_gold_20261208/REPORT.zh.md,在 B16 自然轨迹上试验同结局 Gold 信用
+local_evidence,results,CONDITION_CONTINUE_TRAINING_AND_AUDIT_20261129.zh.md,Condition Continue｜首训、轨迹审计与停机方案
+local_evidence,results,MENTOR_BRIEF_TRAINING_AND_TESTBED_20261202.zh.md,Conditional Continue：训练线与 Testbed 线汇总（供导师讨论，2026-12-02）
+local_evidence,results,behavior_testbed/crossbench_reset_audit_20261203/EXTENDED_RESULTS.zh.md,Reset 主线 · 跨榜固定前缀扩样实测（2026-12-03）
+local_evidence,results,behavior_testbed/formal_20261130/DUAL_READOUT.zh.md,150 家族 API Testbed 正式双口径统计
+local_evidence,results,behavior_testbed/metric_revision_20261203/FINAL_CORE_TESTBED_RESULTS_20261203.zh.md,Conditional Continue · 最终核心指标 CPU 复算（2026-12-03）
+local_evidence,results,behavior_testbed/physical_route_api_20261201/gate8_audit/FINAL_GATE8_AUDIT.zh.md,Gate8 完整训练与 C 审计（2026-12-01）
+local_evidence,results,e3a_cov_gold_20261211/RESULT51.zh.md,E3a（B0 + Cov + 整轮 Gold）51 步验收
+local_evidence,results,evidence_acquisition_readout_audit_20261204/REPORT.zh.md,云端已有回执：参考区域覆盖与读出错误拆账（2026-12-04）
+local_evidence,results,gold_readout_20261213/REPORT.zh.md,Gold 应该奖给请求还是读出？
+local_evidence,results,gold_readout_20261213/fallback/REPORT.zh.md,Conditional Continue 中的回退，怎样区分换区和恢复
+local_evidence,results,gold_readout_20261213/h_check/REPORT.zh.md,H 是否需要停训重做
+local_evidence,results,gold_readout_20261213/interaction/REPORT.zh.md,H16 会根据首裁是否遗漏目标来换区吗？
+local_evidence,results,neutral_think_and_training_recovery_audit_20261204/PROTOCOL.zh.md,2026-12-04 补充诊断：训练源恢复支撑 / 非空中性 Think 对照
+local_evidence,results,neutral_think_and_training_recovery_audit_20261204/REPORT.zh.md,补充审计：训练源深采样支撑与非空中性 Think
+local_evidence,results,probability_stop_gate_audit_20261208/REPORT.zh.md,Probability Stop、共同基线与概率增益：2026-12-08复验
+local_evidence,results,probability_stop_gate_audit_20261208/virtual_receipts/PROTOCOL.zh.md,虚拟 Stop 读出的小样本检验
+local_evidence,results,r_gold_c1_16_20261211/RESULT16.zh.md,R-Gold + C1 第 16 步验收
+local_evidence,results,recovery_methods_audit_20261207/sgr_extended/RESULT_REPORT.zh.md,SGR B16 扩展推理结果（2026-12-07，纽约时间）
+local_evidence,results,sgr_train_source_replication_20261207/REPORT.zh.md,SGR 训练源复验报告（2026-12-07）
+local_evidence,results,soft_anchor_free_step16_20261208/code_audit/REVIEW.zh.md,S2-free §11.12 训练代码核验
+local_evidence,results,think_first_gate_audit_20261206/CONTRACT.zh.md,Think-first Gate 消融式诊断（冻结推理，2026-12-06）
+local_evidence,results,think_first_gate_audit_20261206/REPORT.zh.md,Think-first Gate 对照：运行中（首次联合28家族快照）
+local_evidence,results,think_first_gate_audit_20261206/THINK_COMPARISON.zh.md,Mini-o3 / Standard / B51 的 Think 对照（用户停止评测后复用）
+local_evidence,results,training_source_p3_audit_20261205/REPORT.zh.md,训练来源级 P3 工具内容干预与 Monitoring 筛选审计（2026-12-05）
+local_evidence,results,two_experiments/physical_pair/evidence_readout/AUDIT.zh.md,有效观测获取与利用：冻结推理审计
+local_evidence,results,two_experiments/physical_pair/independent_readout_20261201/REPORT.zh.md,Conditional Continue 两项训练前补充审计 · 完成
+local_evidence,results,two_experiments/physical_pair/independent_readout_20261201/RESERVE_AUDIT.zh.md,A · 原子受控前缀独立复核（零训练）
+local_evidence,results,two_experiments/physical_pair/independent_readout_20261201/TREE_AUDIT.zh.md,B · 首批 256 题嵌套树结构审计（零训练）
+local_evidence,results,two_experiments/physical_pair/nested_pilot/AUDIT_RESULT.zh.md,自然物理窗口配对 · 零更新审计结果
+local_evidence,results,v6_min_training_20261206/STEP1_RS_HEAD_AUDIT.zh.md,Step 1 · RS 首 token 审计
+local_evidence,results,v6_min_training_20261206/step16_audit/REPORT.zh.md,v6-min Step16 同历史审计
+local_evidence,results,virtual_stop_readout_20261208/REPORT.zh.md,冻结 B51 的同历史虚拟 Stop 检验
+local_evidence,results,zoom_marginal_readout_audit_20261204/REPORT.zh.md,放大边际读出价值预检 × 全对组成本回放（2026-12-04）
+local_evidence,server,direct_reset_preflight_20261202/PRIOR_VIEWS.zh.md,用实际视图确定 Reset 难度
+local_evidence,server,direct_reset_preflight_20261202/REPORT.zh.md,§6 零训练预检：共享首窗 C/B/M（2026-12-02）
+local_evidence,server,direct_reset_preflight_20261202/r51/RESET_LOO_R51_COMPLETE_CONSTRUCTION_20261203.zh.md,Reset+GRPO R51：完整构造、公式、正式代码与实验结果
+local_evidence,server,direct_reset_preflight_20261202/r51/RUN.zh.md,实验 R 正式 51 步
+local_evidence,server,direct_reset_preflight_20261202/r51_overturn_off/FINAL_B11_OVERTURN_UNMASK_20261204.zh.md,Reset+GRPO：解除末轮裁图屏蔽后的 B11 九榜结果（2026-12-04）
+local_evidence,server,direct_reset_preflight_20261202/section11/REPORT.zh.md,§11 共享首裁起点冻结预检
+local_evidence,server,fork_adastep_preflight_20261203/REPORT.zh.md,自然历史分叉 + AdaStep 多级信用：零训练真实预检
+local_evidence,server,fr_obs_gate_20261207/training_audit/REPORT.zh.md,已完成训练步的 FR-LOO 审计：观察完全相同的异果对能否识别
+local_evidence,server,h2_mask_runtime_audit_20261205/REPORT.zh.md,H2 核查 · 历史标准 GRPO、A51 与 G+D
+local_evidence,server,observation_decision_coupling_audit_20261206/EXACT_PROBE_PREFLIGHT.zh.md,观察—决策耦合 v2：真实选项概率和物理回执预检
+local_evidence,server,rc_continue_probe_20261206/E1_PREFLIGHT.zh.md,RC 正式探针的 E1 预检
+local_evidence,server,server_code_snapshot_20261205/workbench/T/old_maskon_recheck/REPORT.zh.md,旧标准 GRPO 第 51 步复测
