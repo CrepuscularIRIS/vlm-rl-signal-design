@@ -1,8 +1,12 @@
 # 从这里开始
 
-**2026-12-13 · Conditional Continue 讨论稿** [找到目标之后，还需要单独教模型细看吗？](personal-derivations/CAVE_L4_CONDITIONAL_CONTINUE_20261213.zh.md) 对照 CAVE 的证据与聚焦信号、H16 与 B16 的 47 家族配对结果及严格放大回放，列出搜索、细看和错误前缀恢复的三个待判问题。
+**2026-12-13 · 唯一研究主线** [Conditional Continue｜走错后能否回到合适的视图重新判断？](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md) 当前只研究条件化恢复。H16 更常换区，尚未证明恢复成功率提高。下一项判别依据是同题普通首裁与错误首裁的对照。
 
-**2026-12-03 · Conditional Continue 核心行为 Audit（现行）：** [构造、指标与初始四模型实测](results/core_behavior_testbed_20261203/REPORT.zh.md) · [九模型扩展表](results/core_behavior_testbed_20261203/EXTRA_MODELS.zh.md) · [自然九榜](results/core_behavior_testbed_20261203/table_natural.csv)。O3官方布局原子事实，12同题C/B/M/T家族，n=8；只保留终答、继续请求、完成、成本；不同接口分报。旧几何代理从主指标撤回。
+## 历史记录
+
+以下条目的阶段安排仅反映各自记录日期。
+
+**2026-12-03 · Conditional Continue 核心行为 Audit（历史记录）：** [构造、指标与初始四模型实测](results/core_behavior_testbed_20261203/REPORT.zh.md) · [九模型扩展表](results/core_behavior_testbed_20261203/EXTRA_MODELS.zh.md) · [自然九榜](results/core_behavior_testbed_20261203/table_natural.csv)。O3官方布局原子事实，12同题C/B/M/T家族，n=8；只保留终答、继续请求、完成、成本；不同接口分报。旧几何代理从主指标撤回。
 
 **2026-12-02 · 历史代理指标（已停用为能力主表）：** [旧记录](results/conditional_continue_metrics_20261202/REPORT.zh.md)。原数据保留；当前定义与结论以下一日核心 Audit 为准。
 

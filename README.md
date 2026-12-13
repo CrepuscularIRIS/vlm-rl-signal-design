@@ -1,6 +1,12 @@
 # VLM 多轮裁图 RL：学习信号设计
 
-**2026-12-03 · Conditional Continue 核心行为 Audit（现行）：** [构造、指标与初始四模型实测](results/core_behavior_testbed_20261203/REPORT.zh.md) · [九模型扩展表](results/core_behavior_testbed_20261203/EXTRA_MODELS.zh.md) · [自然九榜](results/core_behavior_testbed_20261203/table_natural.csv)。O3官方布局原子事实，12同题C/B/M/T家族，n=8；只保留终答、继续请求、完成、成本；不同接口分报。旧几何代理从主指标撤回。
+**2026-12-13 · 唯一研究主线** [Conditional Continue｜走错后能否回到合适的视图重新判断？](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md) 当前只研究条件化恢复。H16 更常换区，尚未证明恢复成功率提高。下一项判别依据是同题普通首裁与错误首裁的对照。
+
+## 历史记录
+
+以下条目的阶段安排仅反映各自记录日期。
+
+**2026-12-03 · Conditional Continue 核心行为 Audit（历史记录）：** [构造、指标与初始四模型实测](results/core_behavior_testbed_20261203/REPORT.zh.md) · [九模型扩展表](results/core_behavior_testbed_20261203/EXTRA_MODELS.zh.md) · [自然九榜](results/core_behavior_testbed_20261203/table_natural.csv)。O3官方布局原子事实，12同题C/B/M/T家族，n=8；只保留终答、继续请求、完成、成本；不同接口分报。旧几何代理从主指标撤回。
 
 **2026-12-02 · 历史代理指标（已停用为能力主表）：** [旧记录](results/conditional_continue_metrics_20261202/REPORT.zh.md)。原数据保留；当前定义与结论以下一日核心 Audit 为准。
 
@@ -20,7 +26,7 @@
 **2026-11-30 · Shadow Commit LOO-PBRS（Formal B11，51步完整训练）：** [方法、训练与正式 B11 汇总](results/shadow_commit_loo_b11_20261130/REPORT.zh.md) · [公式](results/shadow_commit_loo_b11_20261130/METHOD.zh.md) · [B11 九榜对照](results/shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md)。Shadow Commit Micro 53.13%、Macro 56.64%、4.950 裁/题；标准 GRPO 53.87%、57.80%、4.248 裁/题；同题净 −61，未获得总体收益。
 
 
-**2026-11-28 · 下一阶段研究主线：When to Stop vs Continue。** [Oracle 2、6、3 的具体行为与实测结果](results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)。同首裁的96个前缀中，13题仅 Commit 对、6题仅 Re-examine 对；最佳固定 Commit 51/96，事后两臂选择57/96。结合最佳前缀与八抽覆盖，优先验证状态条件化的看停决策；暂不宣称新训练收益。
+**2026-11-28 · 历史方案：When to Stop vs Continue。** [Oracle 2、6、3 的具体行为与实测结果](results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)。同首裁的96个前缀中，13题仅 Commit 对、6题仅 Re-examine 对；最佳固定 Commit 51/96，事后两臂选择57/96。结合最佳前缀与八抽覆盖，优先验证状态条件化的看停决策；暂不宣称新训练收益。
 
 **2026-11-28 · Oracle 1–8 零训练机制诊断（全部完成）：** [八项设计、实测结果、反例与复现回执](results/4b_history_20261128/ORACLE_1_8.zh.md)。360 个不同题目、3,301 个冻结生成请求；文本去污染 +4.17pp，re_examine 相对 commit −7.29pp，Pass@1 46.67%→Pass@8 73.33%，事后任一前缀正确 90/144（末端强制 58/144）；参考窗、剪枝与空间 overlay 的完整对照单列。该诊断不是新训练成绩或正式 B11 榜单。
 
@@ -57,7 +63,7 @@ Qwen3-VL-4B 在 caption v5.1 协议下多轮裁图后回答选择题。本仓库
 >
 > 设定与数据见 [results/formal_v1_rl_20261110/REPORT.zh.md](results/formal_v1_rl_20261110/REPORT.zh.md)。下面 §1–§2 的结果都属于 11-08 之前的旧呈现口径（数据加载器默认 589,824 像素二次缩小、A-SFT 起点、rl4k 题池），不能和 formal_v1 的数字直接比较。
 
-## 1. 当前状态（2026-11-06）
+## 1. 阶段记录（2026-11-06）
 
 - **新底座 GRPO + R（回放补满）**：只改“哪些组进入更新”——本步全对 / 全错组换成上一步的混合组，每次更新的混合组 72 → 126；rollout 与 GRPO 相同（时长 1.02×）。E1 1450/2208（GRPO 1411、DAPO 1465）。多采 56% 新轨迹的 P（1438）未高于 R。[报告](results/entry_ab_20261106/REPORT.zh.md)
 - **GRPO 底座上点估计高于 GRPO 的方法**：A+B（奖励 + advantage 按任务尺度归一）、DTPO（中间 / 最终回合 token 权重）、R、P；95% 区间均含 0。
