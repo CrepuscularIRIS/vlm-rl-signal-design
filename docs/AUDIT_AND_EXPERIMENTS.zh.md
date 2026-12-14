@@ -1,6 +1,6 @@
 # Conditional Continue｜实验结果、行为审计与服务器回执
 
-更新于 2026-12-13。研究问题是模型拿到当前视图以后，能否知道何时停止，何时细看，何时回到更适合的区域并找回证据。**当前正式结果最清楚的是 B0 降低了裁图成本。C1、E3a 和 H 暂未在 B51 之上同时提高准确率和效率。** 研究主线和待做的同题正常/错误前缀对照在主线文档中登记。 [Conditional Continue 主线](../personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
+更新于 2026-12-14。研究问题是模型拿到当前视图以后，能否知道何时停止，何时细看，何时回到更适合的区域并找回证据。**当前正式结果最清楚的是 B0 降低了裁图成本。C1、E3a 和 H 暂未在 B51 之上同时提高准确率和效率。** 研究主线和待做的同题正常/错误前缀对照在主线文档中登记。 [Conditional Continue 主线](../personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
 
 ## 1. 已完成的训练与评测
 
@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | 近期五臂完整 51 步 | B51 相对 A51 多答对 72 题，均裁从 5.563 降到 3.100。C1、E3a、H 相对 B51 的 Macro 分别低 0.17、1.44、0.26pp，均裁分别多 0.975、0.184、0.534。 | [51 步完整报告](../results/step51_comparison_20261213/REPORT.zh.md) · [九榜 CSV](../results/step51_comparison_20261213/B11_by_benchmark.csv) · [训练指标 CSV](../results/step51_comparison_20261213/training_metrics.csv) |
 | Step16 冻结历史短训 | 14 个可比模型的 152 家族 K8 主表，记录单次、Pass@8、追加刀、立即正确和续训决定。另附 FR-LOO 的独立历史面板、Gate8 和未结算的短训。 | [16 步统一结果](../results/step16_comparison_20261213/REPORT.zh.md) |
+| 多轮 Gold 势差 P | 四卡 vLLM 完成第 4 步后人工停止。P+Ans 只登记，K8 与固定 B11 1,000 题无结果。 | [从 Conditional Continue 到 P 的推导、GPU 与停止回执](../design/GOLD_POTENTIAL_CONDITIONAL_CONTINUE_20261214.zh.md) |
 | Reset 与 overturn 屏蔽 | 原 Reset 的自然 B11 Macro 57.22%，关闭屏蔽后 58.84%；不同 Reset 路线和无 Reset A51 的配置单列。 | [原 Reset B11](../results/RESET_LOO_R51_B11_FINAL_20261203.zh.md) · [两组 GRPO 与两组 Reset](../results/FORMAL_B11_FOUR_ARM_COMPARISON_20261205.zh.md) · [单开关与耗尽复放](../results/FINAL_B11_OVERTURN_UNMASK_20261204.zh.md) |
 | Shadow-Commit 与 Paired | Shadow-Commit 在 B11 的 Macro 56.64% 对标准 57.80%，均裁 4.950 对 4.248。Paired 在 8 步结束，实际物理异路覆盖只有 10.47%。 | [Shadow 51 步报告](../results/shadow_commit_loo_b11_20261130/REPORT.zh.md) · [Paired Gate8](../results/physical_route_gate8_table_a_20261201/REPORT.zh.md) |
 | 历史 B4/B1/B2、TreeOPO 与其他底座 | B5、正式 B11、快速混合 B11、旧 E1 各自有题集和接口合同。历史模型用于定位问题。 | [十模型 Formal B11](../results/4b_history_20261128/FORMAL_B11.zh.md) · [历史 B5/训练日志](../results/4b_history_20261128/REPORT.zh.md) · [早期实验总表](../results/RESULTS.md) |

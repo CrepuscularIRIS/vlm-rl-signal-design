@@ -374,3 +374,4 @@ local_evidence,server,h2_mask_runtime_audit_20261205/REPORT.zh.md,H2 核查 · �
 local_evidence,server,observation_decision_coupling_audit_20261206/EXACT_PROBE_PREFLIGHT.zh.md,观察—决策耦合 v2：真实选项概率和物理回执预检
 local_evidence,server,rc_continue_probe_20261206/E1_PREFLIGHT.zh.md,RC 正式探针的 E1 预检
 local_evidence,server,server_code_snapshot_20261205/workbench/T/old_maskon_recheck/REPORT.zh.md,旧标准 GRPO 第 51 步复测
+github,behavior_or_credit,design/GOLD_POTENTIAL_CONDITIONAL_CONTINUE_20261214.zh.md,Conditional Continue｜多轮 Gold 势差 P 与 P+Ans
