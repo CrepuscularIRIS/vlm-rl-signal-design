@@ -2,6 +2,10 @@
 
 在 Caption v5.1 的单图主动视觉任务中，模型每轮根据已收到的图像和文字选择继续裁图或提交答案。当前研究问题是 **Conditional Continue**。证据充分时及时停，细节模糊时局部放大，走错区域或丢失上下文时回到合适的视图。 [当前研究主线](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
 
+## [Conditional Continue 实验总报告 · 2026-12-14](docs/CONDITIONAL_CONTINUE_EXPERIMENTS_20261214.zh.md)
+
+同一份报告按问题顺序列出 **33 项审计**，并收录 15 组固定首裁的 16 步结果、五组 51 步九榜与训练曲线。第 3 节给出 GiGPO 式同题锚点的公式和离线验证，第 5 节说明 One16 为什么要把首裁后的停续和第四刀后的停续分开检查。
+
 ## 最新完整结果 · 2026-12-13
 
 五组均在训练 51 步后完成 Formal B11，同题九榜共 8,296 题。Micro 按题汇总，Macro 对九榜等权。
