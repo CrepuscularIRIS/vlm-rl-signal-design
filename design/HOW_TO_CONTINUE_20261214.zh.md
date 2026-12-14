@@ -124,7 +124,7 @@ I will answer.
 设 c_t 为固定 think 前缀，w 为整个带标签答案串的 token 序列，长度 L。项目早期记作 Φ 的原始 Gold 在本篇记作 G，避免与后面的校准势函数混淆。
 
 ```math
-G_t=\frac1L\sum_{u=1}^L\log\pi_{\mathrm{roll}}(w_u\mid D_t,c_t,w_{<u}),
+G_t=\frac1L\sum_{u=1}^L\log\pi_{\mathrm{roll}}(w_u\mid D_t,c_t,w_{1:u-1}),
 \qquad p_t=\exp G_t.
 ```
 
