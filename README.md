@@ -2,9 +2,11 @@
 
 在 Caption v5.1 的单图主动视觉任务中，模型每轮根据已收到的图像和文字选择继续裁图或提交答案。当前研究问题是 **Conditional Continue**。证据充分时及时停，细节模糊时局部放大，走错区域或丢失上下文时回到合适的视图。 [当前研究主线](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
 
-## [B-raw 训练与中性 Gold 势能 · 2026-12-15](design/NEUTRAL_GOLD_POTENTIAL_20261215.zh.md)
+## [统一 Gold 基线 MC · 2026-12-15](design/MC_UNIFIED_GOLD_BASELINE_20261215.zh.md)
 
-[第 8 节 · B-raw 的实际训练构造](design/NEUTRAL_GOLD_POTENTIAL_20261215.zh.md#8b-raw-的实际训练构造) 已补入计算代码、离线选刀结果和四卡启动回执。B-raw 直接用冻结 SFT 的中性 Gold，把交卷残差向前回传，替换混合组各轮优势。与单条终答相比，冻结首刀面板的选刀收益差为 +1.90 pp [−0.05, +3.82]。本轮为最多 16 步的探索训练，尚无训练后评测结论。
+独立文档从 Gold 评分模板与逐 token 概率推到混合组的逐轮优势，附手算示例、运行代码和同批审计。MC 取 λ=1，首轮与 GRPO 一致，后续每轮共用动作前基线。旧批次回放中，交卷平均优势从 −0.3099 变为 −0.0498，差异来自组中心变化。新作业从 4K SFT 独立起步，最多 16 步。
+
+[前序 B/C 推导与 B-raw 记录](design/NEUTRAL_GOLD_POTENTIAL_20261215.zh.md) 保留 λ=0.8 的构造及离线首刀对照。该作业在零学习率预热后已手动停止。
 
 ## [模型在下一刀之前写了什么 · 2026-12-15](docs/caption_pairs_20261215/CAPTIONS.zh.md)
 
