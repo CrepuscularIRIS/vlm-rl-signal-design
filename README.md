@@ -2,6 +2,12 @@
 
 在 Caption v5.1 的单图主动视觉任务中，模型每轮根据已收到的图像和文字选择继续裁图或提交答案。当前研究问题是 **Conditional Continue**。证据充分时及时停，细节模糊时局部放大，走错区域或丢失上下文时回到合适的视图。 [当前研究主线](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
 
+## [模型在下一刀之前写了什么 · 2026-12-15](docs/caption_pairs_20261215/CAPTIONS.zh.md)
+
+144 道题各取两条自然轨迹。先读 288 段英文 Caption，再核对图源和坐标，最后展开看 Gold、F4 与自然终局。公开版省去题面和图像，适合对照模型的描述、计划与实际请求。
+
+建议从 [Q011 定位后细看与错区回退](docs/caption_pairs_20261215/CAPTIONS.zh.md#q011) 开始，再看 [Q046 回到历史视图](docs/caption_pairs_20261215/CAPTIONS.zh.md#q046)、[Q123 补表格行列信息](docs/caption_pairs_20261215/CAPTIONS.zh.md#q123) 和 [Q108 数量判断与下一步计划](docs/caption_pairs_20261215/CAPTIONS.zh.md#q108)。
+
 ## [Conditional Continue 实验总报告 · 2026-12-14](docs/CONDITIONAL_CONTINUE_EXPERIMENTS_20261214.zh.md)
 
 报告按 **42 个研究问题** 串起假设、对照、实测分母和结论，收录 15 组固定首裁的 16 步结果、五组 51 步九榜与训练曲线。第 3 节推导 GiGPO 式同题参照，第 5 节定位 One16 后段多裁，第 9–10 节区分冻结梯度和混合组成本回放。建议先读开头的审计队列，再按问题跳到公式和结果表。
