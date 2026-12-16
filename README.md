@@ -2,6 +2,10 @@
 
 在 Caption v5.1 的单图主动视觉任务中，模型每轮根据已收到的图像和文字选择继续裁图或提交答案。当前研究问题是 **Conditional Continue**。证据充分时及时停，细节模糊时局部放大，走错区域或丢失上下文时回到合适的视图。 [当前研究主线](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
 
+## [Caption v5.1 的记忆、观察动作与 Gold 价值分解](docs/caption_v51_gold_20261215/README.md)
+
+从真实路径逐轮读到交卷。对照 288 段 Caption、原历史与中性 Gold、同成本路径信用及 EH16 的结果。文中区分了历史记忆、当前计划、工具执行与事后测量。
+
 ## [统一 Gold 基线 MC · 2026-12-15](design/MC_UNIFIED_GOLD_BASELINE_20261215.zh.md)
 
 独立文档从 Gold 评分模板与逐 token 概率推到混合组的逐轮优势，附手算示例、运行代码和同批审计。MC 取 λ=1，首轮与 GRPO 一致，后续每轮共用动作前基线。旧批次回放中，交卷平均优势从 −0.3099 变为 −0.0498，差异来自组中心变化。新作业从 4K SFT 独立起步，最多 16 步。
