@@ -2,6 +2,10 @@
 
 在 Caption v5.1 的单图主动视觉任务中，模型每轮根据已收到的图像和文字选择继续裁图或提交答案。当前研究问题是 **Conditional Continue**。证据充分时及时停，细节模糊时局部放大，走错区域或丢失上下文时回到合适的视图。 [当前研究主线](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
 
+## [Conditional Rent · Depth + How 的公式、审计与第 16 步结果](design/CONDITIONAL_RENT_20261216.zh.md)
+
+同题成功轨迹在每个深度分摊继续成本，同样裁数再比较交卷前的 Gold。固定第四裁历史上，继续概率下降 3.67 个百分点。自然 B11 千题答对 506 → 503，均裁 2.596 → 2.572。固定首裁的 Macro Pass@8 未通过非劣检验。
+
 ## [Caption v5.1 的记忆、观察动作与 Gold 价值分解](docs/caption_v51_gold_20261215/README.md)
 
 从真实路径逐轮读到交卷。对照 288 段 Caption、原历史与中性 Gold、同成本路径信用及 EH16 的结果。文中区分了历史记忆、当前计划、工具执行与事后测量。
