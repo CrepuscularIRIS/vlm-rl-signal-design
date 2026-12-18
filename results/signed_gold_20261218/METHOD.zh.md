@@ -6,22 +6,22 @@
 
 一道题产生 8 条自然轨迹。第 $i$ 条有 $T_i$ 次实际回图，严格终答正确记为 $Y_i=1$ ，否则为 0。先排除训练掩码整轨屏蔽的行，在同题有效行集合 $V_g$ 上计算样本标准差。以下写法只针对参与损失的策略 token，未参与的 token 始终屏蔽。
 
-$$
-A_i^Y=\frac{Y_i-\bar Y_{V_g}}{s_{V_g}(Y)+10^{-6}},
-\qquad
-B_i^0=0.0353553\,\mathbf{1}\!\left[\sum_{j=1}^{8}Y_j=8\right]
-\left(\bar T_{V_g}-T_i\right),
-\qquad
+```math
+\begin{gathered}
+A_i^Y=\frac{Y_i-\bar Y_{V_g}}{s_{V_g}(Y)+10^{-6}}, \\[3pt]
+B_i^0=0.0353553\cdot \mathbf{1}\left[\sum_{j=1}^{8}Y_j=8\right]
+\left(\bar T_{V_g}-T_i\right), \\[3pt]
 a_i=A_i^Y+B_i^0 .
-$$
+\end{gathered}
+```
 
 B0 仅在原始 8 条都正确且至少两条有效时作用，整轨共享。组内结果恒定时终局优势为零。混合组与全错组没有新增长度惩罚。B0 基线直接使用 $a_i$ 。各版的标量奖励都是 $R_i=Y_i$ ，只在计算优势后加入对应修正。
 
 设 $M_{i,k}$ 为第 $k$ 个策略 token 是否属于本轮可写区域， $t(k)$ 指该轮。非可写位置直接返回 $a_i$ 。三版共用如下写法，B0 令修正恒为零。
 
-$$
-A'_{i,k}=a_i+M_{i,k}\,\delta_{i,t(k)} .
-$$
+```math
+A'_{i,k}=a_i+M_{i,k}\cdot \delta_{i,t(k)} .
+```
 
 **写入位置。** 对齐实际采样 ID 和 response mask，只写发起该次裁图的 Caption 正文及四段 BBox 坐标数值。去除显式视图编号，跳过行为头、Source、结构符号、工具回执与整个交卷轮。读分缺失或无法形成合格路径时保留基础项，已选 token 出现 ID 错位则报错。行为头虽未直接获得修正，共享参数仍能改变停止行为。
 
@@ -38,19 +38,19 @@ I will answer.
 
 用当批更新前的策略只读打分，不用固定 SFT 教师，不生成额外探索路径。选择题 G2 在真实合法选项内归一化。把每个选项在答案位置的 log 概率记为 $\ell_o$ ，若概率最高的 20 个候选中缺少合法选项，强制读取缺项概率。实现使用同一分词模板，校验每个选项与前导右尖括号合并后的单 token 边界。
 
-$$
+```math
 G_t^{\mathrm{G2}}=
-\frac{\exp(\ell_{y^*})}{\sum_{o\in\mathcal O}\exp(\ell_o)} .
-$$
+\frac{\exp(\ell_{y^{\star}})}{\sum_{o\in\mathcal{O}}\exp(\ell_o)} .
+```
 
 开放短答 G4 用同步权重的只读副本，取标准答案正文 $L$ 个 token 的几何平均概率。只取正文，不计答案包装。原始均值 log 概率取指数一次。
 
-$$
+```math
 G_t^{\mathrm{G4}}=\exp\left(
-\frac1L\sum_{j=1}^L\log\pi_{\mathrm{old}}
-\left(y_j^*\mid h_t,\text{作答前缀},y^*_{<j}\right)
+\frac{1}{L}\sum_{j=1}^L\log\pi_{\mathrm{old}}
+\left(y_j^{\star}\mid h_t,\text{作答前缀},y^{\star}_{\lt j}\right)
 \right).
-$$
+```
 
 这两个读数都落在零到一之间，含义和校准程度仍然不同。它们度量固定作答条件下对参考答案的支持度。差值同时吸收了文字、计划、回图和预算提示变化，不能单独识别新像素的因果价值。推理不读标准答案。
 
@@ -58,22 +58,24 @@ $$
 
 以下省略轨迹下标。 $S_t$ 看相对上一刀， $A_t$ 看相对起点， $B_t$ 看相对过去最高点。 $A_t$ 与终局优势 $A_i^Y$ 分开使用。
 
-$$
-S_t=G_t-G_{t-1},\quad A_t=G_t-G_0,\quad
-B_t=G_t-\max_{0\le j<t}G_j,\quad
+```math
+\begin{gathered}
+S_t=G_t-G_{t-1},\quad A_t=G_t-G_0, \\[3pt]
+B_t=G_t-\max_{0\le j\lt t}G_j, \\[3pt]
 M_t^{(2)}=G_{t+1}-G_{t-1}=S_t+S_{t+1}.
-$$
+\end{gathered}
+```
 
-两刀窗口仅在 $1\le t<T$ 有定义。前一刀近似持平、后一刀突破历史峰值且两刀净进展为正时，将后一刀的一部分收益移给前一刀。两端 $d_0=d_T=0$ 。
+两刀窗口仅在 $1\le t\lt T$ 有定义。前一刀近似持平、后一刀突破历史峰值且两刀净进展为正时，将后一刀的一部分收益移给前一刀。两端 $d_0=d_T=0$ 。
 
-$$
+```math
 d_t=
 \begin{cases}
-\min\{0.25M_t^{(2)},\ B_{t+1}/2\},
-& |S_t|\le\tau,\quad B_{t+1}>\tau,\quad M_t^{(2)}>\tau,\\
+\min\left(0.25 M_t^{(2)}, B_{t+1}/2\right),
+& |S_t|\le\tau,\quad B_{t+1}>\tau,\quad M_t^{(2)}>\tau,\\[3pt]
 0,&\text{其余情况}.
 \end{cases}
-$$
+```
 
 首批 29 条历史按题型校准，容差为最大绝对误差两倍与 0.01 中的较大者。G2 约为 0.06210，G4 为 0.01。G4 校准比较均值 log 概率，转到概率域保守沿用。SG 中容差只决定分享，FW 还用于决定终点净进展是否足够。
 
@@ -83,17 +85,19 @@ $$
 
 只接受混合组、未屏蔽、有合法提交、2–5 刀、整条读分及掩码齐全的轨迹。先取即时变化的正部，以终态相对起点的净进展限定全轨份额。
 
-$$
-e_t=\max(S_t,0),\qquad L_T=A_T\mathbf 1[A_T>\tau],\qquad
+```math
+\begin{gathered}
+e_t=\max(S_t,0),\qquad L_T=A_T\mathbf{1}[A_T>\tau], \\[3pt]
 c_t=L_T\frac{e_t+d_t-d_{t-1}}{\sum_j e_j}.
-$$
+\end{gathered}
+```
 
 若分母为零，修正直接置零。以每一刀实际可写 token 数 $n_t$ 做轨迹内加权中心化。
 
-$$
+```math
 \bar c_i=\frac{\sum_j n_j c_j}{\sum_j n_j},\qquad
-\delta_{i,t}^{\mathrm{FW}}=0.1\,|A_i^Y|\,(c_t-\bar c_i).
-$$
+\delta_{i,t}^{\mathrm{FW}}=0.1\cdot |A_i^Y|\cdot (c_t-\bar c_i).
+```
 
 因此修正的 token 加权和为零，非零基础优势保持原符号。失败轨迹上表现最好的动作至多减轻惩罚。FW 没有显式计算名次。每刀相对本轨平均份额的偏差决定增减，终点开关与正部截取又减少了能进入比较的信号。
 
@@ -101,16 +105,18 @@ $$
 
 先计算有符号逐刀变化，允许首刀、纯组和后续交卷失败路径上的有效请求参与。零刀不补虚拟动作。以同题 UID 收集所有有效回合组成 $J_g$ ，每刀一票，复用读分的重复动作仍分别计入。 $N_g$ 为有效刀数。
 
-$$
-r_{i,t}=S_{i,t}+d_{i,t}-d_{i,t-1},\qquad
-\mu_g=\frac1{N_g}\sum_{J_g}r_{i,t},\qquad
-\sigma_g^2=\frac1{N_g}\sum_{J_g}(r_{i,t}-\mu_g)^2 .
-$$
+```math
+\begin{gathered}
+r_{i,t}=S_{i,t}+d_{i,t}-d_{i,t-1}, \\[3pt]
+\mu_g=\frac{1}{N_g}\sum_{J_g}r_{i,t},\qquad
+\sigma_g^2=\frac{1}{N_g}\sum_{J_g}(r_{i,t}-\mu_g)^2 .
+\end{gathered}
+```
 
-$$
-\boxed{\delta_{i,t}^{\mathrm{SG}}=\lambda\,\operatorname{clip}
+```math
+\boxed{\delta_{i,t}^{\mathrm{SG}}=\lambda\cdot \operatorname{clip}
 \left(\frac{r_{i,t}-\mu_g}{\sigma_g+10^{-6}},-5,5\right),\qquad \lambda=1.}
-$$
+```
 
 空池、单值或恒定池的过程项为零。数值上只消除双精度舍入残差。SG 不做名次映射，不用终态净进展开关，不乘原优势绝对值，不要求原来动作的次序或符号保持不变。它仍保留**同题相对比较**。同一题组内标准化本身随输入单调变化，截断可以制造并列。相对表现好的退步刀也可能获得正修正。
 
@@ -131,10 +137,10 @@ $$
 
 令 $q_{i,k}$ 为当前策略与采样策略对同一 token 的概率比。使用非对称裁剪的策略目标，在有效响应内按序列取均值，再按参与序列归约。按实际训练掩码处理无效行和零优势行。Gold 与优势在更新中固定。
 
-$$
-\mathcal L_i=-\frac1{|P_i|}\sum_{k\in P_i}
-\min\left(q_{i,k}A'_{i,k},\;
+```math
+\mathcal{L}_i=-\frac{1}{|P_i|}\sum_{k\in P_i}
+\min\left(q_{i,k}A'_{i,k},
 \operatorname{clip}(q_{i,k},1-\epsilon_l,1+\epsilon_h)A'_{i,k}\right).
-$$
+```
 
 $P_i$ 是策略 token 集。过程项没有第二次加进终局奖励。逐刀翻号或平均绝对修正不能解释成实际梯度范数或推理时的继续概率。
