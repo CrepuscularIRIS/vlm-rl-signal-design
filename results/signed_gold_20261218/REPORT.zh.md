@@ -29,7 +29,7 @@ r_{i,t}=G_{i,t}-G_{i,t-1}+d_{i,t}-d_{i,t-1}
 ```
 
 ```math
-A'_{i,k}= A_i^Y+B_i^0+M_{i,k}\cdot \operatorname{clip}\left(
+A'_{i,k}= A_i^Y+B_i^0+M_{i,k}\cdot \mathrm{clip}\left(
 \frac{r_{i,t(k)}-\mu_g}{\sigma_g+10^{-6}},-5,5\right).
 ```
 

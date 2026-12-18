@@ -114,7 +114,7 @@ r_{i,t}=S_{i,t}+d_{i,t}-d_{i,t-1}, \\[3pt]
 ```
 
 ```math
-\boxed{\delta_{i,t}^{\mathrm{SG}}=\lambda\cdot \operatorname{clip}
+\boxed{\delta_{i,t}^{\mathrm{SG}}=\lambda\cdot \mathrm{clip}
 \left(\frac{r_{i,t}-\mu_g}{\sigma_g+10^{-6}},-5,5\right),\qquad \lambda=1.}
 ```
 
@@ -140,7 +140,7 @@ r_{i,t}=S_{i,t}+d_{i,t}-d_{i,t-1}, \\[3pt]
 ```math
 \mathcal{L}_i=-\frac{1}{|P_i|}\sum_{k\in P_i}
 \min\left(q_{i,k}A'_{i,k},
-\operatorname{clip}(q_{i,k},1-\epsilon_l,1+\epsilon_h)A'_{i,k}\right).
+\mathrm{clip}(q_{i,k},1-\epsilon_l,1+\epsilon_h)A'_{i,k}\right).
 ```
 
 $P_i$ 是策略 token 集。过程项没有第二次加进终局奖励。逐刀翻号或平均绝对修正不能解释成实际梯度范数或推理时的继续概率。
