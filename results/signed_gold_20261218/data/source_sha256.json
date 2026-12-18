@@ -1,0 +1,43 @@
+{
+  "B0": {
+    "stage_gate.jsonl": "9c6fd79c1d2f4d9cae1eae86ee482a576b5cf7f698abd97290d0d4706d07d55d",
+    "cost_rollouts.jsonl": "f06af0eae032d15abf9452af581aaa1562e07afbab6fd807482dcf7a6f2426f8",
+    "cost_steps.jsonl": "af0ad221c761cf7cb051453cf6eeec3baa47ec7e43fe78ce99566b3be1d53f6d",
+    "log1": "363adae32c1eda4fc6c157bb16590f7148f04e1924c1d08eeb129d20bc94476e"
+  },
+  "FW": {
+    "stage_gate.jsonl": "e4f4498cef44bbca169ded138035856b619e5c9305e94d246be6c5eea6c33d58",
+    "cost_rollouts.jsonl": "565dbc0002d5cb7e0232bc821b8b020b180788d2454f9ab7cc7caf4a223fe6b6",
+    "cost_steps.jsonl": "16756f5343a6c6acd13ccbbfeb5ce5449155abcc0cbe01c4ba3cba8c7a12cad7",
+    "log1": "a2abe5bbc236d257cba4b4ff0ec7d5c6a71417c221d4d3896ed2696244981c51",
+    "log2": "f59a21757f49e7cd5a008fffab641bf65efd7542b54fa53131bd0d025d8e4eee"
+  },
+  "SG": {
+    "stage_gate.jsonl": "4341f83d8b7b22676ee7adde4ec6c4fa5ce2b9f7784cb874cbf89b2e0015637b",
+    "cost_rollouts.jsonl": "999be9ea029baea833fa5c025ede2abfcc6811c725d81614cb8f92def15314d1",
+    "cost_steps.jsonl": "55adfa6895788c6fe050e6439731b449fd76995e76545bf12977b46eff5052ad",
+    "log1": "301c1dbbb72ec37a3972597c27c1aa67b5737a9e854558ba4bab77de3bc57825",
+    "log2": "4a287abf52f90eddc81b578c3b7d2174fa52e558da24e6b874162cc0e9be980b"
+  },
+  "B11": {
+    "B16": "8c3a37a02d4cbf7cc6ee0a45b4766cf3de9d7fa27ce1a322a31252b3c5f11685",
+    "FW8": "69585cd9e5f9b8bd71e893518c10c93a6dd94d0209b31f741e4055c9e496a6be",
+    "SG8": "ebb5f7c1517f061fed811bcf134641891014b9e34b4c514ed172f6a07d6ad5ee",
+    "SG16": "45c35067e860eeb3d63d8702730af2dfbb6832d1e58749d86866022b03f72114"
+  },
+  "K8": {
+    "k8_compact16.json": "fe61c61d1f71d0182fef65b2dbe492b4c7fd9bd67022d1cc449b425f2983c653",
+    "acceptance.json": "70fe8e851e7914a3d75545cf3383f62daa3fd72d39dc89b6d0ee3931fd5f4118"
+  },
+  "source_code": {
+    "SG_path_credit.py": "0a4f9b50b3457a1b2431e9a7d2bc3332a6eff0320648152e72a938dc28eff379",
+    "SG_depth_body.py": "a2c9963831e6fa2458377b5b77791c59a0c2db3c0158493b1f242c04623c3627",
+    "SG_fw_rollout.py": "e8e50231aaf73e442e1d1b62c0be2da6f15d4d0018c893fde063e64306f94054",
+    "SG_success_cost.py": "32f49f324e915f184075d0cc9a6b3a26f51d37c61118ba05d6da38407ce47c56",
+    "FW_path_credit.py": "54828ad68017b11815bad13ed50186e21569ceeed38160d55eaad3be0ae12401",
+    "FW_depth_body.py": "a2c9963831e6fa2458377b5b77791c59a0c2db3c0158493b1f242c04623c3627",
+    "FW_fw_rollout.py": "34fa635e3b97ded358fe31c4b5d1690c90c3c47f0c87993c16795bf7d97d4716",
+    "FW_success_cost.py": "32f49f324e915f184075d0cc9a6b3a26f51d37c61118ba05d6da38407ce47c56",
+    "FW_fw_potential.py": "4ff6dd9f5cc2b737637a424080cae623f7138265e252ae851b64fc6bcda30254"
+  }
+}

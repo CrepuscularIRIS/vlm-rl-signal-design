@@ -1,5 +1,7 @@
 # 可复算范围
 
+**2026-12-18 · 逐刀 Gold 差分**　[固定千题与恢复验收](results/signed_gold_20261218/REPORT.zh.md) · [B0、保号 FW 与有符号 SG 公式](results/signed_gold_20261218/METHOD.zh.md) · [训练曲线](results/signed_gold_20261218/figures/training.png) · [数据与复算](results/signed_gold_20261218/REPRODUCE.zh.md)
+
 **2026-11-28 · 主线设计及 B5 行为补充：** [设计谱系、协议关键词与 Recover](results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [五模型 B5 关键词、裁图分布与同题配对](results/4b_history_20261128/B5_BEHAVIOR.zh.md)；TreeOPO 全九项 B5 52.48%，3.657 裁/题，B11 待评。
 
 

@@ -1,5 +1,9 @@
 # VLM 多轮裁图 RL
 
+**2026-12-18 · 逐刀 Gold 差分**　[固定千题与恢复验收](results/signed_gold_20261218/REPORT.zh.md) · [B0、保号 FW 与有符号 SG 公式](results/signed_gold_20261218/METHOD.zh.md) · [训练曲线](results/signed_gold_20261218/figures/training.png) · [数据与复算](results/signed_gold_20261218/REPRODUCE.zh.md)
+
+同一步数的两组对照中，SG@8 比 FW@8 每题少裁 0.781 刀。SG@16 比 B0@16 多答对 25 题，净省 100 刀。第 16 步准确率与均裁差的区间均跨零，恢复覆盖非劣性未确定。
+
 在 Caption v5.1 的单图主动视觉任务中，模型每轮根据已收到的图像和文字选择继续裁图或提交答案。当前研究问题是 **Conditional Continue**。证据充分时及时停，细节模糊时局部放大，走错区域或丢失上下文时回到合适的视图。 [当前研究主线](personal-derivations/CONDITIONAL_CONTINUE_RECOVERY_20261213.zh.md)
 
 ## [Conditional Rent · Depth + How 的公式、审计与第 16 步结果](design/CONDITIONAL_RENT_20261216.zh.md)

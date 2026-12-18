@@ -1,5 +1,7 @@
 # 从这里开始
 
+**2026-12-18 · 逐刀 Gold 差分**　[固定千题与恢复验收](results/signed_gold_20261218/REPORT.zh.md) · [B0、保号 FW 与有符号 SG 公式](results/signed_gold_20261218/METHOD.zh.md) · [训练曲线](results/signed_gold_20261218/figures/training.png) · [数据与复算](results/signed_gold_20261218/REPRODUCE.zh.md)
+
 1. [仓库首页](README.md) 说明当前研究问题与近期五组正式结果。
 2. [51 步完整报告](results/step51_comparison_20261213/REPORT.zh.md) 给出正式 B11 的 8,296 题配对、九榜准确率、裁图成本和训练曲线。
 3. [Step16 结果](results/step16_comparison_20261213/REPORT.zh.md) 在固定首裁的 152 个家族上读短训结果。对照每组的停训或续训回执。
