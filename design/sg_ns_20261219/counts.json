@@ -1,0 +1,19 @@
+{
+  "G2": 1711,
+  "G4": 130,
+  "above_one_paths": 45872,
+  "added": 1841,
+  "below_peak": 1199,
+  "calls": 195389,
+  "correct": 1032,
+  "low_sigma_calls": 66326,
+  "mixed_large_base_flips": 1355,
+  "new": 7015,
+  "old": 5174,
+  "pairs": 97155,
+  "paths": 98234,
+  "raised": 555,
+  "rows": 103936,
+  "small_group_calls": 38930,
+  "small_group_large_updates": 10325
+}
