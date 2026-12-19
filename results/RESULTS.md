@@ -1,5 +1,9 @@
 # 结果索引
 
+**2026-12-19 · SG51**　[九榜、优势公式与 B0 干扰问题](signed_gold_51_20261219/REPORT.zh.md) · [训练曲线](signed_gold_51_20261219/figures/training.png) · [分榜对比](signed_gold_51_20261219/figures/evaluation.png) · [数据与复算](signed_gold_51_20261219/REPRODUCE.zh.md)
+
+同一批 8,296 题，B51 → SG51 的九榜 Macro 从 58.19% 到 56.82%，Micro 从 54.32% 到 53.85%，均裁从 3.100 到 2.268。尚缺单独使用 Signed Gold 的对照。
+
 **2026-12-18 · 逐刀 Gold 差分**　[固定千题与恢复验收](signed_gold_20261218/REPORT.zh.md) · [B0、保号 FW 与有符号 SG 公式](signed_gold_20261218/METHOD.zh.md) · [训练曲线](signed_gold_20261218/figures/training.png) · [数据与复算](signed_gold_20261218/REPRODUCE.zh.md)
 
 [近期 51 步正式 B11](step51_comparison_20261213/REPORT.zh.md) · [近期 Step16 结果](step16_comparison_20261213/REPORT.zh.md) · [行为与服务器 Audit 总表](../docs/AUDIT_AND_EXPERIMENTS.zh.md)
