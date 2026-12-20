@@ -1,6 +1,10 @@
 # VLM 多轮裁图 RL
 
-**2026-12-19 · SG-NS 研究方案（未训练）**　[双刀分享、同题标准差下限与实验设计](design/sg_ns_20261219/PLAN.zh.md) · [公式自检](design/sg_ns_20261219/check.py) · [SG51 历史计数](design/sg_ns_20261219/counts.json)
+**2026-12-19 · SG-Hybrid 后续计划**　[逐刀信用构造与算例](design/sg_hybrid_20261219/METHOD.zh.md) · [K0 与 K1 的训练和验收](design/sg_hybrid_20261219/PLAN.zh.md) · [公式自检](design/sg_hybrid_20261219/check.py)
+
+K0 保留即时差分，K1 拟将部分进展分给相邻前刀。两臂固定分题型 Gold。K0 已启动，K1 与后续消融尚属计划。
+
+**2026-12-19 · SG-NS 历史方案（已暂停）**　[双刀分享、同题标准差下限与实验设计](design/sg_ns_20261219/PLAN.zh.md) · [公式自检](design/sg_ns_20261219/check.py) · [SG51 历史计数](design/sg_ns_20261219/counts.json)
 
 **2026-12-19 · SG51**　[九榜、优势公式与 B0 干扰问题](results/signed_gold_51_20261219/REPORT.zh.md) · [训练曲线](results/signed_gold_51_20261219/figures/training.png) · [分榜对比](results/signed_gold_51_20261219/figures/evaluation.png) · [数据与复算](results/signed_gold_51_20261219/REPRODUCE.zh.md)
 

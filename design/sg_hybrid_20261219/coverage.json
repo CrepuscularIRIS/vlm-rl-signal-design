@@ -1,0 +1,49 @@
+{
+  "multiturn_paths": 33597,
+  "by_k": {
+    "1": {
+      "windows": 6573,
+      "changed_turns": 13146,
+      "affected_paths": 6454,
+      "G2": 5479,
+      "allwrong": 590,
+      "G4": 1094,
+      "mix_loss": 1919,
+      "mix_win": 3115,
+      "allcorrect": 949
+    },
+    "2": {
+      "windows": 1733,
+      "changed_turns": 3466,
+      "affected_paths": 1733,
+      "G2": 1431,
+      "allwrong": 189,
+      "G4": 302,
+      "mix_loss": 493,
+      "mix_win": 845,
+      "allcorrect": 206
+    },
+    "3": {
+      "windows": 402,
+      "changed_turns": 1206,
+      "affected_paths": 402,
+      "G2": 312,
+      "allwrong": 56,
+      "G4": 90,
+      "mix_loss": 101,
+      "mix_win": 202,
+      "allcorrect": 43
+    },
+    "4": {
+      "windows": 61,
+      "changed_turns": 244,
+      "affected_paths": 61,
+      "G2": 36,
+      "allwrong": 14,
+      "G4": 25,
+      "mix_loss": 18,
+      "mix_win": 22,
+      "allcorrect": 7
+    }
+  }
+}
