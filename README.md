@@ -1,8 +1,8 @@
 # VLM 多轮裁图 RL
 
-**2026-12-19 · [SG-Hybrid 逐刀信用构造、算例与训练计划](design/sg_hybrid_20261219/METHOD.zh.md)**
+**2026-12-19 · [SG-Hybrid 相邻回拨的势能方程、算例与训练计划](design/sg_hybrid_20261219/METHOD.zh.md)**
 
-K0 保留即时差分，K1 拟将部分进展分给相邻前刀。两臂固定分题型 Gold。K0 已启动，K1 与后续消融尚属计划。
+主比较固定分题型 Gold。K0 保留即时差分，Hybrid-Delay 拟从第二刀起将每刀正负进展的 25% 分给前一刀。旧条件 K1 保留为消融。
 
 **2026-12-19 · SG-NS 历史方案（已暂停）**　[双刀分享、同题标准差下限与实验设计](design/sg_ns_20261219/PLAN.zh.md) · [公式自检](design/sg_ns_20261219/check.py) · [SG51 历史计数](design/sg_ns_20261219/counts.json)
 

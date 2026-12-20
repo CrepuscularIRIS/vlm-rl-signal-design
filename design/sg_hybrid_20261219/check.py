@@ -1,10 +1,35 @@
-"""Standalone SG-Hybrid K0/K1/K2 arithmetic checks. Run with python3 check.py."""
+"""SG-Hybrid K0 and Delay, with historical conditional K1/K2 controls. Run with python3 check.py."""
 from math import exp, fsum, isclose, isfinite, log
 from random import Random
 
 BANDS = {"G2": 0.06209738914294238, "G4": 0.01}
 
 
+def delay(phi, weight=0.25):
+    """Raw signed credit from endpoint-preserving potentials, no group normalization.
+
+    Input includes the root. G2 uses posteriors, G4 uses mean log probabilities.
+    The potential is computed after the whole trajectory is available.
+    """
+    if not phi or not 0 <= weight <= 1 or not all(isfinite(x) for x in phi):
+        raise ValueError("Need finite scores including the root and a weight in [0,1]")
+    psi = list(phi)
+    for t in range(1, len(phi) - 1):
+        psi[t] = (1 - weight) * phi[t] + weight * phi[t + 1]
+    return [b - a for a, b in zip(psi, psi[1:])]
+
+
+def transfer_reference(phi, weight):
+    """Equivalent nonrecursive transfer using only raw increments."""
+    s = [b - a for a, b in zip(phi, phi[1:])]
+    r = s.copy()
+    for i in range(1, len(s)):
+        r[i - 1] += weight * s[i]
+        r[i] -= weight * s[i]
+    return r
+
+
+# Legacy controls below. Their bands and positive-only gate do not apply to delay().
 def credit(phi, kind, k):
     """Supply G2 legal-option posteriors or G4 mean log probabilities."""
     if kind not in BANDS or k not in (0, 1, 2) or not 1 <= len(phi) <= 6:
@@ -36,6 +61,14 @@ def credit(phi, kind, k):
 
 
 def check():
+    assert delay([0.2]) == []
+    assert delay([0.25, 0.75]) == [0.5]
+    assert delay([0., 1., 0.]) == [0.75, -0.75]
+    assert delay([0.5, 0.5, 0.5]) == [0., 0.]
+    for p, expected in [([0.2, 0.2, 0.2, 0.8], [0, 0.15, 0.45]),
+                        ([0.2, 0.8, 0.4], [0.5, -0.3]),
+                        ([0.8, 0.2, 0.6], [-0.5, 0.3])]:
+        assert all(isclose(x, y, abs_tol=1e-12) for x, y in zip(delay(p), expected, strict=True))
     for k, expected in enumerate(([0, 0, 0.6], [0, 0.15, 0.45], [0.075, 0.075, 0.45])):
         actual = credit([0.2, 0.2, 0.2, 0.8], "G2", k)[0]
         assert all(isclose(a, b) for a, b in zip(actual, expected)) and len(actual) == 3
@@ -52,6 +85,13 @@ def check():
             p.append(min(0.999, max(0.001, p[-1] + rng.choice([0, 0.01, -0.03, 0.3, -0.25]))))
         for kind, phi in (("G2", p), ("G4", [log(x) for x in p])):
             baseline, _, _ = credit(phi, kind, 0)
+            assert delay(phi, 0) == baseline
+            for weight in (0, 0.25, 0.5, 1):
+                actual = delay(phi, weight)
+                reference = transfer_reference(phi, weight)
+                assert all(isclose(x, y, abs_tol=1e-12)
+                           for x, y in zip(actual, reference, strict=True))
+                assert isclose(fsum(actual), phi[-1] - phi[0], abs_tol=1e-12)
             a = credit(phi, kind, 1)
             b = credit(phi, kind, 2)
             assert a[1] == b[1]
