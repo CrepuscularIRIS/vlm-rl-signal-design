@@ -1,6 +1,6 @@
 # VLM 多轮裁图 RL
 
-**2026-12-19 · SG-Hybrid 后续计划**　[逐刀信用构造与算例](design/sg_hybrid_20261219/METHOD.zh.md) · [K0 与 K1 的训练和验收](design/sg_hybrid_20261219/PLAN.zh.md) · [公式自检](design/sg_hybrid_20261219/check.py)
+**2026-12-19 · [SG-Hybrid 逐刀信用构造、算例与训练计划](design/sg_hybrid_20261219/METHOD.zh.md)**
 
 K0 保留即时差分，K1 拟将部分进展分给相邻前刀。两臂固定分题型 Gold。K0 已启动，K1 与后续消融尚属计划。
 
