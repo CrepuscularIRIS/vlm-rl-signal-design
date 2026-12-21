@@ -32,7 +32,7 @@ G_{i,t}^{\mathrm{choice}}=P_\pi(y^\star\mid H_{i,t},\mathcal A)
 ```
 
 ```math
-G_{i,t}^{\mathrm{short}}=\frac{1}{L}\sum_{j=1}^{L}\log P_\pi(y_j^\star\mid H_{i,t},y_{<j}^\star)
+G_{i,t}^{\mathrm{short}}=\frac{1}{L}\sum_{j=1}^{L}\log P_\pi(y_j^\star\mid H_{i,t},y_{1:j-1}^\star)
 ```
 
 **第二步，计算整轮进展。** 当前训练仅使用相邻两个状态的差。每条有 T 刀的轨迹复用 T+1 个状态读数，不额外构造换图对照，也不向前一刀回拨。
@@ -48,7 +48,7 @@ d_{i,t}=G_{i,t}-G_{i,t-1}
 ```
 
 ```math
-z_{i,t}=\operatorname{clip}\left(\frac{d_{i,t}}{\sigma_D+10^{-6}},-5,5\right)
+z_{i,t}=\mathrm{clip}\left(\frac{d_{i,t}}{\sigma_D+10^{-6}},-5,5\right)
 ```
 
 空池、单值池或常数池不发过程信用，保留浮点近零保护。全对、混合与全错组均可收到有符号的过程项，局部优势可以翻号。
@@ -111,7 +111,7 @@ d_{i,t}=r_{i,t}+s_{i,t}
 ```
 
 ```math
-z^{B}_{i,t}=\operatorname{clip}\left(\frac{s_{i,t}}{\sigma_D+10^{-6}},-5,5\right)
+z^{B}_{i,t}=\mathrm{clip}\left(\frac{s_{i,t}}{\sigma_D+10^{-6}},-5,5\right)
 ```
 
 这个等式只拆分读分时点。中点之前混有视图理解、纠错和计划，中点之后混有动作参数、回执和新图。若历史和 Caption 都固定，两种原始差分对候选框的排序完全相同。需要检验的是跨 Caption 的奖惩是否更合适。
