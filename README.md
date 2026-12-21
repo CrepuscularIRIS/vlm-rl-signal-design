@@ -1,5 +1,9 @@
 # VLM 多轮裁图 RL
 
+**2026-12-21 · [导师讨论稿｜一刀裁完，Gold 的变化该奖励计划，还是取景动作？](design/action_gold_20261221/README.md)**
+
+从同一首裁后的三条找箱子轨迹出发，讨论 Caption 中的计划与 BBox + Source 的执行分工。A 已完成第 8 步，正在续训至 51 步。B 拟在 Caption 结束时多读一次 Gold。[对照实验与公式](design/action_gold_20261221/EVIDENCE.zh.md)
+
 **2026-12-20 · [导师讨论稿｜视觉探索的延迟信用应该分给哪一刀？](design/sg_hybrid_20261219/METHOD.zh.md)**
 
 主比较固定分题型 Gold、写入字段与 B0，对照即时 K0 和相邻回拨 25% 的 Delay。文内汇总条件分享、错位、长短尺度、历史回放与黑盒选框诊断。探索效率与 Probe 单列为后续消融。
