@@ -1,8 +1,8 @@
 # 从这里开始
 
-**2026-12-21 · [导师讨论稿｜逐刀分配信用，应该奖励 Caption 里的计划，还是实际画出的框？](design/action_gold_20261221/README.md)**
+**2026-12-21 · [逐刀 Gold 信用分配遇到的问题](design/action_gold_20261221/README.md)**
 
-[更新至第 42 步](design/action_gold_20261221/README.md#step42) · 把过程信用只写给 BBox 和可选图源后，A 在第 33–42 步的训练答对率落后 B0 5.21 个百分点。许多失败发生在第一张裁图返回前。我们想请教，怎样区分一张观察带来的进展与发起取景的动作应得的信用？[实验依据和曲线数据](design/action_gold_20261221/EVIDENCE.zh.md#training42)
+[第 42 步训练快照](design/action_gold_20261221/README.md#step42) · 只给 BBox 和可选图源加过程信用后，第 33–42 步的训练答对率比 B0 低 5.21 个百分点。10.92% 的轨迹在第一张裁图返回前就被截断，无法从总体差距判断画框是否变差。[实验记录与曲线数据](design/action_gold_20261221/EVIDENCE.zh.md#training42)
 
 **2026-12-20 · [导师讨论稿｜视觉探索的延迟信用应该分给哪一刀？](design/sg_hybrid_20261219/METHOD.zh.md)**
 
