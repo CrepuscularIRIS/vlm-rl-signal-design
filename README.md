@@ -1,5 +1,9 @@
 # VLM 多轮裁图 RL
 
+**2026-12-21 · [多轮裁图信用分配实验汇总｜第 16 步与第 51 步](results/credit_16_51_20261221/REPORT.zh.md)**
+
+[51 步九榜](results/credit_16_51_20261221/REPORT.zh.md#full) · [16 步固定千题](results/credit_16_51_20261221/REPORT.zh.md#subset) · [固定首裁](results/credit_16_51_20261221/REPORT.zh.md#recovery) · [Caption、BBox 与 Source 对照](results/credit_16_51_20261221/REPORT.zh.md#action) · [历史版本](results/credit_16_51_20261221/REPORT.zh.md#history)
+
 **2026-12-21 · [逐刀 Gold 信用分配遇到的问题](design/action_gold_20261221/README.md)**
 
 [第 42 步训练快照](design/action_gold_20261221/README.md#step42) · 只给 BBox 和可选图源加过程信用后，第 33–42 步的训练答对率比 B0 低 5.21 个百分点。10.92% 的轨迹在第一张裁图返回前就被截断，无法从总体差距判断画框是否变差。[实验记录与曲线数据](design/action_gold_20261221/EVIDENCE.zh.md#training42)
@@ -44,7 +48,7 @@
 
 报告按 **42 个研究问题** 串起假设、对照、实测分母和结论，收录 15 组固定首裁的 16 步结果、五组 51 步九榜与训练曲线。第 3 节推导 GiGPO 式同题参照，第 5 节定位 One16 后段多裁，第 9–10 节区分冻结梯度和混合组成本回放。建议先读开头的审计队列，再按问题跳到公式和结果表。
 
-## 最新完整结果 · 2026-12-13
+## 早期五组完整结果 · 2026-12-13
 
 五组均在训练 51 步后完成 Formal B11，同题九榜共 8,296 题。Micro 按题汇总，Macro 对九榜等权。
 

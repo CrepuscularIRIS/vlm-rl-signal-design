@@ -1,5 +1,9 @@
 # 从这里开始
 
+**2026-12-21 · [多轮裁图信用分配实验汇总｜第 16 步与第 51 步](results/credit_16_51_20261221/REPORT.zh.md)**
+
+[51 步九榜](results/credit_16_51_20261221/REPORT.zh.md#full) · [16 步固定千题](results/credit_16_51_20261221/REPORT.zh.md#subset) · [固定首裁](results/credit_16_51_20261221/REPORT.zh.md#recovery) · [Caption、BBox 与 Source 对照](results/credit_16_51_20261221/REPORT.zh.md#action) · [历史版本](results/credit_16_51_20261221/REPORT.zh.md#history)
+
 **2026-12-21 · [逐刀 Gold 信用分配遇到的问题](design/action_gold_20261221/README.md)**
 
 [第 42 步训练快照](design/action_gold_20261221/README.md#step42) · 只给 BBox 和可选图源加过程信用后，第 33–42 步的训练答对率比 B0 低 5.21 个百分点。10.92% 的轨迹在第一张裁图返回前就被截断，无法从总体差距判断画框是否变差。[实验记录与曲线数据](design/action_gold_20261221/EVIDENCE.zh.md#training42)
@@ -16,7 +20,7 @@
 
 **2026-12-18 · 逐刀 Gold 差分**　[固定千题与恢复验收](results/signed_gold_20261218/REPORT.zh.md) · [B0、保号 FW 与有符号 SG 公式](results/signed_gold_20261218/METHOD.zh.md) · [训练曲线](results/signed_gold_20261218/figures/training.png) · [数据与复算](results/signed_gold_20261218/REPRODUCE.zh.md)
 
-1. [仓库首页](README.md) 说明当前研究问题与近期五组正式结果。
+1. [仓库首页](README.md) 提供近期实验和历史报告入口。
 2. [51 步完整报告](results/step51_comparison_20261213/REPORT.zh.md) 给出正式 B11 的 8,296 题配对、九榜准确率、裁图成本和训练曲线。
 3. [Step16 结果](results/step16_comparison_20261213/REPORT.zh.md) 在固定首裁的 152 个家族上读短训结果。对照每组的停训或续训回执。
 4. [实验与 Audit 总表](docs/AUDIT_AND_EXPERIMENTS.zh.md) 沿着行为问题找 Testbed、同历史恢复、Gold 可答性和早期实验。 [服务器 Audit](docs/SERVER_TRAINING_AUDIT.zh.md) 记录运行配置、信用写入与训练验收。
