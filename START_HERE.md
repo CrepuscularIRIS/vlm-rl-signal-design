@@ -2,7 +2,7 @@
 
 **2026-12-21 · [导师讨论稿｜逐刀分配信用，应该奖励 Caption 里的计划，还是实际画出的框？](design/action_gold_20261221/README.md)**
 
-Caption 同时包含视图理解、推理和计划。把一刀的进展写给整段文字，会不会压制有用的探索？当前实验把额外信用只写给 BBox 和可选的 Source。[对照实验与公式](design/action_gold_20261221/EVIDENCE.zh.md)
+[更新至第 42 步](design/action_gold_20261221/README.md#step42) · 把过程信用只写给 BBox 和可选图源后，A 在第 33–42 步的训练答对率落后 B0 5.21 个百分点。许多失败发生在第一张裁图返回前。我们想请教，怎样区分一张观察带来的进展与发起取景的动作应得的信用？[实验依据和曲线数据](design/action_gold_20261221/EVIDENCE.zh.md#training42)
 
 **2026-12-20 · [导师讨论稿｜视觉探索的延迟信用应该分给哪一刀？](design/sg_hybrid_20261219/METHOD.zh.md)**
 
