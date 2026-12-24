@@ -1,6 +1,6 @@
 # 逐刀信用分配实验日志 · Immediate 与 Delay 第 51 步
 
-2026-12-24 · [逐题数据](data/paired.csv) · [逐榜差值和区间](data/paired_diff.csv) · [训练 102 步记录](data/training.csv) · [本地诊断](#local) · [复算](#verify)
+2026-12-24 · [逐题数据](data/paired.csv) · [逐榜差值和区间](data/paired_diff.csv) · [两臂各 51 步记录](data/training.csv) · [本地诊断](#local) · [复算](#verify)
 
 **把命中请求的 25% 过程信用回拨给前一刀后，九榜 Macro 从 57.44% 到 57.15%，全体题平均裁图从 3.846 到 3.251。** 三榜上涨，一榜持平，五榜下降。两个新实验均未超过 B51 的 58.19%。这次观察到的主要变化是裁图分布，准确率收益尚未得到支持。
 
@@ -10,14 +10,18 @@
 
 ### 读分和选刀
 
-同批更新前策略在原图和每次真实回图后、下一段生成前读 Gold，保留历史 Caption。选择题 G2 在合法选项中归一化。短答 G4 只给参考答案正文打分，排除标签和 EOS，平均 logp 取指数后再比较阈值。记原图为第 0 个状态。
+同批更新前策略在原图和每次真实回图后、下一段生成前读 Gold，保留历史 Caption。记原图为第 0 个状态。
+
+**选择题 G2**　在合法选项集合 $\mathcal{O}$ 中计算正确项的概率。
 
 $$
-P_t =
-\begin{cases}
-\displaystyle\frac{\exp(\ell_t(y^\star))}{\sum_{a\in\mathcal O}\exp(\ell_t(a))} & \text{G2}\\
-\displaystyle\exp\left(\frac{1}{L}\sum_{j=1}^{L}\log\pi_{\rm old}(y_j^\star\mid H_t,y^\star_{<j})\right)&\text{G4}
-\end{cases}
+P_t = \frac{\exp(\ell_t(y^{\star}))}{\sum_{a\in\mathcal{O}}\exp(\ell_t(a))}
+$$
+
+**短答 G4**　只读参考答案正文，排除标签和 EOS。每个 token 的条件包含此前的正文，首个 token 的正文前缀为空。对平均 logp 取指数后再比较阈值。
+
+$$
+P_t = \exp\left(\frac{1}{L}\sum_{j=1}^{L}\log \pi_{\mathrm{old}}(y_j^{\star}\mid H_t,y_{1:j-1}^{\star})\right)
 $$
 
 只在原始混合组内检查未排除的成功轨迹，要求至少两次有效回图。取首个同时满足下式的后刀 $t\ge 2$，前刀为 $t-1$。
@@ -31,11 +35,11 @@ G2 用 $\tau=0.06209738914294238$，G4 用 $\tau=0.01$。比较窗口只有此�
 
 ### 终局与局部优势
 
-$Y_i$ 为严格正确性，$C_i$ 为实际裁图数。终局 GRPO 在有效成员上用组内均值、样本标准差计算，常数组的终局优势为零。B0 只在原始 8/8 全对组生效，均裁按有效成员计算。
+$Y_i$ 为严格正确性， $C_i$ 为实际裁图数。终局 GRPO 在有效成员上用组内均值、样本标准差计算，常数组的终局优势为零。B0 只在原始 8/8 全对组生效，均裁按有效成员计算。
 
 $$
 A_i^Y=\frac{Y_i-\bar Y_g}{s_g(Y)+10^{-6}},\qquad
-B_i=0.0353553\,\mathbf{1}_{\sum_{j\in g}Y_j=8}(\bar C_g-C_i).
+B_i=0.0353553\cdot\mathbf{1}_{\sum_{j\in g}Y_j=8}(\bar C_g-C_i).
 $$
 
 在有效响应 token 上，命中时追加下式最后一项。未命中时只保留前两项。全错组和混合组失败轨迹都不拿过程信用。
@@ -118,7 +122,7 @@ H(C)=-\sum_c p_c\log p_c,\qquad
 H(C\mid Q)=\frac{1}{|Q|}\sum_{q\in Q}\left(-\sum_c p_{q,c}\log p_{q,c}\right).
 $$
 
-训练的 $p_c$ 来自该步全部轨迹，$p_{q,c}$ 来自同题 8 抽，零频项贡献为零。`freq1` 到 `freq8` 统计出现相应次数的题与裁数组合数。B0 历史汇总缺少同题频数。评测每题只有一抽，只报总体裁数熵。Delay 后段同题裁数更分散，但 8 抽估计存在有限样本偏差，不能据此判定探索质量。
+训练的 $p_c$ 来自该步全部轨迹， $p_{q,c}$ 来自同题 8 抽，零频项贡献为零。`freq1` 到 `freq8` 统计出现相应次数的题与裁数组合数。B0 历史汇总缺少同题频数。评测每题只有一抽，只报总体裁数熵。Delay 后段同题裁数更分散，但 8 抽估计存在有限样本偏差，不能据此判定探索质量。
 
 ![过程信用供给与梯度范数](figures/credit.png)
 
