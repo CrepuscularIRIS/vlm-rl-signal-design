@@ -1,5 +1,11 @@
 # 从这里开始
 
+**2026-12-24 · [Immediate 与 Delay 第 51 步实验日志](results/pair_credit_51_20261224/REPORT.zh.md)**
+
+九榜 8,296 题，Delay 对 Immediate 三升一平五降，Macro 57.44% → 57.15%，均裁 3.846 → 3.251。B51 为 58.19%。
+
+[公式与逐榜数据](results/pair_credit_51_20261224/REPORT.zh.md) · [训练曲线](results/pair_credit_51_20261224/figures/training.png) · [熵](results/pair_credit_51_20261224/figures/entropy.png) · [本地首图诊断](results/pair_credit_51_20261224/REPORT.zh.md#local) · [复算](results/pair_credit_51_20261224/REPORT.zh.md#verify)
+
 **2026-12-21 · [多轮裁图信用分配实验汇总｜第 16 步与第 51 步](results/credit_16_51_20261221/REPORT.zh.md)**
 
 [51 步九榜](results/credit_16_51_20261221/REPORT.zh.md#full) · [16 步固定千题](results/credit_16_51_20261221/REPORT.zh.md#subset) · [固定首裁](results/credit_16_51_20261221/REPORT.zh.md#recovery) · [Caption、BBox 与 Source 对照](results/credit_16_51_20261221/REPORT.zh.md#action) · [历史版本](results/credit_16_51_20261221/REPORT.zh.md#history)

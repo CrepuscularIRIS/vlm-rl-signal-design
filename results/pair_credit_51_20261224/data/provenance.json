@@ -1,0 +1,101 @@
+{
+  "B0_archived_training_sha256": "a6a0d36a1ec827bab75d593b089b2ed4472a42a1d181ce2dd224bfabf4cfce3c",
+  "immediate": {
+    "train": {
+      "arm": "immediate",
+      "verified": 51,
+      "rows": 103936,
+      "correct": 63927.0,
+      "overturn": 92,
+      "excluded": 335,
+      "mean_crops": 3.5366475523399017,
+      "process_tokens": 696423,
+      "transfers": 0,
+      "seconds": 65424.75588164851
+    },
+    "settings": {
+      "budgets": {
+        "tools": 11
+      },
+      "max_rounds": 12,
+      "temperature": 0.7,
+      "samples": 1,
+      "seed": 20261017,
+      "top_p": 1.0,
+      "max_generated_per_turn": 8192,
+      "max_context": 32768
+    },
+    "benchmarks": 9,
+    "tasks": 77,
+    "questions": 8296,
+    "run_id": "19c747007a03880c6621d3a5240c88475a89aa874436a1ce2bffebf4607aed7a",
+    "cases": "dcfca1b4906b122c891ccf9844bd0747cc40047978909b1c52340b38703d0340",
+    "split": "ce01012d723a6138b022acff0d2e1ca792ee9879ca915e9dcc8169d03b0dcbd7",
+    "input_sha256": {
+      "formal_v1_grpo/pair_credit_20261222_v1_immediate/previous.2OEsW3/train.log": "e2107f44ecb7bccf0ccccbbcbd7732f9f2514f550039ca534019da207b521bdc",
+      "formal_v1_grpo/pair_credit_20261222_v1_immediate/train.log": "9ea3e66554b69baed1be52bcf4244f012669c85d73a8097f703a3de8f833a2a2",
+      "formal_v1_grpo/pair_credit_20261222_v1_immediate/cost_steps.jsonl": "95ee713bd548469ab836ff06849655622346c743b3e214b548cb4b158d773c45",
+      "formal_v1_grpo/pair_credit_20261222_v1_immediate/stage_gate.jsonl": "00ee60c5ff562b0015417a836de0262dd914c2437dd30b6945462744b93d1835",
+      "formal_v1_grpo/pair_credit_20261222_v1_immediate/cost_rollouts.jsonl": "9c1171f54b5a71f0197e585f28488225d6f32c64bdc3fb98d50d3b6154d35046",
+      "eval_pair_credit_20261222_v1_immediate_step51_formal_B11/paired_by_uid.csv": "f871dcddbc4c0db1e3e83472d3a1a80a003490a5b26537c8e5dda4b8f18f62c7",
+      "eval_pair_credit_20261222_v1_immediate_step51_formal_B11/RESULTS.json": "1dd8369c5cfd567e743f968850e82146837138dc784c00cd3b82db4756f69eb5",
+      "eval_pair_credit_20261222_v1_immediate_step51_formal_B11/COMPLETION_RECEIPT.json": "aab73b382392fef79f9db19d35d757fcc062df8649da8c73350789726884a227",
+      "pair_credit_20261222_v1_immediate/resume51/check51.json": "1568373266fed68ce851f0efdecb4119c57554ba376bd7c69e54d4217f902c88",
+      "formal_v1_grpo/pair_credit_20261222_v1_immediate/launch_0.env": "2a5b62d6acd71a761ae182351346165ed3754ce40b161c20573ec9aaa261a578",
+      "formal_v1_grpo/pair_credit_20261222_v1_immediate/launch_8.env": "fa719f2302e44e83c3fcdf45d989d6295f52a2b14eb2eaedd02799b2e5c341ab"
+    }
+  },
+  "delay": {
+    "train": {
+      "tail_groups": 192,
+      "tail_rollouts": 1536,
+      "retained": [
+        50,
+        51
+      ],
+      "arm": "delay",
+      "verified": 51,
+      "rows": 103936,
+      "correct": 63529.0,
+      "overturn": 92,
+      "excluded": 368,
+      "mean_crops": 3.4168815424876846,
+      "process_tokens": 1233590,
+      "transfers": 8983,
+      "seconds": 60311.7238753736
+    },
+    "settings": {
+      "budgets": {
+        "tools": 11
+      },
+      "max_rounds": 12,
+      "temperature": 0.7,
+      "samples": 1,
+      "seed": 20261017,
+      "top_p": 1.0,
+      "max_generated_per_turn": 8192,
+      "max_context": 32768
+    },
+    "benchmarks": 9,
+    "tasks": 77,
+    "questions": 8296,
+    "run_id": "3a802d6321454cdcd3b1a9051c0b22b3cb89d1813c2bba371777f04e090dc159",
+    "cases": "dcfca1b4906b122c891ccf9844bd0747cc40047978909b1c52340b38703d0340",
+    "split": "ce01012d723a6138b022acff0d2e1ca792ee9879ca915e9dcc8169d03b0dcbd7",
+    "input_sha256": {
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/previous.4OLatE/train.log": "31deb2d2a2bffc6c686e2c9d39cfc601c9bced997fa1284a1cdda89201ea3581",
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/previous.HzMJTH/train.log": "70bb0dbce6bd76ce4010d4a86cf1574002e2b05dc1da55aabebefc48142b9b47",
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/train.log": "85f209f7dd08ea9598b9efc7115d71efe53b053ee2dddaf4e0a413988f962e9b",
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/cost_steps.jsonl": "04354ec4c807410a80346db6c952a85b871ca3088db87cc89055bdfd3dd0f2ce",
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/stage_gate.jsonl": "d130567b28afedeb0d051bfd1dab23534058fffec980d6636dc063765b420cd9",
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/cost_rollouts.jsonl": "e58e67be91272368bfa9aea96a72705bae965957708a86032f2da3ebf19ce048",
+      "eval_pair_credit_20261222_v1_delay_step51_formal_B11/paired_by_uid.csv": "ac61f9eaf43329938d70f6ba4d4c0cac2db7d4a0e09a0e149469ba690cd4f349",
+      "eval_pair_credit_20261222_v1_delay_step51_formal_B11/RESULTS.json": "e7b778e02009d6b662d484dbcadfd2d35fefc789a5465595cc795b45a6425588",
+      "eval_pair_credit_20261222_v1_delay_step51_formal_B11/COMPLETION_RECEIPT.json": "993f3e252ffa5d0cb75d9240857881196d8db47110e326104c8c26270cc74060",
+      "pair_credit_20261222_v1_delay/resume51/check51.json": "6050a5b3b2ba87c0c28c3354a654803ab2dbfe0b4be6e7113a4f2bc41268c542",
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/launch_0.env": "1bb5461cc28cd7d383bab27109aae68ad5fb33e10b7beb284be9e0bc0354daaa",
+      "formal_v1_grpo/pair_credit_20261222_v1_delay/launch_8.env": "97c96cec07fc7afe896ded3765288fca8256a8f21479aeb948335a9b45612ee0"
+    }
+  },
+  "step8_sha256": "2130b122c6f2084418a29ec363e57fd3a068dc301bb90fec8d677314a000a0db"
+}
