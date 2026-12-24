@@ -1,0 +1,36 @@
+{
+  "delay": {
+    "mass": 12288.387678885982,
+    "target_mass": 12288.387622644088,
+    "rounded_requests": 302,
+    "rounded_mass": 0.0002886368472784289,
+    "transfer_paths": 26937,
+    "h_rows": 28579,
+    "transfers": 53950,
+    "rows": 103936,
+    "steps": 51,
+    "ready": 29065,
+    "old": 8983,
+    "first_only": 1642,
+    "raw_seq_ratio": 1.420717126300666,
+    "no_new_peak": 3314,
+    "ledger_sha256": "e58e67be91272368bfa9aea96a72705bae965957708a86032f2da3ebf19ce048"
+  },
+  "immediate": {
+    "mass": 13024.124938112547,
+    "target_mass": 13024.12504357074,
+    "rounded_requests": 239,
+    "rounded_mass": 0.0002054706556819917,
+    "transfer_paths": 28059,
+    "h_rows": 29691,
+    "transfers": 56383,
+    "rows": 103936,
+    "steps": 51,
+    "ready": 30153,
+    "old": 9703,
+    "first_only": 1632,
+    "raw_seq_ratio": 1.399959070611446,
+    "no_new_peak": 3448,
+    "ledger_sha256": "9c1171f54b5a71f0197e585f28488225d6f32c64bdc3fb98d50d3b6154d35046"
+  }
+}

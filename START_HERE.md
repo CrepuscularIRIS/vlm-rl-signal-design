@@ -1,5 +1,9 @@
 # 从这里开始
 
+**2026-12-24 · [Positive Evidence Gain｜按正增益回拨 25%](design/positive_delay_20261224/README.md)**
+
+已从 SFT 启动单臂训练，目标 51 步。关闭全对组 B0，从第二刀起把每次正增益的 25% 分给前刀。[分配代码](design/positive_delay_20261224/path_credit.py) · [复算示例](design/positive_delay_20261224/check.py) · [离线 AUROC](design/positive_delay_20261224/comparison_auc.csv) · 新模型评测待补。
+
 **2026-12-24 · [B0 加动态延迟信用实验方案](design/uncertainty_credit_20261224/PLAN.zh.md)**
 
 训练前讨论稿，尚未开训。选择题按前刀后正确选项概率的方差回拨，短答保持 25%。历史账本复算显示，命中选择题的平均回拨约为 10%。
