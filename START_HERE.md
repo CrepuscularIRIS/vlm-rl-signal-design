@@ -1,5 +1,9 @@
 # 从这里开始
 
+**2026-12-24 · [B0 加动态延迟信用实验方案](design/uncertainty_credit_20261224/PLAN.zh.md)**
+
+训练前讨论稿，尚未开训。选择题按前刀后正确选项概率的方差回拨，短答保持 25%。历史账本复算显示，命中选择题的平均回拨约为 10%。
+
 **2026-12-24 · [第 51 步正式 B5 九榜汇总](results/formal_b5_51_20261224/REPORT.zh.md)**
 
 [四组构造](results/formal_b5_51_20261224/REPORT.zh.md#method) · [训练曲线](results/formal_b5_51_20261224/training.png) · [逐榜成绩](results/formal_b5_51_20261224/scores.csv)
