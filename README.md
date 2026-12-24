@@ -4,7 +4,7 @@
 
 [四组构造](results/formal_b5_51_20261224/REPORT.zh.md#method) · [训练曲线](results/formal_b5_51_20261224/training.png) · [逐榜成绩](results/formal_b5_51_20261224/scores.csv)
 
-B5 九榜 Macro 为 B51 58.04%、Immediate 57.44%、Delay 57.49%。A51 仅列已完成的榜。
+正式 B5 九榜 Macro 为 A51 55.91%、B51 58.04%、Immediate 57.44%、Delay 57.49%。四组均完成 8,296 题。
 
 **2026-12-24 · [Immediate 与 Delay 第 51 步 B11 实验日志](results/pair_credit_51_20261224/REPORT.zh.md)**
 
