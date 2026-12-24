@@ -7,9 +7,9 @@
   },
   "manifest_sha256": "dcfca1b4906b122c891ccf9844bd0747cc40047978909b1c52340b38703d0340",
   "split_sha256": "ce01012d723a6138b022acff0d2e1ca792ee9879ca915e9dcc8169d03b0dcbd7",
-  "snapshot_utc": "2026-12-24T08:43:58.841027+00:00",
+  "snapshot_utc": "2026-12-24T08:53:48.070839+00:00",
   "complete_benchmarks": {
-    "A51": 3,
+    "A51": 5,
     "B51": 9,
     "Delay": 9,
     "Immediate": 9
