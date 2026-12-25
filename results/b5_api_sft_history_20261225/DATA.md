@@ -1,17 +1,34 @@
-# 逐题表与复算
+# 四组同题评测的数据与复算
 
-[返回报告](REPORT.zh.md)
+[返回结果](REPORT.zh.md)
 
-- [by_question.csv](by_question.csv) 每行对应匿名题号和模型。四组各有一列正确标记和实际裁数。full、full_mask、latest、latest_mask 依次对应报告中的四列。共 272 行，API 16 题，两份 8B 各 128 题。匿名编号与[上一份 B5 表](../latest_full_b5_20261225/DATA.md)一致。
-- [pilot.csv](pilot.csv) 含 1,088 条后缀的逐题判分。Y 为严格正确，loose 为宽松正确，valid 为按协议交卷，letter 为严格有效字母，end 是结束类型，n 为总裁数。分母中含失败。I8sft 对应 InternVL3.5 8B，Q8sft 对应 Qwen3-VL 8B。
-- [scores.csv](scores.csv) 在 shared16 与 sft128 内分别按模型、条件和榜单汇总，all 表示合并该面板。两个面板重叠，不加总。third、cap5 分别表示执行第三刀和用满五刀的题数。[changes.csv](changes.csv) 记录相对 Full 的转对与转错。
-- [full_mask_actions.csv](full_mask_actions.csv) 为 Full 与 Full 遮旧框配对。same_views 比较完整执行框序列，iou 仅在双方均执行第三刀时有值，clean 表示两边均合规。Ydelta 为后者减前者。框改变、文字改变及交卷变化都可能同时出现。
-- [qwen8b_full.csv](qwen8b_full.csv) 是独立的 2026-11-23 Qwen 8B SFT Full 全量评测，correct 为正式终局判分，clean 另列，不再追加小样本的协议过滤。温度 0.7，最多 5 次成功裁图，整轨生成上限 8,192。Micro 按题加权，Macro 按九榜等权。[shards.csv](shards.csv) 记录原始分片摘要和行数。[full9.csv](full9.csv) 汇总九榜。此表与小样本按匿名题号可查同一道题，但生成过程不同。
-- 小样本从既有单图选择题中按哈希排序、按原图去重，要求至少两次有效裁图，不看最终答案是否正确。以同一实际前缀为起点，剩余预算 3 刀，各条件贪心续写一次。服务器 SFT 每轮上限 640 token，最长 6 轮。GLM 通过本地网关，温度 0，关闭思考，JPEG 质量 95，未设同款 640 上限。第一轮 SFT 后端出现轮号异常，全部排除后统一复测。仅发布匿名指标，不附原题、图片、答案文本、接口回执或主机路径。
+## 四种输入
 
-在当前目录用 Python 3、pandas、NumPy 复核。脚本检查已记录的分数与聚合关系，不重新判读原始文字或调用模型。
+- Full 保留全部回图及坐标。Full 遮旧框（full_mask）保留全部图片，模型看不到早于最新裁图的历史框坐标。
+- Latest 保留原图和最新一张裁图及全部文字。Latest 遮旧框（latest_mask）进一步遮住更早的框坐标。
+- 遮框同时替换动作里的 bbox_2d 和回执里的归一化位置。历史正文不改，坐标替换为 hidden。所有条件均可重新使用旧视图作为裁图来源。响应会改变后续取景，只有干预前的前缀固定。
+- 从既有单图选择题里取有两次有效回图的历史，按哈希排序与原图去重，每榜 16 题。不按最终正误筛选。两次裁图后按各模型的行为自然交卷或继续，最多再裁三次、总计六轮。测试衡量接续既有探索的能力，未覆盖自由选取头两刀、开放题或多张原图的表现。
+
+## 模型与评分
+
+- Q4sft 和 Q8sft 为 Qwen3-VL，I4sft 和 I8sft 为 InternVL3.5。均使用项目 SFT 权重。I4sft 为旧版训练数据，其余为 4K crop-heavy。服务器使用贪心解码，每轮最多 640 个生成 token，上下文上限 32,768。InternVL 接收统一展示图后最多切 12 块。早期 SFT 引擎有轮号异常，四臂整批剔除后复测。此处复用复测结果，不重跑。
+- GLM-5.4 由本地网关调用，温度 0，关闭思考，图片 JPEG 质量 95，未设置 SFT 的 640 上限。原 16 题每榜 2 题，补充 112 题每榜 14 题。合并前核对原回执和前缀。批次之间可能有服务端变化。所有模型均按各自实际结果计分，每题每种条件一次。
+- 每轮通过协议且最后提交单个正确选项时严格记 1。协议失败、缺字母、截断均保留在分母。宽松分仅用于诊断。均裁包含前两刀和提前失败的轨迹。分差以 Full 为参照，置信区间只反映题目重抽的变化。区间端点不用于多重比较显著性判断。
+
+## 逐题数据
+
+- [四列对照](by_question.csv) 每行对应匿名题号和模型，四组各含正确标记和实际裁图次数，共 640 行。item 与[历史九榜编号](../latest_full_b5_20261225/DATA.md)一致。
+- [完整长表](pilot.csv) 含 2,560 条后缀。Y 为严格正确，loose 为宽松正确，valid 为通过协议并交卷，letter 为严格有效字母，end 为结束类型，n 为总裁数。batch 对所有模型统一标识 API 题目批次。
+- [汇总及分榜](scores.csv) 提供 shared128、first16、added112 三个范围。第一项是后两项的并集。all 合并对应面板的八榜。third、cap5 是执行第三刀和用满五刀的题数。[相对变化](changes.csv) 给出转对、转错、净增及严格分差。
+- [遮框前后的取景](full_mask_actions.csv) 比较 Full 与 Full 遮旧框。same_views 要求执行框序列完全相同。iou 仅在两侧都有第三刀时有值。clean 表示两侧都合规，Ydelta 为遮框后减遮框前的严格分差。
+- [Qwen 4B](qwen4b_full.csv) 和 [Qwen 8B](qwen8b_full.csv) 来自 2026 年 11 月 18 日与 23 日的 Full 全量 B5 历史评测，各 8,296 题。分别核对 [4B 的 77 个分片](shards4.csv) 与 [8B 的 77 个分片](shards.csv)。correct 为原始终局判分，clean 另列，不追加小样本协议过滤。Micro 对题等权，Macro 对九榜等权。分项见 [4B](full94.csv) 和 [8B](full9.csv)。相同题号在不同评测中可对应不同前缀，不能将全榜与固定前缀的分数直接相减。
+
+## 复算
+
+在本目录使用 Python 3、pandas 和 NumPy。脚本核验匿名成绩、配对关系和汇总表，不重新调用模型。制图另需 matplotlib。公开版本不附原题、图片、提交文本、接口回执和主机路径。
 
 ```bash
 sha256sum -c SHA256SUMS
 python3 reproduce.py
+python3 plot.py
 ```
