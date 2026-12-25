@@ -1,0 +1,16 @@
+panel,model,vs_full,wins,losses,net
+shared16,I8sft,full_mask,0,0,0
+shared16,I8sft,latest,0,0,0
+shared16,I8sft,latest_mask,0,1,-1
+shared16,Q8sft,full_mask,0,0,0
+shared16,Q8sft,latest,0,2,-2
+shared16,Q8sft,latest_mask,0,0,0
+shared16,glm-5.4,full_mask,2,0,2
+shared16,glm-5.4,latest,1,5,-4
+shared16,glm-5.4,latest_mask,0,5,-5
+sft128,I8sft,full_mask,9,5,4
+sft128,I8sft,latest,8,13,-5
+sft128,I8sft,latest_mask,10,12,-2
+sft128,Q8sft,full_mask,6,4,2
+sft128,Q8sft,latest,8,9,-1
+sft128,Q8sft,latest_mask,8,5,3
