@@ -1,6 +1,6 @@
 # Positive Evidence Gain · 把后一次裁图的部分证据收益分给前一次探索
 
-2026-12-24 · **已启动单臂训练，目标 51 步，B0 关闭。** 本页记录启动配置和历史数据复算。新模型的九榜结果尚未报告。
+2026-12-25 · **单臂训练已完成 51 步，B0 关闭。** [正式 B5 结果与轨迹复核](../../results/positive_delay_b5_20261225/REPORT.zh.md)。本页保留启动配置和历史数据复算。
 
 [实现](path_credit.py) · [分配函数](positive_evidence.py) · [启动配置](launch.json) · [历史重放](replay.json) · [AUROC 全表](comparison_auc.csv) · [复算说明](#verify)
 

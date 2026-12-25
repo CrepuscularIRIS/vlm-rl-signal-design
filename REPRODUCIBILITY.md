@@ -1,8 +1,14 @@
 # 可复算范围
 
+**2026-12-25 · [Positive Delay 第 51 步 B5 九榜与轨迹分析](results/positive_delay_b5_20261225/REPORT.zh.md)**
+
+Positive Delay 答对 4,383 / 8,296 题，Micro 52.83%，Macro 55.86%，均裁 3.417。对 A51 少答对 30 题，未观察到稳定的恢复收益。
+
+[逐榜成绩](results/positive_delay_b5_20261225/scores.csv) · [训练曲线](results/positive_delay_b5_20261225/training.png) · [目标覆盖与后续补救](results/positive_delay_b5_20261225/REPORT.zh.md#ability) · [复算](results/positive_delay_b5_20261225/REPORT.zh.md#verify)
+
 **2026-12-24 · [Positive Evidence Gain｜按正增益回拨 25%](design/positive_delay_20261224/README.md)**
 
-已从 SFT 启动单臂训练，目标 51 步。关闭全对组 B0，从第二刀起把每次正增益的 25% 分给前刀。[分配代码](design/positive_delay_20261224/path_credit.py) · [复算示例](design/positive_delay_20261224/check.py) · [离线 AUROC](design/positive_delay_20261224/comparison_auc.csv) · 新模型评测待补。
+已从 SFT 完成 51 步单臂训练。关闭全对组 B0，从第二刀起把每次正增益的 25% 分给前刀。[分配代码](design/positive_delay_20261224/path_credit.py) · [复算示例](design/positive_delay_20261224/check.py) · [离线 AUROC](design/positive_delay_20261224/comparison_auc.csv)。
 
 **2026-12-24 · [第 51 步正式 B5 九榜汇总](results/formal_b5_51_20261224/REPORT.zh.md)**
 

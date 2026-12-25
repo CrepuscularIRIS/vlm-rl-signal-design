@@ -1,0 +1,37 @@
+{
+  "run_ids": {
+    "PositiveDelay": "abc0d29354560cec2ab2ec1656e56ead81ca87796d7a477db466b4ba1f2f7367",
+    "A51": "8d004e134476113c37abe68aee93b3ede6ee6f5a26db707af9f022cf59c61b7c",
+    "B51": "bf21dcbd003be4643053e1d1c420af4bb75cb0ad887fa8d204e5371b20de585b",
+    "Immediate": "1e30310bbb748831ca562916448b6e26b3392f9b071fd634fec4c77dfa11c0b6",
+    "Delay": "69698ecb12528d2002f9f28681c8dbab8ad0d541dc0ed4f7f0562f74ac555942"
+  },
+  "cases_sha256": "dcfca1b4906b122c891ccf9844bd0747cc40047978909b1c52340b38703d0340",
+  "split_sha256": "ce01012d723a6138b022acff0d2e1ca792ee9879ca915e9dcc8169d03b0dcbd7",
+  "shards": 77,
+  "control_reruns": 0,
+  "training": {
+    "arm": "positive_delay",
+    "verified": 51,
+    "rows": 103936,
+    "correct": 63745.0,
+    "overturn": 149,
+    "excluded": 380,
+    "mean_crops": 3.775457974137931,
+    "process_tokens": 7168498,
+    "transfers": 60268,
+    "seconds": 60901.24352972582
+  },
+  "input_sha256": {
+    "COMPLETION_RECEIPT.json": "3d12f4a0e0e32889b340e223b9479c9e24af633a5ee76c73f5051bd9faa5d484",
+    "COMPARISON_RECEIPT.json": "769e43a44bbc6eef45c200d7d0b98afd83a1e836b0035840b96b793a6d698bbc",
+    "RESULTS.json": "dcce9f8a721fd4420ced3353d1e58d8674763dc8c842d3bb891fef5032052a21",
+    "paired_by_uid.csv": "3cb300bc91e4eec1b92d13dcc938247ebb263e07207fc8a748b034556becf3b7",
+    "LEADERBOARD.csv": "db8d1461b398a161e65b2cd0af8ea4bfd323bc3136f318e3b3c98bb958485f6f",
+    "run_provenance.json": "07eed0759b77d3b6804ee6eb8542cade7c31bc4067d8dcf8fa2e133867609a6d",
+    "panel.json": "5258f5cd3a63af3181f8028a2f8f4e6729498b954096c435464da7637fb195ea",
+    "cost_steps.jsonl": "831f8846ea6b1b750124e9496bede2fc7d6b00f2ae212058bff3c15d7b35d475",
+    "train.log": "2cf511778bf7628dcd96bc5240a6e407e62d76cfa14162c3aa798f5336e04df9",
+    "stage_gate.jsonl": "f9347aee7bba125d2359ef81cf32db38fec014f46398be0cdfbd47d721dab73c"
+  }
+}
