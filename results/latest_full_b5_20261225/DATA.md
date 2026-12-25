@@ -11,6 +11,8 @@
 
 ## 输出与来源
 
+- [得分与裁图次数](scores_crops.csv)有 5 行总分和 45 行分榜。all 的 Macro 按九榜等权，Micro 按题等权，单榜两者相等。crops 为每题平均成功裁图次数，分母含零裁题。total_crops 是裁图总数，extra_crops 为 Latest 总数减去 Full 总数，cap5 为用满五次的题数。
+
 - [summary.csv](summary.csv) 与 [bench.csv](bench.csv) 分别给出 5 组汇总与 45 组逐榜成绩。正确率与相对输入变化以百分数计，差值和区间以百分点计。wins 与 losses 是相对于 Full 的转对和转错题数，net 为两者之差。cap5 和 truncated 是题数，crops、prompt 和 gen 按题平均。
 - [contrasts.csv](contrasts.csv) 中 change 表示两个模型之间的 Macro 差从 Full 到 Latest 改变了多少。[geometry.csv](geometry.csv) 的 all 是第三刀配对集，separate 限前两刀交并比低于 0.1。分臂区间留空，未估计。
 - [provenance.json](provenance.json) 记录正式评测参数、来源版本及校验值，run 中的哈希指内部原始账本。[shards.csv](shards.csv) 保存 385 个分片的新旧原始文件指纹。公开文件自身的校验值见 [SHA256SUMS](SHA256SUMS)。
