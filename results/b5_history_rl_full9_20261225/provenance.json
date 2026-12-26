@@ -1,0 +1,74 @@
+{
+  "completed_utc": "2026-12-26T01:16:07.155595+00:00",
+  "models": [
+    "A51",
+    "B51",
+    "Immediate51",
+    "Delay51",
+    "PositiveDelay51"
+  ],
+  "conditions": [
+    "full",
+    "full_mask",
+    "latest",
+    "latest_mask"
+  ],
+  "counts": {
+    "visualprobe_hard": 106,
+    "o3bench": 345,
+    "vstar": 191,
+    "treebench": 405,
+    "hrbench_4k": 800,
+    "hrbench_8k": 800,
+    "mmstar": 1500,
+    "chartqa": 2500,
+    "blink": 1901
+  },
+  "excluded": [
+    "mme_lite",
+    "mmmu_pro",
+    "worldbench"
+  ],
+  "protocol": {
+    "seed": 20261017,
+    "samples": 1,
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "max_generated": 8192,
+    "max_context": 32768,
+    "budgets": {
+      "tools": 5
+    },
+    "ordinary_turns": 6,
+    "extra_recovery_after_5th_crop": 1,
+    "min_generation_headroom": 64,
+    "image_limit": 12,
+    "scoring": "original strict scorer, ChartQA relaxed numeric ±5% and normalized exact text",
+    "mask_fields": [
+      "prior assistant bbox_2d",
+      "prior receipt original_image normalized footprint"
+    ],
+    "latest_threshold": "after two executed crops"
+  },
+  "total": 170960,
+  "fresh": 140124,
+  "reused": 30836,
+  "cases_sha256": "74bd67150b85278c5a920425bd47688851ecbfe882afadce15ebfc8208ac011f",
+  "sha256": {
+    "PLAN.json": "4f00526201f8aea67887a6e4f717130990d3eedc8ae58734bba192fd409d0fd1",
+    "COMPLETION_RECEIPT.json": "7c4ad4daa0a1d7e8c8573801b868e251f781486598ed74e418df265dca44117d",
+    "INPUT_RECEIPT.json": "cde48f97ff874c5c15fccd49d0285cc94be1cb27fa77f5e26f05b26321cad177",
+    "REUSE_RECEIPT.json": "98794a57cbdf98efbff4d675fa418d39ea13f4715ca94df10f5bf52801e00d3a",
+    "CELL_PROVENANCE.json": "6b7fb81e67566c8db263ba525485601853e8d8fb937836d58cad646d7cbdee64",
+    "SCOPE_UPDATE_RECEIPT.json": "afc81ef596967c516c4a75384738388ba00f740ef8b45d0380b50e0732e96836",
+    "RESULTS.json": "265e28ef7fff1ea064e0b65294a89e6bde764af8e99d44cb4ceba0f2e81d3652",
+    "LEADERBOARD.csv": "4822bd3e666c03c57d1ac5b8a91d065a2c2e06298a1fecf5cc6bc60ed35a397e",
+    "PAIRED_BY_UID.csv.gz": "9ed43220bbe3f45d0fdd8ab295b6d03101b60a1da7c09a652b539e9bfc098fbc",
+    "projection.py": "e951286fc5c095139d447c70325a455d9002ade5dc688640814fdab562821275",
+    "worker.py": "d0a9483cce080a4f985c7e635512f7900f4913ebf6ebf5918fd7e936e5489f47",
+    "report.py": "a280c75403b70c6f2eb4364aa97039a7a36a16e43e04170fe4ab9796adb343fd",
+    "previous_scoring.py": "0502692c2f7c860a6e5f3e365c1f9f1672a00a53363f604d6125dae6afe11180",
+    "evaluator/cls12_answers.py": "1bff6a9e361dc36bdcb7034403928410132e0128f101e0ccd609cf504cc0d7a9",
+    "repair_grounding_span/CPU_REGRESSION_RECEIPT.json": "6d605b2a816eb0e48b207ff9b845c0be004929cfc209225c167931652ddabab4"
+  }
+}

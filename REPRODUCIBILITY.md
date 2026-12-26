@@ -1,5 +1,11 @@
 # 可复算范围
 
+**[2026-12-25 · B5 新九榜｜五个 RL 检查点 × 旧回图与旧框四种条件](results/b5_history_rl_full9_20261225/REPORT.zh.md)**
+
+2,526 个分片共 170,960 条记录，复用 30,836 条。提供匿名配对数据和按榜内图族配对重抽 5,000 次的复算脚本。
+
+[得分与裁数](results/b5_history_rl_full9_20261225/summary.csv) · [分榜成绩](results/b5_history_rl_full9_20261225/benchmarks.csv) · [配对差值](results/b5_history_rl_full9_20261225/pairs.csv) · [敏感性分析](results/b5_history_rl_full9_20261225/sensitivity.csv) · [复算](results/b5_history_rl_full9_20261225/DATA.md)
+
 **[2026-12-25 · B5 四组同题对照｜Qwen 与 InternVL 4B、8B SFT ＋ GLM-5.4](results/b5_api_sft_history_20261225/REPORT.zh.md)**
 
 五个模型在同一批 128 题上完成 Full、Full 遮旧框、Latest、Latest 遮旧框，共 2,560 条后缀。原 16 题与补测 112 题分别列示。另附 Qwen 4B 和 8B 从原图开始的九榜 Full 记录，各 8,296 题。
