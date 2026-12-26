@@ -1,6 +1,6 @@
 # 按实验查原始文档
 
-[回到总览](README.md) · [原文压缩包](DOCUMENTS.zip) · [文件清单](FILES.csv)
+[测试与结论速查](FINDINGS.zh.md) · [回到总览](README.md) · [原文压缩包](DOCUMENTS.zip) · [文件清单](FILES.csv)
 
 每组先看 REPORT 与 METHOD，计划和交接记录保留撰写时的判断。当前完成状态以各实验回执及总览为准。
 

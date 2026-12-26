@@ -1,16 +1,16 @@
 # 第一张回图怎样改变第二刀的生成概率
 
-[回到实验总览](README.md) · [12 月 21 日方法](method/action_likelihood_20261221/METHOD.zh.md) · [12 月 24 日交叉读分](method/evidence_return_20261224/METHOD.zh.md) · [12 月 25 日 SFT 协议](method/sft_latest_auc_20261225/PROTOCOL.zh.md) · [七种读者和动作组合](method/delay_logp_lookup_20261225/summary.csv)
+[测试与结论速查](FINDINGS.zh.md) · [回到实验总览](README.md) · [12 月 21 日方法](method/action_likelihood_20261221/METHOD.zh.md) · [12 月 24 日交叉读分](method/evidence_return_20261224/METHOD.zh.md) · [12 月 25 日 SFT 协议](method/sft_latest_auc_20261225/PROTOCOL.zh.md) · [七种读者和动作组合](method/delay_logp_lookup_20261225/summary.csv)
 
 ## 1　固定第二刀，计算对视觉细节的依赖
 
-令 $H$ 表示题面、原图、首刀请求和工具回执，$O_1$ 为实际交给模型的首张回图。将回图的宽高各整除 16 并至少保留一个像素，用 BOX 降采样，再双线性放回原尺寸，得到 $O_1^-$。其他内容保持相同。固定真实动作 $a_2$，每次给模型相同的已选 token 前缀。第二刀返回的图在此时不可见。
+令 $`H`$ 表示题面、原图、首刀请求和工具回执，$`O_1`$ 为实际交给模型的首张回图。将回图的宽高各整除 16 并至少保留一个像素，用 BOX 降采样，再双线性放回原尺寸，得到 $`O_1^-`$。其他内容保持相同。固定真实动作 $`a_2`$，每次给模型相同的已选 token 前缀。第二刀返回的图在此时不可见。
 
-$$
+```math
 D_1^F=\frac{1}{|F|}\sum_{j\in F}
 \left[\log \pi_\theta(a_{2,j}\mid H,O_1,a_{2,<j})
 -\log \pi_\theta(a_{2,j}\mid H,O_1^-,a_{2,<j})\right].
-$$
+```
 
 正数表示这份请求在高清图下的平均 token 对数概率更高。这里固定已发生的动作，低清侧无需再生成。KV cache 可复用两侧共同的题面前缀。图像改变后，受影响的后缀需要重新前向。Gold 交卷槽和实际动作是两个不同读出，不能直接互换。
 
@@ -22,7 +22,7 @@ $$
 
 **几何命中**　B51 对真实动作逐条算分。157 次新框触及目标，226 次未触及。Caption、BBox、整段对触及的 AUROC 分别为 0.470、0.509、0.472。整段为正的 368 次中，152 次命中、216 次未中。整段与 Caption 的 Spearman 为 0.985。93.0% 是按字段求和再取绝对值的构成占比，不能解释为视觉引导贡献率。
 
-**留出引导价值**　固定 152 个图族的第一刀历史，每个状态的真图和同尺寸替换图各产生 8 个提案。两侧提案均在真实环境执行。统一后刀文字，由冻结读者禁裁重答 4 次，取均值 R、C。STOP 和无效提案按原口径退回首刀后的禁裁四答均值。把 8 个槽分为前四和后四。计算某槽的分数时，取另一半的平均真实与对照之差 $L=\bar R-\bar C$ 作标签，再交换两半。重复动作可能共用读者回执，另有严格排重子集。按图族而非提案重抽。[提案](method/sft_latest_auc_20261225/dev152/propose_sft.py) · [分半](method/sft_latest_auc_20261225/dev152/analyze.py) · [逐动作](method/sft_latest_auc_20261225/dev152/single.py) · [统计](method/sft_latest_auc_20261225/dev152/stats.py)
+**留出引导价值**　固定 152 个图族的第一刀历史，每个状态的真图和同尺寸替换图各产生 8 个提案。两侧提案均在真实环境执行。统一后刀文字，由冻结读者禁裁重答 4 次，取均值 R、C。STOP 和无效提案按原口径退回首刀后的禁裁四答均值。把 8 个槽分为前四和后四。计算某槽的分数时，取另一半的平均真实与对照之差 $`L=\bar R-\bar C`$ 作标签，再交换两半。重复动作可能共用读者回执，另有严格排重子集。按图族而非提案重抽。[提案](method/sft_latest_auc_20261225/dev152/propose_sft.py) · [分半](method/sft_latest_auc_20261225/dev152/analyze.py) · [逐动作](method/sft_latest_auc_20261225/dev152/single.py) · [统计](method/sft_latest_auc_20261225/dev152/stats.py)
 
 这里有两个不同的干预。算 D 只降清晰度，给 L 做参照时换首图、重提下一动作。前者无需新 rollout，后者属于离线验证开销。SFT 仍使用相同权重的独立采样。L 是一组提案的引导价值估计，无法给每个具体动作提供无噪声真值。
 
@@ -36,7 +36,7 @@ $$
 
 ## 3　七组已有读数如何复核
 
-先保留 crop=1，再用实际第二刀得到的正确答案概率判断 Gold 前平后升。选择题容差为 0.06209738914294238，短答为 0.01。分数为整段 D、后刀正增益 $E_2=[G_2-G_1]_+$ 和连续乘积 $E_2[D]_+$。前三个 AUROC 列都在单请求全集上对照 L>0。通过率两列另限 Gold 命中，分母是请求数，不能套到实际训练。
+先保留 crop=1，再用实际第二刀得到的正确答案概率判断 Gold 前平后升。选择题容差为 0.06209738914294238，短答为 0.01。分数为整段 D、后刀正增益 $`E_2=[G_2-G_1]_+`$ 和连续乘积 $`E_2[D]_+`$。前三个 AUROC 列都在单请求全集上对照 L>0。通过率两列另限 Gold 命中，分母是请求数，不能套到实际训练。
 
 | 读分 / 提案 | 动作数 | D | 正增益 | 乘积 | Gold 命中图族 | 整段 D>0 | BBox D>0 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -65,4 +65,4 @@ I51、D51 重读已存在的 A51 或 B51 动作，不能当成它们自己的提
 
 [I51](ideaspark_run/condition-continue-credit/pair_credit_log_20261224/raw/formal_v1_grpo/pair_credit_20261222_v1_immediate/stage_gate.jsonl) 和 [D51](ideaspark_run/condition-continue-credit/pair_credit_log_20261224/raw/formal_v1_grpo/pair_credit_20261222_v1_delay/stage_gate.jsonl) 各 51 步固定总量 1。原始全对组保留 B0。混合组成功轨迹只取最早命中的相邻对，联合字段为 Caption、BBox 和适用的 Source，按有效 token 数均分。[原实现](ideaspark_run/condition-continue-credit/pair_credit_20261222_v1_delay/runtime/formal_v1/code_grpo/path_credit.py#L16) · [完整训练结果](../pair_credit_51_20261224/REPORT.zh.md)
 
-拟议新臂沿用 Full 历史、框与原始 Gold 筛选，只对已命中窗口把固定比例换成 $\rho=0.25\,\mathbf{1}[D>\delta]$，前后分配 $\rho$ 和 $1-\rho$。若门控未通过收益全部给后刀。没有完成过该条件式 51 步训练。上表的零阈值属于历史通过率核对，没有确定“明显提高”的门限，也不能由 AUROC 推出最优比例或训练增益。
+拟议新臂沿用 Full 历史、框与原始 Gold 筛选，只对已命中窗口把固定比例换成 $`\rho=0.25\,\mathbf{1}[D>\delta]`$，前后分配 $`\rho`$ 和 $`1-\rho`$。若门控未通过收益全部给后刀。没有完成过该条件式 51 步训练。上表的零阈值属于历史通过率核对，没有确定“明显提高”的门限，也不能由 AUROC 推出最优比例或训练增益。

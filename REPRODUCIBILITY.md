@@ -4,7 +4,7 @@
 
 在 results/credit_auroc_20261225 中执行 `python verify.py`。核验 300 份文档、四张总表、225,486 个 CSV 分数字段、516 处 JSON 引用、七组低清通过率和 I51/D51 回拨参数。
 
-[实验目录](results/credit_auroc_20261225/CATALOG.md) · [低清与 BBox 手算](results/credit_auroc_20261225/LOGP.zh.md) · [九榜 SFT](results/credit_auroc_20261225/method/sft_latest_auc_20261225/REPORT.zh.md) · [历史协议对照](results/credit_auroc_20261225/method/latest_auc_20261225/REPORT.zh.md) · [原始文档包](results/credit_auroc_20261225/DOCUMENTS.zip) · [复核](results/credit_auroc_20261225/verify.py)
+[一句话、公式与结论](results/credit_auroc_20261225/FINDINGS.zh.md) · [实验目录](results/credit_auroc_20261225/CATALOG.md) · [低清与 BBox 手算](results/credit_auroc_20261225/LOGP.zh.md) · [九榜 SFT](results/credit_auroc_20261225/method/sft_latest_auc_20261225/REPORT.zh.md) · [历史协议对照](results/credit_auroc_20261225/method/latest_auc_20261225/REPORT.zh.md) · [原始文档包](results/credit_auroc_20261225/DOCUMENTS.zip) · [复核](results/credit_auroc_20261225/verify.py)
 
 **[2026-12-25 · B5 新九榜｜五个 RL 检查点 × 旧回图与旧框四种条件](results/b5_history_rl_full9_20261225/REPORT.zh.md)**
 

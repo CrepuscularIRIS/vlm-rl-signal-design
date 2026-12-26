@@ -28,10 +28,10 @@ Step 2 |                  ← H₁，取 | 位置预测下一词
 
 令 ℓₜ 为五个首 token 在**全词表**归一后的原始 logprob，τ 为采样温度。只有动作间差值时，直接用五个原始 logits 等价。若训练代码已经按温度缩放，不能再次除温度。记录未缩放的质量 q=Σ exp ℓ，避免候选外的概率被悄悄忽略。
 
-$$
+```math
 p_w=\frac{\exp(\ell_w/\tau)}{\sum_{j\in C\cup S}\exp(\ell_j/\tau)},\qquad
 p_S=p_{commit}+p_{abstain},\quad p_C=1-p_S .
-$$
+```
 
 | 导出字段 | 公式 | 解释与边界 |
 |---|---|---|

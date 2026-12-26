@@ -6,23 +6,23 @@
 
 ## 一页公式速查
 
-同题 $g$，轨迹 $i$，第 $t$ 刀，策略 token $k$。当前运行的是 **Hybrid-K0 + B0，方案 1**。用更新前策略在回图后、下轮文字前读分，保留原文历史。$\Phi$ 在选择题取合法选项内正确项概率，开放短答取参考正文的平均对数概率。
+同题 $`g`$，轨迹 $`i`$，第 $`t`$ 刀，策略 token $`k`$。当前运行的是 **Hybrid-K0 + B0，方案 1**。用更新前策略在回图后、下轮文字前读分，保留原文历史。$`\Phi`$ 在选择题取合法选项内正确项概率，开放短答取参考正文的平均对数概率。
 
-$$
+```math
 \begin{aligned}
-s_{it}&=\Phi(H_{it})-\Phi(H_{i,t-1}),\\
+s_{it}&=\Phi(H_{it})-\Phi(H_{i,t-1}),\\[0pt]
 \mu_g&=\operatorname{mean}_{J_g}s,\qquad
-\sigma_g=\sqrt{\operatorname{mean}_{J_g}(s-\mu_g)^2},\\
-u_{it}&=\operatorname{clip}\left(\frac{s_{it}}{\sigma_g+10^{-6}},-5,5\right),\\
+\sigma_g=\sqrt{\operatorname{mean}_{J_g}(s-\mu_g)^2},\\[0pt]
+u_{it}&=\operatorname{clip}\left(\frac{s_{it}}{\sigma_g+10^{-6}},-5,5\right),\\[0pt]
 A'_{ik}&=\underbrace{\frac{Y_i-\bar Y_V}{s_V(Y)+10^{-6}}}_{\text{终局 GRPO}}
 +\underbrace{0.0353553\,I_g(\bar T_V-T_i)}_{\text{全对组 B0}}
 +\underbrace{\sum_t M_{itk}\operatorname{sg}(u_{it})}_{\text{逐刀过程信用}} .
 \end{aligned}
-$$
+```
 
-$V$ 是有效轨迹，终局用样本标准差。$J_g$ 是同题所有可读刀，过程用总体标准差。$I_g$ 看原始八条是否全对。$M$ 只选本刀 Caption 正文和四段 BBox 数值。空池、常数池和缺读分的规则见[第 2 章](02_formula.zh.md)。
+$`V`$ 是有效轨迹，终局用样本标准差。$`J_g`$ 是同题所有可读刀，过程用总体标准差。$`I_g`$ 看原始八条是否全对。$`M`$ 只选本刀 Caption 正文和四段 BBox 数值。空池、常数池和缺读分的规则见[第 2 章](02_formula.zh.md)。
 
-**三处改动要分开理解。** 差分决定进展何时出现。归一化决定零点与量级。掩码决定哪些 token 得到这笔信用。方案 1 从原 K0 的分子中删掉 $\mu_g$，方案 2 进一步用 RMS 缩放。两者都没有向前一刀分享后续收益。
+**三处改动要分开理解。** 差分决定进展何时出现。归一化决定零点与量级。掩码决定哪些 token 得到这笔信用。方案 1 从原 K0 的分子中删掉 $`\mu_g`$，方案 2 进一步用 RMS 缩放。两者都没有向前一刀分享后续收益。
 
 ## 阅读顺序
 

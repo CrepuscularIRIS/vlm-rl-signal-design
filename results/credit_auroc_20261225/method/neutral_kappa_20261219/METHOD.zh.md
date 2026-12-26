@@ -10,10 +10,10 @@
 
 ```math
 \begin{aligned}
- s_{i,t}&=M_{i,t}-M_{i,t-1}, \\
- V_i&=\sum_t |s_{i,t}|,\quad \tau_g=\mathrm{median}_{j\in E} V_j, \\
+ s_{i,t}&=M_{i,t}-M_{i,t-1}, \\[0pt]
+ V_i&=\sum_t |s_{i,t}|,\quad \tau_g=\mathrm{median}_{j\in E} V_j, \\[0pt]
  D_i&=\max(V_i,\tau_g),\qquad
- \kappa_{i,t}=\begin{cases}s_{i,t}/D_i & D_i>0,\\0&D_i=0,\end{cases}\\
+ \kappa_{i,t}=\begin{cases}s_{i,t}/D_i & D_i>0,\\0&D_i=0,\end{cases}\\[0pt]
  A'_{i,k}&=A_i^{Y}+B_i^0+\lambda I_{i,k}\kappa_{i,t(k)} .
 \end{aligned}
 ```
