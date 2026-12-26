@@ -1,0 +1,13 @@
+left,right,target,n,both,only_l,only_r
+archived,archived,now,787,260,0,0
+archived,archived,end,541,222,0,0
+archived,archived,late_only,320,44,0,0
+archived,latest,now,787,158,102,110
+archived,latest,end,541,155,67,55
+archived,latest,late_only,320,21,23,24
+latest,archived,now,787,158,110,102
+latest,archived,end,541,155,55,67
+latest,archived,late_only,320,21,24,23
+latest,latest,now,787,268,0,0
+latest,latest,end,541,210,0,0
+latest,latest,late_only,320,45,0,0

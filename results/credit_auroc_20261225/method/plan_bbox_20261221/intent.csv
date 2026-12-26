@@ -1,0 +1,49 @@
+id,intent,where,focus
+1,Y,BR,bicycle by sidewalk
+2,Y,R,car edge
+3,Y,R,apples on shelf
+4,Y,L,rider helmet
+5,Y,BL,woman torso
+6,Y,L,cloth in hands
+7,Y,R,stool boat
+8,Y,BC,bus road
+9,Y,L,dog neck
+10,U,*,dark figure unclear action
+11,Y,BR,bucket kiosk
+12,Y,C,carriage shop
+13,Y,L,motorcyclist not truck
+14,Y,L,seesaw
+15,U,*,two candidate regions
+16,Y,R,dog bank
+17,Y,BL,helmet
+18,Y,R,white chair
+19,U,L,cabinet search
+20,Y,R,child hair
+21,Y,L,dog by person
+22,Y,*,bottle cap near seated person
+23,Y,R,flag
+24,Y,R,cyclist bag
+25,Y,*,Earth sign
+26,U,*,row of doors
+27,Y,BL,tourist shoes
+28,U,BR,boat cluster
+29,Y,C,faucet
+30,Y,L,pagoda tip
+31,U,R,right wall search
+32,U,L,first group
+33,Y,BL,seated man
+34,Y,BR,seated thin hair person
+35,Y,BL,object on pole
+36,Y,C,blue scooter and rider
+37,U,*,first boat
+38,Y,BR,inside lawn
+39,U,*,barrel row
+40,U,R,nearest and neighbors
+41,Y,L,man hand
+42,Y,TL,red shirt boy
+43,U,*,one of signs
+44,U,R,towers
+45,U,R,group
+46,U,BR,pipe group
+47,U,L,first cluster
+48,U,L,first portrait

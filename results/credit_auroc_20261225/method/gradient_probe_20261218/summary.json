@@ -1,0 +1,102 @@
+{
+  "gpu": [
+    {
+      "sec": 110.72834195196629,
+      "load": 23.71894560009241,
+      "peakGB": 19.101871104,
+      "n": 160,
+      "tokens": 23397,
+      "rank": 0,
+      "vision": 315,
+      "recheck": 0.0
+    },
+    {
+      "sec": 107.35766119509935,
+      "load": 23.71819993853569,
+      "peakGB": 19.265004032,
+      "n": 159,
+      "tokens": 24435,
+      "rank": 1,
+      "vision": 315,
+      "recheck": 0.0
+    },
+    {
+      "sec": 107.06921999901533,
+      "load": 23.07144868373871,
+      "peakGB": 19.000205312,
+      "n": 158,
+      "tokens": 22801,
+      "rank": 2,
+      "vision": 315,
+      "recheck": 0.0
+    },
+    {
+      "sec": 121.10502331331372,
+      "load": 23.718877378851175,
+      "peakGB": 19.249185792,
+      "n": 160,
+      "tokens": 23166,
+      "rank": 3,
+      "vision": 315,
+      "recheck": 0.0
+    }
+  ],
+  "rows": 637,
+  "tokens": 93799,
+  "length_sum": 3136572,
+  "exact_hashes": 637,
+  "holdout": {
+    "paths": 127,
+    "questions": 16,
+    "families": 16,
+    "kinds": {
+      "G2": 95,
+      "G4": 32
+    },
+    "boundary": 98,
+    "group": {
+      "held": 127
+    },
+    "turns": 245,
+    "turn_classes": {
+      "held": 245
+    },
+    "sources": {
+      "zwz2": 9,
+      "vp": 4,
+      "mme": 3
+    },
+    "tokens": 16140
+  },
+  "train": {
+    "paths": 510,
+    "questions": 64,
+    "families": 64,
+    "kinds": {
+      "G2": 432,
+      "G4": 78
+    },
+    "boundary": 453,
+    "group": {
+      "no_flip": 338,
+      "flip": 156,
+      "amb": 16
+    },
+    "turns": 1173,
+    "turn_classes": {
+      "neg": 405,
+      "pos": 336,
+      "from0": 200,
+      "up": 115,
+      "down": 93,
+      "amb": 24
+    },
+    "sources": {
+      "zwz2": 47,
+      "vp": 10,
+      "mme": 7
+    },
+    "tokens": 77659
+  },
+  "overlap": 0
+}

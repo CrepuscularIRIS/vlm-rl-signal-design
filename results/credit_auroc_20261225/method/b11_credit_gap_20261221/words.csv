@@ -1,0 +1,7 @@
+bench,arm,n,families,raw,neutral,supplement
+o3bench,A51,16,16,5,17,10
+o3bench,B51,16,16,4,9,4
+o3bench,SG51,16,16,2,9,11
+treebench,A51,16,16,2,4,3
+treebench,B51,16,16,0,4,4
+treebench,SG51,16,16,1,3,4

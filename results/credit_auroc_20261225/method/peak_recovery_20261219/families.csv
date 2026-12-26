@@ -1,0 +1,13 @@
+uid,C,CM,M,MB,MC,gold,question,common,natural_DeepSeek-v4.1-flash,natural_GLM-5.4,natural_GRPO,natural_SFT
+o3bench:19,0,0,0,0,0,262,[withheld],False,4,2,0,0
+o3bench:196,8,8,0,0,8,7.1,[withheld],True,7,7,1,2
+o3bench:207,8,8,0,0,8,6.0,[withheld],True,2,4,2,0
+o3bench:256,5,3,0,0,4,21.8,[withheld],True,4,7,1,0
+o3bench:264,0,0,0,0,0,0.4,[withheld],False,0,0,1,0
+o3bench:296,0,0,2,1,2,9,[withheld],False,0,0,0,1
+o3bench:298,3,2,0,0,3,-5300,[withheld],False,3,0,0,0
+o3bench:303,8,8,0,0,8,7,[withheld],True,7,7,0,0
+o3bench:323,7,8,0,0,8,10397,[withheld],True,8,8,1,0
+o3bench:333,8,7,0,0,8,114,[withheld],True,5,1,0,0
+o3bench:59,2,3,0,0,4,120,[withheld],False,1,1,1,0
+o3bench:81,8,8,8,6,8,1F,[withheld],True,8,6,6,6

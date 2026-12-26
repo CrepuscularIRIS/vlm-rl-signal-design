@@ -1,0 +1,71 @@
+{
+ "answerability_point_level": {
+  "n": 246,
+  "pos": 41,
+  "auroc_L": 0.6849494348602022,
+  "auroc_m": 0.7985127900059489
+ },
+ "answerability_mixed_points": {
+  "n": 189,
+  "pos": 41,
+  "auroc_L": 0.6516150296638101,
+  "auroc_m": 0.7209129861568886
+ },
+ "harmful_traj_level": {
+  "n": 71,
+  "pos": 22,
+  "auroc_bmax": 0.7838589981447124,
+  "auroc_m": 0.8501855287569573,
+  "auroc_bmax_plus_m_rank": null,
+  "auroc_drop": 0.4619666048237477
+ },
+ "harmful_mixed_traj": {
+  "n": 55,
+  "pos": 22,
+  "auroc_bmax": 0.7410468319559229,
+  "auroc_m": 0.7775482093663911,
+  "auroc_drop": 0.4573002754820937
+ },
+ "R2_at_peak_mixed": {
+  "n": 55,
+  "hit": 13
+ },
+ "mixed_point_L_quintile_R2_rate": {
+  "Q1": [
+   37,
+   0.162
+  ],
+  "Q2": [
+   38,
+   0.211
+  ],
+  "Q3": [
+   38,
+   0.053
+  ],
+  "Q4": [
+   38,
+   0.158
+  ],
+  "Q5": [
+   38,
+   0.5
+  ]
+ },
+ "ci95": {
+  "answerability_mixed_L": [
+   0.521,
+   0.784
+  ],
+  "harmful_mixed_bmax": [
+   0.59,
+   0.873
+  ],
+  "harmful_mixed_m": [
+   0.651,
+   0.897
+  ]
+ },
+ "harmful_bmax_within_m_layers": 0.7380952380952381,
+ "answerability_L_within_m_layers": 0.6538669551108708
+}

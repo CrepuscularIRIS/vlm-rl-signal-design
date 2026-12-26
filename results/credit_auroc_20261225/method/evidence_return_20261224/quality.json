@@ -1,0 +1,38 @@
+{
+  "a51": {
+    "n": 152,
+    "crops": 1108,
+    "mem": 11.247975826263428,
+    "sec": 887.101381436456,
+    "checks": 14,
+    "maxdiff": 0.019281422629439923,
+    "meddiff": 8.620015774340247e-05,
+    "nwarn": 0,
+    "bad_families": 4,
+    "guidance_tied": 129,
+    "positive": 98,
+    "both": 73,
+    "negative": 77,
+    "agree": 48,
+    "score_gate": 63,
+    "meanL": 0.030838815789473683
+  },
+  "b51": {
+    "n": 152,
+    "crops": 1002,
+    "mem": 11.247377872467041,
+    "sec": 714.9865129834507,
+    "checks": 12,
+    "maxdiff": 0.051440868734542566,
+    "meddiff": 0.004573167779826607,
+    "nwarn": 0,
+    "bad_families": 4,
+    "guidance_tied": 138,
+    "positive": 84,
+    "both": 53,
+    "negative": 82,
+    "agree": 42,
+    "score_gate": 50,
+    "meanL": 0.019942434210526317
+  }
+}

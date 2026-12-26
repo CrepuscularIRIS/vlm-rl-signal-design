@@ -1,0 +1,13 @@
+{
+  "paths": 103936,
+  "pairs": 97155,
+  "added_paths": 1835,
+  "old": 5174,
+  "new": 7015,
+  "existing_changed": 555,
+  "added": 1841,
+  "below_prior_peak": 1199,
+  "G2": 1711,
+  "on_success": 1032,
+  "G4": 130
+}

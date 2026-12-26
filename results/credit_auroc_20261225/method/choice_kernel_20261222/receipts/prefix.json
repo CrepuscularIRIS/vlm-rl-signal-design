@@ -1,0 +1,28 @@
+{
+  "sg9": {
+    "groups": 105,
+    "tokens": 14436,
+    "first_position": 840,
+    "all": 2940,
+    "mixed": 1473,
+    "all_same_prefix": 0,
+    "all_same_prefix_different_bbox": 0,
+    "all_supported_groups": 0,
+    "mixed_same_prefix": 0,
+    "mixed_same_prefix_different_bbox": 0,
+    "mixed_supported_groups": 0
+  },
+  "sg10_16": {
+    "groups": 682,
+    "tokens": 92167,
+    "first_position": 5456,
+    "all": 19096,
+    "mixed": 9506,
+    "all_same_prefix": 0,
+    "all_same_prefix_different_bbox": 0,
+    "all_supported_groups": 0,
+    "mixed_same_prefix": 0,
+    "mixed_same_prefix_different_bbox": 0,
+    "mixed_supported_groups": 0
+  }
+}

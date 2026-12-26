@@ -1,0 +1,3151 @@
+bench,cat,compare,subset,n,before,after,gain,lost,net,crops
+hrbench_4k,all,IB,both0,0,0,0,0,0,0,0
+hrbench_4k,all,IB,to0,0,0,0,0,0,0,0
+hrbench_4k,all,IB,from0,10,10,10,0,0,0,13
+hrbench_4k,all,IB,both1+,790,637,631,35,41,-6,228
+hrbench_4k,all,IB,common_normal,786,645,640,34,39,-5,223
+hrbench_4k,all,IB,to_short,36,32,31,2,3,-1,-44
+hrbench_4k,all,IB,to_multi,112,82,81,6,7,-1,195
+hrbench_4k,all,IB,both_short,256,249,248,3,4,-1,8
+hrbench_4k,all,IB,both_multi,396,284,281,24,27,-3,82
+hrbench_4k,all,IB,to6+,27,12,13,3,2,1,133
+hrbench_4k,all,IB,from6+,15,7,8,1,0,1,-72
+hrbench_4k,all,IB,both6+,14,4,5,3,2,1,4
+hrbench_4k,all,IB,to_direct,0,0,0,0,0,0,0
+hrbench_4k,all,IB,to_invalid0,0,0,0,0,0,0,0
+hrbench_4k,all,DB,both0,10,10,10,0,0,0,0
+hrbench_4k,all,DB,to0,62,52,51,1,2,-1,-100
+hrbench_4k,all,DB,from0,0,0,0,0,0,0,0
+hrbench_4k,all,DB,both1+,728,585,594,43,34,9,-68
+hrbench_4k,all,DB,common_normal,787,644,655,44,33,11,-153
+hrbench_4k,all,DB,to_short,156,132,134,7,5,2,-228
+hrbench_4k,all,DB,to_multi,33,24,22,2,4,-2,65
+hrbench_4k,all,DB,both_short,335,307,304,5,8,-3,-47
+hrbench_4k,all,DB,both_multi,276,184,195,30,19,11,42
+hrbench_4k,all,DB,to6+,23,13,11,2,4,-2,113
+hrbench_4k,all,DB,from6+,18,5,9,4,0,4,-95
+hrbench_4k,all,DB,both6+,11,6,6,1,1,0,11
+hrbench_4k,all,DB,to_direct,56,50,51,1,0,1,-90
+hrbench_4k,all,DB,to_invalid0,6,2,0,0,2,-2,-10
+hrbench_4k,all,DI,both0,0,0,0,0,0,0,0
+hrbench_4k,all,DI,to0,72,61,61,2,2,0,-140
+hrbench_4k,all,DI,from0,0,0,0,0,0,0,0
+hrbench_4k,all,DI,both1+,728,580,594,45,31,14,-269
+hrbench_4k,all,DI,common_normal,786,639,653,45,31,14,-378
+hrbench_4k,all,DI,to_short,209,163,166,12,9,3,-357
+hrbench_4k,all,DI,to_multi,10,9,9,0,0,0,14
+hrbench_4k,all,DI,both_short,282,270,272,7,5,2,-50
+hrbench_4k,all,DI,both_multi,299,199,208,28,19,9,-16
+hrbench_4k,all,DI,to6+,21,11,13,3,1,2,101
+hrbench_4k,all,DI,from6+,28,11,14,5,2,3,-156
+hrbench_4k,all,DI,both6+,13,7,4,1,4,-3,11
+hrbench_4k,all,DI,to_direct,66,59,61,2,0,2,-114
+hrbench_4k,all,DI,to_invalid0,6,2,0,0,2,-2,-26
+hrbench_4k,cross,IB,both0,0,0,0,0,0,0,0
+hrbench_4k,cross,IB,to0,0,0,0,0,0,0,0
+hrbench_4k,cross,IB,from0,2,2,2,0,0,0,5
+hrbench_4k,cross,IB,both1+,398,270,266,26,30,-4,201
+hrbench_4k,cross,IB,common_normal,386,270,267,25,28,-3,188
+hrbench_4k,cross,IB,to_short,19,17,17,0,0,0,-22
+hrbench_4k,cross,IB,to_multi,80,56,56,5,5,0,158
+hrbench_4k,cross,IB,both_short,56,49,49,3,3,0,0
+hrbench_4k,cross,IB,both_multi,245,150,146,18,22,-4,70
+hrbench_4k,cross,IB,to6+,17,4,5,2,1,1,82
+hrbench_4k,cross,IB,from6+,6,0,0,0,0,0,-24
+hrbench_4k,cross,IB,both6+,10,1,2,2,1,1,3
+hrbench_4k,cross,IB,to_direct,0,0,0,0,0,0,0
+hrbench_4k,cross,IB,to_invalid0,0,0,0,0,0,0,0
+hrbench_4k,cross,DB,both0,2,2,2,0,0,0,0
+hrbench_4k,cross,DB,to0,21,11,10,1,2,-1,-58
+hrbench_4k,cross,DB,from0,0,0,0,0,0,0,0
+hrbench_4k,cross,DB,both1+,377,259,263,33,29,4,-14
+hrbench_4k,cross,DB,common_normal,387,269,275,34,28,6,-57
+hrbench_4k,cross,DB,to_short,91,69,70,5,4,1,-152
+hrbench_4k,cross,DB,to_multi,28,19,17,2,4,-2,56
+hrbench_4k,cross,DB,both_short,108,86,83,3,6,-3,-7
+hrbench_4k,cross,DB,both_multi,173,98,105,24,17,7,31
+hrbench_4k,cross,DB,to6+,13,5,3,1,3,-2,61
+hrbench_4k,cross,DB,from6+,11,0,2,2,0,2,-53
+hrbench_4k,cross,DB,both6+,5,1,1,1,1,0,6
+hrbench_4k,cross,DB,to_direct,15,9,10,1,0,1,-48
+hrbench_4k,cross,DB,to_invalid0,6,2,0,0,2,-2,-10
+hrbench_4k,cross,DI,both0,0,0,0,0,0,0,0
+hrbench_4k,cross,DI,to0,23,12,12,2,2,0,-89
+hrbench_4k,cross,DI,from0,0,0,0,0,0,0,0
+hrbench_4k,cross,DI,both1+,377,256,263,33,26,7,-189
+hrbench_4k,cross,DI,common_normal,386,266,273,33,26,7,-247
+hrbench_4k,cross,DI,to_short,132,94,95,9,8,1,-266
+hrbench_4k,cross,DI,to_multi,8,7,7,0,0,0,12
+hrbench_4k,cross,DI,both_short,67,59,58,4,5,-1,-3
+hrbench_4k,cross,DI,both_multi,193,108,115,22,15,7,-21
+hrbench_4k,cross,DI,to6+,11,1,3,3,1,2,49
+hrbench_4k,cross,DI,from6+,20,5,7,3,1,2,-109
+hrbench_4k,cross,DI,both6+,7,2,1,1,2,-1,8
+hrbench_4k,cross,DI,to_direct,17,10,12,2,0,2,-63
+hrbench_4k,cross,DI,to_invalid0,6,2,0,0,2,-2,-26
+hrbench_4k,single,IB,both0,0,0,0,0,0,0,0
+hrbench_4k,single,IB,to0,0,0,0,0,0,0,0
+hrbench_4k,single,IB,from0,8,8,8,0,0,0,8
+hrbench_4k,single,IB,both1+,392,367,365,9,11,-2,27
+hrbench_4k,single,IB,common_normal,400,375,373,9,11,-2,35
+hrbench_4k,single,IB,to_short,17,15,14,2,3,-1,-22
+hrbench_4k,single,IB,to_multi,32,26,25,1,2,-1,37
+hrbench_4k,single,IB,both_short,200,200,199,0,1,-1,8
+hrbench_4k,single,IB,both_multi,151,134,135,6,5,1,12
+hrbench_4k,single,IB,to6+,10,8,8,1,1,0,51
+hrbench_4k,single,IB,from6+,9,7,8,1,0,1,-48
+hrbench_4k,single,IB,both6+,4,3,3,1,1,0,1
+hrbench_4k,single,IB,to_direct,0,0,0,0,0,0,0
+hrbench_4k,single,IB,to_invalid0,0,0,0,0,0,0,0
+hrbench_4k,single,DB,both0,8,8,8,0,0,0,0
+hrbench_4k,single,DB,to0,41,41,41,0,0,0,-42
+hrbench_4k,single,DB,from0,0,0,0,0,0,0,0
+hrbench_4k,single,DB,both1+,351,326,331,10,5,5,-54
+hrbench_4k,single,DB,common_normal,400,375,380,10,5,5,-96
+hrbench_4k,single,DB,to_short,65,63,64,2,1,1,-76
+hrbench_4k,single,DB,to_multi,5,5,5,0,0,0,9
+hrbench_4k,single,DB,both_short,227,221,221,2,2,0,-40
+hrbench_4k,single,DB,both_multi,103,86,90,6,2,4,11
+hrbench_4k,single,DB,to6+,10,8,8,1,1,0,52
+hrbench_4k,single,DB,from6+,7,5,7,2,0,2,-42
+hrbench_4k,single,DB,both6+,6,5,5,0,0,0,5
+hrbench_4k,single,DB,to_direct,41,41,41,0,0,0,-42
+hrbench_4k,single,DB,to_invalid0,0,0,0,0,0,0,0
+hrbench_4k,single,DI,both0,0,0,0,0,0,0,0
+hrbench_4k,single,DI,to0,49,49,49,0,0,0,-51
+hrbench_4k,single,DI,from0,0,0,0,0,0,0,0
+hrbench_4k,single,DI,both1+,351,324,331,12,5,7,-80
+hrbench_4k,single,DI,common_normal,400,373,380,12,5,7,-131
+hrbench_4k,single,DI,to_short,77,69,71,3,1,2,-91
+hrbench_4k,single,DI,to_multi,2,2,2,0,0,0,2
+hrbench_4k,single,DI,both_short,215,211,214,3,0,3,-47
+hrbench_4k,single,DI,both_multi,106,91,93,6,4,2,5
+hrbench_4k,single,DI,to6+,10,10,10,0,0,0,52
+hrbench_4k,single,DI,from6+,8,6,7,2,1,1,-47
+hrbench_4k,single,DI,both6+,6,5,3,0,2,-2,3
+hrbench_4k,single,DI,to_direct,49,49,49,0,0,0,-51
+hrbench_4k,single,DI,to_invalid0,0,0,0,0,0,0,0
+hrbench_8k,all,IB,both0,0,0,0,0,0,0,0
+hrbench_8k,all,IB,to0,0,0,0,0,0,0,0
+hrbench_8k,all,IB,from0,5,5,5,0,0,0,13
+hrbench_8k,all,IB,both1+,795,664,660,51,55,-4,254
+hrbench_8k,all,IB,common_normal,784,659,663,49,45,4,249
+hrbench_8k,all,IB,to_short,41,38,34,2,6,-4,-71
+hrbench_8k,all,IB,to_multi,86,71,67,3,7,-4,145
+hrbench_8k,all,IB,both_short,242,231,235,7,3,4,1
+hrbench_8k,all,IB,both_multi,431,329,329,39,39,0,192
+hrbench_8k,all,IB,to6+,39,18,18,4,4,0,194
+hrbench_8k,all,IB,from6+,26,15,19,6,2,4,-121
+hrbench_8k,all,IB,both6+,21,12,12,4,4,0,41
+hrbench_8k,all,IB,to_direct,0,0,0,0,0,0,0
+hrbench_8k,all,IB,to_invalid0,0,0,0,0,0,0,0
+hrbench_8k,all,DB,both0,5,5,5,0,0,0,0
+hrbench_8k,all,DB,to0,28,24,22,2,4,-2,-69
+hrbench_8k,all,DB,from0,0,0,0,0,0,0,0
+hrbench_8k,all,DB,both1+,767,640,637,36,39,-3,-133
+hrbench_8k,all,DB,common_normal,785,662,663,37,36,1,-196
+hrbench_8k,all,DB,to_short,163,141,136,8,13,-5,-265
+hrbench_8k,all,DB,to_multi,18,11,12,3,2,1,38
+hrbench_8k,all,DB,both_short,310,291,291,9,9,0,-14
+hrbench_8k,all,DB,both_multi,309,226,225,18,19,-1,39
+hrbench_8k,all,DB,to6+,26,19,16,1,4,-3,145
+hrbench_8k,all,DB,from6+,32,17,20,4,1,3,-157
+hrbench_8k,all,DB,both6+,15,10,9,1,2,-1,11
+hrbench_8k,all,DB,to_direct,23,21,22,2,1,1,-57
+hrbench_8k,all,DB,to_invalid0,5,3,0,0,3,-3,-12
+hrbench_8k,all,DI,both0,0,0,0,0,0,0,0
+hrbench_8k,all,DI,to0,33,22,27,6,1,5,-103
+hrbench_8k,all,DI,from0,0,0,0,0,0,0,0
+hrbench_8k,all,DI,both1+,767,643,637,46,52,-6,-366
+hrbench_8k,all,DI,common_normal,782,663,658,46,51,-5,-391
+hrbench_8k,all,DI,to_short,198,165,167,15,13,2,-354
+hrbench_8k,all,DI,to_multi,8,7,7,1,1,0,12
+hrbench_8k,all,DI,both_short,275,262,260,6,8,-2,-15
+hrbench_8k,all,DI,both_multi,319,231,230,30,31,-1,-112
+hrbench_8k,all,DI,to6+,19,17,15,1,3,-2,109
+hrbench_8k,all,DI,from6+,38,15,23,10,2,8,-236
+hrbench_8k,all,DI,both6+,22,15,10,2,7,-5,-9
+hrbench_8k,all,DI,to_direct,28,21,27,6,0,6,-78
+hrbench_8k,all,DI,to_invalid0,5,1,0,0,1,-1,-25
+hrbench_8k,cross,IB,both0,0,0,0,0,0,0,0
+hrbench_8k,cross,IB,to0,0,0,0,0,0,0,0
+hrbench_8k,cross,IB,from0,5,5,5,0,0,0,13
+hrbench_8k,cross,IB,both1+,395,289,284,34,39,-5,232
+hrbench_8k,cross,IB,common_normal,384,284,287,32,29,3,227
+hrbench_8k,cross,IB,to_short,22,20,17,1,4,-3,-34
+hrbench_8k,cross,IB,to_multi,58,44,42,3,5,-2,114
+hrbench_8k,cross,IB,both_short,69,62,63,4,3,1,1
+hrbench_8k,cross,IB,both_multi,251,168,167,26,27,-1,164
+hrbench_8k,cross,IB,to6+,28,11,11,2,2,0,139
+hrbench_8k,cross,IB,from6+,9,4,2,0,2,-2,-26
+hrbench_8k,cross,IB,both6+,12,4,4,3,3,0,22
+hrbench_8k,cross,IB,to_direct,0,0,0,0,0,0,0
+hrbench_8k,cross,IB,to_invalid0,0,0,0,0,0,0,0
+hrbench_8k,cross,DB,both0,5,5,5,0,0,0,0
+hrbench_8k,cross,DB,to0,16,13,10,1,4,-3,-57
+hrbench_8k,cross,DB,from0,0,0,0,0,0,0,0
+hrbench_8k,cross,DB,both1+,379,276,268,20,28,-8,-63
+hrbench_8k,cross,DB,common_normal,385,287,282,20,25,-5,-114
+hrbench_8k,cross,DB,to_short,98,80,74,5,11,-6,-160
+hrbench_8k,cross,DB,to_multi,16,9,10,3,2,1,35
+hrbench_8k,cross,DB,both_short,111,97,94,4,7,-3,-2
+hrbench_8k,cross,DB,both_multi,175,108,105,9,12,-3,7
+hrbench_8k,cross,DB,to6+,14,7,7,1,1,0,67
+hrbench_8k,cross,DB,from6+,16,6,7,2,1,1,-64
+hrbench_8k,cross,DB,both6+,5,2,1,0,1,-1,4
+hrbench_8k,cross,DB,to_direct,11,10,10,1,1,0,-45
+hrbench_8k,cross,DB,to_invalid0,5,3,0,0,3,-3,-12
+hrbench_8k,cross,DI,both0,0,0,0,0,0,0,0
+hrbench_8k,cross,DI,to0,21,10,15,6,1,5,-91
+hrbench_8k,cross,DI,from0,0,0,0,0,0,0,0
+hrbench_8k,cross,DI,both1+,379,279,268,29,40,-11,-274
+hrbench_8k,cross,DI,common_normal,382,287,277,29,39,-10,-287
+hrbench_8k,cross,DI,to_short,122,93,95,13,11,2,-254
+hrbench_8k,cross,DI,to_multi,4,4,3,0,1,-1,4
+hrbench_8k,cross,DI,both_short,87,76,73,5,8,-3,-3
+hrbench_8k,cross,DI,both_multi,187,116,112,17,21,-4,-112
+hrbench_8k,cross,DI,to6+,6,4,4,1,1,0,29
+hrbench_8k,cross,DI,from6+,27,8,12,6,2,4,-164
+hrbench_8k,cross,DI,both6+,13,7,4,1,4,-3,-2
+hrbench_8k,cross,DI,to_direct,16,9,15,6,0,6,-66
+hrbench_8k,cross,DI,to_invalid0,5,1,0,0,1,-1,-25
+hrbench_8k,single,IB,both0,0,0,0,0,0,0,0
+hrbench_8k,single,IB,to0,0,0,0,0,0,0,0
+hrbench_8k,single,IB,from0,0,0,0,0,0,0,0
+hrbench_8k,single,IB,both1+,400,375,376,17,16,1,22
+hrbench_8k,single,IB,common_normal,400,375,376,17,16,1,22
+hrbench_8k,single,IB,to_short,19,18,17,1,2,-1,-37
+hrbench_8k,single,IB,to_multi,28,27,25,0,2,-2,31
+hrbench_8k,single,IB,both_short,173,169,172,3,0,3,0
+hrbench_8k,single,IB,both_multi,180,161,162,13,12,1,28
+hrbench_8k,single,IB,to6+,11,7,7,2,2,0,55
+hrbench_8k,single,IB,from6+,17,11,17,6,0,6,-95
+hrbench_8k,single,IB,both6+,9,8,8,1,1,0,19
+hrbench_8k,single,IB,to_direct,0,0,0,0,0,0,0
+hrbench_8k,single,IB,to_invalid0,0,0,0,0,0,0,0
+hrbench_8k,single,DB,both0,0,0,0,0,0,0,0
+hrbench_8k,single,DB,to0,12,11,12,1,0,1,-12
+hrbench_8k,single,DB,from0,0,0,0,0,0,0,0
+hrbench_8k,single,DB,both1+,388,364,369,16,11,5,-70
+hrbench_8k,single,DB,common_normal,400,375,381,17,11,6,-82
+hrbench_8k,single,DB,to_short,65,61,62,3,2,1,-105
+hrbench_8k,single,DB,to_multi,2,2,2,0,0,0,3
+hrbench_8k,single,DB,both_short,199,194,197,5,2,3,-12
+hrbench_8k,single,DB,both_multi,134,118,120,9,7,2,32
+hrbench_8k,single,DB,to6+,12,12,9,0,3,-3,78
+hrbench_8k,single,DB,from6+,16,11,13,2,0,2,-93
+hrbench_8k,single,DB,both6+,10,8,8,1,1,0,7
+hrbench_8k,single,DB,to_direct,12,11,12,1,0,1,-12
+hrbench_8k,single,DB,to_invalid0,0,0,0,0,0,0,0
+hrbench_8k,single,DI,both0,0,0,0,0,0,0,0
+hrbench_8k,single,DI,to0,12,12,12,0,0,0,-12
+hrbench_8k,single,DI,from0,0,0,0,0,0,0,0
+hrbench_8k,single,DI,both1+,388,364,369,17,12,5,-92
+hrbench_8k,single,DI,common_normal,400,376,381,17,12,5,-104
+hrbench_8k,single,DI,to_short,76,72,72,2,2,0,-100
+hrbench_8k,single,DI,to_multi,4,3,4,1,0,1,8
+hrbench_8k,single,DI,both_short,188,186,187,1,0,1,-12
+hrbench_8k,single,DI,both_multi,132,115,118,13,10,3,0
+hrbench_8k,single,DI,to6+,13,13,11,0,2,-2,80
+hrbench_8k,single,DI,from6+,11,7,11,4,0,4,-72
+hrbench_8k,single,DI,both6+,9,8,6,1,3,-2,-7
+hrbench_8k,single,DI,to_direct,12,12,12,0,0,0,-12
+hrbench_8k,single,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,all,IB,both0,9,9,7,0,2,-2,0
+mme_lite,all,IB,to0,0,0,0,0,0,0,0
+mme_lite,all,IB,from0,100,93,96,5,2,3,187
+mme_lite,all,IB,both1+,1810,1089,1087,172,174,-2,996
+mme_lite,all,IB,common_normal,1899,1188,1187,174,175,-1,1167
+mme_lite,all,IB,to_short,43,38,36,1,3,-2,-62
+mme_lite,all,IB,to_multi,132,115,113,3,5,-2,295
+mme_lite,all,IB,both_short,337,315,313,9,11,-2,63
+mme_lite,all,IB,both_multi,1407,723,728,164,159,5,887
+mme_lite,all,IB,to6+,189,89,98,35,26,9,762
+mme_lite,all,IB,from6+,59,22,21,6,7,-1,-175
+mme_lite,all,IB,both6+,140,53,54,21,20,1,90
+mme_lite,all,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,all,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,all,DB,both0,109,102,101,3,4,-1,0
+mme_lite,all,DB,to0,195,178,170,8,16,-8,-281
+mme_lite,all,DB,from0,0,0,0,0,0,0,0
+mme_lite,all,DB,both1+,1615,911,918,165,158,7,862
+mme_lite,all,DB,common_normal,1895,1185,1186,173,172,1,541
+mme_lite,all,DB,to_short,187,141,135,11,17,-6,-318
+mme_lite,all,DB,to_multi,16,14,12,0,2,-2,20
+mme_lite,all,DB,both_short,453,416,410,13,19,-6,-137
+mme_lite,all,DB,both_multi,1263,620,632,152,140,12,1016
+mme_lite,all,DB,to6+,207,84,82,26,28,-2,894
+mme_lite,all,DB,from6+,60,21,26,8,3,5,-225
+mme_lite,all,DB,both6+,139,54,56,26,24,2,121
+mme_lite,all,DB,to_direct,195,178,170,8,16,-8,-281
+mme_lite,all,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,all,DI,both0,9,7,7,0,0,0,0
+mme_lite,all,DI,to0,295,270,264,10,16,-6,-562
+mme_lite,all,DI,from0,0,0,0,0,0,0,0
+mme_lite,all,DI,both1+,1615,913,918,168,163,5,-40
+mme_lite,all,DI,common_normal,1897,1181,1186,175,170,5,-608
+mme_lite,all,DI,to_short,270,209,203,11,17,-6,-640
+mme_lite,all,DI,to_multi,10,6,6,1,1,0,16
+mme_lite,all,DI,both_short,370,343,342,10,11,-1,-183
+mme_lite,all,DI,both_multi,1269,632,638,156,150,6,205
+mme_lite,all,DI,to6+,145,61,65,24,20,4,547
+mme_lite,all,DI,from6+,128,72,71,13,14,-1,-580
+mme_lite,all,DI,both6+,201,80,73,34,41,-7,84
+mme_lite,all,DI,to_direct,295,270,264,10,16,-6,-562
+mme_lite,all,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,IB,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,IB,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,IB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,IB,both1+,350,194,185,34,43,-9,134
+mme_lite,Perception/Autonomous_Driving,IB,common_normal,347,194,184,33,43,-10,134
+mme_lite,Perception/Autonomous_Driving,IB,to_short,3,1,1,0,0,0,-3
+mme_lite,Perception/Autonomous_Driving,IB,to_multi,6,5,4,0,1,-1,8
+mme_lite,Perception/Autonomous_Driving,IB,both_short,8,8,8,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,IB,both_multi,333,180,172,34,42,-8,129
+mme_lite,Perception/Autonomous_Driving,IB,to6+,25,13,15,5,3,2,84
+mme_lite,Perception/Autonomous_Driving,IB,from6+,14,5,8,3,0,3,-43
+mme_lite,Perception/Autonomous_Driving,IB,both6+,24,8,10,3,1,2,21
+mme_lite,Perception/Autonomous_Driving,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DB,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DB,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DB,both1+,350,194,182,30,42,-12,220
+mme_lite,Perception/Autonomous_Driving,DB,common_normal,344,192,181,29,40,-11,203
+mme_lite,Perception/Autonomous_Driving,DB,to_short,21,16,16,1,1,0,-25
+mme_lite,Perception/Autonomous_Driving,DB,to_multi,2,2,1,0,1,-1,2
+mme_lite,Perception/Autonomous_Driving,DB,both_short,12,11,11,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DB,both_multi,315,165,154,29,40,-11,243
+mme_lite,Perception/Autonomous_Driving,DB,to6+,44,21,17,4,8,-4,183
+mme_lite,Perception/Autonomous_Driving,DB,from6+,10,3,5,2,0,2,-27
+mme_lite,Perception/Autonomous_Driving,DB,both6+,28,10,10,5,5,0,33
+mme_lite,Perception/Autonomous_Driving,DB,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DI,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DI,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DI,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DI,both1+,350,185,182,39,42,-3,86
+mme_lite,Perception/Autonomous_Driving,DI,common_normal,345,183,181,38,40,-2,80
+mme_lite,Perception/Autonomous_Driving,DI,to_short,24,17,18,1,0,1,-40
+mme_lite,Perception/Autonomous_Driving,DI,to_multi,2,0,0,0,0,0,2
+mme_lite,Perception/Autonomous_Driving,DI,both_short,9,9,9,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DI,both_multi,315,159,155,38,42,-4,124
+mme_lite,Perception/Autonomous_Driving,DI,to6+,39,18,17,7,8,-1,154
+mme_lite,Perception/Autonomous_Driving,DI,from6+,16,10,9,2,3,-1,-54
+mme_lite,Perception/Autonomous_Driving,DI,both6+,33,15,10,2,7,-5,25
+mme_lite,Perception/Autonomous_Driving,DI,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Autonomous_Driving,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,IB,both0,7,7,5,0,2,-2,0
+mme_lite,Perception/Diagram and Table,IB,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,IB,from0,53,50,50,2,2,0,100
+mme_lite,Perception/Diagram and Table,IB,both1+,40,33,35,3,1,2,26
+mme_lite,Perception/Diagram and Table,IB,common_normal,100,90,90,5,5,0,126
+mme_lite,Perception/Diagram and Table,IB,to_short,2,2,2,0,0,0,-2
+mme_lite,Perception/Diagram and Table,IB,to_multi,28,27,26,0,1,-1,84
+mme_lite,Perception/Diagram and Table,IB,both_short,55,52,50,2,4,-2,31
+mme_lite,Perception/Diagram and Table,IB,both_multi,15,9,12,3,0,3,13
+mme_lite,Perception/Diagram and Table,IB,to6+,4,2,3,1,0,1,24
+mme_lite,Perception/Diagram and Table,IB,from6+,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,IB,both6+,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DB,both0,60,57,56,2,3,-1,0
+mme_lite,Perception/Diagram and Table,DB,to0,34,30,27,2,5,-3,-51
+mme_lite,Perception/Diagram and Table,DB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DB,both1+,6,3,3,1,1,0,11
+mme_lite,Perception/Diagram and Table,DB,common_normal,100,90,86,5,9,-4,-40
+mme_lite,Perception/Diagram and Table,DB,to_short,12,9,10,2,1,1,-29
+mme_lite,Perception/Diagram and Table,DB,to_multi,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DB,both_short,83,79,74,2,7,-5,-22
+mme_lite,Perception/Diagram and Table,DB,both_multi,5,2,2,1,1,0,11
+mme_lite,Perception/Diagram and Table,DB,to6+,2,2,1,0,1,-1,10
+mme_lite,Perception/Diagram and Table,DB,from6+,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DB,both6+,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DB,to_direct,34,30,27,2,5,-3,-51
+mme_lite,Perception/Diagram and Table,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DI,both0,7,5,5,0,0,0,0
+mme_lite,Perception/Diagram and Table,DI,to0,87,81,78,1,4,-3,-172
+mme_lite,Perception/Diagram and Table,DI,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DI,both1+,6,4,3,0,1,-1,6
+mme_lite,Perception/Diagram and Table,DI,common_normal,100,90,86,1,5,-4,-166
+mme_lite,Perception/Diagram and Table,DI,to_short,38,35,34,1,2,-1,-123
+mme_lite,Perception/Diagram and Table,DI,to_multi,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DI,both_short,57,52,50,0,2,-2,-49
+mme_lite,Perception/Diagram and Table,DI,both_multi,5,3,2,0,1,-1,6
+mme_lite,Perception/Diagram and Table,DI,to6+,2,2,1,0,1,-1,10
+mme_lite,Perception/Diagram and Table,DI,from6+,4,3,3,0,0,0,-29
+mme_lite,Perception/Diagram and Table,DI,both6+,0,0,0,0,0,0,0
+mme_lite,Perception/Diagram and Table,DI,to_direct,87,81,78,1,4,-3,-172
+mme_lite,Perception/Diagram and Table,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,IB,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,IB,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,IB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,IB,both1+,319,162,164,43,41,2,241
+mme_lite,Perception/Monitoring,IB,common_normal,311,160,163,42,39,3,227
+mme_lite,Perception/Monitoring,IB,to_short,3,1,2,1,0,1,-7
+mme_lite,Perception/Monitoring,IB,to_multi,10,8,8,0,0,0,15
+mme_lite,Perception/Monitoring,IB,both_short,29,23,23,2,2,0,0
+mme_lite,Perception/Monitoring,IB,both_multi,277,130,131,40,39,1,233
+mme_lite,Perception/Monitoring,IB,to6+,62,24,28,14,10,4,224
+mme_lite,Perception/Monitoring,IB,from6+,19,5,3,1,3,-2,-48
+mme_lite,Perception/Monitoring,IB,both6+,53,20,20,11,11,0,33
+mme_lite,Perception/Monitoring,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,DB,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,DB,to0,4,4,4,0,0,0,-4
+mme_lite,Perception/Monitoring,DB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,DB,both1+,315,158,162,46,42,4,194
+mme_lite,Perception/Monitoring,DB,common_normal,313,161,165,45,41,4,181
+mme_lite,Perception/Monitoring,DB,to_short,23,14,13,4,5,-1,-39
+mme_lite,Perception/Monitoring,DB,to_multi,2,2,1,0,1,-1,2
+mme_lite,Perception/Monitoring,DB,both_short,37,29,29,1,1,0,-4
+mme_lite,Perception/Monitoring,DB,both_multi,257,117,123,41,35,6,231
+mme_lite,Perception/Monitoring,DB,to6+,54,17,22,10,5,5,243
+mme_lite,Perception/Monitoring,DB,from6+,24,8,10,4,2,2,-91
+mme_lite,Perception/Monitoring,DB,both6+,48,17,19,12,10,2,65
+mme_lite,Perception/Monitoring,DB,to_direct,4,4,4,0,0,0,-4
+mme_lite,Perception/Monitoring,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,DI,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,DI,to0,4,4,4,0,0,0,-4
+mme_lite,Perception/Monitoring,DI,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Monitoring,DI,both1+,315,160,162,40,38,2,-47
+mme_lite,Perception/Monitoring,DI,common_normal,310,161,165,39,35,4,-46
+mme_lite,Perception/Monitoring,DI,to_short,30,20,20,1,1,0,-43
+mme_lite,Perception/Monitoring,DI,to_multi,2,2,1,0,1,-1,2
+mme_lite,Perception/Monitoring,DI,both_short,30,23,22,1,2,-1,-4
+mme_lite,Perception/Monitoring,DI,both_multi,257,119,123,38,34,4,-6
+mme_lite,Perception/Monitoring,DI,to6+,26,8,10,5,3,2,102
+mme_lite,Perception/Monitoring,DI,from6+,39,20,20,5,5,0,-148
+mme_lite,Perception/Monitoring,DI,both6+,76,28,31,16,13,3,53
+mme_lite,Perception/Monitoring,DI,to_direct,4,4,4,0,0,0,-4
+mme_lite,Perception/Monitoring,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,IB,both0,1,1,1,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,IB,to0,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,IB,from0,24,21,23,2,0,2,26
+mme_lite,Perception/OCR with Complex Context,IB,both1+,225,212,211,6,7,-1,33
+mme_lite,Perception/OCR with Complex Context,IB,common_normal,250,234,235,8,7,1,59
+mme_lite,Perception/OCR with Complex Context,IB,to_short,16,15,15,0,0,0,-24
+mme_lite,Perception/OCR with Complex Context,IB,to_multi,31,26,26,2,2,0,53
+mme_lite,Perception/OCR with Complex Context,IB,both_short,176,169,170,3,2,1,23
+mme_lite,Perception/OCR with Complex Context,IB,both_multi,27,24,24,3,3,0,7
+mme_lite,Perception/OCR with Complex Context,IB,to6+,2,2,1,0,1,-1,11
+mme_lite,Perception/OCR with Complex Context,IB,from6+,2,2,2,0,0,0,-12
+mme_lite,Perception/OCR with Complex Context,IB,both6+,1,1,1,0,0,0,3
+mme_lite,Perception/OCR with Complex Context,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,DB,both0,25,22,22,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,DB,to0,75,72,75,3,0,3,-81
+mme_lite,Perception/OCR with Complex Context,DB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,DB,both1+,150,140,137,3,6,-3,-26
+mme_lite,Perception/OCR with Complex Context,DB,common_normal,250,234,234,6,6,0,-107
+mme_lite,Perception/OCR with Complex Context,DB,to_short,27,25,24,0,1,-1,-45
+mme_lite,Perception/OCR with Complex Context,DB,to_multi,5,5,5,0,0,0,7
+mme_lite,Perception/OCR with Complex Context,DB,both_short,202,190,193,5,2,3,-70
+mme_lite,Perception/OCR with Complex Context,DB,both_multi,16,14,12,1,3,-2,1
+mme_lite,Perception/OCR with Complex Context,DB,to6+,2,2,1,0,1,-1,10
+mme_lite,Perception/OCR with Complex Context,DB,from6+,3,3,3,0,0,0,-14
+mme_lite,Perception/OCR with Complex Context,DB,both6+,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,DB,to_direct,75,72,75,3,0,3,-81
+mme_lite,Perception/OCR with Complex Context,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,DI,both0,1,1,1,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,DI,to0,99,94,96,4,2,2,-115
+mme_lite,Perception/OCR with Complex Context,DI,from0,0,0,0,0,0,0,0
+mme_lite,Perception/OCR with Complex Context,DI,both1+,150,140,137,3,6,-3,-51
+mme_lite,Perception/OCR with Complex Context,DI,common_normal,250,235,234,7,8,-1,-166
+mme_lite,Perception/OCR with Complex Context,DI,to_short,40,34,33,3,4,-1,-76
+mme_lite,Perception/OCR with Complex Context,DI,to_multi,3,2,2,0,0,0,7
+mme_lite,Perception/OCR with Complex Context,DI,both_short,189,183,184,4,3,1,-88
+mme_lite,Perception/OCR with Complex Context,DI,both_multi,18,16,15,0,1,-1,-9
+mme_lite,Perception/OCR with Complex Context,DI,to6+,1,0,0,0,0,0,5
+mme_lite,Perception/OCR with Complex Context,DI,from6+,2,1,1,0,0,0,-10
+mme_lite,Perception/OCR with Complex Context,DI,both6+,1,1,1,0,0,0,-5
+mme_lite,Perception/OCR with Complex Context,DI,to_direct,99,94,96,4,2,2,-115
+mme_lite,Perception/OCR with Complex Context,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,IB,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,IB,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,IB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,IB,both1+,150,93,87,19,25,-6,110
+mme_lite,Perception/Remote Sensing,IB,common_normal,148,92,87,19,24,-5,110
+mme_lite,Perception/Remote Sensing,IB,to_short,4,4,3,0,1,-1,-5
+mme_lite,Perception/Remote Sensing,IB,to_multi,10,8,8,0,0,0,12
+mme_lite,Perception/Remote Sensing,IB,both_short,11,9,8,1,2,-1,0
+mme_lite,Perception/Remote Sensing,IB,both_multi,125,72,68,18,22,-4,103
+mme_lite,Perception/Remote Sensing,IB,to6+,22,11,11,3,3,0,100
+mme_lite,Perception/Remote Sensing,IB,from6+,8,4,3,1,2,-1,-22
+mme_lite,Perception/Remote Sensing,IB,both6+,17,8,5,2,5,-3,3
+mme_lite,Perception/Remote Sensing,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DB,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DB,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DB,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DB,both1+,150,93,95,20,18,2,64
+mme_lite,Perception/Remote Sensing,DB,common_normal,148,93,95,20,18,2,63
+mme_lite,Perception/Remote Sensing,DB,to_short,18,14,15,2,1,1,-20
+mme_lite,Perception/Remote Sensing,DB,to_multi,2,1,1,0,0,0,2
+mme_lite,Perception/Remote Sensing,DB,both_short,19,16,16,1,1,0,0
+mme_lite,Perception/Remote Sensing,DB,both_multi,111,62,63,17,16,1,82
+mme_lite,Perception/Remote Sensing,DB,to6+,23,9,11,5,3,2,97
+mme_lite,Perception/Remote Sensing,DB,from6+,3,2,2,0,0,0,-13
+mme_lite,Perception/Remote Sensing,DB,both6+,22,10,12,5,3,2,-5
+mme_lite,Perception/Remote Sensing,DB,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DI,both0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DI,to0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DI,from0,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DI,both1+,150,87,95,26,18,8,-46
+mme_lite,Perception/Remote Sensing,DI,common_normal,148,87,94,25,18,7,-47
+mme_lite,Perception/Remote Sensing,DI,to_short,23,20,19,0,1,-1,-33
+mme_lite,Perception/Remote Sensing,DI,to_multi,1,0,1,1,0,1,1
+mme_lite,Perception/Remote Sensing,DI,both_short,14,11,12,1,0,1,0
+mme_lite,Perception/Remote Sensing,DI,both_multi,112,56,63,24,17,7,-14
+mme_lite,Perception/Remote Sensing,DI,to6+,20,7,10,5,2,3,66
+mme_lite,Perception/Remote Sensing,DI,from6+,14,9,8,1,2,-1,-72
+mme_lite,Perception/Remote Sensing,DI,both6+,25,7,13,10,4,6,-7
+mme_lite,Perception/Remote Sensing,DI,to_direct,0,0,0,0,0,0,0
+mme_lite,Perception/Remote Sensing,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,IB,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,IB,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,IB,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,IB,both1+,400,173,179,38,32,6,211
+mme_lite,Reasoning/Autonomous_Driving,IB,common_normal,400,173,179,38,32,6,211
+mme_lite,Reasoning/Autonomous_Driving,IB,to_short,2,2,1,0,1,-1,-4
+mme_lite,Reasoning/Autonomous_Driving,IB,to_multi,6,3,3,0,0,0,9
+mme_lite,Reasoning/Autonomous_Driving,IB,both_short,8,7,7,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,IB,both_multi,384,161,168,38,31,7,206
+mme_lite,Reasoning/Autonomous_Driving,IB,to6+,30,13,15,6,4,2,115
+mme_lite,Reasoning/Autonomous_Driving,IB,from6+,10,4,2,0,2,-2,-35
+mme_lite,Reasoning/Autonomous_Driving,IB,both6+,13,2,2,0,0,0,11
+mme_lite,Reasoning/Autonomous_Driving,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DB,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DB,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DB,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DB,both1+,400,173,192,41,22,19,294
+mme_lite,Reasoning/Autonomous_Driving,DB,common_normal,400,173,192,41,22,19,294
+mme_lite,Reasoning/Autonomous_Driving,DB,to_short,23,11,10,0,1,-1,-28
+mme_lite,Reasoning/Autonomous_Driving,DB,to_multi,3,2,2,0,0,0,5
+mme_lite,Reasoning/Autonomous_Driving,DB,both_short,11,8,9,1,0,1,0
+mme_lite,Reasoning/Autonomous_Driving,DB,both_multi,363,152,171,40,21,19,317
+mme_lite,Reasoning/Autonomous_Driving,DB,to6+,47,20,20,2,2,0,208
+mme_lite,Reasoning/Autonomous_Driving,DB,from6+,9,2,2,1,1,0,-32
+mme_lite,Reasoning/Autonomous_Driving,DB,both6+,14,4,3,0,1,-1,20
+mme_lite,Reasoning/Autonomous_Driving,DB,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DI,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DI,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DI,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DI,both1+,400,179,192,41,28,13,83
+mme_lite,Reasoning/Autonomous_Driving,DI,common_normal,400,179,192,41,28,13,83
+mme_lite,Reasoning/Autonomous_Driving,DI,to_short,25,11,11,1,1,0,-31
+mme_lite,Reasoning/Autonomous_Driving,DI,to_multi,1,1,1,0,0,0,1
+mme_lite,Reasoning/Autonomous_Driving,DI,both_short,9,7,8,1,0,1,0
+mme_lite,Reasoning/Autonomous_Driving,DI,both_multi,365,160,172,39,27,12,113
+mme_lite,Reasoning/Autonomous_Driving,DI,to6+,40,19,19,4,4,0,148
+mme_lite,Reasoning/Autonomous_Driving,DI,from6+,22,11,12,2,1,1,-76
+mme_lite,Reasoning/Autonomous_Driving,DI,both6+,21,6,4,1,3,-2,18
+mme_lite,Reasoning/Autonomous_Driving,DI,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/Autonomous_Driving,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,IB,both0,1,1,1,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,IB,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,IB,from0,15,14,15,1,0,1,45
+mme_lite,Reasoning/Diagram and Table,IB,both1+,84,67,70,7,4,3,87
+mme_lite,Reasoning/Diagram and Table,IB,common_normal,98,82,85,7,4,3,130
+mme_lite,Reasoning/Diagram and Table,IB,to_short,10,10,9,0,1,-1,-12
+mme_lite,Reasoning/Diagram and Table,IB,to_multi,20,19,19,1,1,0,79
+mme_lite,Reasoning/Diagram and Table,IB,both_short,22,21,22,1,0,1,5
+mme_lite,Reasoning/Diagram and Table,IB,both_multi,48,32,36,6,2,4,60
+mme_lite,Reasoning/Diagram and Table,IB,to6+,15,11,12,2,1,1,88
+mme_lite,Reasoning/Diagram and Table,IB,from6+,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,IB,both6+,2,1,1,0,0,0,4
+mme_lite,Reasoning/Diagram and Table,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DB,both0,16,15,15,1,1,0,0
+mme_lite,Reasoning/Diagram and Table,DB,to0,48,44,35,1,10,-9,-88
+mme_lite,Reasoning/Diagram and Table,DB,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DB,both1+,36,23,25,5,3,2,-4
+mme_lite,Reasoning/Diagram and Table,DB,common_normal,98,82,74,6,14,-8,-97
+mme_lite,Reasoning/Diagram and Table,DB,to_short,38,31,28,1,4,-3,-82
+mme_lite,Reasoning/Diagram and Table,DB,to_multi,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DB,both_short,42,40,34,2,8,-6,-21
+mme_lite,Reasoning/Diagram and Table,DB,both_multi,20,11,13,4,2,2,11
+mme_lite,Reasoning/Diagram and Table,DB,to6+,3,1,0,0,1,-1,8
+mme_lite,Reasoning/Diagram and Table,DB,from6+,2,1,1,0,0,0,-12
+mme_lite,Reasoning/Diagram and Table,DB,both6+,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DB,to_direct,48,44,35,1,10,-9,-88
+mme_lite,Reasoning/Diagram and Table,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DI,both0,1,1,1,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DI,to0,63,56,49,2,9,-7,-168
+mme_lite,Reasoning/Diagram and Table,DI,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DI,both1+,36,29,25,1,5,-4,-56
+mme_lite,Reasoning/Diagram and Table,DI,common_normal,100,86,75,3,14,-11,-224
+mme_lite,Reasoning/Diagram and Table,DI,to_short,48,39,34,1,6,-5,-186
+mme_lite,Reasoning/Diagram and Table,DI,to_multi,0,0,0,0,0,0,0
+mme_lite,Reasoning/Diagram and Table,DI,both_short,32,31,28,1,4,-3,-26
+mme_lite,Reasoning/Diagram and Table,DI,both_multi,20,16,13,1,4,-3,-12
+mme_lite,Reasoning/Diagram and Table,DI,to6+,2,1,0,0,1,-1,7
+mme_lite,Reasoning/Diagram and Table,DI,from6+,16,12,11,1,2,-1,-111
+mme_lite,Reasoning/Diagram and Table,DI,both6+,1,1,0,0,1,-1,-4
+mme_lite,Reasoning/Diagram and Table,DI,to_direct,63,56,49,2,9,-7,-168
+mme_lite,Reasoning/Diagram and Table,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,IB,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,IB,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,IB,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,IB,both1+,150,85,88,16,13,3,88
+mme_lite,Reasoning/Monitoring,IB,common_normal,145,85,88,16,13,3,88
+mme_lite,Reasoning/Monitoring,IB,to_short,2,2,2,0,0,0,-3
+mme_lite,Reasoning/Monitoring,IB,to_multi,4,3,3,0,0,0,4
+mme_lite,Reasoning/Monitoring,IB,both_short,2,2,2,0,0,0,0
+mme_lite,Reasoning/Monitoring,IB,both_multi,142,78,81,16,13,3,87
+mme_lite,Reasoning/Monitoring,IB,to6+,22,9,11,4,2,2,89
+mme_lite,Reasoning/Monitoring,IB,from6+,6,2,3,1,0,1,-15
+mme_lite,Reasoning/Monitoring,IB,both6+,27,11,13,5,3,2,13
+mme_lite,Reasoning/Monitoring,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DB,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DB,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DB,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DB,both1+,150,85,82,12,15,-3,98
+mme_lite,Reasoning/Monitoring,DB,common_normal,143,83,82,12,13,-1,90
+mme_lite,Reasoning/Monitoring,DB,to_short,9,9,8,0,1,-1,-11
+mme_lite,Reasoning/Monitoring,DB,to_multi,1,1,1,0,0,0,1
+mme_lite,Reasoning/Monitoring,DB,both_short,5,4,4,0,0,0,0
+mme_lite,Reasoning/Monitoring,DB,both_multi,135,71,69,12,14,-2,108
+mme_lite,Reasoning/Monitoring,DB,to6+,27,9,8,4,5,-1,123
+mme_lite,Reasoning/Monitoring,DB,from6+,7,1,2,1,0,1,-25
+mme_lite,Reasoning/Monitoring,DB,both6+,26,12,12,4,4,0,7
+mme_lite,Reasoning/Monitoring,DB,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DI,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DI,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DI,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DI,both1+,150,88,82,13,19,-6,10
+mme_lite,Reasoning/Monitoring,DI,common_normal,145,85,82,13,16,-3,6
+mme_lite,Reasoning/Monitoring,DI,to_short,10,7,8,2,1,1,-11
+mme_lite,Reasoning/Monitoring,DI,to_multi,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DI,both_short,4,4,4,0,0,0,0
+mme_lite,Reasoning/Monitoring,DI,both_multi,136,77,70,11,18,-7,21
+mme_lite,Reasoning/Monitoring,DI,to6+,12,5,6,1,0,1,45
+mme_lite,Reasoning/Monitoring,DI,from6+,8,3,3,1,1,0,-35
+mme_lite,Reasoning/Monitoring,DI,both6+,41,21,14,5,12,-7,1
+mme_lite,Reasoning/Monitoring,DI,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/Monitoring,DI,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,IB,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,IB,to0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,IB,from0,8,8,8,0,0,0,16
+mme_lite,Reasoning/OCR with Complex Context,IB,both1+,92,70,68,6,8,-2,66
+mme_lite,Reasoning/OCR with Complex Context,IB,common_normal,100,78,76,6,8,-2,82
+mme_lite,Reasoning/OCR with Complex Context,IB,to_short,1,1,1,0,0,0,-2
+mme_lite,Reasoning/OCR with Complex Context,IB,to_multi,17,16,16,0,0,0,31
+mme_lite,Reasoning/OCR with Complex Context,IB,both_short,26,24,23,0,1,-1,4
+mme_lite,Reasoning/OCR with Complex Context,IB,both_multi,56,37,36,6,7,-1,49
+mme_lite,Reasoning/OCR with Complex Context,IB,to6+,7,4,2,0,2,-2,27
+mme_lite,Reasoning/OCR with Complex Context,IB,from6+,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,IB,both6+,3,2,2,0,0,0,2
+mme_lite,Reasoning/OCR with Complex Context,IB,to_direct,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,IB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,DB,both0,8,8,8,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,DB,to0,34,28,29,2,1,1,-57
+mme_lite,Reasoning/OCR with Complex Context,DB,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,DB,both1+,58,42,40,7,9,-2,11
+mme_lite,Reasoning/OCR with Complex Context,DB,common_normal,99,77,77,9,9,0,-46
+mme_lite,Reasoning/OCR with Complex Context,DB,to_short,16,12,11,1,2,-1,-39
+mme_lite,Reasoning/OCR with Complex Context,DB,to_multi,1,1,1,0,0,0,1
+mme_lite,Reasoning/OCR with Complex Context,DB,both_short,42,39,40,1,0,1,-20
+mme_lite,Reasoning/OCR with Complex Context,DB,both_multi,41,26,25,7,8,-1,12
+mme_lite,Reasoning/OCR with Complex Context,DB,to6+,5,3,2,1,2,-1,12
+mme_lite,Reasoning/OCR with Complex Context,DB,from6+,2,1,1,0,0,0,-11
+mme_lite,Reasoning/OCR with Complex Context,DB,both6+,1,1,0,0,1,-1,1
+mme_lite,Reasoning/OCR with Complex Context,DB,to_direct,34,28,29,2,1,1,-57
+mme_lite,Reasoning/OCR with Complex Context,DB,to_invalid0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,DI,both0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,DI,to0,42,35,37,3,1,2,-103
+mme_lite,Reasoning/OCR with Complex Context,DI,from0,0,0,0,0,0,0,0
+mme_lite,Reasoning/OCR with Complex Context,DI,both1+,58,41,40,5,6,-1,-25
+mme_lite,Reasoning/OCR with Complex Context,DI,common_normal,99,75,77,8,6,2,-128
+mme_lite,Reasoning/OCR with Complex Context,DI,to_short,32,26,26,1,1,0,-97
+mme_lite,Reasoning/OCR with Complex Context,DI,to_multi,1,1,1,0,0,0,3
+mme_lite,Reasoning/OCR with Complex Context,DI,both_short,26,23,25,2,0,2,-16
+mme_lite,Reasoning/OCR with Complex Context,DI,both_multi,41,26,25,5,6,-1,-18
+mme_lite,Reasoning/OCR with Complex Context,DI,to6+,3,1,2,2,1,1,10
+mme_lite,Reasoning/OCR with Complex Context,DI,from6+,7,3,4,1,0,1,-45
+mme_lite,Reasoning/OCR with Complex Context,DI,both6+,3,1,0,0,1,-1,3
+mme_lite,Reasoning/OCR with Complex Context,DI,to_direct,42,35,37,3,1,2,-103
+mme_lite,Reasoning/OCR with Complex Context,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,all,IB,both0,8,2,2,0,0,0,0
+mmmu_pro,all,IB,to0,10,0,0,0,0,0,-21
+mmmu_pro,all,IB,from0,49,30,34,4,0,4,142
+mmmu_pro,all,IB,both1+,1663,608,597,159,170,-11,1719
+mmmu_pro,all,IB,common_normal,1585,633,623,153,163,-10,1753
+mmmu_pro,all,IB,to_short,56,22,26,7,3,4,-101
+mmmu_pro,all,IB,to_multi,126,55,55,13,13,0,336
+mmmu_pro,all,IB,both_short,78,40,41,4,3,1,9
+mmmu_pro,all,IB,both_multi,1470,523,511,139,151,-12,1596
+mmmu_pro,all,IB,to6+,324,115,108,36,43,-7,1419
+mmmu_pro,all,IB,from6+,74,27,29,10,8,2,-265
+mmmu_pro,all,IB,both6+,122,37,42,18,13,5,121
+mmmu_pro,all,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,all,IB,to_invalid0,10,0,0,0,0,0,-21
+mmmu_pro,all,DB,both0,46,30,33,3,0,3,0
+mmmu_pro,all,DB,to0,122,73,72,12,13,-1,-302
+mmmu_pro,all,DB,from0,11,2,3,1,0,1,29
+mmmu_pro,all,DB,both1+,1551,535,546,172,161,11,763
+mmmu_pro,all,DB,common_normal,1584,629,638,172,163,9,479
+mmmu_pro,all,DB,to_short,235,110,107,20,23,-3,-580
+mmmu_pro,all,DB,to_multi,76,25,28,8,5,3,162
+mmmu_pro,all,DB,both_short,128,70,70,9,9,0,-26
+mmmu_pro,all,DB,both_multi,1291,435,449,151,137,14,934
+mmmu_pro,all,DB,to6+,236,72,75,29,26,3,1135
+mmmu_pro,all,DB,from6+,89,28,29,10,9,1,-385
+mmmu_pro,all,DB,both6+,107,36,35,15,16,-1,115
+mmmu_pro,all,DB,to_direct,111,73,72,12,13,-1,-275
+mmmu_pro,all,DB,to_invalid0,11,0,0,0,0,0,-27
+mmmu_pro,all,DI,both0,9,2,2,0,0,0,0
+mmmu_pro,all,DI,to0,159,104,103,15,16,-1,-441
+mmmu_pro,all,DI,from0,9,0,2,2,0,2,17
+mmmu_pro,all,DI,both1+,1553,527,547,156,136,20,-926
+mmmu_pro,all,DI,common_normal,1595,625,646,165,144,21,-1272
+mmmu_pro,all,DI,to_short,272,125,126,26,25,1,-815
+mmmu_pro,all,DI,to_multi,43,18,15,4,7,-3,109
+mmmu_pro,all,DI,both_short,91,49,51,5,3,2,-33
+mmmu_pro,all,DI,both_multi,1324,441,462,138,117,21,-611
+mmmu_pro,all,DI,to6+,159,48,50,21,19,2,715
+mmmu_pro,all,DI,from6+,262,90,88,24,26,-2,-1227
+mmmu_pro,all,DI,both6+,184,60,60,20,20,0,35
+mmmu_pro,all,DI,to_direct,150,104,103,15,16,-1,-415
+mmmu_pro,all,DI,to_invalid0,9,0,0,0,0,0,-26
+mmmu_pro,Accounting,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Accounting,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Accounting,IB,from0,6,4,4,0,0,0,13
+mmmu_pro,Accounting,IB,both1+,52,26,22,4,8,-4,49
+mmmu_pro,Accounting,IB,common_normal,50,28,25,3,6,-3,44
+mmmu_pro,Accounting,IB,to_short,6,4,5,1,0,1,-9
+mmmu_pro,Accounting,IB,to_multi,8,3,3,0,0,0,17
+mmmu_pro,Accounting,IB,both_short,5,4,5,1,0,1,2
+mmmu_pro,Accounting,IB,both_multi,39,19,13,2,8,-6,52
+mmmu_pro,Accounting,IB,to6+,8,5,1,0,4,-4,49
+mmmu_pro,Accounting,IB,from6+,1,0,0,0,0,0,-6
+mmmu_pro,Accounting,IB,both6+,3,1,2,1,0,1,-3
+mmmu_pro,Accounting,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Accounting,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Accounting,DB,both0,4,3,3,0,0,0,0
+mmmu_pro,Accounting,DB,to0,9,5,7,2,0,2,-20
+mmmu_pro,Accounting,DB,from0,2,1,1,0,0,0,2
+mmmu_pro,Accounting,DB,both1+,43,21,17,5,9,-4,18
+mmmu_pro,Accounting,DB,common_normal,52,29,28,7,8,-1,0
+mmmu_pro,Accounting,DB,to_short,13,6,10,4,0,4,-28
+mmmu_pro,Accounting,DB,to_multi,4,1,2,1,0,1,5
+mmmu_pro,Accounting,DB,both_short,9,6,6,0,0,0,0
+mmmu_pro,Accounting,DB,both_multi,32,17,10,2,9,-7,23
+mmmu_pro,Accounting,DB,to6+,4,2,1,0,1,-1,23
+mmmu_pro,Accounting,DB,from6+,1,1,1,0,0,0,-8
+mmmu_pro,Accounting,DB,both6+,3,0,1,1,0,1,3
+mmmu_pro,Accounting,DB,to_direct,9,5,7,2,0,2,-20
+mmmu_pro,Accounting,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Accounting,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Accounting,DI,to0,13,8,10,2,0,2,-33
+mmmu_pro,Accounting,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Accounting,DI,both1+,45,18,18,5,5,0,-29
+mmmu_pro,Accounting,DI,common_normal,51,24,28,7,3,4,-50
+mmmu_pro,Accounting,DI,to_short,15,7,10,3,0,3,-38
+mmmu_pro,Accounting,DI,to_multi,4,4,1,0,3,-3,7
+mmmu_pro,Accounting,DI,both_short,7,6,6,0,0,0,-3
+mmmu_pro,Accounting,DI,both_multi,32,9,11,4,2,2,-28
+mmmu_pro,Accounting,DI,to6+,2,0,0,0,0,0,9
+mmmu_pro,Accounting,DI,from6+,6,2,1,0,1,-1,-32
+mmmu_pro,Accounting,DI,both6+,5,1,2,1,0,1,1
+mmmu_pro,Accounting,DI,to_direct,13,8,10,2,0,2,-33
+mmmu_pro,Accounting,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,IB,both1+,60,12,17,8,3,5,23
+mmmu_pro,Agriculture,IB,common_normal,60,12,17,8,3,5,23
+mmmu_pro,Agriculture,IB,to_short,2,0,1,1,0,1,-2
+mmmu_pro,Agriculture,IB,to_multi,4,2,2,0,0,0,5
+mmmu_pro,Agriculture,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,IB,both_multi,54,10,14,7,3,4,20
+mmmu_pro,Agriculture,IB,to6+,3,1,1,0,0,0,19
+mmmu_pro,Agriculture,IB,from6+,4,1,1,0,0,0,-9
+mmmu_pro,Agriculture,IB,both6+,2,1,0,0,1,-1,-3
+mmmu_pro,Agriculture,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,DB,to0,2,1,1,0,0,0,-4
+mmmu_pro,Agriculture,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,DB,both1+,58,11,14,8,5,3,27
+mmmu_pro,Agriculture,DB,common_normal,60,12,15,8,5,3,23
+mmmu_pro,Agriculture,DB,to_short,3,1,1,0,0,0,-6
+mmmu_pro,Agriculture,DB,to_multi,2,1,2,1,0,1,3
+mmmu_pro,Agriculture,DB,both_short,2,1,1,0,0,0,0
+mmmu_pro,Agriculture,DB,both_multi,53,9,11,7,5,2,26
+mmmu_pro,Agriculture,DB,to6+,5,1,0,0,1,-1,26
+mmmu_pro,Agriculture,DB,from6+,1,1,0,0,1,-1,-6
+mmmu_pro,Agriculture,DB,both6+,5,1,2,1,0,1,4
+mmmu_pro,Agriculture,DB,to_direct,2,1,1,0,0,0,-4
+mmmu_pro,Agriculture,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,DI,to0,2,1,1,0,0,0,-3
+mmmu_pro,Agriculture,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Agriculture,DI,both1+,58,16,14,4,6,-2,3
+mmmu_pro,Agriculture,DI,common_normal,60,17,15,4,6,-2,0
+mmmu_pro,Agriculture,DI,to_short,4,3,2,0,1,-1,-8
+mmmu_pro,Agriculture,DI,to_multi,1,1,0,0,1,-1,1
+mmmu_pro,Agriculture,DI,both_short,1,0,0,0,0,0,-1
+mmmu_pro,Agriculture,DI,both_multi,54,13,13,4,4,0,8
+mmmu_pro,Agriculture,DI,to6+,7,1,2,1,0,1,26
+mmmu_pro,Agriculture,DI,from6+,2,0,0,0,0,0,-10
+mmmu_pro,Agriculture,DI,both6+,3,1,0,0,1,-1,-2
+mmmu_pro,Agriculture,DI,to_direct,2,1,1,0,0,0,-3
+mmmu_pro,Agriculture,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,IB,from0,1,0,1,1,0,1,10
+mmmu_pro,Architecture_and_Engineering,IB,both1+,59,15,14,5,6,-1,105
+mmmu_pro,Architecture_and_Engineering,IB,common_normal,52,15,14,5,6,-1,92
+mmmu_pro,Architecture_and_Engineering,IB,to_short,2,0,0,0,0,0,-4
+mmmu_pro,Architecture_and_Engineering,IB,to_multi,7,2,3,1,0,1,29
+mmmu_pro,Architecture_and_Engineering,IB,both_short,3,0,1,1,0,1,0
+mmmu_pro,Architecture_and_Engineering,IB,both_multi,48,13,11,4,6,-2,90
+mmmu_pro,Architecture_and_Engineering,IB,to6+,23,8,7,2,3,-1,110
+mmmu_pro,Architecture_and_Engineering,IB,from6+,2,1,1,0,0,0,-9
+mmmu_pro,Architecture_and_Engineering,IB,both6+,7,0,2,2,0,2,7
+mmmu_pro,Architecture_and_Engineering,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,DB,to0,2,0,0,0,0,0,-3
+mmmu_pro,Architecture_and_Engineering,DB,from0,1,0,1,1,0,1,5
+mmmu_pro,Architecture_and_Engineering,DB,both1+,57,15,18,8,5,3,47
+mmmu_pro,Architecture_and_Engineering,DB,common_normal,50,14,17,7,4,3,18
+mmmu_pro,Architecture_and_Engineering,DB,to_short,12,2,2,0,0,0,-27
+mmmu_pro,Architecture_and_Engineering,DB,to_multi,7,1,3,2,0,2,27
+mmmu_pro,Architecture_and_Engineering,DB,both_short,3,1,0,0,1,-1,-1
+mmmu_pro,Architecture_and_Engineering,DB,both_multi,38,11,14,7,4,3,50
+mmmu_pro,Architecture_and_Engineering,DB,to6+,13,6,5,1,2,-1,72
+mmmu_pro,Architecture_and_Engineering,DB,from6+,2,1,1,0,0,0,-12
+mmmu_pro,Architecture_and_Engineering,DB,both6+,7,0,1,1,0,1,7
+mmmu_pro,Architecture_and_Engineering,DB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,DB,to_invalid0,2,0,0,0,0,0,-3
+mmmu_pro,Architecture_and_Engineering,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,DI,to0,2,0,0,0,0,0,-7
+mmmu_pro,Architecture_and_Engineering,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,DI,both1+,58,15,19,6,2,4,-59
+mmmu_pro,Architecture_and_Engineering,DI,common_normal,51,15,19,6,2,4,-65
+mmmu_pro,Architecture_and_Engineering,DI,to_short,12,2,2,1,1,0,-49
+mmmu_pro,Architecture_and_Engineering,DI,to_multi,2,1,1,0,0,0,3
+mmmu_pro,Architecture_and_Engineering,DI,both_short,3,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,DI,both_multi,43,12,16,5,1,4,-20
+mmmu_pro,Architecture_and_Engineering,DI,to6+,4,0,0,0,0,0,17
+mmmu_pro,Architecture_and_Engineering,DI,from6+,14,3,4,2,1,1,-70
+mmmu_pro,Architecture_and_Engineering,DI,both6+,16,6,6,1,1,0,1
+mmmu_pro,Architecture_and_Engineering,DI,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Architecture_and_Engineering,DI,to_invalid0,2,0,0,0,0,0,-7
+mmmu_pro,Art,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Art,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Art,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Art,IB,both1+,53,27,27,2,2,0,30
+mmmu_pro,Art,IB,common_normal,53,27,27,2,2,0,30
+mmmu_pro,Art,IB,to_short,0,0,0,0,0,0,0
+mmmu_pro,Art,IB,to_multi,2,2,2,0,0,0,2
+mmmu_pro,Art,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Art,IB,both_multi,51,25,25,2,2,0,28
+mmmu_pro,Art,IB,to6+,7,2,2,0,0,0,26
+mmmu_pro,Art,IB,from6+,4,2,2,0,0,0,-15
+mmmu_pro,Art,IB,both6+,0,0,0,0,0,0,0
+mmmu_pro,Art,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Art,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Art,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Art,DB,to0,7,5,6,1,0,1,-21
+mmmu_pro,Art,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Art,DB,both1+,46,22,19,2,5,-3,28
+mmmu_pro,Art,DB,common_normal,53,27,25,3,5,-2,7
+mmmu_pro,Art,DB,to_short,7,5,6,1,0,1,-22
+mmmu_pro,Art,DB,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Art,DB,both_short,2,2,2,0,0,0,-1
+mmmu_pro,Art,DB,both_multi,44,20,17,2,5,-3,30
+mmmu_pro,Art,DB,to6+,8,1,1,1,1,0,30
+mmmu_pro,Art,DB,from6+,2,1,1,0,0,0,-9
+mmmu_pro,Art,DB,both6+,2,1,1,0,0,0,0
+mmmu_pro,Art,DB,to_direct,7,5,6,1,0,1,-21
+mmmu_pro,Art,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Art,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Art,DI,to0,7,6,6,0,0,0,-21
+mmmu_pro,Art,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Art,DI,both1+,46,21,19,1,3,-2,-2
+mmmu_pro,Art,DI,common_normal,53,27,25,1,3,-2,-23
+mmmu_pro,Art,DI,to_short,9,8,8,0,0,0,-25
+mmmu_pro,Art,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Art,DI,both_short,0,0,0,0,0,0,0
+mmmu_pro,Art,DI,both_multi,44,19,17,1,3,-2,2
+mmmu_pro,Art,DI,to6+,6,2,2,0,0,0,23
+mmmu_pro,Art,DI,from6+,3,1,1,1,1,0,-11
+mmmu_pro,Art,DI,both6+,4,1,0,0,1,-1,-3
+mmmu_pro,Art,DI,to_direct,7,6,6,0,0,0,-21
+mmmu_pro,Art,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,IB,both1+,55,27,29,5,3,2,10
+mmmu_pro,Art_Theory,IB,common_normal,50,27,29,5,3,2,12
+mmmu_pro,Art_Theory,IB,to_short,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,IB,to_multi,3,1,1,0,0,0,3
+mmmu_pro,Art_Theory,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,IB,both_multi,52,26,28,5,3,2,7
+mmmu_pro,Art_Theory,IB,to6+,3,2,1,0,1,-1,11
+mmmu_pro,Art_Theory,IB,from6+,6,4,5,1,0,1,-19
+mmmu_pro,Art_Theory,IB,both6+,1,1,1,0,0,0,-2
+mmmu_pro,Art_Theory,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DB,to0,1,1,1,0,0,0,-3
+mmmu_pro,Art_Theory,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DB,both1+,54,26,22,3,7,-4,43
+mmmu_pro,Art_Theory,DB,common_normal,50,27,23,3,7,-4,44
+mmmu_pro,Art_Theory,DB,to_short,5,2,2,0,0,0,-11
+mmmu_pro,Art_Theory,DB,to_multi,3,1,1,0,0,0,3
+mmmu_pro,Art_Theory,DB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DB,both_multi,47,24,20,3,7,-4,48
+mmmu_pro,Art_Theory,DB,to6+,7,5,3,0,2,-2,36
+mmmu_pro,Art_Theory,DB,from6+,3,2,1,0,1,-1,-9
+mmmu_pro,Art_Theory,DB,both6+,4,3,3,1,1,0,7
+mmmu_pro,Art_Theory,DB,to_direct,1,1,1,0,0,0,-3
+mmmu_pro,Art_Theory,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DI,to0,1,1,1,0,0,0,-2
+mmmu_pro,Art_Theory,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DI,both1+,54,28,22,1,7,-6,32
+mmmu_pro,Art_Theory,DI,common_normal,50,29,23,1,7,-6,32
+mmmu_pro,Art_Theory,DI,to_short,5,2,2,0,0,0,-10
+mmmu_pro,Art_Theory,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DI,both_short,0,0,0,0,0,0,0
+mmmu_pro,Art_Theory,DI,both_multi,50,27,21,1,7,-6,40
+mmmu_pro,Art_Theory,DI,to6+,9,6,4,0,2,-2,43
+mmmu_pro,Art_Theory,DI,from6+,2,0,0,0,0,0,-8
+mmmu_pro,Art_Theory,DI,both6+,2,2,2,0,0,0,3
+mmmu_pro,Art_Theory,DI,to_direct,1,1,1,0,0,0,-2
+mmmu_pro,Art_Theory,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,IB,both0,1,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,IB,from0,1,0,0,0,0,0,9
+mmmu_pro,Basic_Medical_Science,IB,both1+,50,16,17,6,5,1,49
+mmmu_pro,Basic_Medical_Science,IB,common_normal,51,16,17,6,5,1,58
+mmmu_pro,Basic_Medical_Science,IB,to_short,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,IB,to_multi,4,2,2,1,1,0,15
+mmmu_pro,Basic_Medical_Science,IB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,IB,both_multi,47,14,15,5,4,1,43
+mmmu_pro,Basic_Medical_Science,IB,to6+,10,2,2,1,1,0,40
+mmmu_pro,Basic_Medical_Science,IB,from6+,5,2,3,1,0,1,-14
+mmmu_pro,Basic_Medical_Science,IB,both6+,4,1,1,1,1,0,10
+mmmu_pro,Basic_Medical_Science,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DB,both0,2,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DB,to0,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DB,both1+,50,16,19,7,4,3,32
+mmmu_pro,Basic_Medical_Science,DB,common_normal,51,16,19,7,4,3,32
+mmmu_pro,Basic_Medical_Science,DB,to_short,4,1,2,1,0,1,-9
+mmmu_pro,Basic_Medical_Science,DB,to_multi,3,2,2,0,0,0,4
+mmmu_pro,Basic_Medical_Science,DB,both_short,2,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DB,both_multi,43,13,15,6,4,2,37
+mmmu_pro,Basic_Medical_Science,DB,to6+,8,2,3,2,1,1,35
+mmmu_pro,Basic_Medical_Science,DB,from6+,2,0,1,1,0,1,-8
+mmmu_pro,Basic_Medical_Science,DB,both6+,7,3,1,0,2,-2,11
+mmmu_pro,Basic_Medical_Science,DB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DI,both0,1,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DI,to0,1,0,0,0,0,0,-9
+mmmu_pro,Basic_Medical_Science,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DI,both1+,50,17,19,8,6,2,-17
+mmmu_pro,Basic_Medical_Science,DI,common_normal,51,17,19,8,6,2,-26
+mmmu_pro,Basic_Medical_Science,DI,to_short,5,1,2,1,0,1,-17
+mmmu_pro,Basic_Medical_Science,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DI,both_short,1,0,0,0,0,0,0
+mmmu_pro,Basic_Medical_Science,DI,both_multi,46,16,17,7,6,1,-9
+mmmu_pro,Basic_Medical_Science,DI,to6+,9,4,3,1,2,-1,37
+mmmu_pro,Basic_Medical_Science,DI,from6+,8,2,3,2,1,1,-35
+mmmu_pro,Basic_Medical_Science,DI,both6+,6,1,1,1,1,0,1
+mmmu_pro,Basic_Medical_Science,DI,to_direct,1,0,0,0,0,0,-9
+mmmu_pro,Basic_Medical_Science,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Biology,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Biology,IB,to0,1,0,0,0,0,0,-1
+mmmu_pro,Biology,IB,from0,2,0,0,0,0,0,3
+mmmu_pro,Biology,IB,both1+,56,16,18,5,3,2,73
+mmmu_pro,Biology,IB,common_normal,51,16,18,5,3,2,66
+mmmu_pro,Biology,IB,to_short,1,0,0,0,0,0,-2
+mmmu_pro,Biology,IB,to_multi,2,0,0,0,0,0,3
+mmmu_pro,Biology,IB,both_short,2,0,0,0,0,0,0
+mmmu_pro,Biology,IB,both_multi,54,16,18,5,3,2,74
+mmmu_pro,Biology,IB,to6+,11,2,2,0,0,0,48
+mmmu_pro,Biology,IB,from6+,1,0,0,0,0,0,-3
+mmmu_pro,Biology,IB,both6+,5,3,2,0,1,-1,3
+mmmu_pro,Biology,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Biology,IB,to_invalid0,1,0,0,0,0,0,-1
+mmmu_pro,Biology,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Biology,DB,to0,2,1,0,0,1,-1,-7
+mmmu_pro,Biology,DB,from0,2,0,0,0,0,0,4
+mmmu_pro,Biology,DB,both1+,55,15,19,6,2,4,23
+mmmu_pro,Biology,DB,common_normal,51,16,19,6,3,3,12
+mmmu_pro,Biology,DB,to_short,4,2,1,0,1,-1,-13
+mmmu_pro,Biology,DB,to_multi,3,0,0,0,0,0,5
+mmmu_pro,Biology,DB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Biology,DB,both_multi,51,14,18,6,2,4,28
+mmmu_pro,Biology,DB,to6+,6,2,2,0,0,0,30
+mmmu_pro,Biology,DB,from6+,1,0,0,0,0,0,-2
+mmmu_pro,Biology,DB,both6+,5,3,2,0,1,-1,7
+mmmu_pro,Biology,DB,to_direct,2,1,0,0,1,-1,-7
+mmmu_pro,Biology,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Biology,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Biology,DI,to0,2,2,0,0,2,-2,-6
+mmmu_pro,Biology,DI,from0,1,0,0,0,0,0,1
+mmmu_pro,Biology,DI,both1+,56,16,19,4,1,3,-50
+mmmu_pro,Biology,DI,common_normal,51,18,19,4,3,1,-54
+mmmu_pro,Biology,DI,to_short,4,3,1,0,2,-2,-12
+mmmu_pro,Biology,DI,to_multi,2,0,0,0,0,0,3
+mmmu_pro,Biology,DI,both_short,1,0,0,0,0,0,1
+mmmu_pro,Biology,DI,both_multi,52,15,18,4,1,3,-47
+mmmu_pro,Biology,DI,to6+,4,2,1,0,1,-1,20
+mmmu_pro,Biology,DI,from6+,9,1,2,1,0,1,-49
+mmmu_pro,Biology,DI,both6+,7,3,3,0,0,0,4
+mmmu_pro,Biology,DI,to_direct,2,2,0,0,2,-2,-6
+mmmu_pro,Biology,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Chemistry,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Chemistry,IB,to0,3,0,0,0,0,0,-4
+mmmu_pro,Chemistry,IB,from0,1,1,1,0,0,0,1
+mmmu_pro,Chemistry,IB,both1+,56,16,15,5,6,-1,54
+mmmu_pro,Chemistry,IB,common_normal,41,16,15,4,5,-1,47
+mmmu_pro,Chemistry,IB,to_short,2,0,0,0,0,0,-4
+mmmu_pro,Chemistry,IB,to_multi,6,2,4,2,0,2,22
+mmmu_pro,Chemistry,IB,both_short,4,1,1,0,0,0,-1
+mmmu_pro,Chemistry,IB,both_multi,48,14,11,3,6,-3,34
+mmmu_pro,Chemistry,IB,to6+,9,3,4,2,1,1,38
+mmmu_pro,Chemistry,IB,from6+,3,2,0,0,2,-2,-12
+mmmu_pro,Chemistry,IB,both6+,4,1,1,0,0,0,5
+mmmu_pro,Chemistry,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Chemistry,IB,to_invalid0,3,0,0,0,0,0,-4
+mmmu_pro,Chemistry,DB,both0,1,1,1,0,0,0,0
+mmmu_pro,Chemistry,DB,to0,4,2,2,0,0,0,-12
+mmmu_pro,Chemistry,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Chemistry,DB,both1+,55,14,13,5,6,-1,35
+mmmu_pro,Chemistry,DB,common_normal,42,17,16,5,6,-1,11
+mmmu_pro,Chemistry,DB,to_short,9,2,2,0,0,0,-27
+mmmu_pro,Chemistry,DB,to_multi,7,2,2,0,0,0,10
+mmmu_pro,Chemistry,DB,both_short,3,1,2,1,0,1,-1
+mmmu_pro,Chemistry,DB,both_multi,41,12,10,4,6,-2,41
+mmmu_pro,Chemistry,DB,to6+,8,3,3,1,1,0,42
+mmmu_pro,Chemistry,DB,from6+,3,0,0,0,0,0,-12
+mmmu_pro,Chemistry,DB,both6+,4,3,2,0,1,-1,2
+mmmu_pro,Chemistry,DB,to_direct,3,2,2,0,0,0,-11
+mmmu_pro,Chemistry,DB,to_invalid0,1,0,0,0,0,0,-1
+mmmu_pro,Chemistry,DI,both0,1,0,0,0,0,0,0
+mmmu_pro,Chemistry,DI,to0,4,4,3,0,1,-1,-14
+mmmu_pro,Chemistry,DI,from0,2,0,0,0,0,0,4
+mmmu_pro,Chemistry,DI,both1+,53,12,13,3,2,1,-18
+mmmu_pro,Chemistry,DI,common_normal,42,15,16,3,2,1,-36
+mmmu_pro,Chemistry,DI,to_short,9,4,3,0,1,-1,-33
+mmmu_pro,Chemistry,DI,to_multi,3,0,0,0,0,0,5
+mmmu_pro,Chemistry,DI,both_short,3,1,1,0,0,0,-1
+mmmu_pro,Chemistry,DI,both_multi,45,11,12,3,2,1,1
+mmmu_pro,Chemistry,DI,to6+,8,1,3,2,0,2,48
+mmmu_pro,Chemistry,DI,from6+,9,3,2,0,1,-1,-41
+mmmu_pro,Chemistry,DI,both6+,4,2,2,0,0,0,-3
+mmmu_pro,Chemistry,DI,to_direct,4,4,3,0,1,-1,-14
+mmmu_pro,Chemistry,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,IB,both1+,59,10,10,4,4,0,28
+mmmu_pro,Clinical_Medicine,IB,common_normal,57,10,10,4,4,0,27
+mmmu_pro,Clinical_Medicine,IB,to_short,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,IB,to_multi,4,1,0,0,1,-1,5
+mmmu_pro,Clinical_Medicine,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,IB,both_multi,55,9,10,4,3,1,23
+mmmu_pro,Clinical_Medicine,IB,to6+,5,3,1,0,2,-2,17
+mmmu_pro,Clinical_Medicine,IB,from6+,1,1,1,0,0,0,-4
+mmmu_pro,Clinical_Medicine,IB,both6+,2,1,0,0,1,-1,0
+mmmu_pro,Clinical_Medicine,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DB,to0,1,0,0,0,0,0,-2
+mmmu_pro,Clinical_Medicine,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DB,both1+,58,10,15,8,3,5,29
+mmmu_pro,Clinical_Medicine,DB,common_normal,57,10,15,8,3,5,29
+mmmu_pro,Clinical_Medicine,DB,to_short,5,0,0,0,0,0,-13
+mmmu_pro,Clinical_Medicine,DB,to_multi,2,0,0,0,0,0,2
+mmmu_pro,Clinical_Medicine,DB,both_short,2,1,0,0,1,-1,0
+mmmu_pro,Clinical_Medicine,DB,both_multi,50,9,15,8,2,6,38
+mmmu_pro,Clinical_Medicine,DB,to6+,9,3,4,1,0,1,41
+mmmu_pro,Clinical_Medicine,DB,from6+,2,1,1,0,0,0,-6
+mmmu_pro,Clinical_Medicine,DB,both6+,1,1,0,0,1,-1,2
+mmmu_pro,Clinical_Medicine,DB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DB,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,Clinical_Medicine,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DI,to0,1,0,0,0,0,0,-3
+mmmu_pro,Clinical_Medicine,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DI,both1+,58,10,15,8,3,5,2
+mmmu_pro,Clinical_Medicine,DI,common_normal,57,10,15,8,3,5,2
+mmmu_pro,Clinical_Medicine,DI,to_short,7,0,0,0,0,0,-19
+mmmu_pro,Clinical_Medicine,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DI,both_short,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DI,both_multi,52,10,15,8,3,5,18
+mmmu_pro,Clinical_Medicine,DI,to6+,6,2,2,1,1,0,29
+mmmu_pro,Clinical_Medicine,DI,from6+,3,1,1,0,0,0,-10
+mmmu_pro,Clinical_Medicine,DI,both6+,4,0,2,2,0,2,5
+mmmu_pro,Clinical_Medicine,DI,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Clinical_Medicine,DI,to_invalid0,1,0,0,0,0,0,-3
+mmmu_pro,Computer_Science,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Computer_Science,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Computer_Science,IB,from0,2,1,1,0,0,0,7
+mmmu_pro,Computer_Science,IB,both1+,58,22,24,6,4,2,91
+mmmu_pro,Computer_Science,IB,common_normal,54,23,24,5,4,1,91
+mmmu_pro,Computer_Science,IB,to_short,1,1,1,0,0,0,-1
+mmmu_pro,Computer_Science,IB,to_multi,6,2,2,0,0,0,24
+mmmu_pro,Computer_Science,IB,both_short,1,1,1,0,0,0,0
+mmmu_pro,Computer_Science,IB,both_multi,52,19,21,6,4,2,75
+mmmu_pro,Computer_Science,IB,to6+,18,6,7,3,2,1,87
+mmmu_pro,Computer_Science,IB,from6+,2,0,1,1,0,1,-4
+mmmu_pro,Computer_Science,IB,both6+,7,2,3,1,0,1,1
+mmmu_pro,Computer_Science,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Computer_Science,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Computer_Science,DB,both0,1,0,0,0,0,0,0
+mmmu_pro,Computer_Science,DB,to0,7,2,2,1,1,0,-21
+mmmu_pro,Computer_Science,DB,from0,1,1,1,0,0,0,4
+mmmu_pro,Computer_Science,DB,both1+,51,20,16,5,9,-4,31
+mmmu_pro,Computer_Science,DB,common_normal,54,23,17,4,10,-6,13
+mmmu_pro,Computer_Science,DB,to_short,7,2,1,1,2,-1,-23
+mmmu_pro,Computer_Science,DB,to_multi,1,1,1,0,0,0,4
+mmmu_pro,Computer_Science,DB,both_short,6,2,2,1,1,0,-4
+mmmu_pro,Computer_Science,DB,both_multi,46,18,15,4,7,-3,37
+mmmu_pro,Computer_Science,DB,to6+,14,4,3,1,2,-1,58
+mmmu_pro,Computer_Science,DB,from6+,7,1,2,1,0,1,-29
+mmmu_pro,Computer_Science,DB,both6+,2,1,0,0,1,-1,0
+mmmu_pro,Computer_Science,DB,to_direct,6,2,2,1,1,0,-20
+mmmu_pro,Computer_Science,DB,to_invalid0,1,0,0,0,0,0,-1
+mmmu_pro,Computer_Science,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Computer_Science,DI,to0,8,2,2,1,1,0,-31
+mmmu_pro,Computer_Science,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Computer_Science,DI,both1+,52,23,17,1,7,-6,-53
+mmmu_pro,Computer_Science,DI,common_normal,55,25,18,1,8,-7,-82
+mmmu_pro,Computer_Science,DI,to_short,12,2,2,2,2,0,-44
+mmmu_pro,Computer_Science,DI,to_multi,1,1,0,0,1,-1,1
+mmmu_pro,Computer_Science,DI,both_short,1,1,1,0,0,0,-1
+mmmu_pro,Computer_Science,DI,both_multi,46,21,16,0,5,-5,-40
+mmmu_pro,Computer_Science,DI,to6+,5,2,1,0,1,-1,17
+mmmu_pro,Computer_Science,DI,from6+,14,7,7,1,1,0,-69
+mmmu_pro,Computer_Science,DI,both6+,11,3,2,0,1,-1,-1
+mmmu_pro,Computer_Science,DI,to_direct,7,2,2,1,1,0,-27
+mmmu_pro,Computer_Science,DI,to_invalid0,1,0,0,0,0,0,-4
+mmmu_pro,Design,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Design,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Design,IB,from0,2,2,2,0,0,0,3
+mmmu_pro,Design,IB,both1+,58,34,29,3,8,-5,26
+mmmu_pro,Design,IB,common_normal,60,36,31,3,8,-5,29
+mmmu_pro,Design,IB,to_short,2,1,1,0,0,0,-3
+mmmu_pro,Design,IB,to_multi,2,2,2,0,0,0,4
+mmmu_pro,Design,IB,both_short,4,2,2,0,0,0,1
+mmmu_pro,Design,IB,both_multi,52,31,26,3,8,-5,27
+mmmu_pro,Design,IB,to6+,6,3,4,1,0,1,17
+mmmu_pro,Design,IB,from6+,1,1,1,0,0,0,-5
+mmmu_pro,Design,IB,both6+,4,4,3,0,1,-1,0
+mmmu_pro,Design,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Design,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Design,DB,both0,2,2,2,0,0,0,0
+mmmu_pro,Design,DB,to0,2,1,1,1,1,0,-4
+mmmu_pro,Design,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Design,DB,both1+,56,33,30,5,8,-3,27
+mmmu_pro,Design,DB,common_normal,60,36,33,6,9,-3,23
+mmmu_pro,Design,DB,to_short,5,3,1,1,3,-2,-10
+mmmu_pro,Design,DB,to_multi,1,1,1,0,0,0,1
+mmmu_pro,Design,DB,both_short,5,3,4,1,0,1,0
+mmmu_pro,Design,DB,both_multi,49,29,27,4,6,-2,32
+mmmu_pro,Design,DB,to6+,4,1,1,0,0,0,22
+mmmu_pro,Design,DB,from6+,1,1,1,0,0,0,-3
+mmmu_pro,Design,DB,both6+,4,4,2,0,2,-2,5
+mmmu_pro,Design,DB,to_direct,2,1,1,1,1,0,-4
+mmmu_pro,Design,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Design,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Design,DI,to0,4,2,3,1,0,1,-8
+mmmu_pro,Design,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Design,DI,both1+,56,29,30,7,6,1,2
+mmmu_pro,Design,DI,common_normal,60,31,33,8,6,2,-6
+mmmu_pro,Design,DI,to_short,6,1,2,1,0,1,-14
+mmmu_pro,Design,DI,to_multi,2,1,1,0,0,0,2
+mmmu_pro,Design,DI,both_short,4,2,3,1,0,1,-1
+mmmu_pro,Design,DI,both_multi,48,27,27,6,6,0,7
+mmmu_pro,Design,DI,to6+,3,1,1,1,1,0,14
+mmmu_pro,Design,DI,from6+,5,4,3,1,2,-1,-12
+mmmu_pro,Design,DI,both6+,5,3,2,0,1,-1,11
+mmmu_pro,Design,DI,to_direct,4,2,3,1,0,1,-8
+mmmu_pro,Design,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,from0,1,0,0,0,0,0,3
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,both1+,59,12,6,2,8,-6,23
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,common_normal,56,12,6,2,8,-6,25
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,to_short,1,0,0,0,0,0,-2
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,to_multi,2,1,0,0,1,-1,8
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,both_multi,57,11,6,2,7,-5,20
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,to6+,4,2,0,0,2,-2,15
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,from6+,1,1,0,0,1,-1,-5
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,both6+,1,0,0,0,0,0,1
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,to0,1,0,0,0,0,0,-2
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,from0,1,0,0,0,0,0,2
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,both1+,58,12,13,7,6,1,50
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,common_normal,56,12,13,7,6,1,50
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,to_short,1,0,0,0,0,0,-2
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,to_multi,2,1,0,0,1,-1,5
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,both_multi,57,11,13,7,5,2,47
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,to6+,9,1,2,2,1,1,36
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,from6+,2,1,1,1,1,0,-10
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,both6+,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DB,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,to0,1,0,0,0,0,0,-2
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,both1+,59,6,13,9,2,7,26
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,common_normal,57,6,13,9,2,7,25
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,to_short,1,0,0,0,0,0,-2
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,to_multi,1,0,0,0,0,0,9
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,both_short,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,both_multi,58,6,13,9,2,7,17
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,to6+,9,1,2,1,0,1,36
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,from6+,5,0,1,1,0,1,-18
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,both6+,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Diagnostics_and_Laboratory_Medicine,DI,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,Economics,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Economics,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Economics,IB,from0,6,6,6,0,0,0,12
+mmmu_pro,Economics,IB,both1+,53,32,26,2,8,-6,60
+mmmu_pro,Economics,IB,common_normal,56,38,32,2,8,-6,73
+mmmu_pro,Economics,IB,to_short,4,3,4,1,0,1,-5
+mmmu_pro,Economics,IB,to_multi,8,7,7,0,0,0,18
+mmmu_pro,Economics,IB,both_short,4,3,3,0,0,0,2
+mmmu_pro,Economics,IB,both_multi,43,25,18,1,8,-7,57
+mmmu_pro,Economics,IB,to6+,8,6,2,0,4,-4,47
+mmmu_pro,Economics,IB,from6+,4,3,2,0,1,-1,-11
+mmmu_pro,Economics,IB,both6+,4,4,2,0,2,-2,1
+mmmu_pro,Economics,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Economics,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Economics,DB,both0,6,6,6,0,0,0,0
+mmmu_pro,Economics,DB,to0,12,10,8,0,2,-2,-31
+mmmu_pro,Economics,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Economics,DB,both1+,41,22,19,4,7,-3,23
+mmmu_pro,Economics,DB,common_normal,56,38,32,3,9,-6,-5
+mmmu_pro,Economics,DB,to_short,12,10,8,0,2,-2,-33
+mmmu_pro,Economics,DB,to_multi,4,3,3,0,0,0,4
+mmmu_pro,Economics,DB,both_short,8,7,7,0,0,0,-2
+mmmu_pro,Economics,DB,both_multi,35,18,15,4,7,-3,23
+mmmu_pro,Economics,DB,to6+,7,4,2,0,2,-2,45
+mmmu_pro,Economics,DB,from6+,5,4,3,0,1,-1,-24
+mmmu_pro,Economics,DB,both6+,3,3,2,0,1,-1,2
+mmmu_pro,Economics,DB,to_direct,12,10,8,0,2,-2,-31
+mmmu_pro,Economics,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Economics,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Economics,DI,to0,18,16,14,0,2,-2,-54
+mmmu_pro,Economics,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Economics,DI,both1+,41,16,19,7,4,3,-26
+mmmu_pro,Economics,DI,common_normal,57,32,32,6,6,0,-79
+mmmu_pro,Economics,DI,to_short,15,13,11,0,2,-2,-55
+mmmu_pro,Economics,DI,to_multi,3,3,2,0,1,-1,11
+mmmu_pro,Economics,DI,both_short,5,4,4,0,0,0,-5
+mmmu_pro,Economics,DI,both_multi,36,12,16,7,3,4,-31
+mmmu_pro,Economics,DI,to6+,6,3,3,1,1,0,37
+mmmu_pro,Economics,DI,from6+,8,3,5,3,1,2,-49
+mmmu_pro,Economics,DI,both6+,4,1,1,0,0,0,-3
+mmmu_pro,Economics,DI,to_direct,18,16,14,0,2,-2,-54
+mmmu_pro,Economics,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,IB,both1+,60,33,31,8,10,-2,74
+mmmu_pro,Electronics,IB,common_normal,57,32,30,7,9,-2,72
+mmmu_pro,Electronics,IB,to_short,0,0,0,0,0,0,0
+mmmu_pro,Electronics,IB,to_multi,1,1,1,0,0,0,1
+mmmu_pro,Electronics,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Electronics,IB,both_multi,59,32,30,8,10,-2,73
+mmmu_pro,Electronics,IB,to6+,14,7,6,1,2,-1,58
+mmmu_pro,Electronics,IB,from6+,1,0,1,1,0,1,-2
+mmmu_pro,Electronics,IB,both6+,4,1,2,1,0,1,4
+mmmu_pro,Electronics,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Electronics,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DB,to0,2,2,2,0,0,0,-9
+mmmu_pro,Electronics,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DB,both1+,58,31,32,8,7,1,38
+mmmu_pro,Electronics,DB,common_normal,55,30,33,7,4,3,32
+mmmu_pro,Electronics,DB,to_short,7,6,6,0,0,0,-22
+mmmu_pro,Electronics,DB,to_multi,1,1,1,0,0,0,1
+mmmu_pro,Electronics,DB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DB,both_multi,52,26,27,8,7,1,50
+mmmu_pro,Electronics,DB,to6+,11,5,5,1,1,0,46
+mmmu_pro,Electronics,DB,from6+,1,0,0,0,0,0,-4
+mmmu_pro,Electronics,DB,both6+,4,1,3,2,0,2,12
+mmmu_pro,Electronics,DB,to_direct,2,2,2,0,0,0,-9
+mmmu_pro,Electronics,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DI,to0,2,1,2,1,0,1,-8
+mmmu_pro,Electronics,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DI,both1+,58,30,32,8,6,2,-37
+mmmu_pro,Electronics,DI,common_normal,57,30,34,9,5,4,-40
+mmmu_pro,Electronics,DI,to_short,7,3,6,3,0,3,-29
+mmmu_pro,Electronics,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DI,both_short,0,0,0,0,0,0,0
+mmmu_pro,Electronics,DI,both_multi,53,28,28,6,6,0,-16
+mmmu_pro,Electronics,DI,to6+,7,3,4,2,1,1,28
+mmmu_pro,Electronics,DI,from6+,10,4,5,1,0,1,-43
+mmmu_pro,Electronics,DI,both6+,8,4,4,1,1,0,2
+mmmu_pro,Electronics,DI,to_direct,2,1,2,1,0,1,-8
+mmmu_pro,Electronics,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,IB,both1+,58,13,20,12,5,7,77
+mmmu_pro,Energy_and_Power,IB,common_normal,54,13,19,11,5,6,67
+mmmu_pro,Energy_and_Power,IB,to_short,3,1,2,1,0,1,-6
+mmmu_pro,Energy_and_Power,IB,to_multi,2,0,1,1,0,1,7
+mmmu_pro,Energy_and_Power,IB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,IB,both_multi,52,12,17,10,5,5,76
+mmmu_pro,Energy_and_Power,IB,to6+,16,3,5,4,2,2,69
+mmmu_pro,Energy_and_Power,IB,from6+,3,1,0,0,1,-1,-8
+mmmu_pro,Energy_and_Power,IB,both6+,9,2,4,2,0,2,13
+mmmu_pro,Energy_and_Power,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,DB,to0,1,0,0,0,0,0,-1
+mmmu_pro,Energy_and_Power,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,DB,both1+,57,13,16,7,4,3,43
+mmmu_pro,Energy_and_Power,DB,common_normal,53,11,16,7,2,5,40
+mmmu_pro,Energy_and_Power,DB,to_short,3,0,0,0,0,0,-7
+mmmu_pro,Energy_and_Power,DB,to_multi,1,0,0,0,0,0,3
+mmmu_pro,Energy_and_Power,DB,both_short,2,0,0,0,0,0,-1
+mmmu_pro,Energy_and_Power,DB,both_multi,52,13,16,7,4,3,47
+mmmu_pro,Energy_and_Power,DB,to6+,14,2,3,2,1,1,76
+mmmu_pro,Energy_and_Power,DB,from6+,7,3,3,1,1,0,-27
+mmmu_pro,Energy_and_Power,DB,both6+,5,0,1,1,0,1,11
+mmmu_pro,Energy_and_Power,DB,to_direct,1,0,0,0,0,0,-1
+mmmu_pro,Energy_and_Power,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,DI,to0,1,1,0,0,1,-1,-5
+mmmu_pro,Energy_and_Power,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Energy_and_Power,DI,both1+,57,19,16,4,7,-3,-30
+mmmu_pro,Energy_and_Power,DI,common_normal,55,19,16,4,7,-3,-25
+mmmu_pro,Energy_and_Power,DI,to_short,3,1,0,0,1,-1,-12
+mmmu_pro,Energy_and_Power,DI,to_multi,2,1,1,0,0,0,7
+mmmu_pro,Energy_and_Power,DI,both_short,2,1,0,0,1,-1,0
+mmmu_pro,Energy_and_Power,DI,both_multi,51,17,15,4,6,-2,-30
+mmmu_pro,Energy_and_Power,DI,to6+,7,1,1,1,1,0,32
+mmmu_pro,Energy_and_Power,DI,from6+,13,6,5,1,2,-1,-64
+mmmu_pro,Energy_and_Power,DI,both6+,12,3,3,1,1,0,19
+mmmu_pro,Energy_and_Power,DI,to_direct,1,1,0,0,1,-1,-5
+mmmu_pro,Energy_and_Power,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Finance,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Finance,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Finance,IB,from0,2,2,2,0,0,0,5
+mmmu_pro,Finance,IB,both1+,58,28,31,6,3,3,69
+mmmu_pro,Finance,IB,common_normal,55,30,32,5,3,2,67
+mmmu_pro,Finance,IB,to_short,2,2,2,0,0,0,-2
+mmmu_pro,Finance,IB,to_multi,10,5,5,1,1,0,30
+mmmu_pro,Finance,IB,both_short,5,1,3,2,0,2,0
+mmmu_pro,Finance,IB,both_multi,43,22,23,3,2,1,46
+mmmu_pro,Finance,IB,to6+,9,3,4,1,0,1,42
+mmmu_pro,Finance,IB,from6+,1,0,0,0,0,0,-6
+mmmu_pro,Finance,IB,both6+,6,3,2,0,1,-1,6
+mmmu_pro,Finance,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Finance,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Finance,DB,both0,2,2,2,0,0,0,0
+mmmu_pro,Finance,DB,to0,9,7,7,2,2,0,-19
+mmmu_pro,Finance,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Finance,DB,both1+,49,21,22,6,5,1,36
+mmmu_pro,Finance,DB,common_normal,54,30,30,7,7,0,16
+mmmu_pro,Finance,DB,to_short,11,8,8,2,2,0,-22
+mmmu_pro,Finance,DB,to_multi,8,2,4,2,0,2,22
+mmmu_pro,Finance,DB,both_short,7,4,4,1,1,0,-1
+mmmu_pro,Finance,DB,both_multi,34,16,15,3,4,-1,18
+mmmu_pro,Finance,DB,to6+,7,0,1,1,0,1,38
+mmmu_pro,Finance,DB,from6+,1,0,0,0,0,0,-2
+mmmu_pro,Finance,DB,both6+,6,3,3,2,2,0,6
+mmmu_pro,Finance,DB,to_direct,9,7,7,2,2,0,-19
+mmmu_pro,Finance,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Finance,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Finance,DI,to0,11,9,9,1,1,0,-31
+mmmu_pro,Finance,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Finance,DI,both1+,49,24,22,3,5,-2,-26
+mmmu_pro,Finance,DI,common_normal,57,33,31,4,6,-2,-50
+mmmu_pro,Finance,DI,to_short,13,9,8,1,2,-1,-35
+mmmu_pro,Finance,DI,to_multi,2,1,1,1,1,0,2
+mmmu_pro,Finance,DI,both_short,5,4,4,0,0,0,-1
+mmmu_pro,Finance,DI,both_multi,40,19,18,2,3,-1,-23
+mmmu_pro,Finance,DI,to6+,5,1,1,1,1,0,28
+mmmu_pro,Finance,DI,from6+,7,3,3,0,0,0,-35
+mmmu_pro,Finance,DI,both6+,8,3,3,1,1,0,5
+mmmu_pro,Finance,DI,to_direct,11,9,9,1,1,0,-31
+mmmu_pro,Finance,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Geography,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Geography,IB,to0,1,0,0,0,0,0,-1
+mmmu_pro,Geography,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Geography,IB,both1+,51,18,16,5,7,-2,30
+mmmu_pro,Geography,IB,common_normal,45,18,16,5,7,-2,37
+mmmu_pro,Geography,IB,to_short,2,1,1,0,0,0,-3
+mmmu_pro,Geography,IB,to_multi,2,0,0,0,0,0,2
+mmmu_pro,Geography,IB,both_short,1,0,0,0,0,0,-1
+mmmu_pro,Geography,IB,both_multi,47,17,15,5,7,-2,31
+mmmu_pro,Geography,IB,to6+,6,3,3,2,2,0,21
+mmmu_pro,Geography,IB,from6+,2,0,0,0,0,0,-11
+mmmu_pro,Geography,IB,both6+,5,2,2,2,2,0,6
+mmmu_pro,Geography,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Geography,IB,to_invalid0,1,0,0,0,0,0,-1
+mmmu_pro,Geography,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Geography,DB,to0,3,0,1,1,0,1,-7
+mmmu_pro,Geography,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Geography,DB,both1+,49,18,14,3,7,-4,17
+mmmu_pro,Geography,DB,common_normal,44,17,14,3,6,-3,19
+mmmu_pro,Geography,DB,to_short,10,5,5,2,2,0,-19
+mmmu_pro,Geography,DB,to_multi,2,0,1,1,0,1,2
+mmmu_pro,Geography,DB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Geography,DB,both_multi,39,13,9,1,5,-4,27
+mmmu_pro,Geography,DB,to6+,6,4,2,0,2,-2,31
+mmmu_pro,Geography,DB,from6+,3,1,0,0,1,-1,-12
+mmmu_pro,Geography,DB,both6+,4,1,0,0,1,-1,4
+mmmu_pro,Geography,DB,to_direct,2,0,1,1,0,1,-5
+mmmu_pro,Geography,DB,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,Geography,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Geography,DI,to0,3,0,1,1,0,1,-10
+mmmu_pro,Geography,DI,from0,1,0,1,1,0,1,2
+mmmu_pro,Geography,DI,both1+,48,16,13,2,5,-3,-11
+mmmu_pro,Geography,DI,common_normal,44,15,14,3,4,-1,-15
+mmmu_pro,Geography,DI,to_short,10,4,4,1,1,0,-25
+mmmu_pro,Geography,DI,to_multi,2,0,1,1,0,1,4
+mmmu_pro,Geography,DI,both_short,1,1,1,0,0,0,0
+mmmu_pro,Geography,DI,both_multi,39,11,9,2,4,-2,2
+mmmu_pro,Geography,DI,to6+,3,0,1,1,0,1,15
+mmmu_pro,Geography,DI,from6+,4,2,2,0,0,0,-10
+mmmu_pro,Geography,DI,both6+,7,3,1,1,3,-2,-2
+mmmu_pro,Geography,DI,to_direct,2,0,1,1,0,1,-8
+mmmu_pro,Geography,DI,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,History,IB,both0,2,0,0,0,0,0,0
+mmmu_pro,History,IB,to0,1,0,0,0,0,0,-1
+mmmu_pro,History,IB,from0,2,1,1,0,0,0,4
+mmmu_pro,History,IB,both1+,51,16,18,4,2,2,73
+mmmu_pro,History,IB,common_normal,47,17,19,4,2,2,71
+mmmu_pro,History,IB,to_short,1,0,0,0,0,0,-4
+mmmu_pro,History,IB,to_multi,5,1,2,1,0,1,8
+mmmu_pro,History,IB,both_short,4,0,0,0,0,0,-1
+mmmu_pro,History,IB,both_multi,46,16,17,3,2,1,73
+mmmu_pro,History,IB,to6+,9,3,4,1,0,1,51
+mmmu_pro,History,IB,from6+,0,0,0,0,0,0,0
+mmmu_pro,History,IB,both6+,2,1,1,0,0,0,-1
+mmmu_pro,History,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,History,IB,to_invalid0,1,0,0,0,0,0,-1
+mmmu_pro,History,DB,both0,3,1,2,1,0,1,0
+mmmu_pro,History,DB,to0,2,1,1,0,0,0,-4
+mmmu_pro,History,DB,from0,1,0,0,0,0,0,1
+mmmu_pro,History,DB,both1+,50,15,16,3,2,1,17
+mmmu_pro,History,DB,common_normal,47,17,18,3,2,1,3
+mmmu_pro,History,DB,to_short,8,3,2,0,1,-1,-13
+mmmu_pro,History,DB,to_multi,3,0,0,0,0,0,8
+mmmu_pro,History,DB,both_short,6,1,2,1,0,1,1
+mmmu_pro,History,DB,both_multi,39,13,15,3,1,2,18
+mmmu_pro,History,DB,to6+,3,0,2,2,0,2,17
+mmmu_pro,History,DB,from6+,1,0,0,0,0,0,-1
+mmmu_pro,History,DB,both6+,1,1,1,0,0,0,-1
+mmmu_pro,History,DB,to_direct,2,1,1,0,0,0,-4
+mmmu_pro,History,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,History,DI,both0,1,0,0,0,0,0,0
+mmmu_pro,History,DI,to0,4,3,3,1,1,0,-15
+mmmu_pro,History,DI,from0,2,0,0,0,0,0,4
+mmmu_pro,History,DI,both1+,49,16,16,4,4,0,-51
+mmmu_pro,History,DI,common_normal,47,19,18,4,5,-1,-68
+mmmu_pro,History,DI,to_short,11,6,4,1,3,-2,-26
+mmmu_pro,History,DI,to_multi,2,0,0,0,0,0,8
+mmmu_pro,History,DI,both_short,3,0,0,0,0,0,1
+mmmu_pro,History,DI,both_multi,40,13,15,4,2,2,-45
+mmmu_pro,History,DI,to6+,3,0,2,2,0,2,15
+mmmu_pro,History,DI,from6+,10,4,3,0,1,-1,-52
+mmmu_pro,History,DI,both6+,1,1,1,0,0,0,1
+mmmu_pro,History,DI,to_direct,4,3,3,1,1,0,-15
+mmmu_pro,History,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Literature,IB,both0,1,1,1,0,0,0,0
+mmmu_pro,Literature,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Literature,IB,from0,3,3,3,0,0,0,11
+mmmu_pro,Literature,IB,both1+,48,29,29,3,3,0,21
+mmmu_pro,Literature,IB,common_normal,51,33,33,3,3,0,31
+mmmu_pro,Literature,IB,to_short,4,3,2,0,1,-1,-14
+mmmu_pro,Literature,IB,to_multi,4,3,3,0,0,0,14
+mmmu_pro,Literature,IB,both_short,4,4,4,0,0,0,2
+mmmu_pro,Literature,IB,both_multi,40,23,24,3,2,1,30
+mmmu_pro,Literature,IB,to6+,6,5,4,0,1,-1,32
+mmmu_pro,Literature,IB,from6+,1,0,0,0,0,0,-6
+mmmu_pro,Literature,IB,both6+,1,1,1,0,0,0,-3
+mmmu_pro,Literature,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Literature,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Literature,DB,both0,4,4,4,0,0,0,0
+mmmu_pro,Literature,DB,to0,4,2,2,0,0,0,-10
+mmmu_pro,Literature,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Literature,DB,both1+,44,27,27,2,2,0,23
+mmmu_pro,Literature,DB,common_normal,51,33,33,2,2,0,13
+mmmu_pro,Literature,DB,to_short,10,7,8,1,0,1,-21
+mmmu_pro,Literature,DB,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Literature,DB,both_short,8,7,7,0,0,0,-1
+mmmu_pro,Literature,DB,both_multi,34,19,18,1,2,-1,35
+mmmu_pro,Literature,DB,to6+,7,4,3,0,1,-1,43
+mmmu_pro,Literature,DB,from6+,2,1,1,0,0,0,-10
+mmmu_pro,Literature,DB,both6+,0,0,0,0,0,0,0
+mmmu_pro,Literature,DB,to_direct,4,2,2,0,0,0,-10
+mmmu_pro,Literature,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Literature,DI,both0,1,1,1,0,0,0,0
+mmmu_pro,Literature,DI,to0,7,6,5,0,1,-1,-20
+mmmu_pro,Literature,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Literature,DI,both1+,44,26,27,3,2,1,1
+mmmu_pro,Literature,DI,common_normal,51,33,33,3,3,0,-18
+mmmu_pro,Literature,DI,to_short,12,9,9,1,1,0,-34
+mmmu_pro,Literature,DI,to_multi,2,1,1,0,0,0,5
+mmmu_pro,Literature,DI,both_short,6,5,6,1,0,1,-3
+mmmu_pro,Literature,DI,both_multi,32,18,17,1,2,-1,13
+mmmu_pro,Literature,DI,to6+,6,2,2,0,0,0,30
+mmmu_pro,Literature,DI,from6+,6,4,5,1,0,1,-27
+mmmu_pro,Literature,DI,both6+,1,1,1,0,0,0,0
+mmmu_pro,Literature,DI,to_direct,7,6,5,0,1,-1,-20
+mmmu_pro,Literature,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Manage,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Manage,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Manage,IB,from0,2,0,1,1,0,1,9
+mmmu_pro,Manage,IB,both1+,48,18,20,7,5,2,90
+mmmu_pro,Manage,IB,common_normal,49,18,21,8,5,3,95
+mmmu_pro,Manage,IB,to_short,1,0,0,0,0,0,-1
+mmmu_pro,Manage,IB,to_multi,4,2,2,1,1,0,13
+mmmu_pro,Manage,IB,both_short,2,0,0,0,0,0,0
+mmmu_pro,Manage,IB,both_multi,43,16,19,7,4,3,87
+mmmu_pro,Manage,IB,to6+,15,6,9,3,0,3,73
+mmmu_pro,Manage,IB,from6+,1,0,0,0,0,0,-4
+mmmu_pro,Manage,IB,both6+,6,0,2,2,0,2,10
+mmmu_pro,Manage,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Manage,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Manage,DB,both0,1,0,1,1,0,1,0
+mmmu_pro,Manage,DB,to0,2,1,1,0,0,0,-5
+mmmu_pro,Manage,DB,from0,1,0,0,0,0,0,2
+mmmu_pro,Manage,DB,both1+,46,17,14,4,7,-3,-6
+mmmu_pro,Manage,DB,common_normal,49,18,16,5,7,-2,-11
+mmmu_pro,Manage,DB,to_short,9,4,4,0,0,0,-18
+mmmu_pro,Manage,DB,to_multi,5,2,0,0,2,-2,11
+mmmu_pro,Manage,DB,both_short,1,0,1,1,0,1,0
+mmmu_pro,Manage,DB,both_multi,35,12,11,4,5,-1,-2
+mmmu_pro,Manage,DB,to6+,6,2,2,1,1,0,24
+mmmu_pro,Manage,DB,from6+,5,0,0,0,0,0,-29
+mmmu_pro,Manage,DB,both6+,2,0,0,0,0,0,5
+mmmu_pro,Manage,DB,to_direct,2,1,1,0,0,0,-5
+mmmu_pro,Manage,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Manage,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Manage,DI,to0,3,3,2,0,1,-1,-9
+mmmu_pro,Manage,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Manage,DI,both1+,47,18,14,4,8,-4,-99
+mmmu_pro,Manage,DI,common_normal,49,21,16,4,9,-5,-106
+mmmu_pro,Manage,DI,to_short,9,6,5,0,1,-1,-38
+mmmu_pro,Manage,DI,to_multi,2,0,0,0,0,0,4
+mmmu_pro,Manage,DI,both_short,1,0,0,0,0,0,0
+mmmu_pro,Manage,DI,both_multi,38,15,11,4,8,-4,-74
+mmmu_pro,Manage,DI,to6+,1,0,1,1,0,1,5
+mmmu_pro,Manage,DI,from6+,14,9,6,0,3,-3,-92
+mmmu_pro,Manage,DI,both6+,7,2,1,1,2,-1,0
+mmmu_pro,Manage,DI,to_direct,3,3,2,0,1,-1,-9
+mmmu_pro,Manage,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Marketing,IB,both0,1,0,0,0,0,0,0
+mmmu_pro,Marketing,IB,to0,1,0,0,0,0,0,-2
+mmmu_pro,Marketing,IB,from0,4,2,2,0,0,0,16
+mmmu_pro,Marketing,IB,both1+,53,25,16,1,10,-9,63
+mmmu_pro,Marketing,IB,common_normal,52,26,18,1,9,-8,86
+mmmu_pro,Marketing,IB,to_short,3,0,0,0,0,0,-4
+mmmu_pro,Marketing,IB,to_multi,10,4,3,1,2,-1,29
+mmmu_pro,Marketing,IB,both_short,8,6,5,0,1,-1,1
+mmmu_pro,Marketing,IB,both_multi,38,17,10,0,7,-7,51
+mmmu_pro,Marketing,IB,to6+,8,3,1,0,2,-2,44
+mmmu_pro,Marketing,IB,from6+,2,1,0,0,1,-1,-16
+mmmu_pro,Marketing,IB,both6+,1,0,0,0,0,0,3
+mmmu_pro,Marketing,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Marketing,IB,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,Marketing,DB,both0,5,2,3,1,0,1,0
+mmmu_pro,Marketing,DB,to0,10,7,7,1,1,0,-19
+mmmu_pro,Marketing,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Marketing,DB,both1+,44,18,14,4,8,-4,-13
+mmmu_pro,Marketing,DB,common_normal,51,25,23,5,7,-2,-6
+mmmu_pro,Marketing,DB,to_short,15,7,4,0,3,-3,-47
+mmmu_pro,Marketing,DB,to_multi,2,1,1,0,0,0,4
+mmmu_pro,Marketing,DB,both_short,16,9,10,3,2,1,-3
+mmmu_pro,Marketing,DB,both_multi,26,10,9,3,4,-1,14
+mmmu_pro,Marketing,DB,to6+,3,1,2,1,0,1,15
+mmmu_pro,Marketing,DB,from6+,3,1,0,0,1,-1,-23
+mmmu_pro,Marketing,DB,both6+,0,0,0,0,0,0,0
+mmmu_pro,Marketing,DB,to_direct,10,7,7,1,1,0,-19
+mmmu_pro,Marketing,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Marketing,DI,both0,1,0,0,0,0,0,0
+mmmu_pro,Marketing,DI,to0,14,7,10,3,0,3,-49
+mmmu_pro,Marketing,DI,from0,1,0,0,0,0,0,1
+mmmu_pro,Marketing,DI,both1+,43,11,14,4,1,3,-61
+mmmu_pro,Marketing,DI,common_normal,50,18,23,6,1,5,-100
+mmmu_pro,Marketing,DI,to_short,22,7,10,3,0,3,-82
+mmmu_pro,Marketing,DI,to_multi,2,1,1,0,0,0,2
+mmmu_pro,Marketing,DI,both_short,9,4,4,0,0,0,-1
+mmmu_pro,Marketing,DI,both_multi,26,6,9,4,1,3,-28
+mmmu_pro,Marketing,DI,to6+,2,0,2,2,0,2,6
+mmmu_pro,Marketing,DI,from6+,8,1,1,0,0,0,-61
+mmmu_pro,Marketing,DI,both6+,1,0,0,0,0,0,2
+mmmu_pro,Marketing,DI,to_direct,14,7,10,3,0,3,-49
+mmmu_pro,Marketing,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Materials,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Materials,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Materials,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Materials,IB,both1+,60,13,10,6,9,-3,94
+mmmu_pro,Materials,IB,common_normal,53,13,9,5,9,-4,93
+mmmu_pro,Materials,IB,to_short,2,0,1,1,0,1,-3
+mmmu_pro,Materials,IB,to_multi,2,1,0,0,1,-1,4
+mmmu_pro,Materials,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Materials,IB,both_multi,56,12,9,5,8,-3,93
+mmmu_pro,Materials,IB,to6+,16,4,4,2,2,0,66
+mmmu_pro,Materials,IB,from6+,0,0,0,0,0,0,0
+mmmu_pro,Materials,IB,both6+,3,1,0,0,1,-1,6
+mmmu_pro,Materials,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Materials,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Materials,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Materials,DB,to0,3,0,0,0,0,0,-9
+mmmu_pro,Materials,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Materials,DB,both1+,57,13,13,7,7,0,76
+mmmu_pro,Materials,DB,common_normal,53,13,12,6,7,-1,63
+mmmu_pro,Materials,DB,to_short,8,2,1,0,1,-1,-17
+mmmu_pro,Materials,DB,to_multi,2,1,1,0,0,0,8
+mmmu_pro,Materials,DB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Materials,DB,both_multi,50,10,11,7,6,1,76
+mmmu_pro,Materials,DB,to6+,19,5,5,2,2,0,86
+mmmu_pro,Materials,DB,from6+,1,0,0,0,0,0,-3
+mmmu_pro,Materials,DB,both6+,2,1,0,0,1,-1,1
+mmmu_pro,Materials,DB,to_direct,2,0,0,0,0,0,-6
+mmmu_pro,Materials,DB,to_invalid0,1,0,0,0,0,0,-3
+mmmu_pro,Materials,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Materials,DI,to0,3,0,0,0,0,0,-7
+mmmu_pro,Materials,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Materials,DI,both1+,57,10,13,7,4,3,-20
+mmmu_pro,Materials,DI,common_normal,54,10,12,6,4,2,-30
+mmmu_pro,Materials,DI,to_short,7,1,1,0,0,0,-18
+mmmu_pro,Materials,DI,to_multi,1,1,1,0,0,0,1
+mmmu_pro,Materials,DI,both_short,1,0,0,0,0,0,0
+mmmu_pro,Materials,DI,both_multi,51,8,11,7,4,3,-10
+mmmu_pro,Materials,DI,to6+,10,1,3,2,0,2,43
+mmmu_pro,Materials,DI,from6+,8,0,1,1,0,1,-34
+mmmu_pro,Materials,DI,both6+,11,4,2,0,2,-2,-8
+mmmu_pro,Materials,DI,to_direct,2,0,0,0,0,0,-5
+mmmu_pro,Materials,DI,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,Math,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Math,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Math,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Math,IB,both1+,60,21,21,10,10,0,86
+mmmu_pro,Math,IB,common_normal,57,21,21,10,10,0,84
+mmmu_pro,Math,IB,to_short,1,0,0,0,0,0,-1
+mmmu_pro,Math,IB,to_multi,4,2,3,1,0,1,11
+mmmu_pro,Math,IB,both_short,0,0,0,0,0,0,0
+mmmu_pro,Math,IB,both_multi,55,19,18,9,10,-1,76
+mmmu_pro,Math,IB,to6+,19,8,7,3,4,-1,69
+mmmu_pro,Math,IB,from6+,4,0,1,1,0,1,-12
+mmmu_pro,Math,IB,both6+,9,0,3,3,0,3,9
+mmmu_pro,Math,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Math,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Math,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Math,DB,to0,2,2,2,0,0,0,-5
+mmmu_pro,Math,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Math,DB,both1+,58,19,18,8,9,-1,25
+mmmu_pro,Math,DB,common_normal,57,21,20,8,9,-1,24
+mmmu_pro,Math,DB,to_short,5,2,3,1,0,1,-9
+mmmu_pro,Math,DB,to_multi,2,1,1,0,0,0,4
+mmmu_pro,Math,DB,both_short,2,1,1,0,0,0,0
+mmmu_pro,Math,DB,both_multi,51,17,15,7,9,-2,25
+mmmu_pro,Math,DB,to6+,11,4,3,1,2,-1,46
+mmmu_pro,Math,DB,from6+,8,0,2,2,0,2,-25
+mmmu_pro,Math,DB,both6+,5,0,2,2,0,2,-2
+mmmu_pro,Math,DB,to_direct,2,2,2,0,0,0,-5
+mmmu_pro,Math,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Math,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Math,DI,to0,2,1,2,1,0,1,-6
+mmmu_pro,Math,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Math,DI,both1+,58,20,18,6,8,-2,-60
+mmmu_pro,Math,DI,common_normal,58,21,20,7,8,-1,-61
+mmmu_pro,Math,DI,to_short,6,3,3,1,1,0,-15
+mmmu_pro,Math,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Math,DI,both_short,1,0,1,1,0,1,0
+mmmu_pro,Math,DI,both_multi,53,18,16,5,7,-2,-51
+mmmu_pro,Math,DI,to6+,6,2,2,0,0,0,23
+mmmu_pro,Math,DI,from6+,18,6,5,2,3,-1,-71
+mmmu_pro,Math,DI,both6+,10,4,3,1,2,-1,2
+mmmu_pro,Math,DI,to_direct,2,1,2,1,0,1,-6
+mmmu_pro,Math,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,both0,1,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,both1+,58,15,17,10,8,2,87
+mmmu_pro,Mechanical_Engineering,IB,common_normal,54,15,16,9,8,1,86
+mmmu_pro,Mechanical_Engineering,IB,to_short,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,both_multi,58,15,17,10,8,2,87
+mmmu_pro,Mechanical_Engineering,IB,to6+,17,4,5,4,3,1,65
+mmmu_pro,Mechanical_Engineering,IB,from6+,7,1,3,3,1,2,-18
+mmmu_pro,Mechanical_Engineering,IB,both6+,9,3,2,0,1,-1,22
+mmmu_pro,Mechanical_Engineering,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DB,both0,1,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DB,to0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DB,both1+,58,15,22,11,4,7,-3
+mmmu_pro,Mechanical_Engineering,DB,common_normal,55,15,19,8,4,4,3
+mmmu_pro,Mechanical_Engineering,DB,to_short,4,0,1,1,0,1,-14
+mmmu_pro,Mechanical_Engineering,DB,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DB,both_multi,54,15,21,10,4,6,11
+mmmu_pro,Mechanical_Engineering,DB,to6+,11,2,2,1,1,0,40
+mmmu_pro,Mechanical_Engineering,DB,from6+,12,3,4,3,2,1,-46
+mmmu_pro,Mechanical_Engineering,DB,both6+,4,1,1,0,0,0,5
+mmmu_pro,Mechanical_Engineering,DB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DI,both0,1,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DI,to0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DI,both1+,58,17,22,12,7,5,-90
+mmmu_pro,Mechanical_Engineering,DI,common_normal,56,16,22,12,6,6,-76
+mmmu_pro,Mechanical_Engineering,DI,to_short,4,0,1,1,0,1,-12
+mmmu_pro,Mechanical_Engineering,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DI,both_short,1,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DI,both_multi,54,17,21,11,7,4,-78
+mmmu_pro,Mechanical_Engineering,DI,to6+,4,2,0,0,2,-2,18
+mmmu_pro,Mechanical_Engineering,DI,from6+,15,4,4,2,2,0,-69
+mmmu_pro,Mechanical_Engineering,DI,both6+,11,3,3,2,2,0,-9
+mmmu_pro,Mechanical_Engineering,DI,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Mechanical_Engineering,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Music,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Music,IB,to0,2,0,0,0,0,0,-2
+mmmu_pro,Music,IB,from0,1,0,0,0,0,0,5
+mmmu_pro,Music,IB,both1+,57,9,11,3,1,2,64
+mmmu_pro,Music,IB,common_normal,50,9,11,3,1,2,56
+mmmu_pro,Music,IB,to_short,2,0,0,0,0,0,-2
+mmmu_pro,Music,IB,to_multi,1,0,0,0,0,0,5
+mmmu_pro,Music,IB,both_short,3,0,0,0,0,0,-2
+mmmu_pro,Music,IB,both_multi,54,9,11,3,1,2,66
+mmmu_pro,Music,IB,to6+,14,3,3,0,0,0,53
+mmmu_pro,Music,IB,from6+,3,0,2,2,0,2,-10
+mmmu_pro,Music,IB,both6+,6,0,0,0,0,0,11
+mmmu_pro,Music,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Music,IB,to_invalid0,2,0,0,0,0,0,-2
+mmmu_pro,Music,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Music,DB,to0,1,1,0,0,1,-1,-3
+mmmu_pro,Music,DB,from0,1,0,0,0,0,0,4
+mmmu_pro,Music,DB,both1+,58,8,11,8,5,3,28
+mmmu_pro,Music,DB,common_normal,51,9,9,6,6,0,22
+mmmu_pro,Music,DB,to_short,4,2,1,0,1,-1,-9
+mmmu_pro,Music,DB,to_multi,3,0,1,1,0,1,9
+mmmu_pro,Music,DB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Music,DB,both_multi,52,7,9,7,5,2,29
+mmmu_pro,Music,DB,to6+,7,0,1,1,0,1,30
+mmmu_pro,Music,DB,from6+,1,0,0,0,0,0,-4
+mmmu_pro,Music,DB,both6+,8,0,1,1,0,1,1
+mmmu_pro,Music,DB,to_direct,1,1,0,0,1,-1,-3
+mmmu_pro,Music,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Music,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Music,DI,to0,1,1,0,0,1,-1,-4
+mmmu_pro,Music,DI,from0,2,0,1,1,0,1,5
+mmmu_pro,Music,DI,both1+,57,10,10,6,6,0,-39
+mmmu_pro,Music,DI,common_normal,50,11,10,6,7,-1,-30
+mmmu_pro,Music,DI,to_short,4,2,1,0,1,-1,-16
+mmmu_pro,Music,DI,to_multi,4,0,1,1,0,1,11
+mmmu_pro,Music,DI,both_short,1,0,0,0,0,0,1
+mmmu_pro,Music,DI,both_multi,51,9,9,6,6,0,-34
+mmmu_pro,Music,DI,to6+,7,2,0,0,2,-2,30
+mmmu_pro,Music,DI,from6+,12,3,2,0,1,-1,-49
+mmmu_pro,Music,DI,both6+,8,0,2,2,0,2,-7
+mmmu_pro,Music,DI,to_direct,1,1,0,0,1,-1,-4
+mmmu_pro,Music,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,IB,from0,1,1,1,0,0,0,3
+mmmu_pro,Pharmacy,IB,both1+,56,20,21,4,3,1,44
+mmmu_pro,Pharmacy,IB,common_normal,50,21,22,4,3,1,37
+mmmu_pro,Pharmacy,IB,to_short,2,0,1,1,0,1,-4
+mmmu_pro,Pharmacy,IB,to_multi,4,1,1,0,0,0,9
+mmmu_pro,Pharmacy,IB,both_short,1,0,0,0,0,0,0
+mmmu_pro,Pharmacy,IB,both_multi,50,20,20,3,3,0,42
+mmmu_pro,Pharmacy,IB,to6+,9,3,2,0,1,-1,40
+mmmu_pro,Pharmacy,IB,from6+,4,3,3,0,0,0,-12
+mmmu_pro,Pharmacy,IB,both6+,6,2,3,1,0,1,13
+mmmu_pro,Pharmacy,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,DB,both0,1,1,1,0,0,0,0
+mmmu_pro,Pharmacy,DB,to0,4,1,1,0,0,0,-14
+mmmu_pro,Pharmacy,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,DB,both1+,52,19,21,4,2,2,22
+mmmu_pro,Pharmacy,DB,common_normal,50,21,23,4,2,2,9
+mmmu_pro,Pharmacy,DB,to_short,11,5,5,0,0,0,-33
+mmmu_pro,Pharmacy,DB,to_multi,1,0,0,0,0,0,1
+mmmu_pro,Pharmacy,DB,both_short,4,1,1,0,0,0,-2
+mmmu_pro,Pharmacy,DB,both_multi,41,15,17,4,2,2,42
+mmmu_pro,Pharmacy,DB,to6+,7,2,2,0,0,0,42
+mmmu_pro,Pharmacy,DB,from6+,4,3,4,1,0,1,-20
+mmmu_pro,Pharmacy,DB,both6+,6,2,3,1,0,1,12
+mmmu_pro,Pharmacy,DB,to_direct,3,1,1,0,0,0,-13
+mmmu_pro,Pharmacy,DB,to_invalid0,1,0,0,0,0,0,-1
+mmmu_pro,Pharmacy,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,DI,to0,5,2,2,0,0,0,-18
+mmmu_pro,Pharmacy,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Pharmacy,DI,both1+,52,20,21,3,2,1,-21
+mmmu_pro,Pharmacy,DI,common_normal,51,22,23,3,2,1,-34
+mmmu_pro,Pharmacy,DI,to_short,13,6,6,0,0,0,-35
+mmmu_pro,Pharmacy,DI,to_multi,1,1,1,0,0,0,3
+mmmu_pro,Pharmacy,DI,both_short,2,0,0,0,0,0,0
+mmmu_pro,Pharmacy,DI,both_multi,41,15,16,3,2,1,-7
+mmmu_pro,Pharmacy,DI,to6+,4,3,2,0,1,-1,18
+mmmu_pro,Pharmacy,DI,from6+,6,2,2,1,1,0,-32
+mmmu_pro,Pharmacy,DI,both6+,9,3,3,0,0,0,6
+mmmu_pro,Pharmacy,DI,to_direct,4,2,2,0,0,0,-14
+mmmu_pro,Pharmacy,DI,to_invalid0,1,0,0,0,0,0,-4
+mmmu_pro,Physics,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Physics,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Physics,IB,from0,0,0,0,0,0,0,0
+mmmu_pro,Physics,IB,both1+,60,20,20,6,6,0,82
+mmmu_pro,Physics,IB,common_normal,59,20,20,6,6,0,82
+mmmu_pro,Physics,IB,to_short,2,1,0,0,1,-1,-2
+mmmu_pro,Physics,IB,to_multi,1,1,0,0,1,-1,3
+mmmu_pro,Physics,IB,both_short,1,1,1,0,0,0,0
+mmmu_pro,Physics,IB,both_multi,56,17,19,6,4,2,81
+mmmu_pro,Physics,IB,to6+,19,5,6,2,1,1,67
+mmmu_pro,Physics,IB,from6+,2,1,1,0,0,0,-5
+mmmu_pro,Physics,IB,both6+,4,1,1,0,0,0,3
+mmmu_pro,Physics,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Physics,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Physics,DB,both0,0,0,0,0,0,0,0
+mmmu_pro,Physics,DB,to0,1,1,1,0,0,0,-1
+mmmu_pro,Physics,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Physics,DB,both1+,59,19,27,13,5,8,15
+mmmu_pro,Physics,DB,common_normal,59,20,28,13,5,8,14
+mmmu_pro,Physics,DB,to_short,4,4,2,0,2,-2,-9
+mmmu_pro,Physics,DB,to_multi,1,1,1,0,0,0,1
+mmmu_pro,Physics,DB,both_short,1,1,1,0,0,0,-1
+mmmu_pro,Physics,DB,both_multi,54,14,24,13,3,10,23
+mmmu_pro,Physics,DB,to6+,9,1,6,5,0,5,34
+mmmu_pro,Physics,DB,from6+,2,1,1,0,0,0,-5
+mmmu_pro,Physics,DB,both6+,4,1,1,0,0,0,3
+mmmu_pro,Physics,DB,to_direct,1,1,1,0,0,0,-1
+mmmu_pro,Physics,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Physics,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Physics,DI,to0,1,1,1,0,0,0,-1
+mmmu_pro,Physics,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Physics,DI,both1+,59,19,27,13,5,8,-67
+mmmu_pro,Physics,DI,common_normal,59,20,28,13,5,8,-68
+mmmu_pro,Physics,DI,to_short,4,2,2,1,1,0,-11
+mmmu_pro,Physics,DI,to_multi,2,0,0,0,0,0,2
+mmmu_pro,Physics,DI,both_short,1,1,1,0,0,0,-1
+mmmu_pro,Physics,DI,both_multi,53,17,25,12,4,8,-58
+mmmu_pro,Physics,DI,to6+,5,1,1,0,0,0,14
+mmmu_pro,Physics,DI,from6+,15,5,4,1,2,-1,-53
+mmmu_pro,Physics,DI,both6+,8,2,6,4,0,4,-2
+mmmu_pro,Physics,DI,to_direct,1,1,1,0,0,0,-1
+mmmu_pro,Physics,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Psychology,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Psychology,IB,to0,1,0,0,0,0,0,-10
+mmmu_pro,Psychology,IB,from0,3,1,2,1,0,1,14
+mmmu_pro,Psychology,IB,both1+,56,20,17,5,8,-3,47
+mmmu_pro,Psychology,IB,common_normal,49,19,18,5,6,-1,61
+mmmu_pro,Psychology,IB,to_short,4,0,0,0,0,0,-13
+mmmu_pro,Psychology,IB,to_multi,4,0,1,1,0,1,17
+mmmu_pro,Psychology,IB,both_short,3,3,2,0,1,-1,1
+mmmu_pro,Psychology,IB,both_multi,49,18,16,5,7,-2,46
+mmmu_pro,Psychology,IB,to6+,15,6,5,1,2,-1,71
+mmmu_pro,Psychology,IB,from6+,6,2,1,0,1,-1,-31
+mmmu_pro,Psychology,IB,both6+,3,1,0,0,1,-1,-3
+mmmu_pro,Psychology,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Psychology,IB,to_invalid0,1,0,0,0,0,0,-10
+mmmu_pro,Psychology,DB,both0,2,1,1,0,0,0,0
+mmmu_pro,Psychology,DB,to0,8,5,4,0,1,-1,-28
+mmmu_pro,Psychology,DB,from0,1,0,0,0,0,0,5
+mmmu_pro,Psychology,DB,both1+,49,15,12,2,5,-3,-27
+mmmu_pro,Psychology,DB,common_normal,51,20,17,2,5,-3,-40
+mmmu_pro,Psychology,DB,to_short,17,6,6,0,0,0,-52
+mmmu_pro,Psychology,DB,to_multi,1,0,0,0,0,0,5
+mmmu_pro,Psychology,DB,both_short,6,3,2,0,1,-1,-2
+mmmu_pro,Psychology,DB,both_multi,36,12,9,2,5,-3,-1
+mmmu_pro,Psychology,DB,to6+,3,1,1,0,0,0,18
+mmmu_pro,Psychology,DB,from6+,6,1,1,0,0,0,-36
+mmmu_pro,Psychology,DB,both6+,3,2,0,0,2,-2,1
+mmmu_pro,Psychology,DB,to_direct,6,5,4,0,1,-1,-16
+mmmu_pro,Psychology,DB,to_invalid0,2,0,0,0,0,0,-12
+mmmu_pro,Psychology,DI,both0,1,0,0,0,0,0,0
+mmmu_pro,Psychology,DI,to0,9,5,5,2,2,0,-16
+mmmu_pro,Psychology,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Psychology,DI,both1+,50,14,12,4,6,-2,-85
+mmmu_pro,Psychology,DI,common_normal,50,18,16,5,7,-2,-99
+mmmu_pro,Psychology,DI,to_short,16,8,6,1,3,-2,-41
+mmmu_pro,Psychology,DI,to_multi,0,0,0,0,0,0,0
+mmmu_pro,Psychology,DI,both_short,7,2,2,1,1,0,-4
+mmmu_pro,Psychology,DI,both_multi,37,9,9,4,4,0,-56
+mmmu_pro,Psychology,DI,to6+,1,1,0,0,1,-1,3
+mmmu_pro,Psychology,DI,from6+,13,5,7,2,0,2,-55
+mmmu_pro,Psychology,DI,both6+,5,0,1,1,0,1,4
+mmmu_pro,Psychology,DI,to_direct,8,5,5,2,2,0,-14
+mmmu_pro,Psychology,DI,to_invalid0,1,0,0,0,0,0,-2
+mmmu_pro,Public_Health,IB,both0,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,IB,from0,6,4,5,1,0,1,11
+mmmu_pro,Public_Health,IB,both1+,52,23,25,8,6,2,52
+mmmu_pro,Public_Health,IB,common_normal,58,27,30,9,6,3,63
+mmmu_pro,Public_Health,IB,to_short,4,3,4,1,0,1,-7
+mmmu_pro,Public_Health,IB,to_multi,11,6,5,2,3,-1,21
+mmmu_pro,Public_Health,IB,both_short,9,7,7,0,0,0,2
+mmmu_pro,Public_Health,IB,both_multi,34,11,14,6,3,3,47
+mmmu_pro,Public_Health,IB,to6+,7,1,3,2,0,2,31
+mmmu_pro,Public_Health,IB,from6+,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,IB,both6+,2,0,0,0,0,0,0
+mmmu_pro,Public_Health,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,DB,both0,6,4,4,0,0,0,0
+mmmu_pro,Public_Health,DB,to0,17,13,13,3,3,0,-32
+mmmu_pro,Public_Health,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,DB,both1+,35,10,11,5,4,1,26
+mmmu_pro,Public_Health,DB,common_normal,58,27,28,8,7,1,-6
+mmmu_pro,Public_Health,DB,to_short,15,9,11,4,2,2,-31
+mmmu_pro,Public_Health,DB,to_multi,4,2,0,0,2,-2,6
+mmmu_pro,Public_Health,DB,both_short,16,11,9,0,2,-2,-7
+mmmu_pro,Public_Health,DB,both_multi,23,5,8,4,1,3,26
+mmmu_pro,Public_Health,DB,to6+,4,0,2,2,0,2,22
+mmmu_pro,Public_Health,DB,from6+,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,DB,both6+,2,0,0,0,0,0,5
+mmmu_pro,Public_Health,DB,to_direct,17,13,13,3,3,0,-32
+mmmu_pro,Public_Health,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,DI,both0,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,DI,to0,23,18,17,1,2,-1,-39
+mmmu_pro,Public_Health,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Public_Health,DI,both1+,35,12,11,2,3,-1,-30
+mmmu_pro,Public_Health,DI,common_normal,58,30,28,3,5,-2,-69
+mmmu_pro,Public_Health,DI,to_short,19,10,11,2,1,1,-39
+mmmu_pro,Public_Health,DI,to_multi,1,1,1,0,0,0,9
+mmmu_pro,Public_Health,DI,both_short,12,10,9,0,1,-1,-10
+mmmu_pro,Public_Health,DI,both_multi,26,9,7,1,3,-2,-29
+mmmu_pro,Public_Health,DI,to6+,4,2,2,0,0,0,21
+mmmu_pro,Public_Health,DI,from6+,7,3,2,0,1,-1,-35
+mmmu_pro,Public_Health,DI,both6+,2,0,0,0,0,0,5
+mmmu_pro,Public_Health,DI,to_direct,23,18,17,1,2,-1,-39
+mmmu_pro,Public_Health,DI,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Sociology,IB,both0,2,1,1,0,0,0,0
+mmmu_pro,Sociology,IB,to0,0,0,0,0,0,0,0
+mmmu_pro,Sociology,IB,from0,3,2,2,0,0,0,3
+mmmu_pro,Sociology,IB,both1+,49,22,20,4,6,-2,45
+mmmu_pro,Sociology,IB,common_normal,54,25,23,4,6,-2,48
+mmmu_pro,Sociology,IB,to_short,2,2,1,0,1,-1,-3
+mmmu_pro,Sociology,IB,to_multi,3,1,0,0,1,-1,7
+mmmu_pro,Sociology,IB,both_short,11,7,6,0,1,-1,3
+mmmu_pro,Sociology,IB,both_multi,38,15,16,4,3,1,41
+mmmu_pro,Sociology,IB,to6+,10,3,3,1,1,0,43
+mmmu_pro,Sociology,IB,from6+,2,0,0,0,0,0,-8
+mmmu_pro,Sociology,IB,both6+,2,0,2,2,0,2,2
+mmmu_pro,Sociology,IB,to_direct,0,0,0,0,0,0,0
+mmmu_pro,Sociology,IB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Sociology,DB,both0,5,3,3,0,0,0,0
+mmmu_pro,Sociology,DB,to0,3,2,2,0,0,0,-6
+mmmu_pro,Sociology,DB,from0,0,0,0,0,0,0,0
+mmmu_pro,Sociology,DB,both1+,46,20,22,4,2,2,33
+mmmu_pro,Sociology,DB,common_normal,54,25,27,4,2,2,27
+mmmu_pro,Sociology,DB,to_short,7,4,4,1,1,0,-13
+mmmu_pro,Sociology,DB,to_multi,1,0,0,0,0,0,4
+mmmu_pro,Sociology,DB,both_short,13,8,8,0,0,0,0
+mmmu_pro,Sociology,DB,both_multi,33,13,15,3,1,2,36
+mmmu_pro,Sociology,DB,to6+,6,4,3,0,1,-1,31
+mmmu_pro,Sociology,DB,from6+,0,0,0,0,0,0,0
+mmmu_pro,Sociology,DB,both6+,4,0,2,2,0,2,2
+mmmu_pro,Sociology,DB,to_direct,3,2,2,0,0,0,-6
+mmmu_pro,Sociology,DB,to_invalid0,0,0,0,0,0,0,0
+mmmu_pro,Sociology,DI,both0,2,1,1,0,0,0,0
+mmmu_pro,Sociology,DI,to0,6,4,4,0,0,0,-10
+mmmu_pro,Sociology,DI,from0,0,0,0,0,0,0,0
+mmmu_pro,Sociology,DI,both1+,46,18,22,7,3,4,-11
+mmmu_pro,Sociology,DI,common_normal,54,23,27,7,3,4,-21
+mmmu_pro,Sociology,DI,to_short,8,2,4,2,0,2,-21
+mmmu_pro,Sociology,DI,to_multi,1,0,1,1,0,1,9
+mmmu_pro,Sociology,DI,both_short,12,7,8,1,0,1,-4
+mmmu_pro,Sociology,DI,both_multi,33,14,14,3,3,0,-5
+mmmu_pro,Sociology,DI,to6+,6,2,2,1,1,0,30
+mmmu_pro,Sociology,DI,from6+,8,2,1,0,1,-1,-31
+mmmu_pro,Sociology,DI,both6+,4,3,3,0,0,0,3
+mmmu_pro,Sociology,DI,to_direct,6,4,4,0,0,0,-10
+mmmu_pro,Sociology,DI,to_invalid0,0,0,0,0,0,0,0
+o3bench,all,IB,both0,0,0,0,0,0,0,0
+o3bench,all,IB,to0,0,0,0,0,0,0,0
+o3bench,all,IB,from0,1,0,1,1,0,1,10
+o3bench,all,IB,both1+,344,137,125,47,59,-12,696
+o3bench,all,IB,common_normal,319,132,124,46,54,-8,681
+o3bench,all,IB,to_short,4,2,2,0,0,0,-10
+o3bench,all,IB,to_multi,13,5,6,2,1,1,46
+o3bench,all,IB,both_short,4,2,3,1,0,1,0
+o3bench,all,IB,both_multi,324,128,115,45,58,-13,670
+o3bench,all,IB,to6+,116,48,42,17,23,-6,638
+o3bench,all,IB,from6+,23,9,11,5,3,2,-102
+o3bench,all,IB,both6+,90,25,20,13,18,-5,117
+o3bench,all,IB,to_direct,0,0,0,0,0,0,0
+o3bench,all,IB,to_invalid0,0,0,0,0,0,0,0
+o3bench,all,DB,both0,1,0,0,0,0,0,0
+o3bench,all,DB,to0,39,20,14,3,9,-6,-114
+o3bench,all,DB,from0,0,0,0,0,0,0,0
+o3bench,all,DB,both1+,305,117,103,42,56,-14,235
+o3bench,all,DB,common_normal,317,133,115,43,61,-18,106
+o3bench,all,DB,to_short,39,20,13,2,9,-7,-139
+o3bench,all,DB,to_multi,5,2,2,1,1,0,22
+o3bench,all,DB,both_short,12,5,3,2,4,-2,-8
+o3bench,all,DB,both_multi,289,110,99,40,51,-11,246
+o3bench,all,DB,to6+,80,34,29,15,20,-5,408
+o3bench,all,DB,from6+,45,13,17,6,2,4,-232
+o3bench,all,DB,both6+,68,21,14,7,14,-7,44
+o3bench,all,DB,to_direct,38,20,14,3,9,-6,-108
+o3bench,all,DB,to_invalid0,1,0,0,0,0,0,-6
+o3bench,all,DI,both0,0,0,0,0,0,0,0
+o3bench,all,DI,to0,40,26,14,4,16,-12,-148
+o3bench,all,DI,from0,0,0,0,0,0,0,0
+o3bench,all,DI,both1+,305,100,103,52,49,3,-437
+o3bench,all,DI,common_normal,314,122,114,53,61,-8,-565
+o3bench,all,DI,to_short,44,26,14,5,17,-12,-183
+o3bench,all,DI,to_multi,1,0,0,0,0,0,2
+o3bench,all,DI,both_short,7,5,2,0,3,-3,-6
+o3bench,all,DI,both_multi,293,95,101,51,45,6,-398
+o3bench,all,DI,to6+,28,11,11,3,3,0,115
+o3bench,all,DI,from6+,86,28,28,17,17,0,-500
+o3bench,all,DI,both6+,120,34,32,21,23,-2,-65
+o3bench,all,DI,to_direct,38,25,14,4,15,-11,-134
+o3bench,all,DI,to_invalid0,2,1,0,0,1,-1,-14
+o3bench,chart,IB,both0,0,0,0,0,0,0,0
+o3bench,chart,IB,to0,0,0,0,0,0,0,0
+o3bench,chart,IB,from0,1,0,1,1,0,1,10
+o3bench,chart,IB,both1+,162,68,73,24,19,5,307
+o3bench,chart,IB,common_normal,138,63,72,23,14,9,290
+o3bench,chart,IB,to_short,4,2,2,0,0,0,-10
+o3bench,chart,IB,to_multi,10,5,6,2,1,1,34
+o3bench,chart,IB,both_short,4,2,3,1,0,1,0
+o3bench,chart,IB,both_multi,145,59,63,22,18,4,293
+o3bench,chart,IB,to6+,49,21,23,9,7,2,277
+o3bench,chart,IB,from6+,9,5,3,0,2,-2,-34
+o3bench,chart,IB,both6+,34,8,8,6,6,0,45
+o3bench,chart,IB,to_direct,0,0,0,0,0,0,0
+o3bench,chart,IB,to_invalid0,0,0,0,0,0,0,0
+o3bench,chart,DB,both0,1,0,0,0,0,0,0
+o3bench,chart,DB,to0,38,19,14,3,8,-5,-112
+o3bench,chart,DB,from0,0,0,0,0,0,0,0
+o3bench,chart,DB,both1+,124,49,44,20,25,-5,129
+o3bench,chart,DB,common_normal,137,64,56,21,29,-8,6
+o3bench,chart,DB,to_short,35,18,13,2,7,-5,-125
+o3bench,chart,DB,to_multi,4,2,2,1,1,0,20
+o3bench,chart,DB,both_short,10,5,2,1,4,-3,-8
+o3bench,chart,DB,both_multi,114,43,41,19,21,-2,130
+o3bench,chart,DB,to6+,36,17,15,9,11,-2,180
+o3bench,chart,DB,from6+,15,6,6,1,1,0,-88
+o3bench,chart,DB,both6+,28,7,4,3,6,-3,10
+o3bench,chart,DB,to_direct,37,19,14,3,8,-5,-106
+o3bench,chart,DB,to_invalid0,1,0,0,0,0,0,-6
+o3bench,chart,DI,both0,0,0,0,0,0,0,0
+o3bench,chart,DI,to0,39,25,14,4,15,-11,-145
+o3bench,chart,DI,from0,0,0,0,0,0,0,0
+o3bench,chart,DI,both1+,124,49,44,19,24,-5,-155
+o3bench,chart,DI,common_normal,135,70,56,21,35,-14,-282
+o3bench,chart,DI,to_short,38,24,13,4,15,-11,-165
+o3bench,chart,DI,to_multi,1,0,0,0,0,0,2
+o3bench,chart,DI,both_short,7,5,2,0,3,-3,-6
+o3bench,chart,DI,both_multi,117,45,43,19,21,-2,-131
+o3bench,chart,DI,to6+,13,6,5,2,3,-1,48
+o3bench,chart,DI,from6+,32,13,9,4,8,-4,-206
+o3bench,chart,DI,both6+,51,18,14,8,12,-4,-42
+o3bench,chart,DI,to_direct,37,24,14,4,14,-10,-131
+o3bench,chart,DI,to_invalid0,2,1,0,0,1,-1,-14
+o3bench,map,IB,both0,0,0,0,0,0,0,0
+o3bench,map,IB,to0,0,0,0,0,0,0,0
+o3bench,map,IB,from0,0,0,0,0,0,0,0
+o3bench,map,IB,both1+,182,69,52,23,40,-17,389
+o3bench,map,IB,common_normal,181,69,52,23,40,-17,391
+o3bench,map,IB,to_short,0,0,0,0,0,0,0
+o3bench,map,IB,to_multi,3,0,0,0,0,0,12
+o3bench,map,IB,both_short,0,0,0,0,0,0,0
+o3bench,map,IB,both_multi,179,69,52,23,40,-17,377
+o3bench,map,IB,to6+,67,27,19,8,16,-8,361
+o3bench,map,IB,from6+,14,4,8,5,1,4,-68
+o3bench,map,IB,both6+,56,17,12,7,12,-5,72
+o3bench,map,IB,to_direct,0,0,0,0,0,0,0
+o3bench,map,IB,to_invalid0,0,0,0,0,0,0,0
+o3bench,map,DB,both0,0,0,0,0,0,0,0
+o3bench,map,DB,to0,1,1,0,0,1,-1,-2
+o3bench,map,DB,from0,0,0,0,0,0,0,0
+o3bench,map,DB,both1+,181,68,59,22,31,-9,106
+o3bench,map,DB,common_normal,180,69,59,22,32,-10,100
+o3bench,map,DB,to_short,4,2,0,0,2,-2,-14
+o3bench,map,DB,to_multi,1,0,0,0,0,0,2
+o3bench,map,DB,both_short,2,0,1,1,0,1,0
+o3bench,map,DB,both_multi,175,67,58,21,30,-9,116
+o3bench,map,DB,to6+,44,17,14,6,9,-3,228
+o3bench,map,DB,from6+,30,7,11,5,1,4,-144
+o3bench,map,DB,both6+,40,14,10,4,8,-4,34
+o3bench,map,DB,to_direct,1,1,0,0,1,-1,-2
+o3bench,map,DB,to_invalid0,0,0,0,0,0,0,0
+o3bench,map,DI,both0,0,0,0,0,0,0,0
+o3bench,map,DI,to0,1,1,0,0,1,-1,-3
+o3bench,map,DI,from0,0,0,0,0,0,0,0
+o3bench,map,DI,both1+,181,51,59,33,25,8,-282
+o3bench,map,DI,common_normal,179,52,58,32,26,6,-283
+o3bench,map,DI,to_short,6,2,1,1,2,-1,-18
+o3bench,map,DI,to_multi,0,0,0,0,0,0,0
+o3bench,map,DI,both_short,0,0,0,0,0,0,0
+o3bench,map,DI,both_multi,176,50,58,32,24,8,-267
+o3bench,map,DI,to6+,15,5,6,1,0,1,67
+o3bench,map,DI,from6+,54,15,19,13,9,4,-294
+o3bench,map,DI,both6+,69,16,18,13,11,2,-23
+o3bench,map,DI,to_direct,1,1,0,0,1,-1,-3
+o3bench,map,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,all,IB,both0,0,0,0,0,0,0,0
+treebench,all,IB,to0,0,0,0,0,0,0,0
+treebench,all,IB,from0,0,0,0,0,0,0,0
+treebench,all,IB,both1+,405,188,193,39,34,5,267
+treebench,all,IB,common_normal,404,188,193,39,34,5,264
+treebench,all,IB,to_short,6,5,4,0,1,-1,-9
+treebench,all,IB,to_multi,20,13,14,2,1,1,33
+treebench,all,IB,both_short,16,9,10,1,0,1,0
+treebench,all,IB,both_multi,363,161,165,36,32,4,243
+treebench,all,IB,to6+,42,15,16,5,4,1,164
+treebench,all,IB,from6+,10,9,8,0,1,-1,-30
+treebench,all,IB,both6+,16,4,7,4,1,3,16
+treebench,all,IB,to_direct,0,0,0,0,0,0,0
+treebench,all,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,all,DB,both0,0,0,0,0,0,0,0
+treebench,all,DB,to0,1,1,1,0,0,0,-3
+treebench,all,DB,from0,0,0,0,0,0,0,0
+treebench,all,DB,both1+,404,187,197,45,35,10,-3
+treebench,all,DB,common_normal,404,188,198,45,35,10,-5
+treebench,all,DB,to_short,76,43,41,5,7,-2,-110
+treebench,all,DB,to_multi,8,5,7,2,0,2,9
+treebench,all,DB,both_short,28,17,18,1,0,1,0
+treebench,all,DB,both_multi,293,123,132,37,28,9,95
+treebench,all,DB,to6+,29,9,11,5,3,2,104
+treebench,all,DB,from6+,9,4,6,2,0,2,-25
+treebench,all,DB,both6+,17,9,7,1,3,-2,20
+treebench,all,DB,to_direct,1,1,1,0,0,0,-3
+treebench,all,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,all,DI,both0,0,0,0,0,0,0,0
+treebench,all,DI,to0,1,0,1,1,0,1,-4
+treebench,all,DI,from0,0,0,0,0,0,0,0
+treebench,all,DI,both1+,404,193,197,37,33,4,-269
+treebench,all,DI,common_normal,405,193,198,38,33,5,-273
+treebench,all,DI,to_short,84,45,45,7,7,0,-149
+treebench,all,DI,to_multi,2,1,1,0,0,0,3
+treebench,all,DI,both_short,20,13,14,1,0,1,0
+treebench,all,DI,both_multi,299,134,138,30,26,4,-127
+treebench,all,DI,to6+,19,12,11,0,1,-1,74
+treebench,all,DI,from6+,31,13,15,5,3,2,-127
+treebench,all,DI,both6+,27,10,7,2,5,-3,-14
+treebench,all,DI,to_direct,1,0,1,1,0,1,-4
+treebench,all,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,IB,both0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,IB,to0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,IB,from0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,IB,both1+,29,20,22,3,1,2,8
+treebench,Perception/Attributes,IB,common_normal,29,20,22,3,1,2,8
+treebench,Perception/Attributes,IB,to_short,1,1,1,0,0,0,-2
+treebench,Perception/Attributes,IB,to_multi,2,1,1,0,0,0,3
+treebench,Perception/Attributes,IB,both_short,2,2,2,0,0,0,0
+treebench,Perception/Attributes,IB,both_multi,24,16,18,3,1,2,7
+treebench,Perception/Attributes,IB,to6+,1,0,0,0,0,0,8
+treebench,Perception/Attributes,IB,from6+,2,2,2,0,0,0,-10
+treebench,Perception/Attributes,IB,both6+,1,1,1,0,0,0,0
+treebench,Perception/Attributes,IB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Attributes,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DB,both0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DB,to0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DB,from0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DB,both1+,29,20,20,1,1,0,-8
+treebench,Perception/Attributes,DB,common_normal,29,20,20,1,1,0,-8
+treebench,Perception/Attributes,DB,to_short,8,6,6,0,0,0,-10
+treebench,Perception/Attributes,DB,to_multi,1,1,1,0,0,0,1
+treebench,Perception/Attributes,DB,both_short,3,2,2,0,0,0,0
+treebench,Perception/Attributes,DB,both_multi,17,11,11,1,1,0,1
+treebench,Perception/Attributes,DB,to6+,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DB,from6+,1,1,1,0,0,0,-3
+treebench,Perception/Attributes,DB,both6+,2,2,2,0,0,0,1
+treebench,Perception/Attributes,DB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DI,both0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DI,to0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DI,from0,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DI,both1+,29,22,20,0,2,-2,-16
+treebench,Perception/Attributes,DI,common_normal,29,22,20,0,2,-2,-16
+treebench,Perception/Attributes,DI,to_short,8,6,5,0,1,-1,-17
+treebench,Perception/Attributes,DI,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DI,both_short,3,3,3,0,0,0,0
+treebench,Perception/Attributes,DI,both_multi,18,13,12,0,1,-1,1
+treebench,Perception/Attributes,DI,to6+,1,1,1,0,0,0,9
+treebench,Perception/Attributes,DI,from6+,1,0,0,0,0,0,-8
+treebench,Perception/Attributes,DI,both6+,1,1,1,0,0,0,0
+treebench,Perception/Attributes,DI,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Attributes,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,both0,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,to0,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,from0,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,both1+,13,8,6,0,2,-2,6
+treebench,Perception/Material,IB,common_normal,13,8,6,0,2,-2,6
+treebench,Perception/Material,IB,to_short,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,to_multi,1,1,1,0,0,0,2
+treebench,Perception/Material,IB,both_short,1,0,0,0,0,0,0
+treebench,Perception/Material,IB,both_multi,11,7,5,0,2,-2,4
+treebench,Perception/Material,IB,to6+,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,from6+,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,both6+,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Material,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,both0,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,to0,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,from0,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,both1+,13,8,8,1,1,0,1
+treebench,Perception/Material,DB,common_normal,13,8,8,1,1,0,1
+treebench,Perception/Material,DB,to_short,3,1,2,1,0,1,-4
+treebench,Perception/Material,DB,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,both_short,2,1,1,0,0,0,0
+treebench,Perception/Material,DB,both_multi,8,6,5,0,1,-1,5
+treebench,Perception/Material,DB,to6+,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,from6+,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,both6+,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Material,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,both0,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,to0,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,from0,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,both1+,13,6,8,2,0,2,-5
+treebench,Perception/Material,DI,common_normal,13,6,8,2,0,2,-5
+treebench,Perception/Material,DI,to_short,4,2,3,1,0,1,-5
+treebench,Perception/Material,DI,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,both_short,1,0,0,0,0,0,0
+treebench,Perception/Material,DI,both_multi,8,4,5,1,0,1,0
+treebench,Perception/Material,DI,to6+,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,from6+,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,both6+,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Material,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/OCR,IB,both0,0,0,0,0,0,0,0
+treebench,Perception/OCR,IB,to0,0,0,0,0,0,0,0
+treebench,Perception/OCR,IB,from0,0,0,0,0,0,0,0
+treebench,Perception/OCR,IB,both1+,68,51,47,4,8,-4,33
+treebench,Perception/OCR,IB,common_normal,68,51,47,4,8,-4,33
+treebench,Perception/OCR,IB,to_short,0,0,0,0,0,0,0
+treebench,Perception/OCR,IB,to_multi,5,4,3,0,1,-1,11
+treebench,Perception/OCR,IB,both_short,6,4,5,1,0,1,0
+treebench,Perception/OCR,IB,both_multi,57,43,39,3,7,-4,22
+treebench,Perception/OCR,IB,to6+,3,2,2,0,0,0,6
+treebench,Perception/OCR,IB,from6+,1,1,1,0,0,0,-2
+treebench,Perception/OCR,IB,both6+,1,0,0,0,0,0,3
+treebench,Perception/OCR,IB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/OCR,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/OCR,DB,both0,0,0,0,0,0,0,0
+treebench,Perception/OCR,DB,to0,1,1,1,0,0,0,-3
+treebench,Perception/OCR,DB,from0,0,0,0,0,0,0,0
+treebench,Perception/OCR,DB,both1+,67,50,53,8,5,3,6
+treebench,Perception/OCR,DB,common_normal,68,51,54,8,5,3,3
+treebench,Perception/OCR,DB,to_short,14,12,11,1,2,-1,-25
+treebench,Perception/OCR,DB,to_multi,3,3,3,0,0,0,3
+treebench,Perception/OCR,DB,both_short,8,5,6,1,0,1,0
+treebench,Perception/OCR,DB,both_multi,43,31,34,6,3,3,25
+treebench,Perception/OCR,DB,to6+,7,6,5,0,1,-1,30
+treebench,Perception/OCR,DB,from6+,2,1,2,1,0,1,-5
+treebench,Perception/OCR,DB,both6+,0,0,0,0,0,0,0
+treebench,Perception/OCR,DB,to_direct,1,1,1,0,0,0,-3
+treebench,Perception/OCR,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/OCR,DI,both0,0,0,0,0,0,0,0
+treebench,Perception/OCR,DI,to0,1,0,1,1,0,1,-4
+treebench,Perception/OCR,DI,from0,0,0,0,0,0,0,0
+treebench,Perception/OCR,DI,both1+,67,47,53,9,3,6,-26
+treebench,Perception/OCR,DI,common_normal,68,47,54,10,3,7,-30
+treebench,Perception/OCR,DI,to_short,17,13,13,2,2,0,-30
+treebench,Perception/OCR,DI,to_multi,1,1,1,0,0,0,1
+treebench,Perception/OCR,DI,both_short,5,4,4,0,0,0,0
+treebench,Perception/OCR,DI,both_multi,45,29,36,8,1,7,-1
+treebench,Perception/OCR,DI,to6+,6,6,5,0,1,-1,21
+treebench,Perception/OCR,DI,from6+,3,2,3,1,0,1,-9
+treebench,Perception/OCR,DI,both6+,1,0,0,0,0,0,2
+treebench,Perception/OCR,DI,to_direct,1,0,1,1,0,1,-4
+treebench,Perception/OCR,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,IB,both0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,IB,to0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,IB,from0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,IB,both1+,16,11,10,2,3,-1,2
+treebench,Perception/Object Retrieval,IB,common_normal,16,11,10,2,3,-1,2
+treebench,Perception/Object Retrieval,IB,to_short,3,3,2,0,1,-1,-5
+treebench,Perception/Object Retrieval,IB,to_multi,3,3,3,0,0,0,4
+treebench,Perception/Object Retrieval,IB,both_short,1,1,1,0,0,0,0
+treebench,Perception/Object Retrieval,IB,both_multi,9,4,4,2,2,0,3
+treebench,Perception/Object Retrieval,IB,to6+,1,0,1,1,0,1,4
+treebench,Perception/Object Retrieval,IB,from6+,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,IB,both6+,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,IB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,both0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,to0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,from0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,both1+,16,11,9,0,2,-2,-11
+treebench,Perception/Object Retrieval,DB,common_normal,16,11,9,0,2,-2,-11
+treebench,Perception/Object Retrieval,DB,to_short,6,6,5,0,1,-1,-8
+treebench,Perception/Object Retrieval,DB,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,both_short,4,4,4,0,0,0,0
+treebench,Perception/Object Retrieval,DB,both_multi,6,1,0,0,1,-1,-3
+treebench,Perception/Object Retrieval,DB,to6+,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,from6+,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,both6+,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,both0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,to0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,from0,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,both1+,16,10,9,2,3,-1,-13
+treebench,Perception/Object Retrieval,DI,common_normal,16,10,9,2,3,-1,-13
+treebench,Perception/Object Retrieval,DI,to_short,6,5,5,1,1,0,-7
+treebench,Perception/Object Retrieval,DI,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,both_short,4,3,4,1,0,1,0
+treebench,Perception/Object Retrieval,DI,both_multi,6,2,0,0,2,-2,-6
+treebench,Perception/Object Retrieval,DI,to6+,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,from6+,1,1,0,0,1,-1,-4
+treebench,Perception/Object Retrieval,DI,both6+,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Object Retrieval,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,both0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,to0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,from0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,both1+,23,17,16,1,2,-1,17
+treebench,Perception/Physical State,IB,common_normal,23,17,16,1,2,-1,17
+treebench,Perception/Physical State,IB,to_short,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,both_short,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,both_multi,23,17,16,1,2,-1,17
+treebench,Perception/Physical State,IB,to6+,2,1,0,0,1,-1,14
+treebench,Perception/Physical State,IB,from6+,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,both6+,1,1,1,0,0,0,0
+treebench,Perception/Physical State,IB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Physical State,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,both0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,to0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,from0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,both1+,23,17,15,0,2,-2,16
+treebench,Perception/Physical State,DB,common_normal,23,17,15,0,2,-2,16
+treebench,Perception/Physical State,DB,to_short,5,5,5,0,0,0,-6
+treebench,Perception/Physical State,DB,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,both_short,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,both_multi,18,12,10,0,2,-2,22
+treebench,Perception/Physical State,DB,to6+,3,2,0,0,2,-2,15
+treebench,Perception/Physical State,DB,from6+,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,both6+,1,1,1,0,0,0,4
+treebench,Perception/Physical State,DB,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,both0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,to0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,from0,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,both1+,23,16,15,0,1,-1,-1
+treebench,Perception/Physical State,DI,common_normal,23,16,15,0,1,-1,-1
+treebench,Perception/Physical State,DI,to_short,5,5,5,0,0,0,-6
+treebench,Perception/Physical State,DI,to_multi,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,both_short,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,both_multi,18,11,10,0,1,-1,5
+treebench,Perception/Physical State,DI,to6+,1,0,0,0,0,0,5
+treebench,Perception/Physical State,DI,from6+,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,both6+,3,1,1,0,0,0,0
+treebench,Perception/Physical State,DI,to_direct,0,0,0,0,0,0,0
+treebench,Perception/Physical State,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,both1+,44,17,23,7,1,6,59
+treebench,Reasoning/Comparison,IB,common_normal,44,17,23,7,1,6,59
+treebench,Reasoning/Comparison,IB,to_short,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,to_multi,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,both_short,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,both_multi,44,17,23,7,1,6,59
+treebench,Reasoning/Comparison,IB,to6+,17,6,7,2,1,1,57
+treebench,Reasoning/Comparison,IB,from6+,4,3,3,0,0,0,-9
+treebench,Reasoning/Comparison,IB,both6+,3,0,2,2,0,2,3
+treebench,Reasoning/Comparison,IB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DB,both1+,44,17,20,7,4,3,-22
+treebench,Reasoning/Comparison,DB,common_normal,44,17,20,7,4,3,-22
+treebench,Reasoning/Comparison,DB,to_short,6,2,3,1,0,1,-10
+treebench,Reasoning/Comparison,DB,to_multi,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DB,both_short,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DB,both_multi,38,15,17,6,4,2,-12
+treebench,Reasoning/Comparison,DB,to6+,5,0,1,1,0,1,6
+treebench,Reasoning/Comparison,DB,from6+,3,1,1,0,0,0,-9
+treebench,Reasoning/Comparison,DB,both6+,4,2,2,0,0,0,1
+treebench,Reasoning/Comparison,DB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DI,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DI,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DI,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DI,both1+,44,23,20,6,9,-3,-81
+treebench,Reasoning/Comparison,DI,common_normal,44,23,20,6,9,-3,-81
+treebench,Reasoning/Comparison,DI,to_short,6,3,3,1,1,0,-21
+treebench,Reasoning/Comparison,DI,to_multi,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DI,both_short,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DI,both_multi,38,20,17,5,8,-3,-60
+treebench,Reasoning/Comparison,DI,to6+,3,2,2,0,0,0,4
+treebench,Reasoning/Comparison,DI,from6+,14,5,7,3,1,2,-55
+treebench,Reasoning/Comparison,DI,both6+,6,4,1,0,3,-3,-9
+treebench,Reasoning/Comparison,DI,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Comparison,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,IB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,IB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,IB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,IB,both1+,41,16,21,7,2,5,32
+treebench,Reasoning/Contact and Occlusion,IB,common_normal,41,16,21,7,2,5,32
+treebench,Reasoning/Contact and Occlusion,IB,to_short,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,IB,to_multi,2,0,1,1,0,1,2
+treebench,Reasoning/Contact and Occlusion,IB,both_short,2,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,IB,both_multi,37,16,20,6,2,4,30
+treebench,Reasoning/Contact and Occlusion,IB,to6+,5,1,1,0,0,0,23
+treebench,Reasoning/Contact and Occlusion,IB,from6+,2,2,2,0,0,0,-5
+treebench,Reasoning/Contact and Occlusion,IB,both6+,1,0,1,1,0,1,3
+treebench,Reasoning/Contact and Occlusion,IB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DB,both1+,41,16,20,8,4,4,12
+treebench,Reasoning/Contact and Occlusion,DB,common_normal,41,16,20,8,4,4,12
+treebench,Reasoning/Contact and Occlusion,DB,to_short,3,3,1,0,2,-2,-4
+treebench,Reasoning/Contact and Occlusion,DB,to_multi,1,0,1,1,0,1,2
+treebench,Reasoning/Contact and Occlusion,DB,both_short,3,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DB,both_multi,34,13,18,7,2,5,14
+treebench,Reasoning/Contact and Occlusion,DB,to6+,3,0,1,1,0,1,13
+treebench,Reasoning/Contact and Occlusion,DB,from6+,1,1,1,0,0,0,-3
+treebench,Reasoning/Contact and Occlusion,DB,both6+,2,1,2,1,0,1,6
+treebench,Reasoning/Contact and Occlusion,DB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DI,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DI,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DI,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DI,both1+,41,21,20,4,5,-1,-20
+treebench,Reasoning/Contact and Occlusion,DI,common_normal,41,21,20,4,5,-1,-20
+treebench,Reasoning/Contact and Occlusion,DI,to_short,4,2,1,0,1,-1,-5
+treebench,Reasoning/Contact and Occlusion,DI,to_multi,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DI,both_short,2,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DI,both_multi,35,19,19,4,4,0,-15
+treebench,Reasoning/Contact and Occlusion,DI,to6+,2,1,1,0,0,0,8
+treebench,Reasoning/Contact and Occlusion,DI,from6+,3,1,2,1,0,1,-16
+treebench,Reasoning/Contact and Occlusion,DI,both6+,3,1,2,1,0,1,-1
+treebench,Reasoning/Contact and Occlusion,DI,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Contact and Occlusion,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,IB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,IB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,IB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,IB,both1+,57,20,17,6,9,-3,60
+treebench,Reasoning/Ordering,IB,common_normal,56,20,17,6,9,-3,57
+treebench,Reasoning/Ordering,IB,to_short,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,IB,to_multi,1,1,1,0,0,0,2
+treebench,Reasoning/Ordering,IB,both_short,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,IB,both_multi,56,19,16,6,9,-3,58
+treebench,Reasoning/Ordering,IB,to6+,9,5,4,1,2,-1,35
+treebench,Reasoning/Ordering,IB,from6+,1,1,0,0,1,-1,-4
+treebench,Reasoning/Ordering,IB,both6+,5,1,1,1,1,0,3
+treebench,Reasoning/Ordering,IB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DB,both1+,57,20,18,7,9,-2,28
+treebench,Reasoning/Ordering,DB,common_normal,56,20,18,7,9,-2,29
+treebench,Reasoning/Ordering,DB,to_short,2,1,1,0,0,0,-4
+treebench,Reasoning/Ordering,DB,to_multi,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DB,both_short,1,1,1,0,0,0,0
+treebench,Reasoning/Ordering,DB,both_multi,54,18,16,7,9,-2,32
+treebench,Reasoning/Ordering,DB,to6+,7,1,4,3,0,3,30
+treebench,Reasoning/Ordering,DB,from6+,1,0,1,1,0,1,-2
+treebench,Reasoning/Ordering,DB,both6+,5,2,0,0,2,-2,7
+treebench,Reasoning/Ordering,DB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DI,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DI,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DI,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DI,both1+,57,17,18,6,5,1,-32
+treebench,Reasoning/Ordering,DI,common_normal,57,17,18,6,5,1,-32
+treebench,Reasoning/Ordering,DI,to_short,3,2,2,0,0,0,-11
+treebench,Reasoning/Ordering,DI,to_multi,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DI,both_short,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DI,both_multi,54,15,16,6,5,1,-21
+treebench,Reasoning/Ordering,DI,to6+,5,2,2,0,0,0,23
+treebench,Reasoning/Ordering,DI,from6+,7,4,3,0,1,-1,-23
+treebench,Reasoning/Ordering,DI,both6+,7,1,2,1,0,1,2
+treebench,Reasoning/Ordering,DI,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Ordering,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,IB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,IB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,IB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,IB,both1+,85,7,11,7,3,4,43
+treebench,Reasoning/Perspective Transform,IB,common_normal,85,7,11,7,3,4,43
+treebench,Reasoning/Perspective Transform,IB,to_short,1,0,0,0,0,0,-1
+treebench,Reasoning/Perspective Transform,IB,to_multi,2,0,0,0,0,0,3
+treebench,Reasoning/Perspective Transform,IB,both_short,1,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,IB,both_multi,81,7,11,7,3,4,41
+treebench,Reasoning/Perspective Transform,IB,to6+,4,0,1,1,0,1,17
+treebench,Reasoning/Perspective Transform,IB,from6+,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,IB,both6+,4,1,1,0,0,0,4
+treebench,Reasoning/Perspective Transform,IB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DB,both1+,85,7,14,11,4,7,-16
+treebench,Reasoning/Perspective Transform,DB,common_normal,85,7,14,11,4,7,-16
+treebench,Reasoning/Perspective Transform,DB,to_short,21,1,2,2,1,1,-26
+treebench,Reasoning/Perspective Transform,DB,to_multi,1,0,0,0,0,0,1
+treebench,Reasoning/Perspective Transform,DB,both_short,2,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DB,both_multi,61,6,12,9,3,6,9
+treebench,Reasoning/Perspective Transform,DB,to6+,4,0,0,0,0,0,10
+treebench,Reasoning/Perspective Transform,DB,from6+,1,0,0,0,0,0,-3
+treebench,Reasoning/Perspective Transform,DB,both6+,3,1,0,0,1,-1,1
+treebench,Reasoning/Perspective Transform,DB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DI,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DI,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DI,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DI,both1+,85,11,14,6,3,3,-59
+treebench,Reasoning/Perspective Transform,DI,common_normal,85,11,14,6,3,3,-59
+treebench,Reasoning/Perspective Transform,DI,to_short,22,0,2,2,0,2,-35
+treebench,Reasoning/Perspective Transform,DI,to_multi,1,0,0,0,0,0,2
+treebench,Reasoning/Perspective Transform,DI,both_short,1,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DI,both_multi,61,11,12,4,3,1,-26
+treebench,Reasoning/Perspective Transform,DI,to6+,1,0,0,0,0,0,4
+treebench,Reasoning/Perspective Transform,DI,from6+,2,0,0,0,0,0,-12
+treebench,Reasoning/Perspective Transform,DI,both6+,6,2,0,0,2,-2,-8
+treebench,Reasoning/Perspective Transform,DI,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Perspective Transform,DI,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,both1+,29,21,20,2,3,-1,7
+treebench,Reasoning/Spatial Containment,IB,common_normal,29,21,20,2,3,-1,7
+treebench,Reasoning/Spatial Containment,IB,to_short,1,1,1,0,0,0,-1
+treebench,Reasoning/Spatial Containment,IB,to_multi,4,3,4,1,0,1,6
+treebench,Reasoning/Spatial Containment,IB,both_short,3,2,2,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,both_multi,21,15,13,1,3,-2,2
+treebench,Reasoning/Spatial Containment,IB,to6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,from6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,both6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,IB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,both1+,29,21,20,2,3,-1,-9
+treebench,Reasoning/Spatial Containment,DB,common_normal,29,21,20,2,3,-1,-9
+treebench,Reasoning/Spatial Containment,DB,to_short,8,6,5,0,1,-1,-13
+treebench,Reasoning/Spatial Containment,DB,to_multi,2,1,2,1,0,1,2
+treebench,Reasoning/Spatial Containment,DB,both_short,5,4,4,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,both_multi,14,10,9,1,2,-1,2
+treebench,Reasoning/Spatial Containment,DB,to6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,from6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,both6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DB,to_invalid0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,both0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,to0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,from0,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,both1+,29,20,20,2,2,0,-16
+treebench,Reasoning/Spatial Containment,DI,common_normal,29,20,20,2,2,0,-16
+treebench,Reasoning/Spatial Containment,DI,to_short,9,7,6,0,1,-1,-12
+treebench,Reasoning/Spatial Containment,DI,to_multi,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,both_short,4,3,3,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,both_multi,16,10,11,2,1,1,-4
+treebench,Reasoning/Spatial Containment,DI,to6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,from6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,both6+,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,to_direct,0,0,0,0,0,0,0
+treebench,Reasoning/Spatial Containment,DI,to_invalid0,0,0,0,0,0,0,0
+visualprobe_hard,all,IB,both0,0,0,0,0,0,0,0
+visualprobe_hard,all,IB,to0,0,0,0,0,0,0,0
+visualprobe_hard,all,IB,from0,0,0,0,0,0,0,0
+visualprobe_hard,all,IB,both1+,106,41,38,12,15,-3,65
+visualprobe_hard,all,IB,common_normal,105,41,38,12,15,-3,67
+visualprobe_hard,all,IB,to_short,2,2,1,0,1,-1,-9
+visualprobe_hard,all,IB,to_multi,3,2,2,0,0,0,8
+visualprobe_hard,all,IB,both_short,3,2,1,0,1,-1,0
+visualprobe_hard,all,IB,both_multi,98,35,34,12,13,-1,66
+visualprobe_hard,all,IB,to6+,19,7,4,1,4,-3,101
+visualprobe_hard,all,IB,from6+,10,3,5,3,1,2,-44
+visualprobe_hard,all,IB,both6+,32,8,5,2,5,-3,10
+visualprobe_hard,all,IB,to_direct,0,0,0,0,0,0,0
+visualprobe_hard,all,IB,to_invalid0,0,0,0,0,0,0,0
+visualprobe_hard,all,DB,both0,0,0,0,0,0,0,0
+visualprobe_hard,all,DB,to0,0,0,0,0,0,0,0
+visualprobe_hard,all,DB,from0,0,0,0,0,0,0,0
+visualprobe_hard,all,DB,both1+,106,41,38,11,14,-3,65
+visualprobe_hard,all,DB,common_normal,105,41,38,11,14,-3,65
+visualprobe_hard,all,DB,to_short,8,4,3,1,2,-1,-11
+visualprobe_hard,all,DB,to_multi,2,1,1,0,0,0,3
+visualprobe_hard,all,DB,both_short,4,3,2,0,1,-1,0
+visualprobe_hard,all,DB,both_multi,92,33,32,10,11,-1,73
+visualprobe_hard,all,DB,to6+,20,8,5,1,4,-3,113
+visualprobe_hard,all,DB,from6+,10,3,6,4,1,3,-47
+visualprobe_hard,all,DB,both6+,32,8,6,4,6,-2,14
+visualprobe_hard,all,DB,to_direct,0,0,0,0,0,0,0
+visualprobe_hard,all,DB,to_invalid0,0,0,0,0,0,0,0
+visualprobe_hard,all,DI,both0,0,0,0,0,0,0,0
+visualprobe_hard,all,DI,to0,0,0,0,0,0,0,0
+visualprobe_hard,all,DI,from0,0,0,0,0,0,0,0
+visualprobe_hard,all,DI,both1+,106,38,38,14,14,0,0
+visualprobe_hard,all,DI,common_normal,106,38,38,14,14,0,0
+visualprobe_hard,all,DI,to_short,9,5,4,1,2,-1,-27
+visualprobe_hard,all,DI,to_multi,2,1,2,1,0,1,15
+visualprobe_hard,all,DI,both_short,3,1,1,0,0,0,0
+visualprobe_hard,all,DI,both_multi,92,31,31,12,12,0,12
+visualprobe_hard,all,DI,to6+,15,10,5,1,6,-5,87
+visualprobe_hard,all,DI,from6+,14,6,7,2,1,1,-77
+visualprobe_hard,all,DI,both6+,37,3,6,6,3,3,-6
+visualprobe_hard,all,DI,to_direct,0,0,0,0,0,0,0
+visualprobe_hard,all,DI,to_invalid0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,IB,both0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,IB,to0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,IB,from0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,IB,both1+,106,41,38,12,15,-3,65
+visualprobe_hard,unclassified,IB,common_normal,105,41,38,12,15,-3,67
+visualprobe_hard,unclassified,IB,to_short,2,2,1,0,1,-1,-9
+visualprobe_hard,unclassified,IB,to_multi,3,2,2,0,0,0,8
+visualprobe_hard,unclassified,IB,both_short,3,2,1,0,1,-1,0
+visualprobe_hard,unclassified,IB,both_multi,98,35,34,12,13,-1,66
+visualprobe_hard,unclassified,IB,to6+,19,7,4,1,4,-3,101
+visualprobe_hard,unclassified,IB,from6+,10,3,5,3,1,2,-44
+visualprobe_hard,unclassified,IB,both6+,32,8,5,2,5,-3,10
+visualprobe_hard,unclassified,IB,to_direct,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,IB,to_invalid0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DB,both0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DB,to0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DB,from0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DB,both1+,106,41,38,11,14,-3,65
+visualprobe_hard,unclassified,DB,common_normal,105,41,38,11,14,-3,65
+visualprobe_hard,unclassified,DB,to_short,8,4,3,1,2,-1,-11
+visualprobe_hard,unclassified,DB,to_multi,2,1,1,0,0,0,3
+visualprobe_hard,unclassified,DB,both_short,4,3,2,0,1,-1,0
+visualprobe_hard,unclassified,DB,both_multi,92,33,32,10,11,-1,73
+visualprobe_hard,unclassified,DB,to6+,20,8,5,1,4,-3,113
+visualprobe_hard,unclassified,DB,from6+,10,3,6,4,1,3,-47
+visualprobe_hard,unclassified,DB,both6+,32,8,6,4,6,-2,14
+visualprobe_hard,unclassified,DB,to_direct,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DB,to_invalid0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DI,both0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DI,to0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DI,from0,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DI,both1+,106,38,38,14,14,0,0
+visualprobe_hard,unclassified,DI,common_normal,106,38,38,14,14,0,0
+visualprobe_hard,unclassified,DI,to_short,9,5,4,1,2,-1,-27
+visualprobe_hard,unclassified,DI,to_multi,2,1,2,1,0,1,15
+visualprobe_hard,unclassified,DI,both_short,3,1,1,0,0,0,0
+visualprobe_hard,unclassified,DI,both_multi,92,31,31,12,12,0,12
+visualprobe_hard,unclassified,DI,to6+,15,10,5,1,6,-5,87
+visualprobe_hard,unclassified,DI,from6+,14,6,7,2,1,1,-77
+visualprobe_hard,unclassified,DI,both6+,37,3,6,6,3,3,-6
+visualprobe_hard,unclassified,DI,to_direct,0,0,0,0,0,0,0
+visualprobe_hard,unclassified,DI,to_invalid0,0,0,0,0,0,0,0
+vstar,all,IB,both0,0,0,0,0,0,0,0
+vstar,all,IB,to0,0,0,0,0,0,0,0
+vstar,all,IB,from0,0,0,0,0,0,0,0
+vstar,all,IB,both1+,191,181,179,6,8,-2,57
+vstar,all,IB,common_normal,191,181,179,6,8,-2,57
+vstar,all,IB,to_short,4,4,4,0,0,0,-4
+vstar,all,IB,to_multi,17,17,17,0,0,0,24
+vstar,all,IB,both_short,36,36,36,0,0,0,0
+vstar,all,IB,both_multi,134,124,122,6,8,-2,37
+vstar,all,IB,to6+,9,8,7,0,1,-1,41
+vstar,all,IB,from6+,4,2,4,2,0,2,-18
+vstar,all,IB,both6+,5,4,2,0,2,-2,0
+vstar,all,IB,to_direct,0,0,0,0,0,0,0
+vstar,all,IB,to_invalid0,0,0,0,0,0,0,0
+vstar,all,DB,both0,0,0,0,0,0,0,0
+vstar,all,DB,to0,0,0,0,0,0,0,0
+vstar,all,DB,from0,0,0,0,0,0,0,0
+vstar,all,DB,both1+,191,181,175,5,11,-6,-43
+vstar,all,DB,common_normal,191,181,175,5,11,-6,-43
+vstar,all,DB,to_short,47,46,47,1,0,1,-60
+vstar,all,DB,to_multi,2,2,2,0,0,0,2
+vstar,all,DB,both_short,51,51,51,0,0,0,0
+vstar,all,DB,both_multi,91,82,75,4,11,-7,15
+vstar,all,DB,to6+,6,6,3,0,3,-3,28
+vstar,all,DB,from6+,4,3,4,1,0,1,-20
+vstar,all,DB,both6+,5,3,3,0,0,0,4
+vstar,all,DB,to_direct,0,0,0,0,0,0,0
+vstar,all,DB,to_invalid0,0,0,0,0,0,0,0
+vstar,all,DI,both0,0,0,0,0,0,0,0
+vstar,all,DI,to0,0,0,0,0,0,0,0
+vstar,all,DI,from0,0,0,0,0,0,0,0
+vstar,all,DI,both1+,191,179,175,6,10,-4,-100
+vstar,all,DI,common_normal,191,179,175,6,10,-4,-100
+vstar,all,DI,to_short,59,57,59,2,0,2,-84
+vstar,all,DI,to_multi,1,1,1,0,0,0,1
+vstar,all,DI,both_short,39,39,39,0,0,0,0
+vstar,all,DI,both_multi,92,82,76,4,10,-6,-17
+vstar,all,DI,to6+,5,5,3,0,2,-2,31
+vstar,all,DI,from6+,8,5,7,2,0,2,-40
+vstar,all,DI,both6+,6,4,3,1,2,-1,-2
+vstar,all,DI,to_direct,0,0,0,0,0,0,0
+vstar,all,DI,to_invalid0,0,0,0,0,0,0,0
+vstar,direct_attributes,IB,both0,0,0,0,0,0,0,0
+vstar,direct_attributes,IB,to0,0,0,0,0,0,0,0
+vstar,direct_attributes,IB,from0,0,0,0,0,0,0,0
+vstar,direct_attributes,IB,both1+,115,112,111,1,2,-1,32
+vstar,direct_attributes,IB,common_normal,115,112,111,1,2,-1,32
+vstar,direct_attributes,IB,to_short,3,3,3,0,0,0,-3
+vstar,direct_attributes,IB,to_multi,12,12,12,0,0,0,15
+vstar,direct_attributes,IB,both_short,33,33,33,0,0,0,0
+vstar,direct_attributes,IB,both_multi,67,64,63,1,2,-1,20
+vstar,direct_attributes,IB,to6+,4,4,4,0,0,0,16
+vstar,direct_attributes,IB,from6+,1,1,1,0,0,0,-7
+vstar,direct_attributes,IB,both6+,2,1,0,0,1,-1,5
+vstar,direct_attributes,IB,to_direct,0,0,0,0,0,0,0
+vstar,direct_attributes,IB,to_invalid0,0,0,0,0,0,0,0
+vstar,direct_attributes,DB,both0,0,0,0,0,0,0,0
+vstar,direct_attributes,DB,to0,0,0,0,0,0,0,0
+vstar,direct_attributes,DB,from0,0,0,0,0,0,0,0
+vstar,direct_attributes,DB,both1+,115,112,110,1,3,-2,2
+vstar,direct_attributes,DB,common_normal,115,112,110,1,3,-2,2
+vstar,direct_attributes,DB,to_short,29,29,29,0,0,0,-32
+vstar,direct_attributes,DB,to_multi,0,0,0,0,0,0,0
+vstar,direct_attributes,DB,both_short,45,45,45,0,0,0,0
+vstar,direct_attributes,DB,both_multi,41,38,36,1,3,-2,34
+vstar,direct_attributes,DB,to6+,5,5,3,0,2,-2,26
+vstar,direct_attributes,DB,from6+,0,0,0,0,0,0,0
+vstar,direct_attributes,DB,both6+,3,2,2,0,0,0,4
+vstar,direct_attributes,DB,to_direct,0,0,0,0,0,0,0
+vstar,direct_attributes,DB,to_invalid0,0,0,0,0,0,0,0
+vstar,direct_attributes,DI,both0,0,0,0,0,0,0,0
+vstar,direct_attributes,DI,to0,0,0,0,0,0,0,0
+vstar,direct_attributes,DI,from0,0,0,0,0,0,0,0
+vstar,direct_attributes,DI,both1+,115,111,110,2,3,-1,-30
+vstar,direct_attributes,DI,common_normal,115,111,110,2,3,-1,-30
+vstar,direct_attributes,DI,to_short,38,37,38,1,0,1,-46
+vstar,direct_attributes,DI,to_multi,0,0,0,0,0,0,0
+vstar,direct_attributes,DI,both_short,36,36,36,0,0,0,0
+vstar,direct_attributes,DI,both_multi,41,38,36,1,3,-2,16
+vstar,direct_attributes,DI,to6+,4,4,3,0,1,-1,26
+vstar,direct_attributes,DI,from6+,2,2,2,0,0,0,-12
+vstar,direct_attributes,DI,both6+,4,2,2,1,1,0,-2
+vstar,direct_attributes,DI,to_direct,0,0,0,0,0,0,0
+vstar,direct_attributes,DI,to_invalid0,0,0,0,0,0,0,0
+vstar,relative_position,IB,both0,0,0,0,0,0,0,0
+vstar,relative_position,IB,to0,0,0,0,0,0,0,0
+vstar,relative_position,IB,from0,0,0,0,0,0,0,0
+vstar,relative_position,IB,both1+,76,69,68,5,6,-1,25
+vstar,relative_position,IB,common_normal,76,69,68,5,6,-1,25
+vstar,relative_position,IB,to_short,1,1,1,0,0,0,-1
+vstar,relative_position,IB,to_multi,5,5,5,0,0,0,9
+vstar,relative_position,IB,both_short,3,3,3,0,0,0,0
+vstar,relative_position,IB,both_multi,67,60,59,5,6,-1,17
+vstar,relative_position,IB,to6+,5,4,3,0,1,-1,25
+vstar,relative_position,IB,from6+,3,1,3,2,0,2,-11
+vstar,relative_position,IB,both6+,3,3,2,0,1,-1,-5
+vstar,relative_position,IB,to_direct,0,0,0,0,0,0,0
+vstar,relative_position,IB,to_invalid0,0,0,0,0,0,0,0
+vstar,relative_position,DB,both0,0,0,0,0,0,0,0
+vstar,relative_position,DB,to0,0,0,0,0,0,0,0
+vstar,relative_position,DB,from0,0,0,0,0,0,0,0
+vstar,relative_position,DB,both1+,76,69,65,4,8,-4,-45
+vstar,relative_position,DB,common_normal,76,69,65,4,8,-4,-45
+vstar,relative_position,DB,to_short,18,17,18,1,0,1,-28
+vstar,relative_position,DB,to_multi,2,2,2,0,0,0,2
+vstar,relative_position,DB,both_short,6,6,6,0,0,0,0
+vstar,relative_position,DB,both_multi,50,44,39,3,8,-5,-19
+vstar,relative_position,DB,to6+,1,1,0,0,1,-1,2
+vstar,relative_position,DB,from6+,4,3,4,1,0,1,-20
+vstar,relative_position,DB,both6+,2,1,1,0,0,0,0
+vstar,relative_position,DB,to_direct,0,0,0,0,0,0,0
+vstar,relative_position,DB,to_invalid0,0,0,0,0,0,0,0
+vstar,relative_position,DI,both0,0,0,0,0,0,0,0
+vstar,relative_position,DI,to0,0,0,0,0,0,0,0
+vstar,relative_position,DI,from0,0,0,0,0,0,0,0
+vstar,relative_position,DI,both1+,76,68,65,4,7,-3,-70
+vstar,relative_position,DI,common_normal,76,68,65,4,7,-3,-70
+vstar,relative_position,DI,to_short,21,20,21,1,0,1,-38
+vstar,relative_position,DI,to_multi,1,1,1,0,0,0,1
+vstar,relative_position,DI,both_short,3,3,3,0,0,0,0
+vstar,relative_position,DI,both_multi,51,44,40,3,7,-4,-33
+vstar,relative_position,DI,to6+,1,1,0,0,1,-1,5
+vstar,relative_position,DI,from6+,6,3,5,2,0,2,-28
+vstar,relative_position,DI,both6+,2,2,1,0,1,-1,0
+vstar,relative_position,DI,to_direct,0,0,0,0,0,0,0
+vstar,relative_position,DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,all,IB,both0,2,1,1,0,0,0,0
+worldbench,all,IB,to0,1,1,0,0,1,-1,-2
+worldbench,all,IB,from0,15,2,4,3,1,2,45
+worldbench,all,IB,both1+,1982,808,823,290,275,15,1519
+worldbench,all,IB,common_normal,1973,809,823,288,274,14,1532
+worldbench,all,IB,to_short,37,14,12,2,4,-2,-65
+worldbench,all,IB,to_multi,96,31,38,15,8,7,230
+worldbench,all,IB,both_short,60,30,30,4,4,0,3
+worldbench,all,IB,both_multi,1807,737,748,272,261,11,1394
+worldbench,all,IB,to6+,316,119,124,53,48,5,1187
+worldbench,all,IB,from6+,103,39,42,18,15,3,-280
+worldbench,all,IB,both6+,144,48,55,28,21,7,85
+worldbench,all,IB,to_direct,0,0,0,0,0,0,0
+worldbench,all,IB,to_invalid0,1,1,0,0,1,-1,-2
+worldbench,all,DB,both0,16,3,5,3,1,2,0
+worldbench,all,DB,to0,72,29,19,2,12,-10,-166
+worldbench,all,DB,from0,1,0,1,1,0,1,1
+worldbench,all,DB,both1+,1911,780,763,253,270,-17,581
+worldbench,all,DB,common_normal,1964,809,784,255,280,-25,401
+worldbench,all,DB,to_short,235,98,88,19,29,-10,-503
+worldbench,all,DB,to_multi,35,11,16,8,3,5,72
+worldbench,all,DB,both_short,121,50,48,9,11,-2,-27
+worldbench,all,DB,both_multi,1609,653,636,223,240,-17,874
+worldbench,all,DB,to6+,254,94,90,39,43,-4,1051
+worldbench,all,DB,from6+,126,40,51,23,12,11,-417
+worldbench,all,DB,both6+,121,47,47,21,21,0,114
+worldbench,all,DB,to_direct,72,29,19,2,12,-10,-166
+worldbench,all,DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,all,DI,both0,2,1,1,0,0,0,0
+worldbench,all,DI,to0,86,33,23,7,17,-10,-258
+worldbench,all,DI,from0,1,0,1,1,0,1,2
+worldbench,all,DI,both1+,1911,794,763,261,292,-31,-890
+worldbench,all,DI,common_normal,1972,824,786,267,305,-38,-1146
+worldbench,all,DI,to_short,278,127,107,32,52,-20,-772
+worldbench,all,DI,to_multi,19,9,9,3,3,0,33
+worldbench,all,DI,both_short,78,33,29,1,5,-4,-21
+worldbench,all,DI,both_multi,1625,659,643,233,249,-16,-386
+worldbench,all,DI,to6+,164,60,56,22,26,-4,642
+worldbench,all,DI,from6+,249,98,100,40,38,2,-1059
+worldbench,all,DI,both6+,211,81,81,33,33,0,88
+worldbench,all,DI,to_direct,86,33,23,7,17,-10,-258
+worldbench,all,DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,Academics,IB,both0,0,0,0,0,0,0,0
+worldbench,Academics,IB,to0,0,0,0,0,0,0,0
+worldbench,Academics,IB,from0,1,0,0,0,0,0,4
+worldbench,Academics,IB,both1+,227,70,88,34,16,18,250
+worldbench,Academics,IB,common_normal,226,70,88,34,16,18,256
+worldbench,Academics,IB,to_short,5,3,1,0,2,-2,-9
+worldbench,Academics,IB,to_multi,17,5,7,2,0,2,40
+worldbench,Academics,IB,both_short,4,1,1,0,0,0,0
+worldbench,Academics,IB,both_multi,202,61,79,32,14,18,223
+worldbench,Academics,IB,to6+,56,24,28,10,6,4,228
+worldbench,Academics,IB,from6+,19,5,9,5,1,4,-46
+worldbench,Academics,IB,both6+,20,4,6,4,2,2,5
+worldbench,Academics,IB,to_direct,0,0,0,0,0,0,0
+worldbench,Academics,IB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Academics,DB,both0,1,0,0,0,0,0,0
+worldbench,Academics,DB,to0,14,6,5,2,3,-1,-31
+worldbench,Academics,DB,from0,0,0,0,0,0,0,0
+worldbench,Academics,DB,both1+,213,64,70,35,29,6,78
+worldbench,Academics,DB,common_normal,225,70,75,37,32,5,46
+worldbench,Academics,DB,to_short,28,9,8,4,5,-1,-76
+worldbench,Academics,DB,to_multi,7,2,3,1,0,1,11
+worldbench,Academics,DB,both_short,14,4,5,2,1,1,-5
+worldbench,Academics,DB,both_multi,179,55,59,30,26,4,117
+worldbench,Academics,DB,to6+,27,9,9,4,4,0,111
+worldbench,Academics,DB,from6+,21,3,7,6,2,4,-62
+worldbench,Academics,DB,both6+,18,6,6,3,3,0,17
+worldbench,Academics,DB,to_direct,14,6,5,2,3,-1,-31
+worldbench,Academics,DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Academics,DI,both0,0,0,0,0,0,0,0
+worldbench,Academics,DI,to0,15,7,5,1,3,-2,-43
+worldbench,Academics,DI,from0,0,0,0,0,0,0,0
+worldbench,Academics,DI,both1+,213,81,70,23,34,-11,-164
+worldbench,Academics,DI,common_normal,226,88,75,24,37,-13,-208
+worldbench,Academics,DI,to_short,34,13,11,4,6,-2,-128
+worldbench,Academics,DI,to_multi,1,1,0,0,1,-1,2
+worldbench,Academics,DI,both_short,8,1,2,1,0,1,-5
+worldbench,Academics,DI,both_multi,185,73,62,19,30,-11,-76
+worldbench,Academics,DI,to6+,13,4,4,1,1,0,51
+worldbench,Academics,DI,from6+,44,19,14,4,9,-5,-192
+worldbench,Academics,DI,both6+,32,15,11,3,7,-4,17
+worldbench,Academics,DI,to_direct,15,7,5,1,3,-2,-43
+worldbench,Academics,DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,Agents,IB,both0,0,0,0,0,0,0,0
+worldbench,Agents,IB,to0,0,0,0,0,0,0,0
+worldbench,Agents,IB,from0,4,0,1,1,0,1,12
+worldbench,Agents,IB,both1+,162,74,72,21,23,-2,129
+worldbench,Agents,IB,common_normal,165,74,72,21,23,-2,139
+worldbench,Agents,IB,to_short,1,1,1,0,0,0,-5
+worldbench,Agents,IB,to_multi,7,3,3,2,2,0,21
+worldbench,Agents,IB,both_short,12,6,5,0,1,-1,1
+worldbench,Agents,IB,both_multi,146,64,64,20,20,0,124
+worldbench,Agents,IB,to6+,21,8,8,2,2,0,54
+worldbench,Agents,IB,from6+,3,1,1,0,0,0,-14
+worldbench,Agents,IB,both6+,10,3,5,2,0,2,10
+worldbench,Agents,IB,to_direct,0,0,0,0,0,0,0
+worldbench,Agents,IB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Agents,DB,both0,3,0,1,1,0,1,0
+worldbench,Agents,DB,to0,7,5,3,0,2,-2,-14
+worldbench,Agents,DB,from0,1,0,1,1,0,1,1
+worldbench,Agents,DB,both1+,155,69,72,26,23,3,55
+worldbench,Agents,DB,common_normal,165,74,76,27,25,2,41
+worldbench,Agents,DB,to_short,14,5,10,5,0,5,-33
+worldbench,Agents,DB,to_multi,3,2,1,0,1,-1,5
+worldbench,Agents,DB,both_short,16,7,7,2,2,0,-3
+worldbench,Agents,DB,both_multi,133,60,59,21,22,-1,73
+worldbench,Agents,DB,to6+,19,13,8,3,8,-5,60
+worldbench,Agents,DB,from6+,5,2,3,1,0,1,-20
+worldbench,Agents,DB,both6+,8,2,4,2,0,2,9
+worldbench,Agents,DB,to_direct,7,5,3,0,2,-2,-14
+worldbench,Agents,DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Agents,DI,both0,0,0,0,0,0,0,0
+worldbench,Agents,DI,to0,10,3,4,2,1,1,-24
+worldbench,Agents,DI,from0,0,0,0,0,0,0,0
+worldbench,Agents,DI,both1+,156,70,73,22,19,3,-75
+worldbench,Agents,DI,common_normal,166,73,77,24,20,4,-99
+worldbench,Agents,DI,to_short,17,6,12,7,1,6,-49
+worldbench,Agents,DI,to_multi,0,0,0,0,0,0,0
+worldbench,Agents,DI,both_short,13,6,5,0,1,-1,-5
+worldbench,Agents,DI,both_multi,136,61,60,17,18,-1,-45
+worldbench,Agents,DI,to6+,14,5,5,2,2,0,43
+worldbench,Agents,DI,from6+,18,5,6,2,1,1,-68
+worldbench,Agents,DI,both6+,13,8,7,0,1,-1,3
+worldbench,Agents,DI,to_direct,10,3,4,2,1,1,-24
+worldbench,Agents,DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,Digital World,IB,both0,2,1,1,0,0,0,0
+worldbench,Digital World,IB,to0,1,1,0,0,1,-1,-2
+worldbench,Digital World,IB,from0,5,1,0,0,1,-1,15
+worldbench,Digital World,IB,both1+,240,90,84,28,34,-6,227
+worldbench,Digital World,IB,common_normal,242,90,85,28,33,-5,233
+worldbench,Digital World,IB,to_short,13,2,2,1,1,0,-23
+worldbench,Digital World,IB,to_multi,28,8,7,2,3,-1,82
+worldbench,Digital World,IB,both_short,20,9,10,2,1,1,2
+worldbench,Digital World,IB,both_multi,187,74,66,23,31,-8,179
+worldbench,Digital World,IB,to6+,46,13,12,4,5,-1,187
+worldbench,Digital World,IB,from6+,9,2,3,1,0,1,-31
+worldbench,Digital World,IB,both6+,12,4,3,1,2,-1,15
+worldbench,Digital World,IB,to_direct,0,0,0,0,0,0,0
+worldbench,Digital World,IB,to_invalid0,1,1,0,0,1,-1,-2
+worldbench,Digital World,DB,both0,7,2,2,1,1,0,0
+worldbench,Digital World,DB,to0,26,9,5,0,4,-4,-63
+worldbench,Digital World,DB,from0,0,0,0,0,0,0,0
+worldbench,Digital World,DB,both1+,215,82,76,21,27,-6,94
+worldbench,Digital World,DB,common_normal,243,93,83,22,32,-10,17
+worldbench,Digital World,DB,to_short,49,16,12,2,6,-4,-113
+worldbench,Digital World,DB,to_multi,11,5,7,3,1,2,27
+worldbench,Digital World,DB,both_short,37,12,10,1,3,-2,-11
+worldbench,Digital World,DB,both_multi,151,60,54,16,22,-6,128
+worldbench,Digital World,DB,to6+,35,9,12,6,3,3,164
+worldbench,Digital World,DB,from6+,10,3,5,3,1,2,-54
+worldbench,Digital World,DB,both6+,11,3,5,3,1,2,13
+worldbench,Digital World,DB,to_direct,26,9,5,0,4,-4,-63
+worldbench,Digital World,DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Digital World,DI,both0,2,1,1,0,0,0,0
+worldbench,Digital World,DI,to0,31,8,6,3,5,-2,-95
+worldbench,Digital World,DI,from0,1,0,1,1,0,1,2
+worldbench,Digital World,DI,both1+,214,76,75,26,27,-1,-116
+worldbench,Digital World,DI,common_normal,240,85,82,29,32,-3,-207
+worldbench,Digital World,DI,to_short,60,23,15,6,14,-8,-176
+worldbench,Digital World,DI,to_multi,7,2,3,1,0,1,14
+worldbench,Digital World,DI,both_short,26,10,7,0,3,-3,-7
+worldbench,Digital World,DI,both_multi,155,50,58,23,15,8,-40
+worldbench,Digital World,DI,to6+,20,3,4,2,1,1,92
+worldbench,Digital World,DI,from6+,32,7,13,7,1,6,-160
+worldbench,Digital World,DI,both6+,26,8,13,6,1,5,-3
+worldbench,Digital World,DI,to_direct,31,8,6,3,5,-2,-95
+worldbench,Digital World,DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",IB,both0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",IB,to0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",IB,from0,5,1,3,2,0,2,14
+worldbench,"Documents, Charts,& Tables",IB,both1+,167,56,68,36,24,12,198
+worldbench,"Documents, Charts,& Tables",IB,common_normal,168,57,71,38,24,14,208
+worldbench,"Documents, Charts,& Tables",IB,to_short,6,3,3,1,1,0,-9
+worldbench,"Documents, Charts,& Tables",IB,to_multi,17,4,8,6,2,4,38
+worldbench,"Documents, Charts,& Tables",IB,both_short,7,4,3,0,1,-1,0
+worldbench,"Documents, Charts,& Tables",IB,both_multi,142,46,57,31,20,11,183
+worldbench,"Documents, Charts,& Tables",IB,to6+,36,13,14,9,8,1,150
+worldbench,"Documents, Charts,& Tables",IB,from6+,10,5,5,3,3,0,-31
+worldbench,"Documents, Charts,& Tables",IB,both6+,19,7,7,2,2,0,23
+worldbench,"Documents, Charts,& Tables",IB,to_direct,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",IB,to_invalid0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",DB,both0,5,1,2,1,0,1,0
+worldbench,"Documents, Charts,& Tables",DB,to0,17,7,4,0,3,-3,-42
+worldbench,"Documents, Charts,& Tables",DB,from0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",DB,both1+,150,49,52,22,19,3,27
+worldbench,"Documents, Charts,& Tables",DB,common_normal,166,55,58,23,20,3,-12
+worldbench,"Documents, Charts,& Tables",DB,to_short,28,13,9,0,4,-4,-79
+worldbench,"Documents, Charts,& Tables",DB,to_multi,3,0,1,1,0,1,11
+worldbench,"Documents, Charts,& Tables",DB,both_short,21,8,9,3,2,1,-5
+worldbench,"Documents, Charts,& Tables",DB,both_multi,120,36,39,19,16,3,58
+worldbench,"Documents, Charts,& Tables",DB,to6+,18,8,6,3,5,-2,74
+worldbench,"Documents, Charts,& Tables",DB,from6+,17,6,6,1,1,0,-62
+worldbench,"Documents, Charts,& Tables",DB,both6+,12,6,5,2,3,-1,14
+worldbench,"Documents, Charts,& Tables",DB,to_direct,17,7,4,0,3,-3,-42
+worldbench,"Documents, Charts,& Tables",DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",DI,both0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",DI,to0,22,11,6,1,6,-5,-75
+worldbench,"Documents, Charts,& Tables",DI,from0,0,0,0,0,0,0,0
+worldbench,"Documents, Charts,& Tables",DI,both1+,150,60,52,18,26,-8,-152
+worldbench,"Documents, Charts,& Tables",DI,common_normal,165,69,57,18,30,-12,-229
+worldbench,"Documents, Charts,& Tables",DI,to_short,39,20,14,2,8,-6,-129
+worldbench,"Documents, Charts,& Tables",DI,to_multi,3,2,3,1,0,1,3
+worldbench,"Documents, Charts,& Tables",DI,both_short,10,4,4,0,0,0,-2
+worldbench,"Documents, Charts,& Tables",DI,both_multi,120,45,37,16,24,-8,-99
+worldbench,"Documents, Charts,& Tables",DI,to6+,10,4,5,2,1,1,40
+worldbench,"Documents, Charts,& Tables",DI,from6+,35,14,13,5,6,-1,-167
+worldbench,"Documents, Charts,& Tables",DI,both6+,20,7,6,3,4,-1,2
+worldbench,"Documents, Charts,& Tables",DI,to_direct,22,11,6,1,6,-5,-75
+worldbench,"Documents, Charts,& Tables",DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,Living Things,IB,both0,0,0,0,0,0,0,0
+worldbench,Living Things,IB,to0,0,0,0,0,0,0,0
+worldbench,Living Things,IB,from0,0,0,0,0,0,0,0
+worldbench,Living Things,IB,both1+,245,109,101,33,41,-8,110
+worldbench,Living Things,IB,common_normal,243,109,101,33,41,-8,110
+worldbench,Living Things,IB,to_short,4,2,2,0,0,0,-8
+worldbench,Living Things,IB,to_multi,7,4,5,1,0,1,15
+worldbench,Living Things,IB,both_short,2,1,2,1,0,1,0
+worldbench,Living Things,IB,both_multi,232,102,92,31,41,-10,103
+worldbench,Living Things,IB,to6+,27,11,9,4,6,-2,96
+worldbench,Living Things,IB,from6+,18,10,6,2,6,-4,-39
+worldbench,Living Things,IB,both6+,17,4,6,4,2,2,0
+worldbench,Living Things,IB,to_direct,0,0,0,0,0,0,0
+worldbench,Living Things,IB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Living Things,DB,both0,0,0,0,0,0,0,0
+worldbench,Living Things,DB,to0,1,0,0,0,0,0,-2
+worldbench,Living Things,DB,from0,0,0,0,0,0,0,0
+worldbench,Living Things,DB,both1+,244,109,99,34,44,-10,31
+worldbench,Living Things,DB,common_normal,243,109,99,34,44,-10,29
+worldbench,Living Things,DB,to_short,30,18,15,1,4,-3,-52
+worldbench,Living Things,DB,to_multi,1,0,0,0,0,0,5
+worldbench,Living Things,DB,both_short,8,5,5,1,1,0,0
+worldbench,Living Things,DB,both_multi,206,86,79,32,39,-7,76
+worldbench,Living Things,DB,to6+,28,7,7,3,3,0,123
+worldbench,Living Things,DB,from6+,19,6,8,4,2,2,-61
+worldbench,Living Things,DB,both6+,16,8,6,3,5,-2,7
+worldbench,Living Things,DB,to_direct,1,0,0,0,0,0,-2
+worldbench,Living Things,DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Living Things,DI,both0,0,0,0,0,0,0,0
+worldbench,Living Things,DI,to0,1,0,0,0,0,0,-2
+worldbench,Living Things,DI,from0,0,0,0,0,0,0,0
+worldbench,Living Things,DI,both1+,244,101,99,42,44,-2,-79
+worldbench,Living Things,DI,common_normal,245,101,99,42,44,-2,-81
+worldbench,Living Things,DI,to_short,34,20,17,5,8,-3,-71
+worldbench,Living Things,DI,to_multi,2,0,1,1,0,1,5
+worldbench,Living Things,DI,both_short,4,4,3,0,1,-1,0
+worldbench,Living Things,DI,both_multi,205,77,78,36,35,1,-15
+worldbench,Living Things,DI,to6+,23,9,6,3,6,-3,79
+worldbench,Living Things,DI,from6+,23,11,12,7,6,1,-84
+worldbench,Living Things,DI,both6+,21,4,7,5,2,3,7
+worldbench,Living Things,DI,to_direct,1,0,0,0,0,0,-2
+worldbench,Living Things,DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,Objects,IB,both0,0,0,0,0,0,0,0
+worldbench,Objects,IB,to0,0,0,0,0,0,0,0
+worldbench,Objects,IB,from0,0,0,0,0,0,0,0
+worldbench,Objects,IB,both1+,506,213,220,76,69,7,336
+worldbench,Objects,IB,common_normal,502,213,219,75,69,6,336
+worldbench,Objects,IB,to_short,6,2,2,0,0,0,-8
+worldbench,Objects,IB,to_multi,14,7,7,1,1,0,24
+worldbench,Objects,IB,both_short,8,7,6,0,1,-1,0
+worldbench,Objects,IB,both_multi,478,197,205,75,67,8,320
+worldbench,Objects,IB,to6+,63,25,25,11,11,0,242
+worldbench,Objects,IB,from6+,26,9,9,4,4,0,-68
+worldbench,Objects,IB,both6+,33,15,15,6,6,0,11
+worldbench,Objects,IB,to_direct,0,0,0,0,0,0,0
+worldbench,Objects,IB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Objects,DB,both0,0,0,0,0,0,0,0
+worldbench,Objects,DB,to0,4,1,1,0,0,0,-8
+worldbench,Objects,DB,from0,0,0,0,0,0,0,0
+worldbench,Objects,DB,both1+,502,212,196,60,76,-16,173
+worldbench,Objects,DB,common_normal,496,212,196,59,75,-16,163
+worldbench,Objects,DB,to_short,53,20,18,5,7,-2,-97
+worldbench,Objects,DB,to_multi,3,2,2,1,1,0,4
+worldbench,Objects,DB,both_short,19,12,10,0,2,-2,-2
+worldbench,Objects,DB,both_multi,431,179,167,54,66,-12,260
+worldbench,Objects,DB,to6+,67,24,26,12,10,2,290
+worldbench,Objects,DB,from6+,30,11,12,5,4,1,-85
+worldbench,Objects,DB,both6+,29,13,11,4,6,-2,25
+worldbench,Objects,DB,to_direct,4,1,1,0,0,0,-8
+worldbench,Objects,DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Objects,DI,both0,0,0,0,0,0,0,0
+worldbench,Objects,DI,to0,4,3,1,0,2,-2,-11
+worldbench,Objects,DI,from0,0,0,0,0,0,0,0
+worldbench,Objects,DI,both1+,502,217,196,66,87,-21,-160
+worldbench,Objects,DI,common_normal,498,218,197,66,87,-21,-168
+worldbench,Objects,DI,to_short,62,28,22,6,12,-6,-137
+worldbench,Objects,DI,to_multi,4,2,1,0,1,-1,7
+worldbench,Objects,DI,both_short,10,6,6,0,0,0,-1
+worldbench,Objects,DI,both_multi,430,184,168,60,76,-16,-40
+worldbench,Objects,DI,to6+,43,18,17,6,7,-1,184
+worldbench,Objects,DI,from6+,43,18,17,6,7,-1,-176
+worldbench,Objects,DI,both6+,53,22,20,9,11,-2,27
+worldbench,Objects,DI,to_direct,4,3,1,0,2,-2,-11
+worldbench,Objects,DI,to_invalid0,0,0,0,0,0,0,0
+worldbench,Scenes,IB,both0,0,0,0,0,0,0,0
+worldbench,Scenes,IB,to0,0,0,0,0,0,0,0
+worldbench,Scenes,IB,from0,0,0,0,0,0,0,0
+worldbench,Scenes,IB,both1+,435,196,190,62,68,-6,269
+worldbench,Scenes,IB,common_normal,427,196,187,59,68,-9,250
+worldbench,Scenes,IB,to_short,2,1,1,0,0,0,-3
+worldbench,Scenes,IB,to_multi,6,0,1,1,0,1,10
+worldbench,Scenes,IB,both_short,7,2,3,1,0,1,0
+worldbench,Scenes,IB,both_multi,420,193,185,60,68,-8,262
+worldbench,Scenes,IB,to6+,67,25,28,13,10,3,230
+worldbench,Scenes,IB,from6+,18,7,9,3,1,2,-51
+worldbench,Scenes,IB,both6+,33,11,13,9,7,2,21
+worldbench,Scenes,IB,to_direct,0,0,0,0,0,0,0
+worldbench,Scenes,IB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Scenes,DB,both0,0,0,0,0,0,0,0
+worldbench,Scenes,DB,to0,3,1,1,0,0,0,-6
+worldbench,Scenes,DB,from0,0,0,0,0,0,0,0
+worldbench,Scenes,DB,both1+,432,195,198,55,52,3,123
+worldbench,Scenes,DB,common_normal,426,196,197,53,52,1,117
+worldbench,Scenes,DB,to_short,33,17,16,2,3,-1,-53
+worldbench,Scenes,DB,to_multi,7,0,2,2,0,2,9
+worldbench,Scenes,DB,both_short,6,2,2,0,0,0,-1
+worldbench,Scenes,DB,both_multi,389,177,179,51,49,2,162
+worldbench,Scenes,DB,to6+,60,24,22,8,10,-2,229
+worldbench,Scenes,DB,from6+,24,9,10,3,2,1,-73
+worldbench,Scenes,DB,both6+,27,9,10,4,3,1,29
+worldbench,Scenes,DB,to_direct,3,1,1,0,0,0,-6
+worldbench,Scenes,DB,to_invalid0,0,0,0,0,0,0,0
+worldbench,Scenes,DI,both0,0,0,0,0,0,0,0
+worldbench,Scenes,DI,to0,3,1,1,0,0,0,-8
+worldbench,Scenes,DI,from0,0,0,0,0,0,0,0
+worldbench,Scenes,DI,both1+,432,189,198,64,55,9,-144
+worldbench,Scenes,DI,common_normal,432,190,199,64,55,9,-154
+worldbench,Scenes,DI,to_short,32,17,16,2,3,-1,-82
+worldbench,Scenes,DI,to_multi,2,2,1,0,1,-1,2
+worldbench,Scenes,DI,both_short,7,2,2,0,0,0,-1
+worldbench,Scenes,DI,both_multi,394,169,180,62,51,11,-71
+worldbench,Scenes,DI,to6+,41,17,15,6,8,-2,153
+worldbench,Scenes,DI,from6+,54,24,25,9,8,1,-212
+worldbench,Scenes,DI,both6+,46,17,17,7,7,0,35
+worldbench,Scenes,DI,to_direct,3,1,1,0,0,0,-8
+worldbench,Scenes,DI,to_invalid0,0,0,0,0,0,0,0
+all,all,IB,both0,19,12,10,0,2,-2,0
+all,all,IB,to0,11,1,0,0,1,-1,-23
+all,all,IB,from0,180,140,150,13,3,10,410
+all,all,IB,both1+,8086,4353,4333,811,831,-20,5801
+all,all,IB,common_normal,8046,4476,4470,801,807,-6,5993
+all,all,IB,to_short,229,157,150,14,21,-7,-375
+all,all,IB,to_multi,605,391,393,44,42,2,1312
+all,all,IB,both_short,1032,914,917,29,26,3,84
+all,all,IB,both_multi,6430,3044,3033,737,748,-11,5167
+all,all,IB,to6+,1081,431,430,154,155,-1,4639
+all,all,IB,from6+,324,133,147,51,37,14,-1107
+all,all,IB,both6+,584,195,202,93,86,7,484
+all,all,IB,to_direct,0,0,0,0,0,0,0
+all,all,IB,to_invalid0,11,1,0,0,1,-1,-23
+all,all,DB,both0,187,150,154,9,5,4,0
+all,all,DB,to0,519,377,349,28,56,-28,-1035
+all,all,DB,from0,12,2,4,2,0,2,30
+all,all,DB,both1+,7578,3977,3971,772,778,-6,2259
+all,all,DB,common_normal,8032,4472,4452,785,805,-20,1195
+all,all,DB,to_short,1146,735,704,74,105,-31,-2214
+all,all,DB,to_multi,195,95,102,24,17,7,393
+all,all,DB,both_short,1442,1210,1197,48,61,-13,-259
+all,all,DB,both_multi,5513,2466,2475,665,656,9,3334
+all,all,DB,to6+,881,339,322,118,135,-17,3991
+all,all,DB,from6+,393,134,168,62,28,34,-1603
+all,all,DB,both6+,515,194,183,76,87,-11,454
+all,all,DB,to_direct,496,372,349,28,51,-23,-980
+all,all,DB,to_invalid0,23,5,0,0,5,-5,-55
+all,all,DI,both0,20,10,10,0,0,0,0
+all,all,DI,to0,686,516,493,45,68,-23,-1656
+all,all,DI,from0,10,0,3,3,0,3,19
+all,all,DI,both1+,7580,3967,3972,785,780,5,-3297
+all,all,DI,common_normal,8048,4464,4454,809,819,-10,-4733
+all,all,DI,to_short,1423,922,891,111,142,-31,-3381
+all,all,DI,to_multi,96,52,50,10,12,-2,205
+all,all,DI,both_short,1165,1015,1010,30,35,-5,-308
+all,all,DI,both_multi,5612,2504,2527,682,659,23,-1450
+all,all,DI,to6+,575,235,229,75,81,-6,2421
+all,all,DI,from6+,844,338,353,118,103,15,-4002
+all,all,DI,both6+,821,294,276,120,138,-18,122
+all,all,DI,to_direct,664,512,493,45,64,-19,-1565
+all,all,DI,to_invalid0,22,4,0,0,4,-4,-91

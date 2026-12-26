@@ -1,0 +1,12 @@
+source,left_only,right_only,both
+bridge_auc,0,0,144
+comparison_auc,0,0,70
+deep_auc,48,0,2557
+f4,0,0,2160
+f4_pairs,0,0,208
+guide,0,0,6930
+k8_auc,0,0,1712
+natural51_auc,0,14,42
+paired_auc,0,0,10560
+same_side,0,0,72
+valid_deep,0,0,7

@@ -1,0 +1,17 @@
+MC gate {('now', 'size'): {False: 470, True: 71}, ('now', 'sum'): {False: 160, True: 24}, ('end', 'size'): {False: 470, True: 71}, ('end', 'sum'): {False: 176, True: 46}, ('later', 'size'): {False: 470, True: 71}, ('later', 'sum'): {False: 137, True: 43}, ('late_only', 'size'): {False: 470, True: 71}, ('late_only', 'sum'): {False: 52, True: 21}, ('y', 'size'): {False: 470, True: 71}, ('y', 'sum'): {False: 277, True: 43}}
+MME gate 10 62
+ZwZ2 gate 61 479
+SA gate {('now', 'size'): {False: 102, True: 5}, ('now', 'sum'): {False: 26, True: 2}, ('end', 'size'): {False: 102, True: 5}, ('end', 'sum'): {False: 30, True: 3}, ('later', 'size'): {False: 102, True: 5}, ('later', 'sum'): {False: 17, True: 2}, ('late_only', 'size'): {False: 102, True: 5}, ('late_only', 'sum'): {False: 7, True: 1}, ('y', 'size'): {False: 102, True: 5}, ('y', 'sum'): {False: 44, True: 5}}
+VP gate 5 107
+raw raw denominator 631 111 mixed paths 310 mixed bins {'sum': {'hrbench_8k': 1, 'o3bench': 9, 'treebench': 4, 'visualprobe_hard': 3, 'vstar': 2}, 'size': {'hrbench_8k': 43, 'o3bench': 103, 'treebench': 61, 'visualprobe_hard': 87, 'vstar': 16}}
+raw family changes {0.0: 24, 1.0: 19, -1.0: 5}
+raw raw overlap with F4 0
+raw raw overlap across training 0 0
+raw pair flips {(0.0, 0.0): 130, (0.0, 1.0): 47, (1.0, 0.0): 14, (1.0, 1.0): 200}
+neutral raw denominator 631 111 mixed paths 310 mixed bins {'sum': {'hrbench_8k': 1, 'o3bench': 6, 'treebench': 5, 'visualprobe_hard': 2, 'vstar': 3}, 'size': {'hrbench_8k': 43, 'o3bench': 103, 'treebench': 61, 'visualprobe_hard': 87, 'vstar': 16}}
+neutral family changes {1.0: 20, 0.0: 18, -1.0: 10}
+neutral raw overlap with F4 0
+neutral raw overlap across training 0 0
+neutral pair flips {(0.0, 0.0): 138, (0.0, 1.0): 41, (0.5, 0.0): 2, (0.5, 1.0): 1, (1.0, 0.0): 22, (1.0, 1.0): 187}
+token mass err 1.3322676295501878e-14 changed 6311 N 6746 cross 376 abs ratio 0.8689644843958543
+overlap 2203 50

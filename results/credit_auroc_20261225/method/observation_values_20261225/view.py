@@ -1,0 +1,78 @@
+import pandas as pd
+
+x = pd.read_csv("auc.csv")
+p = x[
+    x.panel.isin(
+        [
+            "MC",
+            "MC_held",
+            "MC_pos",
+            "MC_gain",
+            "MC_success",
+            "MC_failure",
+            "oldwrong",
+            "correction",
+            "actor",
+            "sft",
+            "continue",
+            "continue_pre",
+            "VP",
+            "pixels",
+            "ZwZ2",
+            "MME",
+        ]
+    )
+]
+print(
+    p.pivot(
+        index=["panel", "target", "match", "n", "pos", "paired_fam"],
+        columns="score",
+        values="auc",
+    )
+    .round(3)
+    .fillna("")
+    .to_string()
+)
+print(
+    x.query("score=='R' & target=='keep'")[
+        [
+            "panel",
+            "match",
+            "n",
+            "pos",
+            "paired_fam",
+            "pairs",
+            "auc",
+            "lo",
+            "hi",
+            "d",
+            "dl",
+            "dh",
+        ]
+    ]
+    .round(3)
+    .to_string(index=False)
+)
+print(
+    pd.read_csv("repeat.csv")[
+        [
+            "panel",
+            "label",
+            "n",
+            "fam",
+            "nn",
+            "np",
+            "pn",
+            "pp",
+            "agreement",
+            "pos_agree",
+            "kappa",
+            "kappa_lo",
+            "kappa_hi",
+            "repeat_pos",
+        ]
+    ]
+    .round(3)
+    .to_string(index=False)
+)
+print(pd.read_csv("supply.csv").to_string(index=False))

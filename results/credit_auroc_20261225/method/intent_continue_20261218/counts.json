@@ -1,0 +1,896 @@
+{
+  "paired": {
+    "all": {
+      "n": 555,
+      "families": 531,
+      "estimate_lo_hi": {
+        "commit_rises": [
+          0.9153153153153153,
+          0.8911070780399274,
+          0.9384057971014492
+        ],
+        "TV4": [
+          0.8388814172715521,
+          0.815836863919532,
+          0.8617781272324705
+        ],
+        "TV_binary": [
+          0.2527842436704343,
+          0.2226698501200396,
+          0.28415493791712904
+        ],
+        "TV_lost": [
+          0.5860971736011181,
+          0.5544419405314971,
+          0.6171425287770496
+        ],
+        "TV_given_continue": [
+          0.8366446685360359,
+          0.813433558539346,
+          0.859566908849294
+        ],
+        "TV_given_continue_weighted_by_min_continue": [
+          0.5899806943926744,
+          0.5584894781983957,
+          0.6207829885248476
+        ],
+        "hit_commit": [
+          0.2528409839339339,
+          0.22270697431684908,
+          0.2842192154731937
+        ],
+        "hit_locate": [
+          0.03652780336668298,
+          0.029213167378224887,
+          0.04460021708319918
+        ],
+        "hit_re_examine": [
+          0.6119732976874276,
+          0.5799559422587861,
+          0.6429075252277553
+        ],
+        "hit_fallback": [
+          0.09865791501195557,
+          0.07886097792079122,
+          0.11906292060088675
+        ],
+        "miss_commit": [
+          0.00013046755378262893,
+          9.232902119319923e-05,
+          0.00017408314889330497
+        ],
+        "miss_locate": [
+          0.03062960275759112,
+          0.024505193131091577,
+          0.03764770637461547
+        ],
+        "miss_re_examine": [
+          0.058647762701460444,
+          0.045687398564847104,
+          0.07233675076390574
+        ],
+        "miss_fallback": [
+          0.9105921669871656,
+          0.8929542332793042,
+          0.9272480577412471
+        ]
+      }
+    },
+    "o3bench": {
+      "n": 96,
+      "families": 78,
+      "estimate_lo_hi": {
+        "commit_rises": [
+          0.84375,
+          0.7647058823529411,
+          0.9166666666666666
+        ],
+        "TV4": [
+          0.8439086690418867,
+          0.7839211312603249,
+          0.8968380150700794
+        ],
+        "TV_binary": [
+          0.19496515567019576,
+          0.1301388587339986,
+          0.2640424078390966
+        ],
+        "TV_lost": [
+          0.6489435133716913,
+          0.5729868382625228,
+          0.7205605517345245
+        ],
+        "TV_given_continue": [
+          0.8424090590457906,
+          0.7825512746342613,
+          0.8952869544157314
+        ],
+        "TV_given_continue_weighted_by_min_continue": [
+          0.6530198803419739,
+          0.5783445748343152,
+          0.7234976948017021
+        ],
+        "hit_commit": [
+          0.1951085126307062,
+          0.130220859180159,
+          0.26420078132449126
+        ],
+        "hit_locate": [
+          0.07259966223680915,
+          0.04800598652657776,
+          0.1015900076115815
+        ],
+        "hit_re_examine": [
+          0.7222549984766818,
+          0.6576465339624835,
+          0.784279265078395
+        ],
+        "hit_fallback": [
+          0.010036826655802729,
+          0.001144599463866954,
+          0.023569372085729876
+        ],
+        "miss_commit": [
+          0.0005183762488898998,
+          0.00033176081074228684,
+          0.0007330513348451142
+        ],
+        "miss_locate": [
+          0.09666603710788076,
+          0.07070859506475151,
+          0.12635101945687258
+        ],
+        "miss_re_examine": [
+          0.12282403668829668,
+          0.07353924006591596,
+          0.1803652184183031
+        ],
+        "miss_fallback": [
+          0.7799915499549326,
+          0.7073412263064325,
+          0.845935310340957
+        ]
+      }
+    },
+    "treebench": {
+      "n": 268,
+      "families": 262,
+      "estimate_lo_hi": {
+        "commit_rises": [
+          0.9216417910447762,
+          0.8876404494382022,
+          0.9516728624535316
+        ],
+        "TV4": [
+          0.7601141369392042,
+          0.7216682635408312,
+          0.7974512782984626
+        ],
+        "TV_binary": [
+          0.12762525324721116,
+          0.09669546769642895,
+          0.16037467399795438
+        ],
+        "TV_lost": [
+          0.6324888836919932,
+          0.5890492328890153,
+          0.6737549191731471
+        ],
+        "TV_given_continue": [
+          0.7573022929423161,
+          0.7187873943152047,
+          0.7946631977791775
+        ],
+        "TV_given_continue_weighted_by_min_continue": [
+          0.6357665233829473,
+          0.5927442469170748,
+          0.6765876999745681
+        ],
+        "hit_commit": [
+          0.12767889505343588,
+          0.09674402622193284,
+          0.16041772087124967
+        ],
+        "hit_locate": [
+          0.036548353564155235,
+          0.027651451657485795,
+          0.04616016726023343
+        ],
+        "hit_re_examine": [
+          0.6583753568506405,
+          0.6152636789250177,
+          0.7011445226050138
+        ],
+        "hit_fallback": [
+          0.17739739453176873,
+          0.1416556947319362,
+          0.21426662185063833
+        ],
+        "miss_commit": [
+          6.509363401963811e-05,
+          3.924267405403227e-05,
+          9.739125772788555e-05
+        ],
+        "miss_locate": [
+          0.022555209758438208,
+          0.017273832058491426,
+          0.028561920771224856
+        ],
+        "miss_re_examine": [
+          0.06403103498416086,
+          0.04604180296772017,
+          0.08457458270222488
+        ],
+        "miss_fallback": [
+          0.9133486616233819,
+          0.8901988777806681,
+          0.9339784934239711
+        ]
+      }
+    },
+    "vstar": {
+      "n": 191,
+      "families": 191,
+      "estimate_lo_hi": {
+        "commit_rises": [
+          0.9424083769633508,
+          0.9057591623036649,
+          0.9738219895287958
+        ],
+        "TV4": [
+          0.946876259989444,
+          0.9279814321132791,
+          0.9631761959654905
+        ],
+        "TV_binary": [
+          0.4574609027356009,
+          0.3980641922567679,
+          0.5194840540114697
+        ],
+        "TV_lost": [
+          0.4894153572538427,
+          0.4318556976126204,
+          0.5458928715346926
+        ],
+        "TV_given_continue": [
+          0.9450759521495469,
+          0.9260419451661167,
+          0.9615485509298166
+        ],
+        "TV_given_continue_weighted_by_min_continue": [
+          0.494052086955367,
+          0.4370220380746748,
+          0.5499513406471758
+        ],
+        "hit_commit": [
+          0.4574784554788734,
+          0.39808720789608865,
+          0.5195001083230136
+        ],
+        "hit_locate": [
+          0.018368610149642906,
+          0.009065690881266691,
+          0.029562013029353847
+        ],
+        "hit_re_examine": [
+          0.49143510328161844,
+          0.4337681561744434,
+          0.5480496925490594
+        ],
+        "hit_fallback": [
+          0.0327178310898653,
+          0.016936170456095648,
+          0.05129256645879818
+        ],
+        "miss_commit": [
+          2.7226589207673767e-05,
+          1.9941170612425613e-05,
+          3.570629129437441e-05
+        ],
+        "miss_locate": [
+          0.008768030119607724,
+          0.005979316354355998,
+          0.012280683401422146
+        ],
+        "miss_re_examine": [
+          0.018838132992036256,
+          0.01472119105705073,
+          0.02395732709150177
+        ],
+        "miss_fallback": [
+          0.9723666102991478,
+          0.9641574149208841,
+          0.9789556004538588
+        ]
+      }
+    }
+  },
+  "natural": {
+    "SFT": {
+      "C": {
+        "total": {
+          "n": 96,
+          "Y": 60,
+          "valid": 96,
+          "crops": 83,
+          "delivered": 38,
+          "within": 30,
+          "disjoint": 5,
+          "share_inside_old": 31.70207182821607,
+          "touch_focus": 33
+        },
+        "words": {
+          "re_examine": {
+            "n": 37,
+            "Y": 11,
+            "valid": 37,
+            "crops": 79,
+            "delivered": 37,
+            "within": 29,
+            "disjoint": 5,
+            "share_inside_old": 30.70207182821607,
+            "touch_focus": 32
+          },
+          "commit": {
+            "n": 58,
+            "Y": 49,
+            "valid": 58,
+            "crops": 0
+          },
+          "locate": {
+            "n": 1,
+            "Y": 0,
+            "valid": 1,
+            "crops": 4,
+            "delivered": 1,
+            "within": 1,
+            "disjoint": 0,
+            "share_inside_old": 1.0,
+            "touch_focus": 1
+          }
+        }
+      },
+      "B": {
+        "total": {
+          "n": 96,
+          "Y": 23,
+          "valid": 95,
+          "crops": 219,
+          "delivered": 95,
+          "within": 46,
+          "disjoint": 20,
+          "share_inside_old": 60.506459706866885,
+          "touch_focus": 58
+        },
+        "words": {
+          "re_examine": {
+            "n": 44,
+            "Y": 6,
+            "valid": 43,
+            "crops": 102,
+            "delivered": 44,
+            "within": 33,
+            "disjoint": 7,
+            "share_inside_old": 35.44806808412905,
+            "touch_focus": 32
+          },
+          "fallback": {
+            "n": 37,
+            "Y": 12,
+            "valid": 37,
+            "crops": 89,
+            "delivered": 37,
+            "within": 9,
+            "disjoint": 9,
+            "share_inside_old": 19.091745567819306,
+            "touch_focus": 19
+          },
+          "locate": {
+            "n": 14,
+            "Y": 5,
+            "valid": 14,
+            "crops": 28,
+            "delivered": 14,
+            "within": 4,
+            "disjoint": 4,
+            "share_inside_old": 5.966646054918536,
+            "touch_focus": 7
+          },
+          "commit": {
+            "n": 1,
+            "Y": 0,
+            "valid": 1,
+            "crops": 0
+          }
+        }
+      },
+      "M": {
+        "total": {
+          "n": 96,
+          "Y": 12,
+          "valid": 96,
+          "crops": 247,
+          "delivered": 88,
+          "within": 16,
+          "disjoint": 52,
+          "share_inside_old": 27.128506691785304,
+          "touch_focus": 23
+        },
+        "words": {
+          "re_examine": {
+            "n": 44,
+            "Y": 3,
+            "valid": 44,
+            "crops": 122,
+            "delivered": 44,
+            "within": 16,
+            "disjoint": 20,
+            "share_inside_old": 19.80985547352082,
+            "touch_focus": 13
+          },
+          "fallback": {
+            "n": 17,
+            "Y": 3,
+            "valid": 17,
+            "crops": 52,
+            "delivered": 17,
+            "within": 0,
+            "disjoint": 11,
+            "share_inside_old": 4.078321455761727,
+            "touch_focus": 3
+          },
+          "locate": {
+            "n": 27,
+            "Y": 3,
+            "valid": 27,
+            "crops": 73,
+            "delivered": 27,
+            "within": 0,
+            "disjoint": 21,
+            "share_inside_old": 3.2403297625027534,
+            "touch_focus": 7
+          },
+          "commit": {
+            "n": 8,
+            "Y": 3,
+            "valid": 8,
+            "crops": 0
+          }
+        }
+      },
+      "T": {
+        "total": {
+          "n": 96,
+          "Y": 26,
+          "valid": 96,
+          "crops": 171,
+          "delivered": 74,
+          "within": 25,
+          "disjoint": 33,
+          "share_inside_old": 32.670221192701646,
+          "touch_focus": 53
+        },
+        "words": {
+          "re_examine": {
+            "n": 55,
+            "Y": 10,
+            "valid": 55,
+            "crops": 127,
+            "delivered": 55,
+            "within": 24,
+            "disjoint": 21,
+            "share_inside_old": 28.98391648449815,
+            "touch_focus": 42
+          },
+          "commit": {
+            "n": 22,
+            "Y": 12,
+            "valid": 22,
+            "crops": 0
+          },
+          "locate": {
+            "n": 11,
+            "Y": 1,
+            "valid": 11,
+            "crops": 22,
+            "delivered": 11,
+            "within": 1,
+            "disjoint": 8,
+            "share_inside_old": 1.9828103966035,
+            "touch_focus": 6
+          },
+          "fallback": {
+            "n": 8,
+            "Y": 3,
+            "valid": 8,
+            "crops": 22,
+            "delivered": 8,
+            "within": 0,
+            "disjoint": 4,
+            "share_inside_old": 1.703494311600001,
+            "touch_focus": 5
+          }
+        }
+      }
+    },
+    "Standard": {
+      "C": {
+        "total": {
+          "n": 96,
+          "Y": 59,
+          "valid": 93,
+          "crops": 232,
+          "delivered": 74,
+          "within": 66,
+          "disjoint": 6,
+          "share_inside_old": 66.38220887485113,
+          "touch_focus": 67
+        },
+        "words": {
+          "re_examine": {
+            "n": 72,
+            "Y": 37,
+            "valid": 69,
+            "crops": 224,
+            "delivered": 72,
+            "within": 66,
+            "disjoint": 4,
+            "share_inside_old": 66.38220887485113,
+            "touch_focus": 67
+          },
+          "fallback": {
+            "n": 2,
+            "Y": 0,
+            "valid": 2,
+            "crops": 8,
+            "delivered": 2,
+            "within": 0,
+            "disjoint": 2,
+            "share_inside_old": 0.0,
+            "touch_focus": 0
+          },
+          "commit": {
+            "n": 22,
+            "Y": 22,
+            "valid": 22,
+            "crops": 0
+          }
+        }
+      },
+      "B": {
+        "total": {
+          "n": 96,
+          "Y": 26,
+          "valid": 72,
+          "crops": 333,
+          "delivered": 96,
+          "within": 27,
+          "disjoint": 25,
+          "share_inside_old": 44.93966613976981,
+          "touch_focus": 46
+        },
+        "words": {
+          "re_examine": {
+            "n": 11,
+            "Y": 2,
+            "valid": 10,
+            "crops": 37,
+            "delivered": 11,
+            "within": 8,
+            "disjoint": 0,
+            "share_inside_old": 10.68511281737819,
+            "touch_focus": 7
+          },
+          "fallback": {
+            "n": 85,
+            "Y": 24,
+            "valid": 62,
+            "crops": 296,
+            "delivered": 85,
+            "within": 19,
+            "disjoint": 25,
+            "share_inside_old": 34.254553322391644,
+            "touch_focus": 39
+          }
+        }
+      },
+      "M": {
+        "total": {
+          "n": 96,
+          "Y": 14,
+          "valid": 61,
+          "crops": 348,
+          "delivered": 96,
+          "within": 21,
+          "disjoint": 60,
+          "share_inside_old": 24.675558606056924,
+          "touch_focus": 14
+        },
+        "words": {
+          "re_examine": {
+            "n": 25,
+            "Y": 7,
+            "valid": 24,
+            "crops": 77,
+            "delivered": 25,
+            "within": 19,
+            "disjoint": 5,
+            "share_inside_old": 19.117973757123398,
+            "touch_focus": 5
+          },
+          "fallback": {
+            "n": 63,
+            "Y": 7,
+            "valid": 33,
+            "crops": 240,
+            "delivered": 63,
+            "within": 2,
+            "disjoint": 50,
+            "share_inside_old": 4.688445529420268,
+            "touch_focus": 8
+          },
+          "locate": {
+            "n": 8,
+            "Y": 0,
+            "valid": 4,
+            "crops": 31,
+            "delivered": 8,
+            "within": 0,
+            "disjoint": 5,
+            "share_inside_old": 0.8691393195132581,
+            "touch_focus": 1
+          }
+        }
+      },
+      "T": {
+        "total": {
+          "n": 96,
+          "Y": 28,
+          "valid": 83,
+          "crops": 332,
+          "delivered": 96,
+          "within": 37,
+          "disjoint": 42,
+          "share_inside_old": 42.72618792094225,
+          "touch_focus": 62
+        },
+        "words": {
+          "re_examine": {
+            "n": 47,
+            "Y": 14,
+            "valid": 43,
+            "crops": 160,
+            "delivered": 47,
+            "within": 35,
+            "disjoint": 9,
+            "share_inside_old": 36.35954669402417,
+            "touch_focus": 41
+          },
+          "fallback": {
+            "n": 45,
+            "Y": 11,
+            "valid": 36,
+            "crops": 158,
+            "delivered": 45,
+            "within": 1,
+            "disjoint": 30,
+            "share_inside_old": 5.366641226918103,
+            "touch_focus": 18
+          },
+          "locate": {
+            "n": 4,
+            "Y": 3,
+            "valid": 4,
+            "crops": 14,
+            "delivered": 4,
+            "within": 1,
+            "disjoint": 3,
+            "share_inside_old": 1.0,
+            "touch_focus": 3
+          }
+        }
+      }
+    },
+    "R51": {
+      "C": {
+        "total": {
+          "n": 96,
+          "Y": 64,
+          "valid": 86,
+          "crops": 201,
+          "delivered": 64,
+          "within": 49,
+          "disjoint": 10,
+          "share_inside_old": 51.57022308398322,
+          "touch_focus": 52
+        },
+        "words": {
+          "re_examine": {
+            "n": 62,
+            "Y": 32,
+            "valid": 52,
+            "crops": 196,
+            "delivered": 62,
+            "within": 47,
+            "disjoint": 10,
+            "share_inside_old": 49.57022308398322,
+            "touch_focus": 50
+          },
+          "commit": {
+            "n": 32,
+            "Y": 32,
+            "valid": 32,
+            "crops": 0
+          },
+          "locate": {
+            "n": 2,
+            "Y": 0,
+            "valid": 2,
+            "crops": 5,
+            "delivered": 2,
+            "within": 2,
+            "disjoint": 0,
+            "share_inside_old": 2.0,
+            "touch_focus": 2
+          }
+        }
+      },
+      "B": {
+        "total": {
+          "n": 96,
+          "Y": 30,
+          "valid": 65,
+          "crops": 313,
+          "delivered": 96,
+          "within": 31,
+          "disjoint": 20,
+          "share_inside_old": 55.218857744946625,
+          "touch_focus": 63
+        },
+        "words": {
+          "locate": {
+            "n": 59,
+            "Y": 21,
+            "valid": 38,
+            "crops": 209,
+            "delivered": 59,
+            "within": 17,
+            "disjoint": 15,
+            "share_inside_old": 30.634809173511783,
+            "touch_focus": 35
+          },
+          "re_examine": {
+            "n": 20,
+            "Y": 2,
+            "valid": 15,
+            "crops": 62,
+            "delivered": 20,
+            "within": 12,
+            "disjoint": 4,
+            "share_inside_old": 14.695947663909859,
+            "touch_focus": 15
+          },
+          "fallback": {
+            "n": 17,
+            "Y": 7,
+            "valid": 12,
+            "crops": 42,
+            "delivered": 17,
+            "within": 2,
+            "disjoint": 1,
+            "share_inside_old": 9.888100907524993,
+            "touch_focus": 13
+          }
+        }
+      },
+      "M": {
+        "total": {
+          "n": 96,
+          "Y": 16,
+          "valid": 49,
+          "crops": 340,
+          "delivered": 94,
+          "within": 8,
+          "disjoint": 66,
+          "share_inside_old": 12.909314080108981,
+          "touch_focus": 19
+        },
+        "words": {
+          "re_examine": {
+            "n": 21,
+            "Y": 6,
+            "valid": 18,
+            "crops": 69,
+            "delivered": 21,
+            "within": 7,
+            "disjoint": 9,
+            "share_inside_old": 8.785357416555687,
+            "touch_focus": 9
+          },
+          "locate": {
+            "n": 70,
+            "Y": 8,
+            "valid": 27,
+            "crops": 260,
+            "delivered": 70,
+            "within": 1,
+            "disjoint": 54,
+            "share_inside_old": 4.123956663553291,
+            "touch_focus": 10
+          },
+          "fallback": {
+            "n": 3,
+            "Y": 1,
+            "valid": 2,
+            "crops": 11,
+            "delivered": 3,
+            "within": 0,
+            "disjoint": 3,
+            "share_inside_old": 0.0,
+            "touch_focus": 0
+          },
+          "commit": {
+            "n": 2,
+            "Y": 1,
+            "valid": 2,
+            "crops": 0
+          }
+        }
+      },
+      "T": {
+        "total": {
+          "n": 96,
+          "Y": 32,
+          "valid": 70,
+          "crops": 322,
+          "delivered": 93,
+          "within": 25,
+          "disjoint": 40,
+          "share_inside_old": 35.15000562438938,
+          "touch_focus": 67
+        },
+        "words": {
+          "re_examine": {
+            "n": 45,
+            "Y": 18,
+            "valid": 39,
+            "crops": 154,
+            "delivered": 45,
+            "within": 22,
+            "disjoint": 13,
+            "share_inside_old": 25.023585269553532,
+            "touch_focus": 34
+          },
+          "commit": {
+            "n": 3,
+            "Y": 3,
+            "valid": 3,
+            "crops": 0
+          },
+          "locate": {
+            "n": 46,
+            "Y": 10,
+            "valid": 27,
+            "crops": 160,
+            "delivered": 46,
+            "within": 3,
+            "disjoint": 27,
+            "share_inside_old": 9.26341521961981,
+            "touch_focus": 31
+          },
+          "fallback": {
+            "n": 2,
+            "Y": 1,
+            "valid": 1,
+            "crops": 8,
+            "delivered": 2,
+            "within": 0,
+            "disjoint": 0,
+            "share_inside_old": 0.8630051352160424,
+            "touch_focus": 2
+          }
+        }
+      }
+    }
+  }
+}

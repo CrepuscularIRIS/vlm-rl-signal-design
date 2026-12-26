@@ -1,0 +1,36 @@
+{
+  "records": 6377,
+  "reselected/records": 904,
+  "nine": {
+    "turns": 11750,
+    "old_images_removed": 9952,
+    "history_removed_states": 5077,
+    "Y": 1717,
+    "clean": 3404,
+    "trace": 3456,
+    "forced": 10016,
+    "forced_valid": 9902,
+    "pairs": 5052,
+    "pairs_valid": 4983
+  },
+  "forks": 3416,
+  "proposals": {
+    "STOP": 400,
+    "crop": 2025,
+    "INVALID": 7
+  },
+  "blind_valid": 8543,
+  "cache_checks": {
+    "count": 12.0,
+    "mean": 0.016546477128830502,
+    "std": 0.021360950625278003,
+    "min": 0.00028164615772200005,
+    "25%": 0.002125409844879,
+    "50%": 0.0109341251960805,
+    "75%": 0.022105596662788003,
+    "max": 0.07642581860392801
+  },
+  "files": 45,
+  "indexed": 118601,
+  "finite": 116382
+}

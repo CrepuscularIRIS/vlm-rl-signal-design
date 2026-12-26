@@ -1,0 +1,70 @@
+{
+  "jobs": [
+    {
+      "log": "B first (times from console)",
+      "gpu": 0,
+      "start": 1797908932,
+      "end": 1797909074,
+      "status": 143,
+      "seconds": 142
+    },
+    {
+      "log": "S.first",
+      "gpu": 1,
+      "start": 1797908932,
+      "end": 1797909074,
+      "status": 143,
+      "seconds": 142
+    },
+    {
+      "log": "S.second",
+      "gpu": 1,
+      "start": 1797909085,
+      "end": 1797909143,
+      "status": 1,
+      "seconds": 58
+    },
+    {
+      "log": "B.second",
+      "gpu": 0,
+      "start": 1797909085,
+      "end": 1797909138,
+      "status": 1,
+      "seconds": 53
+    },
+    {
+      "log": "S",
+      "gpu": 1,
+      "start": 1797909150,
+      "end": 1797909639,
+      "status": 0,
+      "seconds": 489
+    },
+    {
+      "log": "B",
+      "gpu": 0,
+      "start": 1797909150,
+      "end": 1797909204,
+      "status": 143,
+      "seconds": 54
+    },
+    {
+      "log": "B.first",
+      "gpu": 0,
+      "start": 1797909205,
+      "end": 1797910073,
+      "status": 0,
+      "seconds": 868
+    },
+    {
+      "log": "B.last",
+      "gpu": 1,
+      "start": 1797909640,
+      "end": 1797910121,
+      "status": 0,
+      "seconds": 481
+    }
+  ],
+  "total_seconds": 2287,
+  "gpu_hours": 0.6352777777777778
+}

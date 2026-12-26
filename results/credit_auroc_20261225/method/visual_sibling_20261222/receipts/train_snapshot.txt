@@ -1,0 +1,69 @@
+paused_after_step8_no_b11
+{"arm": "immediate", "verified": 8, "rows": 16384, "correct": 9209.0, "overturn": 39, "excluded": 9, "mean_crops": 3.3173828125, "process_tokens": 119300, "transfers": 0, "seconds": 9898.80104047805}
+
+CAPTION_MASK_OVERTURN=0
+CAPTION_MASK_TRUNCATED=1
+CAPTION_SKIP_ZERO_ADV=1
+CAPTION_SUCCESS_COST=1
+CAPTION_SUCCESS_COST_ALPHA=0.0353553
+CAPTION_SUCCESS_COST_GATE=raw_all_correct
+FW_G4_KV=0
+FW_MATCH_L1=0
+FW_PLACEMENT=joint
+FW_RHO=0.0
+FW_STRENGTH=1.0
+FW_VARIANT=immediate
+MAX_CROPS=5
+MODEL=PROJECT_ROOT/outputs/sft_fv2beh4kch_q3vl4b
+N=8
+STEPS=51
+(Runner pid=477165)   adv_estimator: grpo
+(Runner pid=477165)   disable_kl: true
+(Runner pid=477165)   mini_rollout_batch_size: 64
+(Runner pid=477165)   rollout_batch_size: 256
+(Runner pid=477165)   seed: 42
+(Runner pid=477165)     clip_ratio_dual: 3.0
+(Runner pid=477165)     clip_ratio_high: 0.3
+(Runner pid=477165)     clip_ratio_low: 0.2
+(Runner pid=477165)     disable_kl: true
+(Runner pid=477165)     dynamic_batching: true
+(Runner pid=477165)     global_batch_size: 32
+(Runner pid=477165)     global_batch_size_per_device: -1
+(Runner pid=477165)     loss_avg_mode: seq
+(Runner pid=477165)     micro_batch_size_per_device_for_experience: 2
+(Runner pid=477165)     micro_batch_size_per_device_for_update: 2
+(Runner pid=477165)       freeze_vision_tower: true
+(Runner pid=477165)       offload_optimizer: false
+(Runner pid=477165)       lr: 1.0e-06
+(Runner pid=477165)       weight_decay: 0.01
+(Runner pid=477165)     dynamic_batching: true
+(Runner pid=477165)     global_batch_size: 256
+(Runner pid=477165)     global_batch_size_per_device: -1
+(Runner pid=477165)     loss_avg_mode: token
+(Runner pid=477165)     micro_batch_size_per_device_for_experience: 16
+(Runner pid=477165)     micro_batch_size_per_device_for_update: 4
+(Runner pid=477165)       freeze_vision_tower: false
+(Runner pid=477165)       offload_optimizer: false
+(Runner pid=477165)       lr: 1.0e-06
+(Runner pid=477165)       weight_decay: 0.01
+(Runner pid=477165)     dynamic_batching: true
+(Runner pid=477165)     micro_batch_size_per_device_for_experience: 2
+(Runner pid=477165)       offload_optimizer: false
+(Runner pid=477165)     n: 8
+(Runner pid=477165)     seed: 1
+(Runner pid=477165)     temperature: 1.0
+(Runner pid=477165)     top_k: -1
+(Runner pid=477165)     top_p: 1.0
+(Runner pid=477165)       temperature: 0.6
+(Runner pid=477165)       top_p: 0.95
+617:                        old_log_probs = self.actor_rollout_ref_wg.compute_log_probs(batch)
+649:                    batch = compute_advantage(
+667:                        actor_output = self.actor_rollout_ref_wg.update_actor(batch)
+83b69c8f908c8ba5e21e6b71cd72209ec12831675dbe247a925bf22a8f01e7c1  ROOT_ROOT/EasyR1/verl/trainer/ray_trainer.py
+e9e66de821ce84472d3ed66e8f657bb6be60cddb75741c720720892ba95df640  PROJECT_ROOT/evidence/pair_credit_20261222_v1_immediate/runtime.sha256
+d84395d1f95c56d24e9be9beff7f0f9b41d6e1dd5e0d2e5245e1cdf4e7c9c027  PROJECT_ROOT/evidence/pair_credit_20261222_v1_immediate/package/launch_arm.sh
+index, name, memory.used [MiB]
+0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 0 MiB
+1, NVIDIA RTX PRO 6000 Blackwell Server Edition, 0 MiB
+2, NVIDIA RTX PRO 6000 Blackwell Server Edition, 0 MiB
+3, NVIDIA RTX PRO 6000 Blackwell Server Edition, 0 MiB

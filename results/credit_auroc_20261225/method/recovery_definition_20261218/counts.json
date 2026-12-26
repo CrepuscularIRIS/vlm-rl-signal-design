@@ -1,0 +1,221 @@
+{
+  "sft_F4_zero": {
+    "B16": [
+      32,
+      8,
+      10,
+      4,
+      3,
+      2,
+      1,
+      2,
+      0
+    ],
+    "SG16": [
+      32,
+      13,
+      6,
+      2,
+      4,
+      3,
+      1,
+      1,
+      0
+    ]
+  },
+  "sft_mixed_after_image": {
+    "B16": [
+      4,
+      4,
+      7,
+      4,
+      3,
+      2,
+      1,
+      2,
+      0
+    ],
+    "SG16": [
+      4,
+      8,
+      4,
+      2,
+      4,
+      3,
+      1,
+      1,
+      0
+    ]
+  },
+  "0.7": {
+    "all": {
+      "n": 1499,
+      "questions": 857,
+      "continued": 1160,
+      "success": 833,
+      "legal": 1489,
+      "ever": 326,
+      "end": 303,
+      "end_success": 250,
+      "success_without_ever": 571
+    },
+    "continued": {
+      "n": 1160,
+      "questions": 689,
+      "continued": 1160,
+      "success": 654,
+      "legal": 1152,
+      "ever": 326,
+      "end": 303,
+      "end_success": 250,
+      "success_without_ever": 392
+    },
+    "1": {
+      "n": 491,
+      "questions": 376,
+      "continued": 198,
+      "success": 278,
+      "legal": 487,
+      "ever": 54,
+      "end": 54,
+      "end_success": 41,
+      "success_without_ever": 237
+    },
+    "2": {
+      "n": 740,
+      "questions": 473,
+      "continued": 716,
+      "success": 415,
+      "legal": 736,
+      "ever": 171,
+      "end": 162,
+      "end_success": 135,
+      "success_without_ever": 274
+    },
+    "3": {
+      "n": 268,
+      "questions": 222,
+      "continued": 246,
+      "success": 140,
+      "legal": 266,
+      "ever": 101,
+      "end": 87,
+      "end_success": 74,
+      "success_without_ever": 60
+    }
+  },
+  "0.9": {
+    "all": {
+      "n": 894,
+      "questions": 560,
+      "continued": 696,
+      "success": 567,
+      "legal": 889,
+      "ever": 180,
+      "end": 167,
+      "end_success": 147,
+      "success_without_ever": 410
+    },
+    "continued": {
+      "n": 696,
+      "questions": 450,
+      "continued": 696,
+      "success": 436,
+      "legal": 692,
+      "ever": 180,
+      "end": 167,
+      "end_success": 147,
+      "success_without_ever": 279
+    },
+    "1": {
+      "n": 305,
+      "questions": 251,
+      "continued": 131,
+      "success": 205,
+      "legal": 303,
+      "ever": 33,
+      "end": 33,
+      "end_success": 29,
+      "success_without_ever": 176
+    },
+    "2": {
+      "n": 474,
+      "questions": 317,
+      "continued": 458,
+      "success": 291,
+      "legal": 472,
+      "ever": 99,
+      "end": 94,
+      "end_success": 82,
+      "success_without_ever": 205
+    },
+    "3": {
+      "n": 115,
+      "questions": 105,
+      "continued": 107,
+      "success": 71,
+      "legal": 114,
+      "ever": 48,
+      "end": 40,
+      "end_success": 36,
+      "success_without_ever": 29
+    }
+  },
+  "0.5": {
+    "all": {
+      "n": 1814,
+      "questions": 998,
+      "continued": 1398,
+      "success": 945,
+      "legal": 1804,
+      "ever": 437,
+      "end": 407,
+      "end_success": 327,
+      "success_without_ever": 603
+    },
+    "continued": {
+      "n": 1398,
+      "questions": 802,
+      "continued": 1398,
+      "success": 750,
+      "legal": 1389,
+      "ever": 437,
+      "end": 407,
+      "end_success": 327,
+      "success_without_ever": 408
+    },
+    "1": {
+      "n": 624,
+      "questions": 469,
+      "continued": 266,
+      "success": 312,
+      "legal": 623,
+      "ever": 61,
+      "end": 61,
+      "end_success": 48,
+      "success_without_ever": 264
+    },
+    "2": {
+      "n": 875,
+      "questions": 551,
+      "continued": 842,
+      "success": 477,
+      "legal": 870,
+      "ever": 250,
+      "end": 234,
+      "end_success": 189,
+      "success_without_ever": 278
+    },
+    "3": {
+      "n": 315,
+      "questions": 266,
+      "continued": 290,
+      "success": 156,
+      "legal": 311,
+      "ever": 126,
+      "end": 112,
+      "end_success": 90,
+      "success_without_ever": 61
+    }
+  }
+}

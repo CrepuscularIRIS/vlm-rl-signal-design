@@ -1,0 +1,2 @@
+parent_line,sample,target,method,score,auc,lo,hi,ref,diff,diff_lo,diff_hi,pairs,units,valid_draws,rows,pos,neg,families,groups,source_max
+3,clarity_SFT,B,pooled,high,0.7857142857142857,0.7588235294117647,0.8283582089552238,high,0.0,0.0,0.0,847,11,4997,88,11,77,11,5,1.0

@@ -1,0 +1,4 @@
+bench,n,families,By,Ky,Bearly,Kearly,Bcovered,Kcovered,Bcover_wrong,Kcover_wrong,direct,ref
+o3bench,345,204,137,130,28,52,41,67,19,33,96.0,103
+treebench,405,395,188,192,171,197,205,219,119,116,178.0,190
+vstar,191,191,181,183,170,162,178,170,5,3,172.0,187

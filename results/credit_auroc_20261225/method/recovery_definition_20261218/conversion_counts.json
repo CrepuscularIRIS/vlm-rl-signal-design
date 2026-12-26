@@ -1,0 +1,184 @@
+{
+  "B": {
+    "0": {
+      "n": 76,
+      "correct": 180,
+      "natural_k8_histogram": [
+        24,
+        9,
+        15,
+        7,
+        5,
+        5,
+        4,
+        5,
+        2
+      ],
+      "sources": {
+        "hrbench_8k": 18,
+        "o3bench": 29,
+        "treebench": 25,
+        "vstar": 4
+      },
+      "force_correct": 67,
+      "force_ge3": 8
+    },
+    "0.7": {
+      "n": 44,
+      "correct": 326,
+      "natural_k8_histogram": [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        4,
+        35
+      ],
+      "sources": {
+        "hrbench_8k": 14,
+        "o3bench": 3,
+        "treebench": 7,
+        "vstar": 20
+      },
+      "force_correct": 167,
+      "force_ge3": 42
+    },
+    "0.9": {
+      "n": 34,
+      "correct": 266,
+      "natural_k8_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        30
+      ],
+      "sources": {
+        "hrbench_8k": 10,
+        "o3bench": 2,
+        "treebench": 3,
+        "vstar": 19
+      },
+      "force_correct": 135,
+      "force_ge3": 34
+    }
+  },
+  "SG16": {
+    "0": {
+      "n": 77,
+      "correct": 174,
+      "natural_k8_histogram": [
+        24,
+        12,
+        14,
+        8,
+        6,
+        4,
+        1,
+        4,
+        4
+      ],
+      "sources": {
+        "hrbench_8k": 20,
+        "o3bench": 28,
+        "treebench": 25,
+        "vstar": 4
+      }
+    },
+    "0.7": {
+      "n": 43,
+      "correct": 326,
+      "natural_k8_histogram": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        4,
+        36
+      ],
+      "sources": {
+        "hrbench_8k": 12,
+        "o3bench": 4,
+        "treebench": 7,
+        "vstar": 20
+      }
+    },
+    "0.9": {
+      "n": 34,
+      "correct": 263,
+      "natural_k8_histogram": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        3,
+        29
+      ],
+      "sources": {
+        "hrbench_8k": 11,
+        "o3bench": 1,
+        "treebench": 5,
+        "vstar": 17
+      }
+    }
+  },
+  "illustration": [
+    {
+      "uid": "treebench:186",
+      "G": 0.886136531829834,
+      "F4": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "K8": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

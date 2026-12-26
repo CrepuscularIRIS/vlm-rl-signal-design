@@ -1,0 +1,9 @@
+All local Markdown links resolve
+All four tokenizer and image processor files match
+a51 1216 1108 sample identities, answer distributions and labels verified
+ia51 1216 1108 sample identities, answer distributions and labels verified
+da51 1216 1108 sample identities, answer distributions and labels verified
+b51 1216 1002 sample identities, answer distributions and labels verified
+ib51 1216 1002 sample identities, answer distributions and labels verified
+db51 1216 1002 sample identities, answer distributions and labels verified
+Eligibility count and sequence-averaged mass unchanged in both ledgers

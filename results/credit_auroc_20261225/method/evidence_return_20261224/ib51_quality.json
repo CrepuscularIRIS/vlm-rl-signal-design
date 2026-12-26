@@ -1,0 +1,18 @@
+{
+  "n": 152,
+  "crops": 1002,
+  "mem": 11.247103214263916,
+  "sec": 390.8131935149431,
+  "checks": 12,
+  "maxdiff": 0.05946268124843973,
+  "meddiff": 0.0009188066891083688,
+  "nwarn": 0,
+  "bad_families": 4,
+  "guidance_tied": 138,
+  "positive": 84,
+  "both": 53,
+  "negative": 82,
+  "agree": 42,
+  "score_gate": 60,
+  "meanL": 0.019942434210526317
+}

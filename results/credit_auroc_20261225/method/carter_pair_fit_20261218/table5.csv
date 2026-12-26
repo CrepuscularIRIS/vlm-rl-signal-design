@@ -1,0 +1,13 @@
+benchmark,grpo_acc,carter_acc,grpo_calls,carter_calls,ablation_subset
+VStar,76.43,77.49,2.450,0.068,0
+HRBench4K,78.00,79.75,1.983,0.025,1
+HRBench8K,66.00,69.25,2.684,0.034,0
+BabyVision,15.90,16.49,4.961,0.160,1
+BLINK,61.86,62.02,1.472,0.408,0
+RealWorldQA,60.98,72.29,1.818,0.041,0
+SEED-Bench-2+,70.79,71.54,1.129,0.030,0
+MathVerse-mini,68.81,69.09,0.035,0.000,0
+MathVision-mini,49.67,50.99,0.572,0.000,0
+MathVista-mini,79.80,80.10,0.621,0.081,1
+WeMath,60.00,66.67,0.817,0.000,0
+TIR-Bench,37.43,37.75,5.888,1.370,1

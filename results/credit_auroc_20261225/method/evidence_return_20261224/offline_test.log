@@ -1,0 +1,2 @@
+immediate {'ready': 30153, 'gate': 9703, 'odds_moves': 1903, 'positive_moves': 1911, 'surplus_moves': 1755, 'guarded_moves': 1178}
+delay {'ready': 29065, 'gate': 8983, 'odds_moves': 1819, 'positive_moves': 1819, 'surplus_moves': 1658, 'guarded_moves': 1116}

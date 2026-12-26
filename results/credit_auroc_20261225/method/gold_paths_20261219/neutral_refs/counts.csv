@@ -1,0 +1,9 @@
+scope,change_above,turns,rising,below_or_at_start,above_start_not_peak,exceeds_peak,both_repair_and_new,raw_down_neutral_up,neutral_up_raw_up
+all,0.0,452,195,91,22,82,24,81,114
+after_first,0.0,356,157,91,22,44,24,64,93
+all,0.05,452,56,19,3,34,15,10,26
+after_first,0.05,356,41,19,3,19,15,7,16
+all,0.1,452,33,10,0,23,12,4,13
+after_first,0.1,356,25,10,0,15,12,3,9
+all,0.2,452,18,5,0,13,7,1,7
+after_first,0.2,356,14,5,0,9,7,1,4

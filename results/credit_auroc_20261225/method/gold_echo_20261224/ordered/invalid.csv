@@ -1,0 +1,174 @@
+mode,arm,err,n
+sft,free,"['grounding_json', 'unavailable_source None', 'invalid_bbox']",137
+sft,free,['invalid_bbox'],134
+actor,free,['think_blocks=2'],131
+actor,free,"['grounding_json', 'unavailable_source None', 'invalid_bbox']",89
+actor,free,['invalid_bbox'],84
+sft,free,['behavior_requires_grounding'],74
+actor,free,['actions=2'],73
+actor,free,"['think_blocks=0', 'missing_header', 'empty_caption', 'actions=0']",71
+sft,free,"['think_blocks=0', 'missing_header', 'empty_caption', 'actions=0']",66
+actor,free,['behavior_requires_grounding'],64
+sft,free,['think_blocks=2'],64
+actor,free,length,61
+actor,free,"['think_blocks=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",56
+sft,free,['actions=2'],56
+actor,free,"['actions=0', 'behavior_requires_answer']",52
+sft,force,"['behavior_requires_answer', 'grounding_with_zero_budget']",49
+sft,free,"['actions=0', 'behavior_requires_grounding']",48
+sft,free,['step_number 1!=5'],46
+actor,free,['step_number 1!=5'],44
+sft,free,"['actions=0', 'behavior_requires_answer']",44
+sft,free,length,41
+sft,free,"['think_blocks=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",39
+actor,free,"['think_blocks=2', 'behavior_requires_answer']",38
+actor,free,"['actions=0', 'behavior_requires_grounding']",36
+sft,force,['cites_unavailable observation_4'],32
+sft,free,"['think_blocks=2', 'behavior_requires_answer']",31
+actor,free,['behavior_requires_answer'],30
+actor,force,"['actions=0', 'behavior_requires_answer']",27
+actor,force,['think_blocks=2'],24
+sft,free,"['grounding_json', 'unavailable_source None']",24
+actor,free,['unavailable_source VIEW_ID'],23
+sft,free,"['behavior_requires_answer', 'grounding_with_zero_budget']",22
+actor,force,"['think_blocks=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",20
+sft,force,"['actions=0', 'behavior_requires_answer']",20
+sft,force,"['think_blocks=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",19
+sft,free,"['step_number 1!=5', 'behavior_requires_grounding']",18
+actor,free,"['behavior_requires_answer', 'grounding_with_zero_budget']",16
+sft,free,['behavior_requires_answer'],15
+actor,force,"['behavior_requires_answer', 'grounding_with_zero_budget']",14
+actor,force,length,14
+actor,free,"['actions=2', 'grounding_json', 'unavailable_source None', 'invalid_bbox']",13
+sft,force,"['think_blocks=0', 'missing_header', 'empty_caption', 'actions=0']",12
+actor,free,"['think_blocks=2', 'actions=2']",12
+actor,force,['cites_unavailable observation_4'],11
+actor,free,"['step_number 1!=5', 'behavior_requires_grounding']",11
+sft,free,['unavailable_source VIEW_ID'],11
+sft,free,"['actions=2', 'grounding_json', 'unavailable_source None', 'invalid_bbox']",10
+sft,free,['step_number 4!=5'],10
+sft,force,['cites_unavailable observation_3'],10
+actor,free,"['think_blocks=2', 'step_number 1!=5']",9
+actor,free,"['grounding_json', 'unavailable_source None']",9
+sft,force,['think_blocks=2'],9
+actor,force,['cites_unavailable observation_5'],8
+sft,force,"['cites_unavailable observation_4', 'cites_unavailable observation_5']",8
+sft,free,['missing_header'],7
+actor,force,"['think_blocks=0', 'missing_header', 'empty_caption', 'actions=0']",7
+sft,force,['cites_unavailable observation_5'],7
+sft,force,length,7
+sft,free,['cites_unavailable observation_5'],6
+sft,free,['cites_unavailable observation_6'],6
+actor,free,"['step_number 1!=5', 'behavior_requires_answer']",5
+actor,free,['step_number 3!=5'],5
+sft,force,"['cites_unavailable observation_5', 'cites_unavailable observation_6']",5
+actor,free,"['think_blocks=2', 'actions=2', 'behavior_requires_answer']",4
+actor,free,['cites_unavailable observation_5'],4
+actor,free,"['actions=0', 'step_number 1!=5', 'behavior_requires_answer']",4
+sft,free,"['step_number 1!=5', 'behavior_requires_answer']",4
+actor,free,['step_number 4!=5'],4
+actor,free,['cites_unavailable observation_6'],4
+sft,free,"['think_blocks=2', 'actions=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",4
+sft,free,"['think_blocks=2', 'actions=2']",4
+sft,force,"['cites_unavailable observation_3', 'cites_unavailable observation_4']",4
+actor,free,"['step_number 1!=5', 'unknown_behavior word']",4
+actor,force,['cites_unavailable observation_6'],4
+actor,free,['missing_header'],4
+actor,free,['unknown_behavior word'],3
+actor,force,['cites_unavailable observation_3'],3
+sft,free,"['think_blocks=2', 'step_number 1!=5']",3
+actor,free,"['think_blocks=2', 'step_number 1!=5', 'behavior_requires_answer']",3
+actor,free,['unavailable_source original'],3
+sft,free,['cites_unavailable observation_7'],3
+sft,free,['step_number 3!=5'],3
+sft,free,"['actions=0', 'step_number 1!=5', 'behavior_requires_answer']",3
+sft,free,['unavailable_source observation_k'],2
+actor,free,"['think_blocks=2', 'behavior_requires_grounding']",2
+actor,free,['step_number 2!=5'],2
+actor,free,"['actions=2', 'invalid_bbox']",2
+sft,free,"['empty_caption', 'step_number 1!=5']",2
+sft,force,"['cites_unavailable observation_4', 'cites_unavailable observation_5', 'cites_unavailable observation_6']",2
+sft,free,"['grounding_json', 'behavior_requires_answer', 'unavailable_source None', 'invalid_bbox', 'grounding_with_zero_budget']",2
+sft,free,"['step_number 4!=5', 'behavior_requires_answer']",2
+actor,free,"['think_blocks=2', 'step_number 1!=5', 'behavior_requires_grounding']",2
+sft,free,"['think_blocks=2', 'actions=2', 'behavior_requires_answer']",2
+actor,force,"['cites_unavailable observation_4', 'cites_unavailable observation_5']",2
+actor,force,"['think_blocks=2', 'actions=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",2
+actor,force,['actions=2'],2
+actor,free,"['think_blocks=2', 'missing_header']",2
+actor,force,"['think_blocks=2', 'actions=2']",2
+sft,free,['step_number 2!=5'],2
+sft,free,"['step_number 1!=5', 'unknown_behavior word']",2
+actor,free,['cites_unavailable observation_0'],1
+actor,free,"['actions=0', 'behavior_requires_answer', 'cites_unavailable observation_8']",1
+actor,free,"['step_number 1!=5', 'cites_unavailable observation_7']",1
+actor,free,"['actions=0', 'step_number 1!=5', 'unknown_behavior word']",1
+actor,free,"['actions=2', 'behavior_requires_answer']",1
+actor,free,['cites_unavailable observation_38'],1
+actor,free,"['step_number 4!=5', 'behavior_requires_grounding']",1
+actor,free,"['behavior_requires_answer', 'unavailable_source observation_k']",1
+actor,free,"['think_blocks=2', 'unknown_behavior word']",1
+sft,force,['actions=2'],1
+sft,free,"['think_blocks=2', 'behavior_requires_answer', 'cites_unavailable observation_0', 'grounding_with_zero_budget']",1
+sft,free,"['missing_header', 'cites_unavailable observation_5']",1
+actor,free,"['step_number 3!=5', 'behavior_requires_answer']",1
+actor,free,"['think_blocks=2', 'actions=0', 'behavior_requires_answer']",1
+actor,free,['unavailable_source original_image</original_image'],1
+actor,free,"['think_blocks=3', 'behavior_requires_answer']",1
+actor,free,"['actions=2', 'unavailable_source VIEW_ID']",1
+actor,force,['cites_unavailable observation_7'],1
+actor,free,['cites_unavailable observation_10'],1
+actor,free,"['step_number 3!=5', 'behavior_requires_grounding']",1
+actor,free,"['think_blocks=2', 'actions=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",1
+actor,free,['unavailable_source observation_k'],1
+actor,free,"['think_blocks=2', 'behavior_requires_answer', 'cites_unavailable observation_6', 'grounding_with_zero_budget']",1
+actor,free,"['think_blocks=2', 'actions=3']",1
+actor,free,"['think_blocks=0', 'missing_header', 'empty_caption']",1
+actor,free,['actions=3'],1
+actor,free,"['actions=2', 'grounding_json', 'unavailable_source None']",1
+actor,force,"['grounding_json', 'behavior_requires_answer', 'unavailable_source None', 'grounding_with_zero_budget']",1
+actor,force,"['cites_unavailable observation_4', 'cites_unavailable observation_5', 'cites_unavailable observation_6']",1
+actor,force,"['cites_unavailable observation_4', 'cites_unavailable observation_5', 'cites_unavailable observation_6', 'cites_unavailable observation_7']",1
+actor,free,"['cites_unavailable observation_6', 'cites_unavailable observation_7']",1
+actor,force,"['think_blocks=2', 'cites_unavailable observation_6']",1
+actor,force,"['cites_unavailable observation_5', 'cites_unavailable observation_6']",1
+actor,force,"['think_blocks=0', 'missing_header', 'empty_caption']",1
+actor,force,"['think_blocks=2', 'cites_unavailable observation_5']",1
+actor,free,"['think_blocks=2', 'unavailable_source observation_k']",1
+actor,free,"['actions=2', 'grounding_json', 'behavior_requires_answer', 'unavailable_source None', 'invalid_bbox']",1
+actor,free,"['grounding_json', 'behavior_requires_answer', 'unavailable_source None', 'invalid_bbox', 'cites_unavailable observation_19']",1
+actor,force,"['behavior_requires_answer', 'cites_unavailable observation_5', 'grounding_with_zero_budget']",1
+sft,free,"['think_blocks=2', 'empty_caption', 'step_number 1!=5']",1
+sft,free,"['cites_unavailable observation_10', 'cites_unavailable observation_11', 'cites_unavailable observation_12', 'cites_unavailable observation_13', 'cites_unavailable observation_14', 'cites_unavailable observation_15', 'cites_unavailable observation_16', 'cites_unavailable observation_17', 'cites_unavailable observation_6', 'cites_unavailable observation_7', 'cites_unavailable observation_8', 'cites_unavailable observation_9']",1
+sft,free,"['think_blocks=3', 'actions=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",1
+sft,free,['actions=3'],1
+sft,free,"['think_blocks=3', 'behavior_requires_answer', 'grounding_with_zero_budget']",1
+sft,free,['unavailable_source original_image</original_image'],1
+sft,free,"['actions=2', 'unavailable_source VIEW_ID']",1
+sft,free,"['think_blocks=2', 'grounding_json', 'unavailable_source None', 'invalid_bbox']",1
+sft,free,['think_blocks=7'],1
+sft,free,['think_blocks=3'],1
+sft,free,['unavailable_source original'],1
+sft,free,['cites_unavailable observation_8'],1
+sft,force,['cites_unavailable observation_0'],1
+sft,free,"['actions=2', 'behavior_requires_answer']",1
+sft,force,"['think_blocks=2', 'actions=2', 'behavior_requires_answer', 'grounding_with_zero_budget']",1
+sft,free,"['think_blocks=2', 'behavior_requires_grounding']",1
+sft,force,"['cites_unavailable observation_6', 'cites_unavailable observation_7']",1
+sft,force,"['cites_unavailable observation_5', 'cites_unavailable observation_7']",1
+sft,force,"['think_blocks=3', 'behavior_requires_answer', 'grounding_with_zero_budget']",1
+sft,force,"['think_blocks=2', 'behavior_requires_answer', 'cites_unavailable observation_6', 'grounding_with_zero_budget']",1
+sft,force,['cites_unavailable observation_6'],1
+sft,free,"['think_blocks=2', 'behavior_requires_answer', 'cites_unavailable observation_6', 'grounding_with_zero_budget']",1
+sft,force,"['cites_unavailable observation_5', 'cites_unavailable observation_6', 'cites_unavailable observation_7']",1
+sft,force,"['think_blocks=2', 'actions=2']",1
+sft,force,"['actions=0', 'behavior_requires_answer', 'cites_unavailable observation_3']",1
+sft,force,['cites_unavailable observation_7'],1
+sft,free,['unavailable_source original_image</input>original_image'],1
+sft,free,"['think_blocks=2', 'step_number 1!=5', 'behavior_requires_answer']",1
+sft,free,"['actions=2', 'grounding_json', 'unavailable_source None']",1
+sft,free,['cites_unavailable observation_4'],1
+sft,force,"['actions=0', 'behavior_requires_answer', 'cites_unavailable observation_5']",1
+sft,free,"['think_blocks=2', 'step_number 1!=5', 'behavior_requires_grounding']",1
+sft,free,['unknown_behavior brown'],1
+sft,free,"['missing_header', 'actions=0']",1

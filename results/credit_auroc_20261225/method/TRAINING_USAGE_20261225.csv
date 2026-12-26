@@ -1,0 +1,25 @@
+﻿训练臂,计入范围,完整计时步数,步骤累计小时,四卡折算GPU小时,平均分钟每步,本地来源（相对本表）
+A51,完整主线,51,15.495,61.98,18.2,../ideaspark_run/condition-continue-credit/step51_comparison_20261213/training_metrics.csv
+B51,完整主线,51,16.492,65.97,19.4,../ideaspark_run/condition-continue-credit/step51_comparison_20261213/training_metrics.csv
+C1-51,完整主线,51,16.988,67.95,20.0,../ideaspark_run/condition-continue-credit/step51_comparison_20261213/training_metrics.csv
+E3a-51,完整主线,51,20.891,83.56,24.6,../ideaspark_run/condition-continue-credit/step51_comparison_20261213/training_metrics.csv
+H51,完整主线,51,22.566,90.26,26.5,../ideaspark_run/condition-continue-credit/step51_comparison_20261213/training_metrics.csv
+SG,完整主线,51,16.86,67.44,19.8,../ideaspark_run/condition-continue-credit/positive_delay_51_20261224_v1/b5_audit/design/results/signed_gold_51_20261219/data/training.csv
+Hybrid-K0,完整主线,51,19.081,76.32,22.4,hybrid_k0_eval_20261220/greedy/stage_gate.jsonl
+Immediate,完整主线,51,18.174,72.69,21.4,../ideaspark_run/condition-continue-credit/pair_credit_log_20261224/raw/formal_v1_grpo/pair_credit_20261222_v1_immediate/stage_gate.jsonl
+Delay,完整主线,51,16.753,67.01,19.7,../ideaspark_run/condition-continue-credit/pair_credit_log_20261224/raw/formal_v1_grpo/pair_credit_20261222_v1_delay/stage_gate.jsonl
+Positive Delay,完整主线,51,16.917,67.67,19.9,../ideaspark_run/condition-continue-credit/positive_delay_51_20261224_v1/b5_audit/raw/formal_v1_grpo/positive_delay_51_20261224_v1/stage_gate.jsonl
+Paired Continue,独立短训或中止段,8,2.544,10.18,19.1,../ideaspark_run/condition-continue-credit/behavior_testbed/physical_route_api_20261201/gate8_audit/evidence/formal_v1_grpo/paired_continue_gate8_20261201T022834Z/stage_gate.jsonl
+RC,独立短训或中止段,16,6.372,25.49,23.9,../ideaspark_run/condition-continue-credit/b_rc_training_20261206/receipts/headerfix1/step16/stage_gate.jsonl
+v6-min,独立短训或中止段,16,4.895,19.58,18.4,../ideaspark_run/condition-continue-credit/v6_min_training_20261206/step16_audit/receipts/stage_gate.jsonl
+S2-free,独立短训或中止段,16,6.715,26.86,25.2,../ideaspark_run/condition-continue-credit/soft_anchor_free_step16_20261208/native16_v2/stage_gate.jsonl
+H+V,独立短训或中止段,16,6.871,27.48,25.8,../ideaspark_run/condition-continue-credit/gold_axes_20261212/receipts/hv/step16/stage_gate.jsonl
+One,独立短训或中止段,16,6.563,26.25,24.6,../ideaspark_run/condition-continue-credit/gold_continue_one_16_20261214_v1/receipts/stage_gate.jsonl
+MC,独立短训或中止段,8,3.49,13.96,26.2,../ideaspark_run/condition-continue-credit/gold_mc_16_20261215_v1/receipts/stage_gate.jsonl
+EH,独立短训或中止段,16,5.639,22.56,21.1,../ideaspark_run/condition-continue-credit/eh_fixed_16_20261215_v1/trace/stage_gate.jsonl
+Retro RN,独立短训或中止段,10,6.325,25.3,38.0,../ideaspark_run/condition-continue-credit/retro_recover_pair_20261216/receipts/formal_v1_grpo/retro_rn_q4b_20261216_v1/stage_gate.jsonl
+Gold Final,独立短训或中止段,4,1.324,5.3,19.9,../ideaspark_run/condition-continue-credit/gold_final_16_20261217_v1/receipts/training/stage_gate.jsonl
+BG v2,独立短训或中止段,8,2.667,10.67,20.0,../ideaspark_run/condition-continue-credit/bilateral_gold_16_20261217_v2/receipts/training/stage_gate.jsonl
+Four Window,独立短训或中止段,10,3.652,14.61,21.9,../ideaspark_run/condition-continue-credit/four_window_16_20261217_v1/receipts/training/stage_gate.jsonl
+SG-Log,独立短训或中止段,8,2.985,11.94,22.4,../ideaspark_run/condition-continue-credit/sg_log8_20261219_v1/receipts/final/training/stage_gate.jsonl
+旧无 B0 Standard,独立短训或中止段,8,2.538,10.15,19.0,../ideaspark_run/condition-continue-credit/joint_grpo8_20261222_v1/receipts/formal_v1_grpo/joint_grpo8_20261222_v1_standard/stage_gate.jsonl

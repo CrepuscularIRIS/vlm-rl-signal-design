@@ -1,0 +1,12 @@
+{
+  "turns": 11750,
+  "old_images_removed": 9952,
+  "history_removed_states": 5077,
+  "Y": 1717,
+  "clean": 3404,
+  "trace": 3456,
+  "forced": 10016,
+  "forced_valid": 9902,
+  "pairs": 5052,
+  "pairs_valid": 4983
+}

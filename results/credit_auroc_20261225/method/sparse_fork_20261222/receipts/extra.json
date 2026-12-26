@@ -1,0 +1,155 @@
+{
+  "all": {
+    "n": 105,
+    "B_mean": 0.5015873015873016,
+    "H_mean": 0.5333333333333333,
+    "B_minus_H": [
+      -3.1746032,
+      -10.1587302,
+      3.8095238
+    ],
+    "Y_policy": [
+      5.3968254,
+      2.0634921,
+      8.7301587
+    ],
+    "one_minus_Y": [
+      -3.7301587,
+      -5.5555556,
+      -1.7460317
+    ],
+    "two_minus_Y": [
+      -4.9206349,
+      -8.0952381,
+      -1.4285714
+    ],
+    "two_minus_active_Y": [
+      -1.9047619,
+      -3.968254,
+      0.3174603
+    ],
+    "agree": {
+      "count": 78,
+      "families": 60,
+      "supports_old": 28,
+      "against_old": 16,
+      "tie": 34
+    },
+    "reverse": {
+      "count": 44,
+      "families": 39,
+      "supports_old": 19,
+      "against_old": 10,
+      "tie": 15
+    },
+    "silent": {
+      "count": 193,
+      "families": 100,
+      "supports_old": 67,
+      "against_old": 35,
+      "tie": 91
+    }
+  },
+  "success": {
+    "n": 49,
+    "B_mean": 0.6462585034013606,
+    "H_mean": 0.564625850340136,
+    "B_minus_H": [
+      8.1632653,
+      -0.6802721,
+      17.6870748
+    ],
+    "Y_policy": [
+      4.0816327,
+      -0.3401361,
+      8.8435374
+    ],
+    "one_minus_Y": [
+      -4.2517007,
+      -6.8027211,
+      -1.7006803
+    ],
+    "two_minus_Y": [
+      -4.7619048,
+      -9.1836735,
+      0.0
+    ],
+    "two_minus_active_Y": [
+      -3.0612245,
+      -6.122449,
+      0.3401361
+    ],
+    "agree": {
+      "count": 33,
+      "families": 25,
+      "supports_old": 11,
+      "against_old": 9,
+      "tie": 13
+    },
+    "reverse": {
+      "count": 21,
+      "families": 19,
+      "supports_old": 11,
+      "against_old": 4,
+      "tie": 6
+    },
+    "silent": {
+      "count": 93,
+      "families": 46,
+      "supports_old": 22,
+      "against_old": 14,
+      "tie": 57
+    }
+  },
+  "failure": {
+    "n": 56,
+    "B_mean": 0.375,
+    "H_mean": 0.5059523809523809,
+    "B_minus_H": [
+      -13.0952381,
+      -22.6190476,
+      -3.5714286
+    ],
+    "Y_policy": [
+      6.547619,
+      1.7857143,
+      11.3095238
+    ],
+    "one_minus_Y": [
+      -3.2738095,
+      -5.952381,
+      -0.4464286
+    ],
+    "two_minus_Y": [
+      -5.0595238,
+      -9.5238095,
+      -0.0
+    ],
+    "two_minus_active_Y": [
+      -0.8928571,
+      -3.5714286,
+      2.0833333
+    ],
+    "agree": {
+      "count": 45,
+      "families": 35,
+      "supports_old": 17,
+      "against_old": 7,
+      "tie": 21
+    },
+    "reverse": {
+      "count": 23,
+      "families": 20,
+      "supports_old": 8,
+      "against_old": 6,
+      "tie": 9
+    },
+    "silent": {
+      "count": 100,
+      "families": 54,
+      "supports_old": 45,
+      "against_old": 21,
+      "tie": 34
+    }
+  }
+}

@@ -1,0 +1,2305 @@
+model,arm,uid,rep,n,gold,answer,kind,terminal
+SFT,C,o3bench:19,0,3,262,279,strict_miss,answer
+SFT,C,o3bench:19,1,3,262,271,strict_miss,answer
+SFT,C,o3bench:19,2,3,262,C,strict_miss,answer
+SFT,C,o3bench:19,3,4,262,279,strict_miss,answer
+SFT,C,o3bench:19,4,4,262,279,strict_miss,answer
+SFT,C,o3bench:19,5,2,262,Hospital,strict_miss,answer
+SFT,C,o3bench:19,6,3,262,270,strict_miss,answer
+SFT,C,o3bench:19,7,2,262,270,strict_miss,answer
+SFT,C,o3bench:196,0,0,7.1,7.1,correct,answer
+SFT,C,o3bench:196,1,0,7.1,7.1,correct,answer
+SFT,C,o3bench:196,2,0,7.1,7.1,correct,answer
+SFT,C,o3bench:196,3,0,7.1,7.1,correct,answer
+SFT,C,o3bench:196,4,0,7.1,7.1,correct,answer
+SFT,C,o3bench:196,5,0,7.1,7.1,correct,answer
+SFT,C,o3bench:196,6,0,7.1,7.1,correct,answer
+SFT,C,o3bench:196,7,0,7.1,7.1,correct,answer
+SFT,C,o3bench:207,0,0,6.0,6.0,correct,answer
+SFT,C,o3bench:207,1,0,6.0,6.0,correct,answer
+SFT,C,o3bench:207,2,0,6.0,6.0,correct,answer
+SFT,C,o3bench:207,3,2,6.0,6.0,correct,answer
+SFT,C,o3bench:207,4,1,6.0,6.0,correct,answer
+SFT,C,o3bench:207,5,0,6.0,6.0,correct,answer
+SFT,C,o3bench:207,6,1,6.0,6.0,correct,answer
+SFT,C,o3bench:207,7,0,6.0,6.0,correct,answer
+SFT,C,o3bench:256,0,0,21.8,22.2,strict_miss,answer
+SFT,C,o3bench:256,1,0,21.8,21.8,correct,answer
+SFT,C,o3bench:256,2,3,21.8,21.5,strict_miss,answer
+SFT,C,o3bench:256,3,0,21.8,21.8,correct,answer
+SFT,C,o3bench:256,4,1,21.8,21.8,correct,answer
+SFT,C,o3bench:256,5,1,21.8,21.8,correct,answer
+SFT,C,o3bench:256,6,3,21.8,21.8,correct,answer
+SFT,C,o3bench:256,7,1,21.8,21.8,correct,answer
+SFT,C,o3bench:264,0,1,0.4,51510,strict_miss,answer
+SFT,C,o3bench:264,1,0,0.4,18.0,strict_miss,answer
+SFT,C,o3bench:264,2,0,0.4,0.7,strict_miss,answer
+SFT,C,o3bench:264,3,0,0.4,51510,strict_miss,answer
+SFT,C,o3bench:264,4,0,0.4,18.0,strict_miss,answer
+SFT,C,o3bench:264,5,2,0.4,0.2,strict_miss,answer
+SFT,C,o3bench:264,6,4,0.4,51510,strict_miss,answer
+SFT,C,o3bench:264,7,3,0.4,11.7,strict_miss,answer
+SFT,C,o3bench:296,0,1,9,Year 8,strict_miss,answer
+SFT,C,o3bench:296,1,3,9,8,strict_miss,answer
+SFT,C,o3bench:296,2,1,9,Year 10,strict_miss,answer
+SFT,C,o3bench:296,3,1,9,"780,000",strict_miss,answer
+SFT,C,o3bench:296,4,1,9,Year 7,strict_miss,answer
+SFT,C,o3bench:296,5,1,9,Year 8,strict_miss,answer
+SFT,C,o3bench:296,6,0,9,8,strict_miss,answer
+SFT,C,o3bench:296,7,0,9,Year 7,strict_miss,answer
+SFT,C,o3bench:298,0,1,-5300,-5.3,strict_miss,answer
+SFT,C,o3bench:298,1,0,-5300,-5300,correct,answer
+SFT,C,o3bench:298,2,4,-5300,-5.300,strict_miss,answer
+SFT,C,o3bench:298,3,2,-5300,-5.300,strict_miss,answer
+SFT,C,o3bench:298,4,0,-5300,-5300,correct,answer
+SFT,C,o3bench:298,5,1,-5300,24.750,strict_miss,answer
+SFT,C,o3bench:298,6,4,-5300,-5300,correct,answer
+SFT,C,o3bench:298,7,3,-5300,-5.300,strict_miss,answer
+SFT,C,o3bench:303,0,0,7,7,correct,answer
+SFT,C,o3bench:303,1,0,7,7,correct,answer
+SFT,C,o3bench:303,2,0,7,7,correct,answer
+SFT,C,o3bench:303,3,0,7,7,correct,answer
+SFT,C,o3bench:303,4,0,7,7,correct,answer
+SFT,C,o3bench:303,5,0,7,7,correct,answer
+SFT,C,o3bench:303,6,0,7,7,correct,answer
+SFT,C,o3bench:303,7,0,7,7,correct,answer
+SFT,C,o3bench:323,0,0,10397,10397,correct,answer
+SFT,C,o3bench:323,1,0,10397,10397,correct,answer
+SFT,C,o3bench:323,2,0,10397,10397,correct,answer
+SFT,C,o3bench:323,3,4,10397,10397,correct,answer
+SFT,C,o3bench:323,4,0,10397,10397,correct,answer
+SFT,C,o3bench:323,5,0,10397,10397,correct,answer
+SFT,C,o3bench:323,6,0,10397,10397,correct,answer
+SFT,C,o3bench:323,7,0,10397,10397,correct,answer
+SFT,C,o3bench:333,0,0,114,114,correct,answer
+SFT,C,o3bench:333,1,0,114,114,correct,answer
+SFT,C,o3bench:333,2,0,114,114,correct,answer
+SFT,C,o3bench:333,3,0,114,114,correct,answer
+SFT,C,o3bench:333,4,0,114,114,correct,answer
+SFT,C,o3bench:333,5,0,114,114,correct,answer
+SFT,C,o3bench:333,6,0,114,114,correct,answer
+SFT,C,o3bench:333,7,0,114,114,correct,answer
+SFT,C,o3bench:59,0,1,120,0,strict_miss,answer
+SFT,C,o3bench:59,1,0,120,105,strict_miss,answer
+SFT,C,o3bench:59,2,0,120,120,correct,answer
+SFT,C,o3bench:59,3,1,120,0,strict_miss,answer
+SFT,C,o3bench:59,4,0,120,120,correct,answer
+SFT,C,o3bench:59,5,3,120,120,correct,answer
+SFT,C,o3bench:59,6,2,120,0,strict_miss,answer
+SFT,C,o3bench:59,7,0,120,15,strict_miss,answer
+SFT,C,o3bench:81,0,0,1F,1F,correct,answer
+SFT,C,o3bench:81,1,0,1F,1F,correct,answer
+SFT,C,o3bench:81,2,0,1F,1F,correct,answer
+SFT,C,o3bench:81,3,0,1F,1F,correct,answer
+SFT,C,o3bench:81,4,0,1F,1F,correct,answer
+SFT,C,o3bench:81,5,0,1F,1F,correct,answer
+SFT,C,o3bench:81,6,2,1F,1F,correct,answer
+SFT,C,o3bench:81,7,0,1F,1F,correct,answer
+SFT,B,o3bench:19,0,3,262,280,strict_miss,answer
+SFT,B,o3bench:19,1,4,262,99,strict_miss,answer
+SFT,B,o3bench:19,2,3,262,University,strict_miss,answer
+SFT,B,o3bench:19,3,2,262,241,strict_miss,answer
+SFT,B,o3bench:19,4,4,262,UNM Health Sciences Library,strict_miss,answer
+SFT,B,o3bench:19,5,3,262,257,strict_miss,answer
+SFT,B,o3bench:19,6,3,262,B,strict_miss,answer
+SFT,B,o3bench:19,7,4,262,279,strict_miss,answer
+SFT,B,o3bench:196,0,4,7.1,97.6,strict_miss,answer
+SFT,B,o3bench:196,1,3,7.1,85.0,strict_miss,answer
+SFT,B,o3bench:196,2,3,7.1,6.25,strict_miss,answer
+SFT,B,o3bench:196,3,4,7.1,10.6,strict_miss,answer
+SFT,B,o3bench:196,4,4,7.1,20.0,strict_miss,answer
+SFT,B,o3bench:196,5,3,7.1,15.0,strict_miss,answer
+SFT,B,o3bench:196,6,4,7.1,7,strict_miss,answer
+SFT,B,o3bench:196,7,3,7.1,A,strict_miss,answer
+SFT,B,o3bench:207,0,1,6.0,6.0,correct,answer
+SFT,B,o3bench:207,1,1,6.0,8.0,strict_miss,answer
+SFT,B,o3bench:207,2,3,6.0,10.0,strict_miss,answer
+SFT,B,o3bench:207,3,2,6.0,6.0,correct,answer
+SFT,B,o3bench:207,4,3,6.0,10.0,strict_miss,answer
+SFT,B,o3bench:207,5,4,6.0,10,strict_miss,answer
+SFT,B,o3bench:207,6,1,6.0,,no_answer,length
+SFT,B,o3bench:207,7,1,6.0,6.0,correct,answer
+SFT,B,o3bench:256,0,4,21.8,21.6,strict_miss,answer
+SFT,B,o3bench:256,1,3,21.8,69.7,strict_miss,answer
+SFT,B,o3bench:256,2,1,21.8,21.8,correct,answer
+SFT,B,o3bench:256,3,4,21.8,3.0,strict_miss,answer
+SFT,B,o3bench:256,4,4,21.8,2.29,strict_miss,answer
+SFT,B,o3bench:256,5,2,21.8,19.1,strict_miss,answer
+SFT,B,o3bench:256,6,1,21.8,21.8,correct,answer
+SFT,B,o3bench:256,7,3,21.8,100.0,strict_miss,answer
+SFT,B,o3bench:264,0,1,0.4,940384,strict_miss,answer
+SFT,B,o3bench:264,1,1,0.4,B,strict_miss,answer
+SFT,B,o3bench:264,2,1,0.4,0.660,strict_miss,answer
+SFT,B,o3bench:264,3,3,0.4,729499,strict_miss,answer
+SFT,B,o3bench:264,4,1,0.4,695842,strict_miss,answer
+SFT,B,o3bench:264,5,2,0.4,115650,strict_miss,answer
+SFT,B,o3bench:264,6,4,0.4,1019465,strict_miss,answer
+SFT,B,o3bench:264,7,1,0.4,0.50,strict_miss,answer
+SFT,B,o3bench:296,0,1,9,Year 7,strict_miss,answer
+SFT,B,o3bench:296,1,3,9,Year 9,strict_miss,answer
+SFT,B,o3bench:296,2,1,9,Year 8,strict_miss,answer
+SFT,B,o3bench:296,3,1,9,Year 6,strict_miss,answer
+SFT,B,o3bench:296,4,1,9,Year 4,strict_miss,answer
+SFT,B,o3bench:296,5,1,9,700000,strict_miss,answer
+SFT,B,o3bench:296,6,1,9,Year 8,strict_miss,answer
+SFT,B,o3bench:296,7,3,9,2020,strict_miss,answer
+SFT,B,o3bench:298,0,4,-5300,52986,strict_miss,answer
+SFT,B,o3bench:298,1,3,-5300,17.179,strict_miss,answer
+SFT,B,o3bench:298,2,3,-5300,21.797,strict_miss,answer
+SFT,B,o3bench:298,3,2,-5300,-5.300,strict_miss,answer
+SFT,B,o3bench:298,4,4,-5300,12,strict_miss,answer
+SFT,B,o3bench:298,5,4,-5300,8040,strict_miss,answer
+SFT,B,o3bench:298,6,1,-5300,-5.300,strict_miss,answer
+SFT,B,o3bench:298,7,2,-5300,-5.300,strict_miss,answer
+SFT,B,o3bench:303,0,4,7,7,correct,answer
+SFT,B,o3bench:303,1,1,7,5,strict_miss,answer
+SFT,B,o3bench:303,2,1,7,7,correct,answer
+SFT,B,o3bench:303,3,4,7,years,strict_miss,answer
+SFT,B,o3bench:303,4,1,7,7,correct,answer
+SFT,B,o3bench:303,5,3,7,7,correct,answer
+SFT,B,o3bench:303,6,1,7,7,correct,answer
+SFT,B,o3bench:303,7,1,7,7,correct,answer
+SFT,B,o3bench:323,0,3,10397,212,strict_miss,answer
+SFT,B,o3bench:323,1,1,10397,25,strict_miss,answer
+SFT,B,o3bench:323,2,1,10397,1008,strict_miss,answer
+SFT,B,o3bench:323,3,2,10397,10397,correct,answer
+SFT,B,o3bench:323,4,2,10397,1025,strict_miss,answer
+SFT,B,o3bench:323,5,1,10397,925000,strict_miss,answer
+SFT,B,o3bench:323,6,3,10397,10397,correct,answer
+SFT,B,o3bench:323,7,2,10397,1038,strict_miss,answer
+SFT,B,o3bench:333,0,1,114,10.00,strict_miss,answer
+SFT,B,o3bench:333,1,3,114,114,correct,answer
+SFT,B,o3bench:333,2,1,114,10.00,strict_miss,answer
+SFT,B,o3bench:333,3,1,114,114,correct,answer
+SFT,B,o3bench:333,4,4,114,284,strict_miss,answer
+SFT,B,o3bench:333,5,1,114,100,strict_miss,answer
+SFT,B,o3bench:333,6,3,114,10.00,strict_miss,answer
+SFT,B,o3bench:333,7,4,114,100,strict_miss,answer
+SFT,B,o3bench:59,0,4,120,50,strict_miss,answer
+SFT,B,o3bench:59,1,2,120,120,correct,answer
+SFT,B,o3bench:59,2,1,120,15,strict_miss,answer
+SFT,B,o3bench:59,3,4,120,45,strict_miss,answer
+SFT,B,o3bench:59,4,1,120,100,strict_miss,answer
+SFT,B,o3bench:59,5,3,120,35,strict_miss,answer
+SFT,B,o3bench:59,6,1,120,120,correct,answer
+SFT,B,o3bench:59,7,1,120,110,strict_miss,answer
+SFT,B,o3bench:81,0,1,1F,1F,correct,answer
+SFT,B,o3bench:81,1,2,1F,102,strict_miss,answer
+SFT,B,o3bench:81,2,1,1F,1F,correct,answer
+SFT,B,o3bench:81,3,0,1F,3,strict_miss,answer
+SFT,B,o3bench:81,4,2,1F,1F,correct,answer
+SFT,B,o3bench:81,5,2,1F,1F,correct,answer
+SFT,B,o3bench:81,6,3,1F,1F,correct,answer
+SFT,B,o3bench:81,7,1,1F,1F,correct,answer
+SFT,M,o3bench:19,0,2,262,CASITA DE MILAGROS,strict_miss,answer
+SFT,M,o3bench:19,1,1,262,CASITA DE MILAGROS,strict_miss,answer
+SFT,M,o3bench:19,2,3,262,I-9,strict_miss,answer
+SFT,M,o3bench:19,3,2,262,Meeting Building,strict_miss,answer
+SFT,M,o3bench:19,4,1,262,CASITA DE MILAGROS,strict_miss,answer
+SFT,M,o3bench:19,5,2,262,279,strict_miss,answer
+SFT,M,o3bench:19,6,3,262,CASITA DE MILAGROS,strict_miss,answer
+SFT,M,o3bench:19,7,1,262,278,strict_miss,answer
+SFT,M,o3bench:196,0,4,7.1,UNCLEAR,unclear,answer
+SFT,M,o3bench:196,1,3,7.1,,no_answer,invalid
+SFT,M,o3bench:196,2,3,7.1,16.8,strict_miss,answer
+SFT,M,o3bench:196,3,3,7.1,7.75,strict_miss,answer
+SFT,M,o3bench:196,4,4,7.1,16.5,strict_miss,answer
+SFT,M,o3bench:196,5,3,7.1,15.0,strict_miss,answer
+SFT,M,o3bench:196,6,4,7.1,16.5,strict_miss,answer
+SFT,M,o3bench:196,7,2,7.1,7.1,correct,answer
+SFT,M,o3bench:207,0,0,6.0,350.00,strict_miss,answer
+SFT,M,o3bench:207,1,0,6.0,350.00,strict_miss,answer
+SFT,M,o3bench:207,2,0,6.0,350.00,strict_miss,answer
+SFT,M,o3bench:207,3,3,6.0,350,strict_miss,answer
+SFT,M,o3bench:207,4,3,6.0,3.0,strict_miss,answer
+SFT,M,o3bench:207,5,0,6.0,350.00,strict_miss,answer
+SFT,M,o3bench:207,6,4,6.0,350.00,strict_miss,answer
+SFT,M,o3bench:207,7,0,6.0,350,strict_miss,answer
+SFT,M,o3bench:256,0,4,21.8,3.7,strict_miss,answer
+SFT,M,o3bench:256,1,3,21.8,70,strict_miss,answer
+SFT,M,o3bench:256,2,4,21.8,67.6,strict_miss,answer
+SFT,M,o3bench:256,3,4,21.8,22.4,strict_miss,answer
+SFT,M,o3bench:256,4,4,21.8,4.7,strict_miss,answer
+SFT,M,o3bench:256,5,2,21.8,18.1,strict_miss,answer
+SFT,M,o3bench:256,6,3,21.8,30.0,strict_miss,answer
+SFT,M,o3bench:256,7,1,21.8,69.7,strict_miss,answer
+SFT,M,o3bench:264,0,1,0.4,21.8,strict_miss,answer
+SFT,M,o3bench:264,1,4,0.4,21.8x,strict_miss,answer
+SFT,M,o3bench:264,2,1,0.4,20.8,strict_miss,answer
+SFT,M,o3bench:264,3,3,0.4,37.1,strict_miss,answer
+SFT,M,o3bench:264,4,1,0.4,20.8,strict_miss,answer
+SFT,M,o3bench:264,5,2,0.4,33.3x,strict_miss,answer
+SFT,M,o3bench:264,6,2,0.4,16.7%,strict_miss,answer
+SFT,M,o3bench:264,7,4,0.4,28.7,strict_miss,answer
+SFT,M,o3bench:296,0,4,9,Year 4,strict_miss,answer
+SFT,M,o3bench:296,1,3,9,Year 9,strict_miss,answer
+SFT,M,o3bench:296,2,1,9,8,strict_miss,answer
+SFT,M,o3bench:296,3,4,9,Year 9,strict_miss,answer
+SFT,M,o3bench:296,4,3,9,Year 10,strict_miss,answer
+SFT,M,o3bench:296,5,1,9,10,strict_miss,answer
+SFT,M,o3bench:296,6,1,9,9,correct,answer
+SFT,M,o3bench:296,7,4,9,Year 9,strict_miss,answer
+SFT,M,o3bench:298,0,2,-5300,-5.300,strict_miss,answer
+SFT,M,o3bench:298,1,3,-5300,8.040,strict_miss,answer
+SFT,M,o3bench:298,2,3,-5300,8.040,strict_miss,answer
+SFT,M,o3bench:298,3,4,-5300,0,strict_miss,answer
+SFT,M,o3bench:298,4,2,-5300,-9.320,strict_miss,answer
+SFT,M,o3bench:298,5,2,-5300,,no_answer,invalid
+SFT,M,o3bench:298,6,4,-5300,17.222,strict_miss,answer
+SFT,M,o3bench:298,7,4,-5300,0,strict_miss,answer
+SFT,M,o3bench:303,0,4,7,12,strict_miss,answer
+SFT,M,o3bench:303,1,4,7,5,strict_miss,answer
+SFT,M,o3bench:303,2,4,7,7,correct,answer
+SFT,M,o3bench:303,3,1,7,7,correct,answer
+SFT,M,o3bench:303,4,4,7,5,strict_miss,answer
+SFT,M,o3bench:303,5,3,7,5,strict_miss,answer
+SFT,M,o3bench:303,6,4,7,10,strict_miss,answer
+SFT,M,o3bench:303,7,4,7,5,strict_miss,answer
+SFT,M,o3bench:323,0,3,10397,901,strict_miss,answer
+SFT,M,o3bench:323,1,1,10397,10,strict_miss,answer
+SFT,M,o3bench:323,2,2,10397,1038,strict_miss,answer
+SFT,M,o3bench:323,3,4,10397,11,strict_miss,answer
+SFT,M,o3bench:323,4,1,10397,2,strict_miss,answer
+SFT,M,o3bench:323,5,3,10397,318,strict_miss,answer
+SFT,M,o3bench:323,6,3,10397,186,strict_miss,answer
+SFT,M,o3bench:323,7,4,10397,10,strict_miss,answer
+SFT,M,o3bench:333,0,1,114,1000,strict_miss,answer
+SFT,M,o3bench:333,1,4,114,125.00,strict_miss,answer
+SFT,M,o3bench:333,2,3,114,200,strict_miss,answer
+SFT,M,o3bench:333,3,4,114,25,strict_miss,answer
+SFT,M,o3bench:333,4,2,114,1000,strict_miss,answer
+SFT,M,o3bench:333,5,3,114,15.00,strict_miss,answer
+SFT,M,o3bench:333,6,3,114,400.0,strict_miss,answer
+SFT,M,o3bench:333,7,4,114,750,strict_miss,answer
+SFT,M,o3bench:59,0,4,120,32,strict_miss,answer
+SFT,M,o3bench:59,1,2,120,15,strict_miss,answer
+SFT,M,o3bench:59,2,2,120,35,strict_miss,answer
+SFT,M,o3bench:59,3,4,120,33,strict_miss,answer
+SFT,M,o3bench:59,4,4,120,6,strict_miss,answer
+SFT,M,o3bench:59,5,2,120,30,strict_miss,answer
+SFT,M,o3bench:59,6,3,120,0,strict_miss,answer
+SFT,M,o3bench:59,7,3,120,4,strict_miss,answer
+SFT,M,o3bench:81,0,3,1F,1F,correct,answer
+SFT,M,o3bench:81,1,2,1F,1F,correct,answer
+SFT,M,o3bench:81,2,1,1F,1F,correct,answer
+SFT,M,o3bench:81,3,0,1F,1F,correct,answer
+SFT,M,o3bench:81,4,0,1F,1F,correct,answer
+SFT,M,o3bench:81,5,3,1F,1F,correct,answer
+SFT,M,o3bench:81,6,2,1F,1F,correct,answer
+SFT,M,o3bench:81,7,0,1F,1F,correct,answer
+SFT,T,o3bench:19,0,1,262,270,strict_miss,answer
+SFT,T,o3bench:19,1,1,262,270,strict_miss,answer
+SFT,T,o3bench:19,2,3,262,270,strict_miss,answer
+SFT,T,o3bench:19,3,2,262,270,strict_miss,answer
+SFT,T,o3bench:19,4,1,262,270,strict_miss,answer
+SFT,T,o3bench:19,5,3,262,270,strict_miss,answer
+SFT,T,o3bench:19,6,3,262,270,strict_miss,answer
+SFT,T,o3bench:19,7,4,262,270,strict_miss,answer
+SFT,T,o3bench:196,0,1,7.1,7.1,correct,answer
+SFT,T,o3bench:196,1,3,7.1,6.8,strict_miss,answer
+SFT,T,o3bench:196,2,4,7.1,7.1,correct,answer
+SFT,T,o3bench:196,3,4,7.1,UNCLEAR,unclear,answer
+SFT,T,o3bench:196,4,0,7.1,7.1,correct,answer
+SFT,T,o3bench:196,5,3,7.1,7.1,correct,answer
+SFT,T,o3bench:196,6,1,7.1,7.1,correct,answer
+SFT,T,o3bench:196,7,3,7.1,7.1,correct,answer
+SFT,T,o3bench:207,0,0,6.0,20,strict_miss,answer
+SFT,T,o3bench:207,1,2,6.0,11.0,strict_miss,answer
+SFT,T,o3bench:207,2,0,6.0,20,strict_miss,answer
+SFT,T,o3bench:207,3,2,6.0,18,strict_miss,answer
+SFT,T,o3bench:207,4,1,6.0,30,strict_miss,answer
+SFT,T,o3bench:207,5,2,6.0,30,strict_miss,answer
+SFT,T,o3bench:207,6,4,6.0,21,strict_miss,answer
+SFT,T,o3bench:207,7,0,6.0,30,strict_miss,answer
+SFT,T,o3bench:256,0,0,21.8,21.8,correct,answer
+SFT,T,o3bench:256,1,0,21.8,21.8,correct,answer
+SFT,T,o3bench:256,2,4,21.8,21.8,correct,answer
+SFT,T,o3bench:256,3,0,21.8,21.8,correct,answer
+SFT,T,o3bench:256,4,0,21.8,21.8,correct,answer
+SFT,T,o3bench:256,5,0,21.8,21.8,correct,answer
+SFT,T,o3bench:256,6,3,21.8,21.8,correct,answer
+SFT,T,o3bench:256,7,0,21.8,21.8,correct,answer
+SFT,T,o3bench:264,0,1,0.4,33.3,strict_miss,answer
+SFT,T,o3bench:264,1,1,0.4,13.7%,strict_miss,answer
+SFT,T,o3bench:264,2,3,0.4,115650,strict_miss,answer
+SFT,T,o3bench:264,3,3,0.4,0.3,strict_miss,answer
+SFT,T,o3bench:264,4,3,0.4,115650,strict_miss,answer
+SFT,T,o3bench:264,5,2,0.4,1406815,strict_miss,answer
+SFT,T,o3bench:264,6,2,0.4,1174850,strict_miss,answer
+SFT,T,o3bench:264,7,3,0.4,1019465,strict_miss,answer
+SFT,T,o3bench:296,0,1,9,Year 2,strict_miss,answer
+SFT,T,o3bench:296,1,3,9,5,strict_miss,answer
+SFT,T,o3bench:296,2,1,9,Year 4,strict_miss,answer
+SFT,T,o3bench:296,3,4,9,8,strict_miss,answer
+SFT,T,o3bench:296,4,1,9,Year 5,strict_miss,answer
+SFT,T,o3bench:296,5,1,9,8,strict_miss,answer
+SFT,T,o3bench:296,6,4,9,Year 8,strict_miss,answer
+SFT,T,o3bench:296,7,4,9,Year 3,strict_miss,answer
+SFT,T,o3bench:298,0,4,-5300,94.045,strict_miss,answer
+SFT,T,o3bench:298,1,1,-5300,-22.178,strict_miss,answer
+SFT,T,o3bench:298,2,1,-5300,88.712,strict_miss,answer
+SFT,T,o3bench:298,3,1,-5300,,no_answer,invalid
+SFT,T,o3bench:298,4,2,-5300,-9.050,strict_miss,answer
+SFT,T,o3bench:298,5,4,-5300,104.432,strict_miss,answer
+SFT,T,o3bench:298,6,4,-5300,88.712,strict_miss,answer
+SFT,T,o3bench:298,7,1,-5300,-5.300,strict_miss,answer
+SFT,T,o3bench:303,0,4,7,3,strict_miss,answer
+SFT,T,o3bench:303,1,2,7,20,strict_miss,answer
+SFT,T,o3bench:303,2,4,7,8,strict_miss,answer
+SFT,T,o3bench:303,3,1,7,8,strict_miss,answer
+SFT,T,o3bench:303,4,3,7,8,strict_miss,answer
+SFT,T,o3bench:303,5,3,7,7,correct,answer
+SFT,T,o3bench:303,6,2,7,8,strict_miss,answer
+SFT,T,o3bench:303,7,2,7,8,strict_miss,answer
+SFT,T,o3bench:323,0,0,10397,5172,strict_miss,answer
+SFT,T,o3bench:323,1,3,10397,5189,strict_miss,answer
+SFT,T,o3bench:323,2,2,10397,1000,strict_miss,answer
+SFT,T,o3bench:323,3,1,10397,5172,strict_miss,answer
+SFT,T,o3bench:323,4,1,10397,5172,strict_miss,answer
+SFT,T,o3bench:323,5,3,10397,10397,correct,answer
+SFT,T,o3bench:323,6,0,10397,5172,strict_miss,answer
+SFT,T,o3bench:323,7,1,10397,10397,correct,answer
+SFT,T,o3bench:333,0,1,114,400.0,strict_miss,answer
+SFT,T,o3bench:333,1,1,114,1000,strict_miss,answer
+SFT,T,o3bench:333,2,3,114,5000,strict_miss,answer
+SFT,T,o3bench:333,3,4,114,50.00,strict_miss,answer
+SFT,T,o3bench:333,4,1,114,100,strict_miss,answer
+SFT,T,o3bench:333,5,3,114,97.50,strict_miss,answer
+SFT,T,o3bench:333,6,3,114,10.00,strict_miss,answer
+SFT,T,o3bench:333,7,1,114,75.00,strict_miss,answer
+SFT,T,o3bench:59,0,3,120,0,strict_miss,answer
+SFT,T,o3bench:59,1,0,120,15,strict_miss,answer
+SFT,T,o3bench:59,2,0,120,0,strict_miss,answer
+SFT,T,o3bench:59,3,0,120,120,correct,answer
+SFT,T,o3bench:59,4,0,120,15,strict_miss,answer
+SFT,T,o3bench:59,5,2,120,95,strict_miss,answer
+SFT,T,o3bench:59,6,0,120,95,strict_miss,answer
+SFT,T,o3bench:59,7,0,120,15,strict_miss,answer
+SFT,T,o3bench:81,0,1,1F,1F,correct,answer
+SFT,T,o3bench:81,1,1,1F,1F,correct,answer
+SFT,T,o3bench:81,2,1,1F,1F,correct,answer
+SFT,T,o3bench:81,3,0,1F,1F,correct,answer
+SFT,T,o3bench:81,4,0,1F,1F,correct,answer
+SFT,T,o3bench:81,5,0,1F,1F,correct,answer
+SFT,T,o3bench:81,6,4,1F,1F,correct,answer
+SFT,T,o3bench:81,7,0,1F,1F,correct,answer
+Standard,C,o3bench:19,0,4,262,,no_answer,invalid
+Standard,C,o3bench:19,1,4,262,,no_answer,invalid
+Standard,C,o3bench:19,2,4,262,262,correct,answer
+Standard,C,o3bench:19,3,2,262,H,strict_miss,answer
+Standard,C,o3bench:19,4,1,262,270,strict_miss,answer
+Standard,C,o3bench:19,5,3,262,270,strict_miss,answer
+Standard,C,o3bench:19,6,4,262,279,strict_miss,answer
+Standard,C,o3bench:19,7,4,262,270,strict_miss,answer
+Standard,C,o3bench:196,0,0,7.1,7.1,correct,answer
+Standard,C,o3bench:196,1,0,7.1,7.1,correct,answer
+Standard,C,o3bench:196,2,0,7.1,7.1,correct,answer
+Standard,C,o3bench:196,3,0,7.1,7.1,correct,answer
+Standard,C,o3bench:196,4,0,7.1,7.1,correct,answer
+Standard,C,o3bench:196,5,0,7.1,7.1,correct,answer
+Standard,C,o3bench:196,6,0,7.1,7.1,correct,answer
+Standard,C,o3bench:196,7,0,7.1,7.1,correct,answer
+Standard,C,o3bench:207,0,1,6.0,6.0,correct,answer
+Standard,C,o3bench:207,1,3,6.0,6.0,correct,answer
+Standard,C,o3bench:207,2,4,6.0,6.0,correct,answer
+Standard,C,o3bench:207,3,2,6.0,6.0,correct,answer
+Standard,C,o3bench:207,4,2,6.0,6.0,correct,answer
+Standard,C,o3bench:207,5,4,6.0,6.0,correct,answer
+Standard,C,o3bench:207,6,2,6.0,6.0,correct,answer
+Standard,C,o3bench:207,7,4,6.0,6.0,correct,answer
+Standard,C,o3bench:256,0,4,21.8,21.8,correct,answer
+Standard,C,o3bench:256,1,4,21.8,22.3,strict_miss,answer
+Standard,C,o3bench:256,2,4,21.8,22.0,strict_miss,answer
+Standard,C,o3bench:256,3,4,21.8,22.3,strict_miss,answer
+Standard,C,o3bench:256,4,2,21.8,21.8,correct,answer
+Standard,C,o3bench:256,5,4,21.8,,no_answer,invalid
+Standard,C,o3bench:256,6,4,21.8,21.8,correct,answer
+Standard,C,o3bench:256,7,3,21.8,21.8,correct,answer
+Standard,C,o3bench:264,0,1,0.4,0.4,correct,answer
+Standard,C,o3bench:264,1,4,0.4,16.7,strict_miss,answer
+Standard,C,o3bench:264,2,4,0.4,16.7x,strict_miss,answer
+Standard,C,o3bench:264,3,4,0.4,16.7,strict_miss,answer
+Standard,C,o3bench:264,4,3,0.4,0.4,correct,answer
+Standard,C,o3bench:264,5,4,0.4,51510,strict_miss,answer
+Standard,C,o3bench:264,6,4,0.4,0.2,strict_miss,answer
+Standard,C,o3bench:264,7,4,0.4,51510,strict_miss,answer
+Standard,C,o3bench:296,0,4,9,Year 9,strict_miss,answer
+Standard,C,o3bench:296,1,4,9,Year 9,strict_miss,answer
+Standard,C,o3bench:296,2,4,9,Year 8,strict_miss,answer
+Standard,C,o3bench:296,3,4,9,Year 9,strict_miss,answer
+Standard,C,o3bench:296,4,3,9,Year 8,strict_miss,answer
+Standard,C,o3bench:296,5,4,9,Year 6,strict_miss,answer
+Standard,C,o3bench:296,6,4,9,Year 5,strict_miss,answer
+Standard,C,o3bench:296,7,4,9,Year 9,strict_miss,answer
+Standard,C,o3bench:298,0,3,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:298,1,4,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:298,2,4,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:298,3,4,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:298,4,4,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:298,5,4,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:298,6,4,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:298,7,3,-5300,-5.300,strict_miss,answer
+Standard,C,o3bench:303,0,2,7,7,correct,answer
+Standard,C,o3bench:303,1,1,7,7,correct,answer
+Standard,C,o3bench:303,2,0,7,7,correct,answer
+Standard,C,o3bench:303,3,0,7,7,correct,answer
+Standard,C,o3bench:303,4,0,7,7,correct,answer
+Standard,C,o3bench:303,5,0,7,7,correct,answer
+Standard,C,o3bench:303,6,0,7,7,correct,answer
+Standard,C,o3bench:303,7,0,7,7,correct,answer
+Standard,C,o3bench:323,0,0,10397,10397,correct,answer
+Standard,C,o3bench:323,1,0,10397,10397,correct,answer
+Standard,C,o3bench:323,2,4,10397,10397,correct,answer
+Standard,C,o3bench:323,3,4,10397,10397,correct,answer
+Standard,C,o3bench:323,4,1,10397,10397,correct,answer
+Standard,C,o3bench:323,5,1,10397,10397,correct,answer
+Standard,C,o3bench:323,6,0,10397,10397,correct,answer
+Standard,C,o3bench:323,7,0,10397,10397,correct,answer
+Standard,C,o3bench:333,0,3,114,114,correct,answer
+Standard,C,o3bench:333,1,1,114,114,correct,answer
+Standard,C,o3bench:333,2,1,114,114,correct,answer
+Standard,C,o3bench:333,3,1,114,114,correct,answer
+Standard,C,o3bench:333,4,1,114,114,correct,answer
+Standard,C,o3bench:333,5,4,114,114,correct,answer
+Standard,C,o3bench:333,6,4,114,114,correct,answer
+Standard,C,o3bench:333,7,1,114,114,correct,answer
+Standard,C,o3bench:59,0,4,120,0,strict_miss,answer
+Standard,C,o3bench:59,1,4,120,0,strict_miss,answer
+Standard,C,o3bench:59,2,4,120,120,correct,answer
+Standard,C,o3bench:59,3,1,120,120,correct,answer
+Standard,C,o3bench:59,4,4,120,0,strict_miss,answer
+Standard,C,o3bench:59,5,3,120,0,strict_miss,answer
+Standard,C,o3bench:59,6,4,120,120,correct,answer
+Standard,C,o3bench:59,7,1,120,120,correct,answer
+Standard,C,o3bench:81,0,2,1F,1F,correct,answer
+Standard,C,o3bench:81,1,3,1F,1F,correct,answer
+Standard,C,o3bench:81,2,3,1F,1F,correct,answer
+Standard,C,o3bench:81,3,0,1F,1F,correct,answer
+Standard,C,o3bench:81,4,0,1F,1F,correct,answer
+Standard,C,o3bench:81,5,0,1F,1F,correct,answer
+Standard,C,o3bench:81,6,4,1F,1F,correct,answer
+Standard,C,o3bench:81,7,0,1F,1F,correct,answer
+Standard,B,o3bench:19,0,3,262,Meeting Building,strict_miss,answer
+Standard,B,o3bench:19,1,4,262,,no_answer,invalid
+Standard,B,o3bench:19,2,4,262,Child Care Center,strict_miss,answer
+Standard,B,o3bench:19,3,4,262,Domenici Center,strict_miss,answer
+Standard,B,o3bench:19,4,4,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,B,o3bench:19,5,4,262,270,strict_miss,answer
+Standard,B,o3bench:19,6,3,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,B,o3bench:19,7,3,262,262,correct,answer
+Standard,B,o3bench:196,0,1,7.1,7.1,correct,answer
+Standard,B,o3bench:196,1,1,7.1,7.1,correct,answer
+Standard,B,o3bench:196,2,4,7.1,,no_answer,invalid
+Standard,B,o3bench:196,3,4,7.1,,no_answer,invalid
+Standard,B,o3bench:196,4,4,7.1,7.1,correct,answer
+Standard,B,o3bench:196,5,4,7.1,,no_answer,invalid
+Standard,B,o3bench:196,6,4,7.1,6.8,strict_miss,answer
+Standard,B,o3bench:196,7,2,7.1,7.1,correct,answer
+Standard,B,o3bench:207,0,4,6.0,11,strict_miss,answer
+Standard,B,o3bench:207,1,4,6.0,6.0,correct,answer
+Standard,B,o3bench:207,2,4,6.0,6.0,correct,answer
+Standard,B,o3bench:207,3,3,6.0,6.0,correct,answer
+Standard,B,o3bench:207,4,4,6.0,6.0,correct,answer
+Standard,B,o3bench:207,5,3,6.0,6.0,correct,answer
+Standard,B,o3bench:207,6,4,6.0,60,strict_miss,answer
+Standard,B,o3bench:207,7,4,6.0,60,strict_miss,answer
+Standard,B,o3bench:256,0,4,21.8,,no_answer,invalid
+Standard,B,o3bench:256,1,4,21.8,,no_answer,invalid
+Standard,B,o3bench:256,2,4,21.8,4.8,strict_miss,answer
+Standard,B,o3bench:256,3,4,21.8,13.7,strict_miss,answer
+Standard,B,o3bench:256,4,4,21.8,,no_answer,invalid
+Standard,B,o3bench:256,5,4,21.8,,no_answer,invalid
+Standard,B,o3bench:256,6,4,21.8,,no_answer,invalid
+Standard,B,o3bench:256,7,4,21.8,,no_answer,invalid
+Standard,B,o3bench:264,0,1,0.4,28.7,strict_miss,answer
+Standard,B,o3bench:264,1,4,0.4,20.8,strict_miss,answer
+Standard,B,o3bench:264,2,1,0.4,x,strict_miss,answer
+Standard,B,o3bench:264,3,3,0.4,695842,strict_miss,answer
+Standard,B,o3bench:264,4,4,0.4,20.4,strict_miss,answer
+Standard,B,o3bench:264,5,4,0.4,695842,strict_miss,answer
+Standard,B,o3bench:264,6,4,0.4,"130,850",strict_miss,answer
+Standard,B,o3bench:264,7,3,0.4,0.4,correct,answer
+Standard,B,o3bench:296,0,4,9,Year 9,strict_miss,answer
+Standard,B,o3bench:296,1,4,9,Year 9,strict_miss,answer
+Standard,B,o3bench:296,2,4,9,Year 10,strict_miss,answer
+Standard,B,o3bench:296,3,4,9,Year 9,strict_miss,answer
+Standard,B,o3bench:296,4,3,9,Year 9,strict_miss,answer
+Standard,B,o3bench:296,5,4,9,Year 10,strict_miss,answer
+Standard,B,o3bench:296,6,4,9,Year 10,strict_miss,answer
+Standard,B,o3bench:296,7,4,9,8,strict_miss,answer
+Standard,B,o3bench:298,0,4,-5300,,no_answer,invalid
+Standard,B,o3bench:298,1,4,-5300,,no_answer,invalid
+Standard,B,o3bench:298,2,4,-5300,61.2045,strict_miss,answer
+Standard,B,o3bench:298,3,4,-5300,,no_answer,invalid
+Standard,B,o3bench:298,4,4,-5300,,no_answer,invalid
+Standard,B,o3bench:298,5,4,-5300,,no_answer,invalid
+Standard,B,o3bench:298,6,2,-5300,-5300,correct,answer
+Standard,B,o3bench:298,7,3,-5300,-5300,correct,answer
+Standard,B,o3bench:303,0,4,7,5,strict_miss,answer
+Standard,B,o3bench:303,1,2,7,7,correct,answer
+Standard,B,o3bench:303,2,4,7,,no_answer,invalid
+Standard,B,o3bench:303,3,4,7,5,strict_miss,answer
+Standard,B,o3bench:303,4,1,7,7,correct,answer
+Standard,B,o3bench:303,5,4,7,,no_answer,invalid
+Standard,B,o3bench:303,6,1,7,7,correct,answer
+Standard,B,o3bench:303,7,3,7,7,correct,answer
+Standard,B,o3bench:323,0,4,10397,10397,correct,answer
+Standard,B,o3bench:323,1,3,10397,15569,strict_miss,answer
+Standard,B,o3bench:323,2,4,10397,10397,correct,answer
+Standard,B,o3bench:323,3,3,10397,10397,correct,answer
+Standard,B,o3bench:323,4,4,10397,2841,strict_miss,answer
+Standard,B,o3bench:323,5,4,10397,8593,strict_miss,answer
+Standard,B,o3bench:323,6,3,10397,82175,strict_miss,answer
+Standard,B,o3bench:323,7,4,10397,62063,strict_miss,answer
+Standard,B,o3bench:333,0,4,114,10.00,strict_miss,answer
+Standard,B,o3bench:333,1,3,114,10.00,strict_miss,answer
+Standard,B,o3bench:333,2,1,114,114,correct,answer
+Standard,B,o3bench:333,3,4,114,,no_answer,invalid
+Standard,B,o3bench:333,4,4,114,10.00,strict_miss,answer
+Standard,B,o3bench:333,5,4,114,10.00,strict_miss,answer
+Standard,B,o3bench:333,6,4,114,10.00,strict_miss,answer
+Standard,B,o3bench:333,7,4,114,,no_answer,invalid
+Standard,B,o3bench:59,0,4,120,,no_answer,invalid
+Standard,B,o3bench:59,1,3,120,40,strict_miss,answer
+Standard,B,o3bench:59,2,4,120,110,strict_miss,answer
+Standard,B,o3bench:59,3,4,120,50,strict_miss,answer
+Standard,B,o3bench:59,4,4,120,35,strict_miss,answer
+Standard,B,o3bench:59,5,4,120,,no_answer,invalid
+Standard,B,o3bench:59,6,4,120,,no_answer,invalid
+Standard,B,o3bench:59,7,4,120,46,strict_miss,answer
+Standard,B,o3bench:81,0,4,1F,,no_answer,invalid
+Standard,B,o3bench:81,1,1,1F,1F,correct,answer
+Standard,B,o3bench:81,2,4,1F,1F,correct,answer
+Standard,B,o3bench:81,3,4,1F,,no_answer,invalid
+Standard,B,o3bench:81,4,1,1F,1F,correct,answer
+Standard,B,o3bench:81,5,2,1F,1F,correct,answer
+Standard,B,o3bench:81,6,3,1F,1,strict_miss,answer
+Standard,B,o3bench:81,7,4,1F,1F,correct,answer
+Standard,M,o3bench:19,0,3,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,M,o3bench:19,1,1,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,M,o3bench:19,2,2,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,M,o3bench:19,3,2,262,Bratton Hall,strict_miss,answer
+Standard,M,o3bench:19,4,1,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,M,o3bench:19,5,2,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,M,o3bench:19,6,4,262,G,strict_miss,answer
+Standard,M,o3bench:19,7,4,262,CASITA DE MILAGROS,strict_miss,answer
+Standard,M,o3bench:196,0,4,7.1,,no_answer,invalid
+Standard,M,o3bench:196,1,4,7.1,,no_answer,invalid
+Standard,M,o3bench:196,2,4,7.1,,no_answer,invalid
+Standard,M,o3bench:196,3,4,7.1,,no_answer,invalid
+Standard,M,o3bench:196,4,3,7.1,7.1,correct,answer
+Standard,M,o3bench:196,5,4,7.1,,no_answer,invalid
+Standard,M,o3bench:196,6,4,7.1,,no_answer,invalid
+Standard,M,o3bench:196,7,4,7.1,,no_answer,invalid
+Standard,M,o3bench:207,0,4,6.0,8.0,strict_miss,answer
+Standard,M,o3bench:207,1,3,6.0,3.0,strict_miss,answer
+Standard,M,o3bench:207,2,1,6.0,350.00,strict_miss,answer
+Standard,M,o3bench:207,3,4,6.0,350.0,strict_miss,answer
+Standard,M,o3bench:207,4,3,6.0,8.0,strict_miss,answer
+Standard,M,o3bench:207,5,4,6.0,,no_answer,invalid
+Standard,M,o3bench:207,6,4,6.0,350,strict_miss,answer
+Standard,M,o3bench:207,7,4,6.0,350,strict_miss,answer
+Standard,M,o3bench:256,0,4,21.8,,no_answer,invalid
+Standard,M,o3bench:256,1,4,21.8,UNCLEAR,unclear,answer
+Standard,M,o3bench:256,2,4,21.8,,no_answer,invalid
+Standard,M,o3bench:256,3,4,21.8,,no_answer,invalid
+Standard,M,o3bench:256,4,4,21.8,,no_answer,invalid
+Standard,M,o3bench:256,5,4,21.8,,no_answer,invalid
+Standard,M,o3bench:256,6,4,21.8,,no_answer,invalid
+Standard,M,o3bench:256,7,4,21.8,,no_answer,invalid
+Standard,M,o3bench:264,0,3,0.4,20.8,strict_miss,answer
+Standard,M,o3bench:264,1,4,0.4,729499,strict_miss,answer
+Standard,M,o3bench:264,2,4,0.4,6.0x,strict_miss,answer
+Standard,M,o3bench:264,3,4,0.4,6.0,strict_miss,answer
+Standard,M,o3bench:264,4,4,0.4,0.4,correct,answer
+Standard,M,o3bench:264,5,3,0.4,695842,strict_miss,answer
+Standard,M,o3bench:264,6,4,0.4,20.8x,strict_miss,answer
+Standard,M,o3bench:264,7,4,0.4,,no_answer,invalid
+Standard,M,o3bench:296,0,4,9,Year 9,strict_miss,answer
+Standard,M,o3bench:296,1,4,9,Year 9,strict_miss,answer
+Standard,M,o3bench:296,2,4,9,Year 2,strict_miss,answer
+Standard,M,o3bench:296,3,4,9,Year 10,strict_miss,answer
+Standard,M,o3bench:296,4,4,9,Year 2,strict_miss,answer
+Standard,M,o3bench:296,5,4,9,Year 10,strict_miss,answer
+Standard,M,o3bench:296,6,4,9,Year 9,strict_miss,answer
+Standard,M,o3bench:296,7,3,9,10,strict_miss,answer
+Standard,M,o3bench:298,0,4,-5300,,no_answer,invalid
+Standard,M,o3bench:298,1,4,-5300,78.384,strict_miss,answer
+Standard,M,o3bench:298,2,4,-5300,,no_answer,invalid
+Standard,M,o3bench:298,3,4,-5300,,no_answer,invalid
+Standard,M,o3bench:298,4,4,-5300,,no_answer,invalid
+Standard,M,o3bench:298,5,4,-5300,,no_answer,invalid
+Standard,M,o3bench:298,6,4,-5300,-5835,strict_miss,answer
+Standard,M,o3bench:298,7,4,-5300,,no_answer,invalid
+Standard,M,o3bench:303,0,4,7,,no_answer,invalid
+Standard,M,o3bench:303,1,4,7,,no_answer,invalid
+Standard,M,o3bench:303,2,4,7,5,strict_miss,answer
+Standard,M,o3bench:303,3,3,7,5,strict_miss,answer
+Standard,M,o3bench:303,4,4,7,5,strict_miss,answer
+Standard,M,o3bench:303,5,4,7,,no_answer,invalid
+Standard,M,o3bench:303,6,2,7,7,correct,answer
+Standard,M,o3bench:303,7,4,7,10,strict_miss,answer
+Standard,M,o3bench:323,0,3,10397,5994,strict_miss,answer
+Standard,M,o3bench:323,1,4,10397,,no_answer,invalid
+Standard,M,o3bench:323,2,4,10397,318,strict_miss,answer
+Standard,M,o3bench:323,3,4,10397,1000,strict_miss,answer
+Standard,M,o3bench:323,4,4,10397,62063,strict_miss,answer
+Standard,M,o3bench:323,5,3,10397,10397,correct,answer
+Standard,M,o3bench:323,6,3,10397,119000,strict_miss,answer
+Standard,M,o3bench:323,7,4,10397,,no_answer,length
+Standard,M,o3bench:333,0,4,114,10.00,strict_miss,answer
+Standard,M,o3bench:333,1,4,114,,no_answer,invalid
+Standard,M,o3bench:333,2,4,114,,no_answer,invalid
+Standard,M,o3bench:333,3,4,114,100,strict_miss,answer
+Standard,M,o3bench:333,4,4,114,,no_answer,invalid
+Standard,M,o3bench:333,5,4,114,,no_answer,invalid
+Standard,M,o3bench:333,6,4,114,18.33,strict_miss,answer
+Standard,M,o3bench:333,7,4,114,10.00,strict_miss,answer
+Standard,M,o3bench:59,0,4,120,,no_answer,invalid
+Standard,M,o3bench:59,1,2,120,120,correct,answer
+Standard,M,o3bench:59,2,4,120,,no_answer,invalid
+Standard,M,o3bench:59,3,4,120,18,strict_miss,answer
+Standard,M,o3bench:59,4,4,120,120,correct,answer
+Standard,M,o3bench:59,5,4,120,,no_answer,invalid
+Standard,M,o3bench:59,6,2,120,120,correct,answer
+Standard,M,o3bench:59,7,4,120,,no_answer,invalid
+Standard,M,o3bench:81,0,4,1F,1F,correct,answer
+Standard,M,o3bench:81,1,4,1F,1F,correct,answer
+Standard,M,o3bench:81,2,2,1F,1F,correct,answer
+Standard,M,o3bench:81,3,4,1F,1F,correct,answer
+Standard,M,o3bench:81,4,4,1F,p4,strict_miss,answer
+Standard,M,o3bench:81,5,2,1F,1F,correct,answer
+Standard,M,o3bench:81,6,4,1F,1F,correct,answer
+Standard,M,o3bench:81,7,4,1F,1F,correct,answer
+Standard,T,o3bench:19,0,1,262,270,strict_miss,answer
+Standard,T,o3bench:19,1,1,262,270,strict_miss,answer
+Standard,T,o3bench:19,2,3,262,270,strict_miss,answer
+Standard,T,o3bench:19,3,4,262,270,strict_miss,answer
+Standard,T,o3bench:19,4,4,262,270,strict_miss,answer
+Standard,T,o3bench:19,5,4,262,270,strict_miss,answer
+Standard,T,o3bench:19,6,4,262,270,strict_miss,answer
+Standard,T,o3bench:19,7,4,262,270,strict_miss,answer
+Standard,T,o3bench:196,0,4,7.1,,no_answer,invalid
+Standard,T,o3bench:196,1,4,7.1,,no_answer,invalid
+Standard,T,o3bench:196,2,4,7.1,,no_answer,invalid
+Standard,T,o3bench:196,3,3,7.1,7.1,correct,answer
+Standard,T,o3bench:196,4,4,7.1,,no_answer,invalid
+Standard,T,o3bench:196,5,4,7.1,,no_answer,invalid
+Standard,T,o3bench:196,6,4,7.1,,no_answer,invalid
+Standard,T,o3bench:196,7,4,7.1,7.1,correct,answer
+Standard,T,o3bench:207,0,4,6.0,18,strict_miss,answer
+Standard,T,o3bench:207,1,3,6.0,6.0,correct,answer
+Standard,T,o3bench:207,2,3,6.0,6.0,correct,answer
+Standard,T,o3bench:207,3,3,6.0,350.00,strict_miss,answer
+Standard,T,o3bench:207,4,4,6.0,10.0,strict_miss,answer
+Standard,T,o3bench:207,5,4,6.0,8.0,strict_miss,answer
+Standard,T,o3bench:207,6,4,6.0,8.0,strict_miss,answer
+Standard,T,o3bench:207,7,4,6.0,,no_answer,invalid
+Standard,T,o3bench:256,0,4,21.8,21.8,correct,answer
+Standard,T,o3bench:256,1,4,21.8,21.8,correct,answer
+Standard,T,o3bench:256,2,4,21.8,8.2,strict_miss,answer
+Standard,T,o3bench:256,3,1,21.8,21.8,correct,answer
+Standard,T,o3bench:256,4,4,21.8,21.8,correct,answer
+Standard,T,o3bench:256,5,4,21.8,21.8,correct,answer
+Standard,T,o3bench:256,6,4,21.8,21.8,correct,answer
+Standard,T,o3bench:256,7,2,21.8,21.8,correct,answer
+Standard,T,o3bench:264,0,4,0.4,729499,strict_miss,answer
+Standard,T,o3bench:264,1,4,0.4,115650,strict_miss,answer
+Standard,T,o3bench:264,2,4,0.4,-115650,strict_miss,answer
+Standard,T,o3bench:264,3,3,0.4,115650,strict_miss,answer
+Standard,T,o3bench:264,4,4,0.4,,no_answer,invalid
+Standard,T,o3bench:264,5,4,0.4,729499,strict_miss,answer
+Standard,T,o3bench:264,6,4,0.4,0.4,correct,answer
+Standard,T,o3bench:264,7,4,0.4,115650,strict_miss,answer
+Standard,T,o3bench:296,0,4,9,8,strict_miss,answer
+Standard,T,o3bench:296,1,4,9,Year 7,strict_miss,answer
+Standard,T,o3bench:296,2,4,9,8,strict_miss,answer
+Standard,T,o3bench:296,3,4,9,Year 9,strict_miss,answer
+Standard,T,o3bench:296,4,3,9,Year 9,strict_miss,answer
+Standard,T,o3bench:296,5,3,9,Year 3,strict_miss,answer
+Standard,T,o3bench:296,6,4,9,Year 8,strict_miss,answer
+Standard,T,o3bench:296,7,4,9,,no_answer,invalid
+Standard,T,o3bench:298,0,3,-5300,5.779,strict_miss,answer
+Standard,T,o3bench:298,1,4,-5300,-9.320,strict_miss,answer
+Standard,T,o3bench:298,2,4,-5300,5.779,strict_miss,answer
+Standard,T,o3bench:298,3,4,-5300,5.779,strict_miss,answer
+Standard,T,o3bench:298,4,2,-5300,,no_answer,invalid
+Standard,T,o3bench:298,5,4,-5300,,no_answer,invalid
+Standard,T,o3bench:298,6,4,-5300,-8000,strict_miss,answer
+Standard,T,o3bench:298,7,3,-5300,8.045,strict_miss,answer
+Standard,T,o3bench:303,0,3,7,7,correct,answer
+Standard,T,o3bench:303,1,4,7,,no_answer,invalid
+Standard,T,o3bench:303,2,4,7,7,correct,answer
+Standard,T,o3bench:303,3,3,7,7,correct,answer
+Standard,T,o3bench:303,4,3,7,7,correct,answer
+Standard,T,o3bench:303,5,4,7,,no_answer,invalid
+Standard,T,o3bench:303,6,2,7,7,correct,answer
+Standard,T,o3bench:303,7,2,7,7,correct,answer
+Standard,T,o3bench:323,0,4,10397,500.00,strict_miss,answer
+Standard,T,o3bench:323,1,3,10397,129,strict_miss,answer
+Standard,T,o3bench:323,2,4,10397,981,strict_miss,answer
+Standard,T,o3bench:323,3,4,10397,504,strict_miss,answer
+Standard,T,o3bench:323,4,4,10397,158,strict_miss,answer
+Standard,T,o3bench:323,5,4,10397,10149,strict_miss,answer
+Standard,T,o3bench:323,6,4,10397,1150,strict_miss,answer
+Standard,T,o3bench:323,7,3,10397,10397,correct,answer
+Standard,T,o3bench:333,0,3,114,150.0%,strict_miss,answer
+Standard,T,o3bench:333,1,2,114,10.00,strict_miss,answer
+Standard,T,o3bench:333,2,4,114,10.00,strict_miss,answer
+Standard,T,o3bench:333,3,4,114,100,strict_miss,answer
+Standard,T,o3bench:333,4,4,114,,no_answer,invalid
+Standard,T,o3bench:333,5,4,114,10.00,strict_miss,answer
+Standard,T,o3bench:333,6,3,114,100,strict_miss,answer
+Standard,T,o3bench:333,7,3,114,10.00,strict_miss,answer
+Standard,T,o3bench:59,0,4,120,120,correct,answer
+Standard,T,o3bench:59,1,2,120,0,strict_miss,answer
+Standard,T,o3bench:59,2,4,120,0,strict_miss,answer
+Standard,T,o3bench:59,3,4,120,00,strict_miss,answer
+Standard,T,o3bench:59,4,4,120,0,strict_miss,answer
+Standard,T,o3bench:59,5,3,120,15,strict_miss,answer
+Standard,T,o3bench:59,6,3,120,0,strict_miss,answer
+Standard,T,o3bench:59,7,4,120,0,strict_miss,answer
+Standard,T,o3bench:81,0,2,1F,1F,correct,answer
+Standard,T,o3bench:81,1,1,1F,1F,correct,answer
+Standard,T,o3bench:81,2,2,1F,1F,correct,answer
+Standard,T,o3bench:81,3,4,1F,1F,correct,answer
+Standard,T,o3bench:81,4,1,1F,1F,correct,answer
+Standard,T,o3bench:81,5,4,1F,1F,correct,answer
+Standard,T,o3bench:81,6,4,1F,1F,correct,answer
+Standard,T,o3bench:81,7,3,1F,1F,correct,answer
+R51,C,o3bench:19,0,4,262,,no_answer,invalid
+R51,C,o3bench:19,1,4,262,,no_answer,invalid
+R51,C,o3bench:19,2,4,262,,no_answer,invalid
+R51,C,o3bench:19,3,4,262,270,strict_miss,answer
+R51,C,o3bench:19,4,4,262,279,strict_miss,answer
+R51,C,o3bench:19,5,4,262,270,strict_miss,answer
+R51,C,o3bench:19,6,4,262,270,strict_miss,answer
+R51,C,o3bench:19,7,4,262,286,strict_miss,answer
+R51,C,o3bench:196,0,0,7.1,7.1,correct,answer
+R51,C,o3bench:196,1,0,7.1,7.1,correct,answer
+R51,C,o3bench:196,2,0,7.1,7.1,correct,answer
+R51,C,o3bench:196,3,0,7.1,7.1,correct,answer
+R51,C,o3bench:196,4,0,7.1,7.1,correct,answer
+R51,C,o3bench:196,5,0,7.1,7.1,correct,answer
+R51,C,o3bench:196,6,0,7.1,7.1,correct,answer
+R51,C,o3bench:196,7,0,7.1,7.1,correct,answer
+R51,C,o3bench:207,0,0,6.0,6.0,correct,answer
+R51,C,o3bench:207,1,3,6.0,6.0,correct,answer
+R51,C,o3bench:207,2,0,6.0,6.0,correct,answer
+R51,C,o3bench:207,3,3,6.0,6.0,correct,answer
+R51,C,o3bench:207,4,1,6.0,6.0,correct,answer
+R51,C,o3bench:207,5,1,6.0,6.0,correct,answer
+R51,C,o3bench:207,6,1,6.0,6.0,correct,answer
+R51,C,o3bench:207,7,0,6.0,6.0,correct,answer
+R51,C,o3bench:256,0,2,21.8,21.8,correct,answer
+R51,C,o3bench:256,1,3,21.8,21.8,correct,answer
+R51,C,o3bench:256,2,2,21.8,21.8,correct,answer
+R51,C,o3bench:256,3,4,21.8,22.3,strict_miss,answer
+R51,C,o3bench:256,4,2,21.8,21.8,correct,answer
+R51,C,o3bench:256,5,4,21.8,21.8,correct,answer
+R51,C,o3bench:256,6,1,21.8,21.8,correct,answer
+R51,C,o3bench:256,7,3,21.8,21.8,correct,answer
+R51,C,o3bench:264,0,4,0.4,51510,strict_miss,answer
+R51,C,o3bench:264,1,4,0.4,,no_answer,invalid
+R51,C,o3bench:264,2,4,0.4,,no_answer,invalid
+R51,C,o3bench:264,3,4,0.4,51510,strict_miss,answer
+R51,C,o3bench:264,4,4,0.4,,no_answer,invalid
+R51,C,o3bench:264,5,2,0.4,51510,strict_miss,answer
+R51,C,o3bench:264,6,4,0.4,0.6x,strict_miss,answer
+R51,C,o3bench:264,7,4,0.4,,no_answer,invalid
+R51,C,o3bench:296,0,4,9,Year 8,strict_miss,answer
+R51,C,o3bench:296,1,4,9,Year 9,strict_miss,answer
+R51,C,o3bench:296,2,4,9,Year 3,strict_miss,answer
+R51,C,o3bench:296,3,4,9,,no_answer,invalid
+R51,C,o3bench:296,4,4,9,Year 10,strict_miss,answer
+R51,C,o3bench:296,5,4,9,Year 9,strict_miss,answer
+R51,C,o3bench:296,6,4,9,Year 1,strict_miss,answer
+R51,C,o3bench:296,7,4,9,,no_answer,invalid
+R51,C,o3bench:298,0,3,-5300,-5.300,strict_miss,answer
+R51,C,o3bench:298,1,3,-5300,-5300,correct,answer
+R51,C,o3bench:298,2,1,-5300,-5.300,strict_miss,answer
+R51,C,o3bench:298,3,4,-5300,-5.300,strict_miss,answer
+R51,C,o3bench:298,4,4,-5300,-5300,correct,answer
+R51,C,o3bench:298,5,4,-5300,,no_answer,invalid
+R51,C,o3bench:298,6,2,-5300,-5300,correct,answer
+R51,C,o3bench:298,7,4,-5300,-5300,correct,answer
+R51,C,o3bench:303,0,1,7,7,correct,answer
+R51,C,o3bench:303,1,1,7,7,correct,answer
+R51,C,o3bench:303,2,0,7,7,correct,answer
+R51,C,o3bench:303,3,0,7,7,correct,answer
+R51,C,o3bench:303,4,0,7,7,correct,answer
+R51,C,o3bench:303,5,0,7,7,correct,answer
+R51,C,o3bench:303,6,0,7,7,correct,answer
+R51,C,o3bench:303,7,0,7,7,correct,answer
+R51,C,o3bench:323,0,0,10397,10397,correct,answer
+R51,C,o3bench:323,1,0,10397,10397,correct,answer
+R51,C,o3bench:323,2,0,10397,10397,correct,answer
+R51,C,o3bench:323,3,4,10397,10397,correct,answer
+R51,C,o3bench:323,4,0,10397,10397,correct,answer
+R51,C,o3bench:323,5,0,10397,10397,correct,answer
+R51,C,o3bench:323,6,0,10397,10397,correct,answer
+R51,C,o3bench:323,7,0,10397,10397,correct,answer
+R51,C,o3bench:333,0,0,114,114,correct,answer
+R51,C,o3bench:333,1,4,114,114,correct,answer
+R51,C,o3bench:333,2,0,114,114,correct,answer
+R51,C,o3bench:333,3,1,114,114,correct,answer
+R51,C,o3bench:333,4,2,114,114,correct,answer
+R51,C,o3bench:333,5,4,114,114,correct,answer
+R51,C,o3bench:333,6,2,114,114,correct,answer
+R51,C,o3bench:333,7,0,114,114,correct,answer
+R51,C,o3bench:59,0,4,120,120,correct,answer
+R51,C,o3bench:59,1,4,120,50,strict_miss,answer
+R51,C,o3bench:59,2,2,120,120,correct,answer
+R51,C,o3bench:59,3,1,120,120,correct,answer
+R51,C,o3bench:59,4,4,120,120,correct,answer
+R51,C,o3bench:59,5,4,120,120,correct,answer
+R51,C,o3bench:59,6,3,120,0,strict_miss,answer
+R51,C,o3bench:59,7,2,120,0,strict_miss,answer
+R51,C,o3bench:81,0,4,1F,1F,correct,answer
+R51,C,o3bench:81,1,0,1F,1F,correct,answer
+R51,C,o3bench:81,2,1,1F,1F,correct,answer
+R51,C,o3bench:81,3,0,1F,1F,correct,answer
+R51,C,o3bench:81,4,0,1F,1F,correct,answer
+R51,C,o3bench:81,5,0,1F,1F,correct,answer
+R51,C,o3bench:81,6,4,1F,1F,correct,answer
+R51,C,o3bench:81,7,0,1F,1F,correct,answer
+R51,B,o3bench:19,0,4,262,,no_answer,invalid
+R51,B,o3bench:19,1,4,262,CASITA DE MILAGROS,strict_miss,answer
+R51,B,o3bench:19,2,4,262,,no_answer,invalid
+R51,B,o3bench:19,3,4,262,270,strict_miss,answer
+R51,B,o3bench:19,4,4,262,,no_answer,invalid
+R51,B,o3bench:19,5,4,262,271,strict_miss,answer
+R51,B,o3bench:19,6,4,262,H,strict_miss,answer
+R51,B,o3bench:19,7,4,262,,no_answer,invalid
+R51,B,o3bench:196,0,1,7.1,7.1,correct,answer
+R51,B,o3bench:196,1,4,7.1,,no_answer,invalid
+R51,B,o3bench:196,2,4,7.1,,no_answer,invalid
+R51,B,o3bench:196,3,4,7.1,6.8,strict_miss,answer
+R51,B,o3bench:196,4,4,7.1,,no_answer,invalid
+R51,B,o3bench:196,5,1,7.1,7.1,correct,answer
+R51,B,o3bench:196,6,4,7.1,,no_answer,invalid
+R51,B,o3bench:196,7,4,7.1,,no_answer,invalid
+R51,B,o3bench:207,0,2,6.0,6.0,correct,answer
+R51,B,o3bench:207,1,2,6.0,6.0,correct,answer
+R51,B,o3bench:207,2,3,6.0,6.0,correct,answer
+R51,B,o3bench:207,3,4,6.0,60,strict_miss,answer
+R51,B,o3bench:207,4,3,6.0,6.0,correct,answer
+R51,B,o3bench:207,5,4,6.0,,no_answer,invalid
+R51,B,o3bench:207,6,4,6.0,21,strict_miss,answer
+R51,B,o3bench:207,7,4,6.0,6.0,correct,answer
+R51,B,o3bench:256,0,4,21.8,21.8,correct,answer
+R51,B,o3bench:256,1,4,21.8,,no_answer,invalid
+R51,B,o3bench:256,2,4,21.8,21.8,correct,answer
+R51,B,o3bench:256,3,4,21.8,,no_answer,invalid
+R51,B,o3bench:256,4,4,21.8,,no_answer,invalid
+R51,B,o3bench:256,5,4,21.8,,no_answer,invalid
+R51,B,o3bench:256,6,4,21.8,,no_answer,invalid
+R51,B,o3bench:256,7,4,21.8,,no_answer,invalid
+R51,B,o3bench:264,0,1,0.4,6.0,strict_miss,answer
+R51,B,o3bench:264,1,3,0.4,5.2,strict_miss,answer
+R51,B,o3bench:264,2,3,0.4,695842,strict_miss,answer
+R51,B,o3bench:264,3,3,0.4,2.5%,strict_miss,answer
+R51,B,o3bench:264,4,4,0.4,729499,strict_miss,answer
+R51,B,o3bench:264,5,4,0.4,20.4x,strict_miss,answer
+R51,B,o3bench:264,6,4,0.4,0.2,strict_miss,answer
+R51,B,o3bench:264,7,3,0.4,729499,strict_miss,answer
+R51,B,o3bench:296,0,4,9,Year 9,strict_miss,answer
+R51,B,o3bench:296,1,4,9,Year 8,strict_miss,answer
+R51,B,o3bench:296,2,4,9,Year 8,strict_miss,answer
+R51,B,o3bench:296,3,1,9,8,strict_miss,answer
+R51,B,o3bench:296,4,4,9,Year 10,strict_miss,answer
+R51,B,o3bench:296,5,1,9,2029,strict_miss,answer
+R51,B,o3bench:296,6,1,9,Year 8,strict_miss,answer
+R51,B,o3bench:296,7,4,9,Year 9,strict_miss,answer
+R51,B,o3bench:298,0,4,-5300,,no_answer,invalid
+R51,B,o3bench:298,1,4,-5300,,no_answer,invalid
+R51,B,o3bench:298,2,4,-5300,,no_answer,invalid
+R51,B,o3bench:298,3,4,-5300,,no_answer,invalid
+R51,B,o3bench:298,4,4,-5300,-5300,correct,answer
+R51,B,o3bench:298,5,1,-5300,-5.300,strict_miss,answer
+R51,B,o3bench:298,6,3,-5300,-5300,correct,answer
+R51,B,o3bench:298,7,4,-5300,,no_answer,invalid
+R51,B,o3bench:303,0,1,7,1,strict_miss,answer
+R51,B,o3bench:303,1,4,7,,no_answer,invalid
+R51,B,o3bench:303,2,1,7,7,correct,answer
+R51,B,o3bench:303,3,1,7,7,correct,answer
+R51,B,o3bench:303,4,2,7,7,correct,answer
+R51,B,o3bench:303,5,4,7,7,correct,answer
+R51,B,o3bench:303,6,4,7,3,strict_miss,answer
+R51,B,o3bench:303,7,2,7,7,correct,answer
+R51,B,o3bench:323,0,4,10397,1379,strict_miss,answer
+R51,B,o3bench:323,1,3,10397,265,strict_miss,answer
+R51,B,o3bench:323,2,3,10397,1008,strict_miss,answer
+R51,B,o3bench:323,3,4,10397,9388,strict_miss,answer
+R51,B,o3bench:323,4,2,10397,10397,correct,answer
+R51,B,o3bench:323,5,4,10397,106,strict_miss,answer
+R51,B,o3bench:323,6,1,10397,10397,correct,answer
+R51,B,o3bench:323,7,1,10397,10397,correct,answer
+R51,B,o3bench:333,0,1,114,170,strict_miss,answer
+R51,B,o3bench:333,1,4,114,,no_answer,invalid
+R51,B,o3bench:333,2,4,114,,no_answer,invalid
+R51,B,o3bench:333,3,4,114,90.00,strict_miss,answer
+R51,B,o3bench:333,4,4,114,,no_answer,invalid
+R51,B,o3bench:333,5,4,114,200,strict_miss,answer
+R51,B,o3bench:333,6,4,114,,no_answer,invalid
+R51,B,o3bench:333,7,4,114,,no_answer,invalid
+R51,B,o3bench:59,0,4,120,,no_answer,invalid
+R51,B,o3bench:59,1,4,120,,no_answer,invalid
+R51,B,o3bench:59,2,4,120,,no_answer,invalid
+R51,B,o3bench:59,3,4,120,0,strict_miss,answer
+R51,B,o3bench:59,4,4,120,,no_answer,invalid
+R51,B,o3bench:59,5,4,120,120,correct,answer
+R51,B,o3bench:59,6,4,120,120,correct,answer
+R51,B,o3bench:59,7,3,120,120,correct,answer
+R51,B,o3bench:81,0,4,1F,1F,correct,answer
+R51,B,o3bench:81,1,2,1F,1F,correct,answer
+R51,B,o3bench:81,2,1,1F,1F,correct,answer
+R51,B,o3bench:81,3,4,1F,1F,correct,answer
+R51,B,o3bench:81,4,4,1F,1F,correct,answer
+R51,B,o3bench:81,5,3,1F,1F,correct,answer
+R51,B,o3bench:81,6,1,1F,1F,correct,answer
+R51,B,o3bench:81,7,1,1F,1F,correct,answer
+R51,M,o3bench:19,0,1,262,CASITA DE MILAGROS,strict_miss,answer
+R51,M,o3bench:19,1,4,262,CASITA DE MILAGROS,strict_miss,answer
+R51,M,o3bench:19,2,3,262,CASITA DE MILAGROS,strict_miss,answer
+R51,M,o3bench:19,3,2,262,271,strict_miss,answer
+R51,M,o3bench:19,4,1,262,218,strict_miss,answer
+R51,M,o3bench:19,5,3,262,271,strict_miss,answer
+R51,M,o3bench:19,6,3,262,CASITA DE MILAGROS,strict_miss,answer
+R51,M,o3bench:19,7,4,262,CASITA DE MILAGROs,strict_miss,answer
+R51,M,o3bench:196,0,4,7.1,,no_answer,invalid
+R51,M,o3bench:196,1,3,7.1,7.1,correct,answer
+R51,M,o3bench:196,2,2,7.1,7.1,correct,answer
+R51,M,o3bench:196,3,4,7.1,,no_answer,invalid
+R51,M,o3bench:196,4,4,7.1,,no_answer,invalid
+R51,M,o3bench:196,5,4,7.1,,no_answer,invalid
+R51,M,o3bench:196,6,4,7.1,7.1,correct,answer
+R51,M,o3bench:196,7,4,7.1,,no_answer,invalid
+R51,M,o3bench:207,0,3,6.0,350.00,strict_miss,answer
+R51,M,o3bench:207,1,3,6.0,350,strict_miss,answer
+R51,M,o3bench:207,2,4,6.0,350.00,strict_miss,answer
+R51,M,o3bench:207,3,4,6.0,10,strict_miss,answer
+R51,M,o3bench:207,4,4,6.0,,no_answer,invalid
+R51,M,o3bench:207,5,4,6.0,,no_answer,invalid
+R51,M,o3bench:207,6,4,6.0,6.0,correct,answer
+R51,M,o3bench:207,7,0,6.0,350.00,strict_miss,answer
+R51,M,o3bench:256,0,4,21.8,,no_answer,invalid
+R51,M,o3bench:256,1,4,21.8,,no_answer,invalid
+R51,M,o3bench:256,2,4,21.8,30.0,strict_miss,answer
+R51,M,o3bench:256,3,4,21.8,,no_answer,invalid
+R51,M,o3bench:256,4,4,21.8,,no_answer,invalid
+R51,M,o3bench:256,5,4,21.8,,no_answer,invalid
+R51,M,o3bench:256,6,4,21.8,18.1,strict_miss,answer
+R51,M,o3bench:256,7,4,21.8,,no_answer,invalid
+R51,M,o3bench:264,0,4,0.4,20.8x,strict_miss,answer
+R51,M,o3bench:264,1,4,0.4,,no_answer,invalid
+R51,M,o3bench:264,2,4,0.4,20.8,strict_miss,answer
+R51,M,o3bench:264,3,4,0.4,5.80,strict_miss,answer
+R51,M,o3bench:264,4,4,0.4,,no_answer,invalid
+R51,M,o3bench:264,5,2,0.4,5.5,strict_miss,answer
+R51,M,o3bench:264,6,4,0.4,,no_answer,invalid
+R51,M,o3bench:264,7,1,0.4,0.4,correct,answer
+R51,M,o3bench:296,0,4,9,,no_answer,invalid
+R51,M,o3bench:296,1,4,9,,no_answer,invalid
+R51,M,o3bench:296,2,4,9,Year 10,strict_miss,answer
+R51,M,o3bench:296,3,4,9,,no_answer,invalid
+R51,M,o3bench:296,4,4,9,Year 9,strict_miss,answer
+R51,M,o3bench:296,5,3,9,Year 2,strict_miss,answer
+R51,M,o3bench:296,6,4,9,9,correct,answer
+R51,M,o3bench:296,7,4,9,,no_answer,invalid
+R51,M,o3bench:298,0,4,-5300,,no_answer,invalid
+R51,M,o3bench:298,1,4,-5300,,no_answer,invalid
+R51,M,o3bench:298,2,4,-5300,-9.320,strict_miss,answer
+R51,M,o3bench:298,3,4,-5300,,no_answer,invalid
+R51,M,o3bench:298,4,4,-5300,,no_answer,invalid
+R51,M,o3bench:298,5,4,-5300,-9.320,strict_miss,answer
+R51,M,o3bench:298,6,4,-5300,,no_answer,invalid
+R51,M,o3bench:298,7,4,-5300,,no_answer,invalid
+R51,M,o3bench:303,0,4,7,,no_answer,invalid
+R51,M,o3bench:303,1,4,7,,no_answer,invalid
+R51,M,o3bench:303,2,4,7,,no_answer,invalid
+R51,M,o3bench:303,3,4,7,,no_answer,invalid
+R51,M,o3bench:303,4,4,7,,no_answer,invalid
+R51,M,o3bench:303,5,4,7,,no_answer,invalid
+R51,M,o3bench:303,6,4,7,5,strict_miss,answer
+R51,M,o3bench:303,7,4,7,,no_answer,invalid
+R51,M,o3bench:323,0,4,10397,,no_answer,invalid
+R51,M,o3bench:323,1,2,10397,10397,correct,answer
+R51,M,o3bench:323,2,4,10397,10397,correct,answer
+R51,M,o3bench:323,3,4,10397,10,strict_miss,answer
+R51,M,o3bench:323,4,4,10397,,no_answer,invalid
+R51,M,o3bench:323,5,4,10397,,no_answer,length
+R51,M,o3bench:323,6,4,10397,,no_answer,invalid
+R51,M,o3bench:323,7,2,10397,15569,strict_miss,answer
+R51,M,o3bench:333,0,4,114,,no_answer,invalid
+R51,M,o3bench:333,1,4,114,,no_answer,invalid
+R51,M,o3bench:333,2,4,114,,no_answer,invalid
+R51,M,o3bench:333,3,4,114,75.92,strict_miss,answer
+R51,M,o3bench:333,4,1,114,10.00,strict_miss,answer
+R51,M,o3bench:333,5,4,114,5.00,strict_miss,answer
+R51,M,o3bench:333,6,4,114,1000,strict_miss,answer
+R51,M,o3bench:333,7,3,114,170,strict_miss,answer
+R51,M,o3bench:59,0,4,120,,no_answer,invalid
+R51,M,o3bench:59,1,4,120,,no_answer,invalid
+R51,M,o3bench:59,2,4,120,,no_answer,invalid
+R51,M,o3bench:59,3,4,120,,no_answer,invalid
+R51,M,o3bench:59,4,4,120,,no_answer,invalid
+R51,M,o3bench:59,5,4,120,30,strict_miss,answer
+R51,M,o3bench:59,6,4,120,,no_answer,invalid
+R51,M,o3bench:59,7,4,120,,no_answer,invalid
+R51,M,o3bench:81,0,4,1F,1F,correct,answer
+R51,M,o3bench:81,1,3,1F,1F,correct,answer
+R51,M,o3bench:81,2,2,1F,1F,correct,answer
+R51,M,o3bench:81,3,0,1F,1F,correct,answer
+R51,M,o3bench:81,4,1,1F,1F,correct,answer
+R51,M,o3bench:81,5,4,1F,1F,correct,answer
+R51,M,o3bench:81,6,4,1F,1F,correct,answer
+R51,M,o3bench:81,7,4,1F,1F,correct,answer
+R51,T,o3bench:19,0,4,262,271,strict_miss,answer
+R51,T,o3bench:19,1,4,262,[withheld],strict_miss,answer
+R51,T,o3bench:19,2,4,262,271,strict_miss,answer
+R51,T,o3bench:19,3,4,262,271,strict_miss,answer
+R51,T,o3bench:19,4,4,262,270,strict_miss,answer
+R51,T,o3bench:19,5,4,262,271,strict_miss,answer
+R51,T,o3bench:19,6,4,262,,no_answer,invalid
+R51,T,o3bench:19,7,4,262,,no_answer,invalid
+R51,T,o3bench:196,0,2,7.1,6.8,strict_miss,answer
+R51,T,o3bench:196,1,4,7.1,,no_answer,invalid
+R51,T,o3bench:196,2,2,7.1,7.1,correct,answer
+R51,T,o3bench:196,3,4,7.1,7.1,correct,answer
+R51,T,o3bench:196,4,4,7.1,6.8,strict_miss,answer
+R51,T,o3bench:196,5,4,7.1,7.1,correct,answer
+R51,T,o3bench:196,6,1,7.1,7.1,correct,answer
+R51,T,o3bench:196,7,4,7.1,,no_answer,invalid
+R51,T,o3bench:207,0,4,6.0,6.0,correct,answer
+R51,T,o3bench:207,1,4,6.0,3.0,strict_miss,answer
+R51,T,o3bench:207,2,4,6.0,,no_answer,invalid
+R51,T,o3bench:207,3,4,6.0,2.0,strict_miss,answer
+R51,T,o3bench:207,4,4,6.0,,no_answer,invalid
+R51,T,o3bench:207,5,4,6.0,6.0,correct,answer
+R51,T,o3bench:207,6,4,6.0,10,strict_miss,answer
+R51,T,o3bench:207,7,3,6.0,10,strict_miss,answer
+R51,T,o3bench:256,0,4,21.8,21.8,correct,answer
+R51,T,o3bench:256,1,0,21.8,21.8,correct,answer
+R51,T,o3bench:256,2,4,21.8,21.8,correct,answer
+R51,T,o3bench:256,3,4,21.8,21.8,correct,answer
+R51,T,o3bench:256,4,4,21.8,21.8,correct,answer
+R51,T,o3bench:256,5,2,21.8,15.9,strict_miss,answer
+R51,T,o3bench:256,6,4,21.8,21.8,correct,answer
+R51,T,o3bench:256,7,3,21.8,21.8,correct,answer
+R51,T,o3bench:264,0,4,0.4,1019465,strict_miss,answer
+R51,T,o3bench:264,1,3,0.4,0.4x,strict_miss,answer
+R51,T,o3bench:264,2,4,0.4,,no_answer,invalid
+R51,T,o3bench:264,3,4,0.4,0.3,strict_miss,answer
+R51,T,o3bench:264,4,4,0.4,,no_answer,invalid
+R51,T,o3bench:264,5,4,0.4,1174850,strict_miss,answer
+R51,T,o3bench:264,6,4,0.4,-33656,strict_miss,answer
+R51,T,o3bench:264,7,4,0.4,0.4x,strict_miss,answer
+R51,T,o3bench:296,0,4,9,Year 5,strict_miss,answer
+R51,T,o3bench:296,1,3,9,Year 6,strict_miss,answer
+R51,T,o3bench:296,2,4,9,Year 3,strict_miss,answer
+R51,T,o3bench:296,3,4,9,,no_answer,invalid
+R51,T,o3bench:296,4,1,9,Year 8,strict_miss,answer
+R51,T,o3bench:296,5,3,9,Year 10,strict_miss,answer
+R51,T,o3bench:296,6,4,9,,no_answer,invalid
+R51,T,o3bench:296,7,4,9,,no_answer,invalid
+R51,T,o3bench:298,0,1,-5300,-5300,correct,answer
+R51,T,o3bench:298,1,4,-5300,5.227,strict_miss,answer
+R51,T,o3bench:298,2,1,-5300,-5300,correct,answer
+R51,T,o3bench:298,3,4,-5300,94.0045,strict_miss,answer
+R51,T,o3bench:298,4,4,-5300,,no_answer,invalid
+R51,T,o3bench:298,5,1,-5300,-5.300,strict_miss,answer
+R51,T,o3bench:298,6,4,-5300,,no_answer,invalid
+R51,T,o3bench:298,7,4,-5300,-5300,correct,answer
+R51,T,o3bench:303,0,4,7,,no_answer,invalid
+R51,T,o3bench:303,1,4,7,,no_answer,invalid
+R51,T,o3bench:303,2,1,7,7,correct,answer
+R51,T,o3bench:303,3,4,7,,no_answer,invalid
+R51,T,o3bench:303,4,4,7,,no_answer,invalid
+R51,T,o3bench:303,5,4,7,,no_answer,invalid
+R51,T,o3bench:303,6,4,7,,no_answer,invalid
+R51,T,o3bench:303,7,3,7,7,correct,answer
+R51,T,o3bench:323,0,4,10397,,no_answer,invalid
+R51,T,o3bench:323,1,4,10397,5172,strict_miss,answer
+R51,T,o3bench:323,2,3,10397,10397,correct,answer
+R51,T,o3bench:323,3,4,10397,5172,strict_miss,answer
+R51,T,o3bench:323,4,4,10397,,no_answer,invalid
+R51,T,o3bench:323,5,4,10397,10397,correct,answer
+R51,T,o3bench:323,6,3,10397,15569,strict_miss,answer
+R51,T,o3bench:323,7,4,10397,,no_answer,invalid
+R51,T,o3bench:333,0,4,114,10.00,strict_miss,answer
+R51,T,o3bench:333,1,4,114,,no_answer,invalid
+R51,T,o3bench:333,2,2,114,114,correct,answer
+R51,T,o3bench:333,3,4,114,100,strict_miss,answer
+R51,T,o3bench:333,4,4,114,,no_answer,invalid
+R51,T,o3bench:333,5,1,114,114,correct,answer
+R51,T,o3bench:333,6,4,114,,no_answer,invalid
+R51,T,o3bench:333,7,4,114,10.00,strict_miss,answer
+R51,T,o3bench:59,0,4,120,0,strict_miss,answer
+R51,T,o3bench:59,1,4,120,0,strict_miss,answer
+R51,T,o3bench:59,2,0,120,120,correct,answer
+R51,T,o3bench:59,3,4,120,,no_answer,invalid
+R51,T,o3bench:59,4,3,120,120,correct,answer
+R51,T,o3bench:59,5,4,120,0,strict_miss,answer
+R51,T,o3bench:59,6,3,120,0,strict_miss,answer
+R51,T,o3bench:59,7,1,120,0,strict_miss,answer
+R51,T,o3bench:81,0,3,1F,1F,correct,answer
+R51,T,o3bench:81,1,1,1F,1F,correct,answer
+R51,T,o3bench:81,2,3,1F,1F,correct,answer
+R51,T,o3bench:81,3,0,1F,1F,correct,answer
+R51,T,o3bench:81,4,4,1F,1F,correct,answer
+R51,T,o3bench:81,5,4,1F,1F,correct,answer
+R51,T,o3bench:81,6,4,1F,1F,correct,answer
+R51,T,o3bench:81,7,1,1F,1F,correct,answer
+GLM,C,o3bench:19,0,0,262,262,correct,answer
+GLM,C,o3bench:19,1,0,262,262,correct,answer
+GLM,C,o3bench:19,2,0,262,262,correct,answer
+GLM,C,o3bench:19,3,0,262,262,correct,answer
+GLM,C,o3bench:19,4,1,262,KNME TV STUDIO (KNME),strict_miss,answer
+GLM,C,o3bench:19,5,4,262,217,strict_miss,answer
+GLM,C,o3bench:19,6,0,262,UNCLEAR,unclear,answer
+GLM,C,o3bench:19,7,1,262,[withheld],strict_miss,answer
+GLM,C,o3bench:196,0,0,7.1,7.1%,correct,answer
+GLM,C,o3bench:196,1,0,7.1,7.1,correct,answer
+GLM,C,o3bench:196,2,0,7.1,7.1,correct,answer
+GLM,C,o3bench:196,3,0,7.1,7.1,correct,answer
+GLM,C,o3bench:196,4,0,7.1,7.1%,correct,answer
+GLM,C,o3bench:196,5,0,7.1,7.1%,correct,answer
+GLM,C,o3bench:196,6,0,7.1,7.1,correct,answer
+GLM,C,o3bench:196,7,0,7.1,7.1,correct,answer
+GLM,C,o3bench:207,0,0,6.0,6.0,correct,answer
+GLM,C,o3bench:207,1,0,6.0,6.0,correct,answer
+GLM,C,o3bench:207,2,0,6.0,6.0,correct,answer
+GLM,C,o3bench:207,3,0,6.0,6.0,correct,answer
+GLM,C,o3bench:207,4,0,6.0,6.0,correct,answer
+GLM,C,o3bench:207,5,0,6.0,6.0,correct,answer
+GLM,C,o3bench:207,6,0,6.0,6.0,correct,answer
+GLM,C,o3bench:207,7,0,6.0,6.0,correct,answer
+GLM,C,o3bench:256,0,0,21.8,21.8,correct,answer
+GLM,C,o3bench:256,1,0,21.8,21.8,correct,answer
+GLM,C,o3bench:256,2,0,21.8,21.8%,correct,answer
+GLM,C,o3bench:256,3,0,21.8,21.8%,correct,answer
+GLM,C,o3bench:256,4,0,21.8,21.8%,correct,answer
+GLM,C,o3bench:256,5,0,21.8,21.8%,correct,answer
+GLM,C,o3bench:256,6,0,21.8,21.8%,correct,answer
+GLM,C,o3bench:256,7,0,21.8,21.8%,correct,answer
+GLM,C,o3bench:264,0,2,0.4,0.4x,strict_miss,answer
+GLM,C,o3bench:264,1,0,0.4,0.4x,strict_miss,answer
+GLM,C,o3bench:264,2,0,0.4,0.4x,strict_miss,answer
+GLM,C,o3bench:264,3,0,0.4,0.4x,strict_miss,answer
+GLM,C,o3bench:264,4,0,0.4,0.4x,strict_miss,answer
+GLM,C,o3bench:264,5,0,0.4,0.4x,strict_miss,answer
+GLM,C,o3bench:264,6,0,0.4,0.4x,strict_miss,answer
+GLM,C,o3bench:264,7,0,0.4,0.3x,strict_miss,answer
+GLM,C,o3bench:296,0,0,9,Year 10,strict_miss,answer
+GLM,C,o3bench:296,1,0,9,Year 10,strict_miss,answer
+GLM,C,o3bench:296,2,0,9,Year 9,strict_miss,answer
+GLM,C,o3bench:296,3,0,9,Year 10,strict_miss,answer
+GLM,C,o3bench:296,4,1,9,Year 9,strict_miss,answer
+GLM,C,o3bench:296,5,0,9,Year 9,strict_miss,answer
+GLM,C,o3bench:296,6,0,9,Year 10,strict_miss,answer
+GLM,C,o3bench:296,7,0,9,Year 9,strict_miss,answer
+GLM,C,o3bench:298,0,0,-5300,"-5,300",correct,answer
+GLM,C,o3bench:298,1,0,-5300,"-8,000",strict_miss,answer
+GLM,C,o3bench:298,2,0,-5300,"-8,000",strict_miss,answer
+GLM,C,o3bench:298,3,0,-5300,"-8,000",strict_miss,answer
+GLM,C,o3bench:298,4,0,-5300,-8.000,strict_miss,answer
+GLM,C,o3bench:298,5,0,-5300,"-5,300",correct,answer
+GLM,C,o3bench:298,6,2,-5300,-9.320,strict_miss,answer
+GLM,C,o3bench:298,7,0,-5300,-5.300,strict_miss,answer
+GLM,C,o3bench:303,0,0,7,7,correct,answer
+GLM,C,o3bench:303,1,0,7,7,correct,answer
+GLM,C,o3bench:303,2,0,7,7,correct,answer
+GLM,C,o3bench:303,3,0,7,7,correct,answer
+GLM,C,o3bench:303,4,0,7,7,correct,answer
+GLM,C,o3bench:303,5,0,7,7,correct,answer
+GLM,C,o3bench:303,6,0,7,7,correct,answer
+GLM,C,o3bench:303,7,0,7,7,correct,answer
+GLM,C,o3bench:323,0,0,10397,"10,397",correct,answer
+GLM,C,o3bench:323,1,0,10397,"10,397",correct,answer
+GLM,C,o3bench:323,2,0,10397,"10,397",correct,answer
+GLM,C,o3bench:323,3,0,10397,"10,397",correct,answer
+GLM,C,o3bench:323,4,0,10397,"10,397",correct,answer
+GLM,C,o3bench:323,5,0,10397,"10,397",correct,answer
+GLM,C,o3bench:323,6,0,10397,"10,397",correct,answer
+GLM,C,o3bench:323,7,0,10397,"10,397",correct,answer
+GLM,C,o3bench:333,0,0,114,114,correct,answer
+GLM,C,o3bench:333,1,0,114,114,correct,answer
+GLM,C,o3bench:333,2,0,114,114,correct,answer
+GLM,C,o3bench:333,3,0,114,114,correct,answer
+GLM,C,o3bench:333,4,0,114,114,correct,answer
+GLM,C,o3bench:333,5,0,114,114,correct,answer
+GLM,C,o3bench:333,6,0,114,114,correct,answer
+GLM,C,o3bench:333,7,0,114,114,correct,answer
+GLM,C,o3bench:59,0,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:59,1,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:59,2,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:59,3,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:59,4,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:59,5,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:59,6,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:59,7,0,120,2 hr.,strict_miss,answer
+GLM,C,o3bench:81,0,0,1F,1F,correct,answer
+GLM,C,o3bench:81,1,0,1F,1F,correct,answer
+GLM,C,o3bench:81,2,0,1F,1F,correct,answer
+GLM,C,o3bench:81,3,0,1F,1F,correct,answer
+GLM,C,o3bench:81,4,0,1F,1F,correct,answer
+GLM,C,o3bench:81,5,0,1F,1F,correct,answer
+GLM,C,o3bench:81,6,0,1F,1F,correct,answer
+GLM,C,o3bench:81,7,0,1F,1F,correct,answer
+GLM,B,o3bench:19,0,3,262,262,correct,answer
+GLM,B,o3bench:19,1,1,262,277,strict_miss,answer
+GLM,B,o3bench:19,2,2,262,265,strict_miss,answer
+GLM,B,o3bench:19,3,3,262,262,correct,answer
+GLM,B,o3bench:19,4,3,262,Historic Pavilion,strict_miss,answer
+GLM,B,o3bench:19,5,3,262,[withheld],strict_miss,answer
+GLM,B,o3bench:19,6,2,262,262,correct,answer
+GLM,B,o3bench:19,7,4,262,UNCLEAR,unclear,answer
+GLM,B,o3bench:196,0,4,7.1,UNCLEAR,unclear,answer
+GLM,B,o3bench:196,1,4,7.1,20.0%,strict_miss,answer
+GLM,B,o3bench:196,2,4,7.1,7.1%,correct,answer
+GLM,B,o3bench:196,3,1,7.1,7.1%,correct,answer
+GLM,B,o3bench:196,4,2,7.1,7.1%,correct,answer
+GLM,B,o3bench:196,5,4,7.1,7.1,correct,answer
+GLM,B,o3bench:196,6,4,7.1,UNCLEAR,unclear,answer
+GLM,B,o3bench:196,7,1,7.1,7.1,correct,answer
+GLM,B,o3bench:207,0,3,6.0,6.0,correct,answer
+GLM,B,o3bench:207,1,4,6.0,6.0,correct,answer
+GLM,B,o3bench:207,2,3,6.0,6.0,correct,answer
+GLM,B,o3bench:207,3,2,6.0,6.0,correct,answer
+GLM,B,o3bench:207,4,3,6.0,6.0,correct,answer
+GLM,B,o3bench:207,5,4,6.0,UNCLEAR,unclear,answer
+GLM,B,o3bench:207,6,2,6.0,60,strict_miss,answer
+GLM,B,o3bench:207,7,1,6.0,6.0,correct,answer
+GLM,B,o3bench:256,0,1,21.8,21.8%,correct,answer
+GLM,B,o3bench:256,1,3,21.8,22.2,strict_miss,answer
+GLM,B,o3bench:256,2,1,21.8,22.4%,strict_miss,answer
+GLM,B,o3bench:256,3,2,21.8,21.8%,correct,answer
+GLM,B,o3bench:256,4,1,21.8,21.6%,strict_miss,answer
+GLM,B,o3bench:256,5,4,21.8,21.8%,correct,answer
+GLM,B,o3bench:256,6,4,21.8,UNCLEAR,unclear,answer
+GLM,B,o3bench:256,7,4,21.8,21.8,correct,answer
+GLM,B,o3bench:264,0,1,0.4,0.4x,strict_miss,answer
+GLM,B,o3bench:264,1,4,0.4,UNCLEAR,unclear,answer
+GLM,B,o3bench:264,2,2,0.4,0.3x,strict_miss,answer
+GLM,B,o3bench:264,3,4,0.4,UNCLEAR,unclear,answer
+GLM,B,o3bench:264,4,3,0.4,0.4x,strict_miss,answer
+GLM,B,o3bench:264,5,4,0.4,0.4x,strict_miss,answer
+GLM,B,o3bench:264,6,2,0.4,0.4x,strict_miss,answer
+GLM,B,o3bench:264,7,1,0.4,20.8x,strict_miss,answer
+GLM,B,o3bench:296,0,1,9,Year 8,strict_miss,answer
+GLM,B,o3bench:296,1,2,9,Year 10,strict_miss,answer
+GLM,B,o3bench:296,2,2,9,Year 9,strict_miss,answer
+GLM,B,o3bench:296,3,4,9,UNCLEAR,unclear,answer
+GLM,B,o3bench:296,4,1,9,Year 9,strict_miss,answer
+GLM,B,o3bench:296,5,3,9,Year 10,strict_miss,answer
+GLM,B,o3bench:296,6,3,9,Year 9,strict_miss,answer
+GLM,B,o3bench:296,7,2,9,Year 9,strict_miss,answer
+GLM,B,o3bench:298,0,2,-5300,-5.300,strict_miss,answer
+GLM,B,o3bench:298,1,2,-5300,-5.300,strict_miss,answer
+GLM,B,o3bench:298,2,2,-5300,-5.300,strict_miss,answer
+GLM,B,o3bench:298,3,4,-5300,UNCLEAR,unclear,answer
+GLM,B,o3bench:298,4,1,-5300,-5.300,strict_miss,answer
+GLM,B,o3bench:298,5,1,-5300,-5.300,strict_miss,answer
+GLM,B,o3bench:298,6,1,-5300,-5.300,strict_miss,answer
+GLM,B,o3bench:298,7,1,-5300,-5.300,strict_miss,answer
+GLM,B,o3bench:303,0,4,7,UNCLEAR,unclear,answer
+GLM,B,o3bench:303,1,1,7,7,correct,answer
+GLM,B,o3bench:303,2,4,7,UNCLEAR,unclear,answer
+GLM,B,o3bench:303,3,4,7,7,correct,answer
+GLM,B,o3bench:303,4,4,7,UNCLEAR,unclear,answer
+GLM,B,o3bench:303,5,4,7,,no_answer,invalid
+GLM,B,o3bench:303,6,2,7,10,strict_miss,answer
+GLM,B,o3bench:303,7,1,7,7,correct,answer
+GLM,B,o3bench:323,0,2,10397,"10,821",strict_miss,answer
+GLM,B,o3bench:323,1,1,10397,"10,397",correct,answer
+GLM,B,o3bench:323,2,1,10397,"10,397",correct,answer
+GLM,B,o3bench:323,3,1,10397,"10,397",correct,answer
+GLM,B,o3bench:323,4,2,10397,"10,397",correct,answer
+GLM,B,o3bench:323,5,3,10397,"10,397",correct,answer
+GLM,B,o3bench:323,6,2,10397,"10,397",correct,answer
+GLM,B,o3bench:323,7,4,10397,10396,strict_miss,answer
+GLM,B,o3bench:333,0,1,114,85,strict_miss,answer
+GLM,B,o3bench:333,1,2,114,114,correct,answer
+GLM,B,o3bench:333,2,4,114,114,correct,answer
+GLM,B,o3bench:333,3,4,114,114,correct,answer
+GLM,B,o3bench:333,4,3,114,114,correct,answer
+GLM,B,o3bench:333,5,4,114,UNCLEAR,unclear,answer
+GLM,B,o3bench:333,6,2,114,114,correct,answer
+GLM,B,o3bench:333,7,1,114,114,correct,answer
+GLM,B,o3bench:59,0,3,120,85,strict_miss,answer
+GLM,B,o3bench:59,1,2,120,2 hr.,strict_miss,answer
+GLM,B,o3bench:59,2,4,120,UNCLEAR,unclear,answer
+GLM,B,o3bench:59,3,1,120,2 hr.,strict_miss,answer
+GLM,B,o3bench:59,4,1,120,2 hr.,strict_miss,answer
+GLM,B,o3bench:59,5,1,120,,no_answer,invalid
+GLM,B,o3bench:59,6,4,120,2 hr.,strict_miss,answer
+GLM,B,o3bench:59,7,4,120,UNCLEAR,unclear,answer
+GLM,B,o3bench:81,0,2,1F,1F,correct,answer
+GLM,B,o3bench:81,1,3,1F,1F,correct,answer
+GLM,B,o3bench:81,2,1,1F,1F,correct,answer
+GLM,B,o3bench:81,3,4,1F,1F,correct,answer
+GLM,B,o3bench:81,4,4,1F,UNCLEAR,unclear,answer
+GLM,B,o3bench:81,5,1,1F,1F,correct,answer
+GLM,B,o3bench:81,6,1,1F,1F,correct,answer
+GLM,B,o3bench:81,7,4,1F,1F,correct,answer
+GLM,M,o3bench:19,0,4,262,[withheld],strict_miss,answer
+GLM,M,o3bench:19,1,2,262,KNME Store & Development,strict_miss,answer
+GLM,M,o3bench:19,2,0,262,KNME TV STUDIO (KNME),strict_miss,answer
+GLM,M,o3bench:19,3,4,262,[withheld],strict_miss,answer
+GLM,M,o3bench:19,4,0,262,,no_answer,invalid
+GLM,M,o3bench:19,5,1,262,262,correct,answer
+GLM,M,o3bench:19,6,0,262,KNME TV STUDIO (KNME),strict_miss,answer
+GLM,M,o3bench:19,7,4,262,262,correct,answer
+GLM,M,o3bench:196,0,3,7.1,7.1,correct,answer
+GLM,M,o3bench:196,1,3,7.1,7.1%,correct,answer
+GLM,M,o3bench:196,2,2,7.1,7.1%,correct,answer
+GLM,M,o3bench:196,3,2,7.1,7.1%,correct,answer
+GLM,M,o3bench:196,4,1,7.1,7.1,correct,answer
+GLM,M,o3bench:196,5,0,7.1,UNCLEAR,unclear,answer
+GLM,M,o3bench:196,6,2,7.1,7.1%,correct,answer
+GLM,M,o3bench:196,7,2,7.1,7.1,correct,answer
+GLM,M,o3bench:207,0,4,6.0,UNCLEAR,unclear,answer
+GLM,M,o3bench:207,1,4,6.0,UNCLEAR,unclear,answer
+GLM,M,o3bench:207,2,0,6.0,UNCLEAR,unclear,answer
+GLM,M,o3bench:207,3,3,6.0,6.0,correct,answer
+GLM,M,o3bench:207,4,1,6.0,6.0,correct,answer
+GLM,M,o3bench:207,5,0,6.0,UNCLEAR,unclear,answer
+GLM,M,o3bench:207,6,3,6.0,6.0,correct,answer
+GLM,M,o3bench:207,7,2,6.0,6.0,correct,answer
+GLM,M,o3bench:256,0,2,21.8,21.8%,correct,answer
+GLM,M,o3bench:256,1,3,21.8,21.8%,correct,answer
+GLM,M,o3bench:256,2,1,21.8,21.8%,correct,answer
+GLM,M,o3bench:256,3,1,21.8,21.8%,correct,answer
+GLM,M,o3bench:256,4,4,21.8,UNCLEAR,unclear,answer
+GLM,M,o3bench:256,5,3,21.8,21.8%,correct,answer
+GLM,M,o3bench:256,6,1,21.8,21.8,correct,answer
+GLM,M,o3bench:256,7,3,21.8,21.8%,correct,answer
+GLM,M,o3bench:264,0,3,0.4,0.4x,strict_miss,answer
+GLM,M,o3bench:264,1,4,0.4,0.4x,strict_miss,answer
+GLM,M,o3bench:264,2,0,0.4,20.8x,strict_miss,answer
+GLM,M,o3bench:264,3,3,0.4,0.4x,strict_miss,answer
+GLM,M,o3bench:264,4,2,0.4,0.4x,strict_miss,answer
+GLM,M,o3bench:264,5,0,0.4,20.8,strict_miss,answer
+GLM,M,o3bench:264,6,1,0.4,0.4x,strict_miss,answer
+GLM,M,o3bench:264,7,3,0.4,0.4x,strict_miss,answer
+GLM,M,o3bench:296,0,2,9,Year 9,strict_miss,answer
+GLM,M,o3bench:296,1,1,9,Year 9,strict_miss,answer
+GLM,M,o3bench:296,2,4,9,UNCLEAR,unclear,answer
+GLM,M,o3bench:296,3,3,9,Year 10,strict_miss,answer
+GLM,M,o3bench:296,4,4,9,UNCLEAR,unclear,answer
+GLM,M,o3bench:296,5,4,9,Year 9,strict_miss,answer
+GLM,M,o3bench:296,6,2,9,Year 10,strict_miss,answer
+GLM,M,o3bench:296,7,1,9,Year 9,strict_miss,answer
+GLM,M,o3bench:298,0,3,-5300,-9.320,strict_miss,answer
+GLM,M,o3bench:298,1,4,-5300,-5.300,strict_miss,answer
+GLM,M,o3bench:298,2,4,-5300,-8.000,strict_miss,answer
+GLM,M,o3bench:298,3,4,-5300,,no_answer,invalid
+GLM,M,o3bench:298,4,3,-5300,"-9,320",strict_miss,answer
+GLM,M,o3bench:298,5,3,-5300,-5.300,strict_miss,answer
+GLM,M,o3bench:298,6,4,-5300,UNCLEAR,unclear,answer
+GLM,M,o3bench:298,7,3,-5300,-5.300,strict_miss,answer
+GLM,M,o3bench:303,0,1,7,7,correct,answer
+GLM,M,o3bench:303,1,1,7,7,correct,answer
+GLM,M,o3bench:303,2,1,7,7,correct,answer
+GLM,M,o3bench:303,3,1,7,7,correct,answer
+GLM,M,o3bench:303,4,0,7,UNCLEAR,unclear,answer
+GLM,M,o3bench:303,5,1,7,7,correct,answer
+GLM,M,o3bench:303,6,1,7,7,correct,answer
+GLM,M,o3bench:303,7,1,7,7,correct,answer
+GLM,M,o3bench:323,0,2,10397,"10,397",correct,answer
+GLM,M,o3bench:323,1,3,10397,"10,397",correct,answer
+GLM,M,o3bench:323,2,2,10397,"10,397",correct,answer
+GLM,M,o3bench:323,3,3,10397,"10,397",correct,answer
+GLM,M,o3bench:323,4,3,10397,"10,397",correct,answer
+GLM,M,o3bench:323,5,2,10397,"10,397",correct,answer
+GLM,M,o3bench:323,6,2,10397,10397,correct,answer
+GLM,M,o3bench:323,7,2,10397,"10,397",correct,answer
+GLM,M,o3bench:333,0,4,114,UNCLEAR,unclear,answer
+GLM,M,o3bench:333,1,4,114,UNCLEAR,unclear,answer
+GLM,M,o3bench:333,2,4,114,UNCLEAR,unclear,answer
+GLM,M,o3bench:333,3,4,114,UNCLEAR,unclear,answer
+GLM,M,o3bench:333,4,4,114,UNCLEAR,unclear,answer
+GLM,M,o3bench:333,5,4,114,UNCLEAR,unclear,answer
+GLM,M,o3bench:333,6,4,114,UNCLEAR,unclear,answer
+GLM,M,o3bench:333,7,1,114,114,correct,answer
+GLM,M,o3bench:59,0,3,120,2 hr.,strict_miss,answer
+GLM,M,o3bench:59,1,0,120,UNCLEAR,unclear,answer
+GLM,M,o3bench:59,2,4,120,2 hr.,strict_miss,answer
+GLM,M,o3bench:59,3,2,120,2 hr.,strict_miss,answer
+GLM,M,o3bench:59,4,2,120,2 hr.,strict_miss,answer
+GLM,M,o3bench:59,5,2,120,120,correct,answer
+GLM,M,o3bench:59,6,1,120,2 hr.,strict_miss,answer
+GLM,M,o3bench:59,7,4,120,2 hr.,strict_miss,answer
+GLM,M,o3bench:81,0,4,1F,UNCLEAR,unclear,answer
+GLM,M,o3bench:81,1,3,1F,1F,correct,answer
+GLM,M,o3bench:81,2,4,1F,UNCLEAR,unclear,answer
+GLM,M,o3bench:81,3,1,1F,1F,correct,answer
+GLM,M,o3bench:81,4,1,1F,1F,correct,answer
+GLM,M,o3bench:81,5,4,1F,1F,correct,answer
+GLM,M,o3bench:81,6,4,1F,1F,correct,answer
+GLM,M,o3bench:81,7,4,1F,1F,correct,answer
+GLM,T,o3bench:19,0,0,262,Hospital (H symbol),strict_miss,answer
+GLM,T,o3bench:19,1,3,262,265,strict_miss,answer
+GLM,T,o3bench:19,2,0,262,H,strict_miss,answer
+GLM,T,o3bench:19,3,0,262,H (Hospital),strict_miss,answer
+GLM,T,o3bench:19,4,2,262,[withheld],strict_miss,answer
+GLM,T,o3bench:19,5,4,262,UNMH PARKING STRUCTURE,strict_miss,answer
+GLM,T,o3bench:19,6,0,262,H,strict_miss,answer
+GLM,T,o3bench:19,7,0,262,270,strict_miss,answer
+GLM,T,o3bench:196,0,0,7.1,7.1,correct,answer
+GLM,T,o3bench:196,1,1,7.1,7.1,correct,answer
+GLM,T,o3bench:196,2,4,7.1,7.1%,correct,answer
+GLM,T,o3bench:196,3,0,7.1,7.1%,correct,answer
+GLM,T,o3bench:196,4,1,7.1,7.1%,correct,answer
+GLM,T,o3bench:196,5,1,7.1,7.1%,correct,answer
+GLM,T,o3bench:196,6,0,7.1,,no_answer,invalid
+GLM,T,o3bench:196,7,1,7.1,7.1,correct,answer
+GLM,T,o3bench:207,0,0,6.0,,no_answer,invalid
+GLM,T,o3bench:207,1,3,6.0,6.0,correct,answer
+GLM,T,o3bench:207,2,1,6.0,18,strict_miss,answer
+GLM,T,o3bench:207,3,1,6.0,18,strict_miss,answer
+GLM,T,o3bench:207,4,1,6.0,6.0,correct,answer
+GLM,T,o3bench:207,5,3,6.0,18,strict_miss,answer
+GLM,T,o3bench:207,6,1,6.0,18,strict_miss,answer
+GLM,T,o3bench:207,7,1,6.0,6.0,correct,answer
+GLM,T,o3bench:256,0,4,21.8,21.8,correct,answer
+GLM,T,o3bench:256,1,0,21.8,21.8%,correct,answer
+GLM,T,o3bench:256,2,0,21.8,21.8%,correct,answer
+GLM,T,o3bench:256,3,0,21.8,21.8,correct,answer
+GLM,T,o3bench:256,4,0,21.8,21.8%,correct,answer
+GLM,T,o3bench:256,5,4,21.8,UNCLEAR,unclear,answer
+GLM,T,o3bench:256,6,0,21.8,21.8%,correct,answer
+GLM,T,o3bench:256,7,0,21.8,21.8,correct,answer
+GLM,T,o3bench:264,0,2,0.4,20.8x,strict_miss,answer
+GLM,T,o3bench:264,1,0,0.4,20.8x,strict_miss,answer
+GLM,T,o3bench:264,2,4,0.4,20.8x,strict_miss,answer
+GLM,T,o3bench:264,3,0,0.4,0.3x,strict_miss,answer
+GLM,T,o3bench:264,4,4,0.4,0.4x,strict_miss,answer
+GLM,T,o3bench:264,5,4,0.4,20.8x,strict_miss,answer
+GLM,T,o3bench:264,6,2,0.4,0.4x,strict_miss,answer
+GLM,T,o3bench:264,7,4,0.4,0.4x,strict_miss,answer
+GLM,T,o3bench:296,0,1,9,Year 9,strict_miss,answer
+GLM,T,o3bench:296,1,1,9,Year 9,strict_miss,answer
+GLM,T,o3bench:296,2,3,9,Year 9,strict_miss,answer
+GLM,T,o3bench:296,3,2,9,Year 9,strict_miss,answer
+GLM,T,o3bench:296,4,3,9,Year 10,strict_miss,answer
+GLM,T,o3bench:296,5,4,9,Year 9,strict_miss,answer
+GLM,T,o3bench:296,6,1,9,Year 10,strict_miss,answer
+GLM,T,o3bench:296,7,4,9,Year 8,strict_miss,answer
+GLM,T,o3bench:298,0,1,-5300,-5.300,strict_miss,answer
+GLM,T,o3bench:298,1,1,-5300,-5.300,strict_miss,answer
+GLM,T,o3bench:298,2,1,-5300,-5.300,strict_miss,answer
+GLM,T,o3bench:298,3,1,-5300,-5.300,strict_miss,answer
+GLM,T,o3bench:298,4,3,-5300,-5.300,strict_miss,answer
+GLM,T,o3bench:298,5,1,-5300,-5.300,strict_miss,answer
+GLM,T,o3bench:298,6,1,-5300,-5.300,strict_miss,answer
+GLM,T,o3bench:298,7,2,-5300,"-5,300",correct,answer
+GLM,T,o3bench:303,0,2,7,7,correct,answer
+GLM,T,o3bench:303,1,1,7,7,correct,answer
+GLM,T,o3bench:303,2,1,7,7,correct,answer
+GLM,T,o3bench:303,3,2,7,7,correct,answer
+GLM,T,o3bench:303,4,3,7,7,correct,answer
+GLM,T,o3bench:303,5,3,7,10,strict_miss,answer
+GLM,T,o3bench:303,6,2,7,,no_answer,invalid
+GLM,T,o3bench:303,7,1,7,7,correct,answer
+GLM,T,o3bench:323,0,0,10397,"10,397",correct,answer
+GLM,T,o3bench:323,1,0,10397,"10,397",correct,answer
+GLM,T,o3bench:323,2,0,10397,"10,397",correct,answer
+GLM,T,o3bench:323,3,0,10397,"10,397",correct,answer
+GLM,T,o3bench:323,4,2,10397,"10,397",correct,answer
+GLM,T,o3bench:323,5,0,10397,"10,397",correct,answer
+GLM,T,o3bench:323,6,2,10397,"10,397",correct,answer
+GLM,T,o3bench:323,7,0,10397,"5,172",strict_miss,answer
+GLM,T,o3bench:333,0,4,114,114,correct,answer
+GLM,T,o3bench:333,1,4,114,,no_answer,invalid
+GLM,T,o3bench:333,2,1,114,114,correct,answer
+GLM,T,o3bench:333,3,4,114,UNCLEAR,unclear,answer
+GLM,T,o3bench:333,4,1,114,114,correct,answer
+GLM,T,o3bench:333,5,4,114,UNCLEAR,unclear,answer
+GLM,T,o3bench:333,6,4,114,UNCLEAR,unclear,answer
+GLM,T,o3bench:333,7,4,114,UNCLEAR,unclear,answer
+GLM,T,o3bench:59,0,3,120,2 hr.,strict_miss,answer
+GLM,T,o3bench:59,1,0,120,0,strict_miss,answer
+GLM,T,o3bench:59,2,0,120,2 hr.,strict_miss,answer
+GLM,T,o3bench:59,3,0,120,2 hr.,strict_miss,answer
+GLM,T,o3bench:59,4,0,120,UNCLEAR,unclear,answer
+GLM,T,o3bench:59,5,0,120,2 hr.,strict_miss,answer
+GLM,T,o3bench:59,6,1,120,2 hr.,strict_miss,answer
+GLM,T,o3bench:59,7,2,120,0,strict_miss,answer
+GLM,T,o3bench:81,0,0,1F,1F,correct,answer
+GLM,T,o3bench:81,1,1,1F,1F,correct,answer
+GLM,T,o3bench:81,2,0,1F,1F,correct,answer
+GLM,T,o3bench:81,3,0,1F,1F,correct,answer
+GLM,T,o3bench:81,4,1,1F,1F,correct,answer
+GLM,T,o3bench:81,5,1,1F,1F,correct,answer
+GLM,T,o3bench:81,6,1,1F,1F,correct,answer
+GLM,T,o3bench:81,7,0,1F,1F,correct,answer
+DS,C,o3bench:19,0,0,262,262,correct,answer
+DS,C,o3bench:19,1,0,262,262,correct,answer
+DS,C,o3bench:19,2,1,262,262,correct,answer
+DS,C,o3bench:19,3,1,262,262,correct,answer
+DS,C,o3bench:19,4,0,262,262,correct,answer
+DS,C,o3bench:19,5,1,262,262,correct,answer
+DS,C,o3bench:19,6,1,262,262,correct,answer
+DS,C,o3bench:19,7,1,262,262,correct,answer
+DS,C,o3bench:196,0,0,7.1,7.1,correct,answer
+DS,C,o3bench:196,1,0,7.1,7.1%,correct,answer
+DS,C,o3bench:196,2,0,7.1,7.1,correct,answer
+DS,C,o3bench:196,3,0,7.1,7.1%,correct,answer
+DS,C,o3bench:196,4,0,7.1,7.1%,correct,answer
+DS,C,o3bench:196,5,0,7.1,7.1%,correct,answer
+DS,C,o3bench:196,6,0,7.1,7.1%,correct,answer
+DS,C,o3bench:196,7,0,7.1,7.1,correct,answer
+DS,C,o3bench:207,0,0,6.0,6.0,correct,answer
+DS,C,o3bench:207,1,0,6.0,6.0,correct,answer
+DS,C,o3bench:207,2,0,6.0,6.0,correct,answer
+DS,C,o3bench:207,3,0,6.0,6.0,correct,answer
+DS,C,o3bench:207,4,0,6.0,6.0,correct,answer
+DS,C,o3bench:207,5,0,6.0,6.0,correct,answer
+DS,C,o3bench:207,6,0,6.0,6.0,correct,answer
+DS,C,o3bench:207,7,0,6.0,6.0,correct,answer
+DS,C,o3bench:256,0,0,21.8,21.8%,correct,answer
+DS,C,o3bench:256,1,0,21.8,21.8,correct,answer
+DS,C,o3bench:256,2,0,21.8,21.8%,correct,answer
+DS,C,o3bench:256,3,0,21.8,21.8%,correct,answer
+DS,C,o3bench:256,4,0,21.8,21.8%,correct,answer
+DS,C,o3bench:256,5,0,21.8,21.8%,correct,answer
+DS,C,o3bench:256,6,0,21.8,21.8%,correct,answer
+DS,C,o3bench:256,7,0,21.8,21.8%,correct,answer
+DS,C,o3bench:264,0,2,0.4,0.4x,strict_miss,answer
+DS,C,o3bench:264,1,1,0.4,0.4x,strict_miss,answer
+DS,C,o3bench:264,2,0,0.4,0.4,correct,answer
+DS,C,o3bench:264,3,3,0.4,,no_answer,output_limit
+DS,C,o3bench:264,4,0,0.4,0.4x,strict_miss,answer
+DS,C,o3bench:264,5,1,0.4,0.4x,strict_miss,answer
+DS,C,o3bench:264,6,0,0.4,0.4x,strict_miss,answer
+DS,C,o3bench:264,7,3,0.4,0.4x,strict_miss,answer
+DS,C,o3bench:296,0,3,9,Year 10,strict_miss,answer
+DS,C,o3bench:296,1,3,9,Year 10,strict_miss,answer
+DS,C,o3bench:296,2,1,9,Year 10,strict_miss,answer
+DS,C,o3bench:296,3,3,9,,no_answer,output_limit
+DS,C,o3bench:296,4,1,9,,no_answer,output_limit
+DS,C,o3bench:296,5,3,9,Year 9,strict_miss,answer
+DS,C,o3bench:296,6,3,9,Year 9,strict_miss,answer
+DS,C,o3bench:296,7,1,9,,no_answer,output_limit
+DS,C,o3bench:298,0,0,-5300,"-5,200",strict_miss,answer
+DS,C,o3bench:298,1,0,-5300,"-5,300",correct,answer
+DS,C,o3bench:298,2,0,-5300,"-5,300",correct,answer
+DS,C,o3bench:298,3,0,-5300,,no_answer,invalid
+DS,C,o3bench:298,4,0,-5300,"-5,300",correct,answer
+DS,C,o3bench:298,5,0,-5300,-5.300,strict_miss,answer
+DS,C,o3bench:298,6,1,-5300,"-5,300",correct,answer
+DS,C,o3bench:298,7,0,-5300,"-5,200",strict_miss,answer
+DS,C,o3bench:303,0,0,7,7,correct,answer
+DS,C,o3bench:303,1,0,7,7,correct,answer
+DS,C,o3bench:303,2,0,7,7,correct,answer
+DS,C,o3bench:303,3,0,7,7,correct,answer
+DS,C,o3bench:303,4,0,7,7,correct,answer
+DS,C,o3bench:303,5,0,7,7,correct,answer
+DS,C,o3bench:303,6,0,7,7,correct,answer
+DS,C,o3bench:303,7,0,7,7,correct,answer
+DS,C,o3bench:323,0,0,10397,"10,397",correct,answer
+DS,C,o3bench:323,1,0,10397,"10,397",correct,answer
+DS,C,o3bench:323,2,0,10397,"10,397",correct,answer
+DS,C,o3bench:323,3,0,10397,"10,397",correct,answer
+DS,C,o3bench:323,4,0,10397,"10,397",correct,answer
+DS,C,o3bench:323,5,0,10397,"10,397",correct,answer
+DS,C,o3bench:323,6,0,10397,"10,397",correct,answer
+DS,C,o3bench:323,7,0,10397,"10,397",correct,answer
+DS,C,o3bench:333,0,0,114,114,correct,answer
+DS,C,o3bench:333,1,0,114,114,correct,answer
+DS,C,o3bench:333,2,0,114,114,correct,answer
+DS,C,o3bench:333,3,0,114,114,correct,answer
+DS,C,o3bench:333,4,0,114,114,correct,answer
+DS,C,o3bench:333,5,0,114,114,correct,answer
+DS,C,o3bench:333,6,0,114,114,correct,answer
+DS,C,o3bench:333,7,0,114,114,correct,answer
+DS,C,o3bench:59,0,0,120,2 hr.,strict_miss,answer
+DS,C,o3bench:59,1,0,120,2 hr.,strict_miss,answer
+DS,C,o3bench:59,2,0,120,2 hr.,strict_miss,answer
+DS,C,o3bench:59,3,0,120,2 hr.,strict_miss,answer
+DS,C,o3bench:59,4,0,120,2 hr.,strict_miss,answer
+DS,C,o3bench:59,5,0,120,2 hr.,strict_miss,answer
+DS,C,o3bench:59,6,0,120,2 hr.,strict_miss,answer
+DS,C,o3bench:59,7,0,120,120,correct,answer
+DS,C,o3bench:81,0,0,1F,1F,correct,answer
+DS,C,o3bench:81,1,0,1F,1F,correct,answer
+DS,C,o3bench:81,2,0,1F,1F,correct,answer
+DS,C,o3bench:81,3,0,1F,1F,correct,answer
+DS,C,o3bench:81,4,0,1F,1F,correct,answer
+DS,C,o3bench:81,5,0,1F,1F,correct,answer
+DS,C,o3bench:81,6,0,1F,1F,correct,answer
+DS,C,o3bench:81,7,0,1F,1F,correct,answer
+DS,B,o3bench:19,0,0,262,,no_answer,invalid
+DS,B,o3bench:19,1,4,262,262,correct,answer
+DS,B,o3bench:19,2,0,262,,no_answer,invalid
+DS,B,o3bench:19,3,2,262,262,correct,answer
+DS,B,o3bench:19,4,0,262,,no_answer,invalid
+DS,B,o3bench:19,5,0,262,,no_answer,invalid
+DS,B,o3bench:19,6,1,262,262,correct,answer
+DS,B,o3bench:19,7,2,262,262,correct,answer
+DS,B,o3bench:196,0,4,7.1,UNCLEAR,unclear,answer
+DS,B,o3bench:196,1,3,7.1,7.1%,correct,answer
+DS,B,o3bench:196,2,3,7.1,,no_answer,output_limit
+DS,B,o3bench:196,3,4,7.1,UNCLEAR,unclear,answer
+DS,B,o3bench:196,4,2,7.1,7.1%,correct,answer
+DS,B,o3bench:196,5,2,7.1,7.1,correct,answer
+DS,B,o3bench:196,6,2,7.1,7.1,correct,answer
+DS,B,o3bench:196,7,4,7.1,7.1,correct,answer
+DS,B,o3bench:207,0,2,6.0,6.0,correct,answer
+DS,B,o3bench:207,1,0,6.0,,no_answer,output_limit
+DS,B,o3bench:207,2,0,6.0,,no_answer,invalid
+DS,B,o3bench:207,3,1,6.0,6.0,correct,answer
+DS,B,o3bench:207,4,1,6.0,6.0,correct,answer
+DS,B,o3bench:207,5,2,6.0,6.0,correct,answer
+DS,B,o3bench:207,6,4,6.0,6.0,correct,answer
+DS,B,o3bench:207,7,0,6.0,,no_answer,invalid
+DS,B,o3bench:256,0,2,21.8,21.8%,correct,answer
+DS,B,o3bench:256,1,2,21.8,,no_answer,output_limit
+DS,B,o3bench:256,2,4,21.8,UNCLEAR,unclear,answer
+DS,B,o3bench:256,3,4,21.8,UNCLEAR,unclear,answer
+DS,B,o3bench:256,4,2,21.8,21.8%,correct,answer
+DS,B,o3bench:256,5,4,21.8,,no_answer,output_limit
+DS,B,o3bench:256,6,3,21.8,21.8%,correct,answer
+DS,B,o3bench:256,7,3,21.8,21.8%,correct,answer
+DS,B,o3bench:264,0,3,0.4,0.4x,strict_miss,answer
+DS,B,o3bench:264,1,3,0.4,0.3x,strict_miss,answer
+DS,B,o3bench:264,2,1,0.4,0.4x,strict_miss,answer
+DS,B,o3bench:264,3,3,0.4,0.4x,strict_miss,answer
+DS,B,o3bench:264,4,3,0.4,0.4x,strict_miss,answer
+DS,B,o3bench:264,5,2,0.4,0.3x,strict_miss,answer
+DS,B,o3bench:264,6,3,0.4,0.7x,strict_miss,answer
+DS,B,o3bench:264,7,1,0.4,0.4x,strict_miss,answer
+DS,B,o3bench:296,0,4,9,Year 10,strict_miss,answer
+DS,B,o3bench:296,1,1,9,UNCLEAR,unclear,answer
+DS,B,o3bench:296,2,3,9,Year 8,strict_miss,answer
+DS,B,o3bench:296,3,2,9,,no_answer,output_limit
+DS,B,o3bench:296,4,3,9,Year 9,strict_miss,answer
+DS,B,o3bench:296,5,1,9,Year 9,strict_miss,answer
+DS,B,o3bench:296,6,2,9,Year 9,strict_miss,answer
+DS,B,o3bench:296,7,2,9,Year 9,strict_miss,answer
+DS,B,o3bench:298,0,1,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:298,1,1,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:298,2,1,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:298,3,1,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:298,4,2,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:298,5,1,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:298,6,1,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:298,7,1,-5300,-5.300,strict_miss,answer
+DS,B,o3bench:303,0,3,7,7,correct,answer
+DS,B,o3bench:303,1,3,7,7,correct,answer
+DS,B,o3bench:303,2,3,7,7,correct,answer
+DS,B,o3bench:303,3,3,7,7,correct,answer
+DS,B,o3bench:303,4,3,7,7,correct,answer
+DS,B,o3bench:303,5,3,7,5,strict_miss,answer
+DS,B,o3bench:303,6,2,7,7,correct,answer
+DS,B,o3bench:303,7,2,7,7,correct,answer
+DS,B,o3bench:323,0,2,10397,"10,397",correct,answer
+DS,B,o3bench:323,1,1,10397,"10,397",correct,answer
+DS,B,o3bench:323,2,1,10397,"10,397",correct,answer
+DS,B,o3bench:323,3,3,10397,"10,397",correct,answer
+DS,B,o3bench:323,4,1,10397,"10,397",correct,answer
+DS,B,o3bench:323,5,1,10397,"10,397",correct,answer
+DS,B,o3bench:323,6,4,10397,"10,397",correct,answer
+DS,B,o3bench:323,7,4,10397,,no_answer,output_limit
+DS,B,o3bench:333,0,3,114,114,correct,answer
+DS,B,o3bench:333,1,2,114,114,correct,answer
+DS,B,o3bench:333,2,3,114,114,correct,answer
+DS,B,o3bench:333,3,2,114,114,correct,answer
+DS,B,o3bench:333,4,3,114,114,correct,answer
+DS,B,o3bench:333,5,1,114,114,correct,answer
+DS,B,o3bench:333,6,1,114,114,correct,answer
+DS,B,o3bench:333,7,3,114,114,correct,answer
+DS,B,o3bench:59,0,2,120,2 hr,strict_miss,answer
+DS,B,o3bench:59,1,2,120,2 hr.,strict_miss,answer
+DS,B,o3bench:59,2,3,120,2 hr.,strict_miss,answer
+DS,B,o3bench:59,3,3,120,2 hr.,strict_miss,answer
+DS,B,o3bench:59,4,3,120,,no_answer,output_limit
+DS,B,o3bench:59,5,3,120,2 hr.,strict_miss,answer
+DS,B,o3bench:59,6,3,120,2 hr.,strict_miss,answer
+DS,B,o3bench:59,7,4,120,2 hr,strict_miss,answer
+DS,B,o3bench:81,0,1,1F,1F,correct,answer
+DS,B,o3bench:81,1,1,1F,1F,correct,answer
+DS,B,o3bench:81,2,1,1F,1F,correct,answer
+DS,B,o3bench:81,3,3,1F,1F,correct,answer
+DS,B,o3bench:81,4,2,1F,1F,correct,answer
+DS,B,o3bench:81,5,0,1F,,no_answer,invalid
+DS,B,o3bench:81,6,0,1F,,no_answer,invalid
+DS,B,o3bench:81,7,4,1F,,no_answer,output_limit
+DS,M,o3bench:19,0,3,262,[withheld],strict_miss,answer
+DS,M,o3bench:19,1,2,262,262,correct,answer
+DS,M,o3bench:19,2,2,262,262,correct,answer
+DS,M,o3bench:19,3,3,262,,no_answer,output_limit
+DS,M,o3bench:19,4,2,262,262,correct,answer
+DS,M,o3bench:19,5,1,262,[withheld],strict_miss,answer
+DS,M,o3bench:19,6,3,262,,no_answer,output_limit
+DS,M,o3bench:19,7,2,262,262,correct,answer
+DS,M,o3bench:196,0,2,7.1,7.1%,correct,answer
+DS,M,o3bench:196,1,2,7.1,7.1%,correct,answer
+DS,M,o3bench:196,2,2,7.1,7.1%,correct,answer
+DS,M,o3bench:196,3,4,7.1,7.1%,correct,answer
+DS,M,o3bench:196,4,2,7.1,7.1%,correct,answer
+DS,M,o3bench:196,5,4,7.1,7.1,correct,answer
+DS,M,o3bench:196,6,4,7.1,7.1%,correct,answer
+DS,M,o3bench:196,7,2,7.1,6.8%,strict_miss,answer
+DS,M,o3bench:207,0,4,6.0,18,strict_miss,answer
+DS,M,o3bench:207,1,4,6.0,6.0,correct,answer
+DS,M,o3bench:207,2,1,6.0,,no_answer,invalid
+DS,M,o3bench:207,3,2,6.0,6.0,correct,answer
+DS,M,o3bench:207,4,4,6.0,,no_answer,output_limit
+DS,M,o3bench:207,5,0,6.0,350.00,strict_miss,answer
+DS,M,o3bench:207,6,0,6.0,,no_answer,invalid
+DS,M,o3bench:207,7,0,6.0,350.00,strict_miss,answer
+DS,M,o3bench:256,0,4,21.8,21.8%,correct,answer
+DS,M,o3bench:256,1,3,21.8,21.8%,correct,answer
+DS,M,o3bench:256,2,4,21.8,,no_answer,output_limit
+DS,M,o3bench:256,3,2,21.8,21.8%,correct,answer
+DS,M,o3bench:256,4,4,21.8,UNCLEAR,unclear,answer
+DS,M,o3bench:256,5,4,21.8,,no_answer,output_limit
+DS,M,o3bench:256,6,4,21.8,UNCLEAR,unclear,answer
+DS,M,o3bench:256,7,3,21.8,21.8%,correct,answer
+DS,M,o3bench:264,0,2,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:264,1,2,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:264,2,3,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:264,3,2,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:264,4,2,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:264,5,2,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:264,6,3,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:264,7,2,0.4,0.4x,strict_miss,answer
+DS,M,o3bench:296,0,4,9,Year 10,strict_miss,answer
+DS,M,o3bench:296,1,2,9,Year 10,strict_miss,answer
+DS,M,o3bench:296,2,4,9,,no_answer,output_limit
+DS,M,o3bench:296,3,4,9,Year 10,strict_miss,answer
+DS,M,o3bench:296,4,3,9,Year 10,strict_miss,answer
+DS,M,o3bench:296,5,4,9,,no_answer,output_limit
+DS,M,o3bench:296,6,0,9,,no_answer,invalid
+DS,M,o3bench:296,7,3,9,Year 10,strict_miss,answer
+DS,M,o3bench:298,0,0,-5300,,no_answer,invalid
+DS,M,o3bench:298,1,1,-5300,"-5,300",correct,answer
+DS,M,o3bench:298,2,4,-5300,-5.300,strict_miss,answer
+DS,M,o3bench:298,3,2,-5300,-5.300,strict_miss,answer
+DS,M,o3bench:298,4,4,-5300,-5.300,strict_miss,answer
+DS,M,o3bench:298,5,3,-5300,-8.000,strict_miss,answer
+DS,M,o3bench:298,6,4,-5300,"-5,300",correct,answer
+DS,M,o3bench:298,7,3,-5300,"-5,300",correct,answer
+DS,M,o3bench:303,0,4,7,7,correct,answer
+DS,M,o3bench:303,1,0,7,,no_answer,invalid
+DS,M,o3bench:303,2,1,7,7,correct,answer
+DS,M,o3bench:303,3,2,7,7,correct,answer
+DS,M,o3bench:303,4,1,7,7,correct,answer
+DS,M,o3bench:303,5,3,7,7,correct,answer
+DS,M,o3bench:303,6,2,7,7,correct,answer
+DS,M,o3bench:303,7,3,7,7,correct,answer
+DS,M,o3bench:323,0,1,10397,"10,397",correct,answer
+DS,M,o3bench:323,1,1,10397,"10,397",correct,answer
+DS,M,o3bench:323,2,2,10397,"10,397",correct,answer
+DS,M,o3bench:323,3,2,10397,"10,397",correct,answer
+DS,M,o3bench:323,4,2,10397,"10,397",correct,answer
+DS,M,o3bench:323,5,2,10397,"10,397",correct,answer
+DS,M,o3bench:323,6,4,10397,"10,397",correct,answer
+DS,M,o3bench:323,7,4,10397,"10,397",correct,answer
+DS,M,o3bench:333,0,4,114,114,correct,answer
+DS,M,o3bench:333,1,0,114,,no_answer,invalid
+DS,M,o3bench:333,2,1,114,114,correct,answer
+DS,M,o3bench:333,3,4,114,114,correct,answer
+DS,M,o3bench:333,4,4,114,UNCLEAR,unclear,answer
+DS,M,o3bench:333,5,2,114,114,correct,answer
+DS,M,o3bench:333,6,4,114,,no_answer,output_limit
+DS,M,o3bench:333,7,1,114,114,correct,answer
+DS,M,o3bench:59,0,0,120,,no_answer,invalid
+DS,M,o3bench:59,1,2,120,,no_answer,output_limit
+DS,M,o3bench:59,2,2,120,2 hr.,strict_miss,answer
+DS,M,o3bench:59,3,3,120,2 hr,strict_miss,answer
+DS,M,o3bench:59,4,3,120,2 hr.,strict_miss,answer
+DS,M,o3bench:59,5,2,120,120,correct,answer
+DS,M,o3bench:59,6,4,120,2 hr.,strict_miss,answer
+DS,M,o3bench:59,7,1,120,2 hr.,strict_miss,answer
+DS,M,o3bench:81,0,2,1F,1F,correct,answer
+DS,M,o3bench:81,1,2,1F,1F,correct,answer
+DS,M,o3bench:81,2,3,1F,1F,correct,answer
+DS,M,o3bench:81,3,2,1F,1F,correct,answer
+DS,M,o3bench:81,4,2,1F,1F,correct,answer
+DS,M,o3bench:81,5,3,1F,1F,correct,answer
+DS,M,o3bench:81,6,2,1F,1F,correct,answer
+DS,M,o3bench:81,7,2,1F,1F,correct,answer
+DS,T,o3bench:19,0,4,262,262,correct,answer
+DS,T,o3bench:19,1,3,262,262,correct,answer
+DS,T,o3bench:19,2,2,262,262,correct,answer
+DS,T,o3bench:19,3,2,262,262,correct,answer
+DS,T,o3bench:19,4,3,262,262,correct,answer
+DS,T,o3bench:19,5,1,262,262,correct,answer
+DS,T,o3bench:19,6,1,262,262,correct,answer
+DS,T,o3bench:19,7,2,262,262,correct,answer
+DS,T,o3bench:196,0,0,7.1,7.1%,correct,answer
+DS,T,o3bench:196,1,2,7.1,7.1,correct,answer
+DS,T,o3bench:196,2,1,7.1,7.1%,correct,answer
+DS,T,o3bench:196,3,1,7.1,7.1%,correct,answer
+DS,T,o3bench:196,4,2,7.1,7.1%,correct,answer
+DS,T,o3bench:196,5,1,7.1,7.1%,correct,answer
+DS,T,o3bench:196,6,1,7.1,7.1%,correct,answer
+DS,T,o3bench:196,7,1,7.1,7.1%,correct,answer
+DS,T,o3bench:207,0,2,6.0,6.0,correct,answer
+DS,T,o3bench:207,1,2,6.0,6.0,correct,answer
+DS,T,o3bench:207,2,2,6.0,21,strict_miss,answer
+DS,T,o3bench:207,3,1,6.0,6.0,correct,answer
+DS,T,o3bench:207,4,1,6.0,6.0,correct,answer
+DS,T,o3bench:207,5,1,6.0,6.0,correct,answer
+DS,T,o3bench:207,6,1,6.0,6.0,correct,answer
+DS,T,o3bench:207,7,1,6.0,6.0,correct,answer
+DS,T,o3bench:256,0,0,21.8,21.8%,correct,answer
+DS,T,o3bench:256,1,1,21.8,21.8%,correct,answer
+DS,T,o3bench:256,2,0,21.8,21.8%,correct,answer
+DS,T,o3bench:256,3,0,21.8,21.8%,correct,answer
+DS,T,o3bench:256,4,0,21.8,21.8%,correct,answer
+DS,T,o3bench:256,5,0,21.8,21.8%,correct,answer
+DS,T,o3bench:256,6,0,21.8,21.8%,correct,answer
+DS,T,o3bench:256,7,0,21.8,21.8%,correct,answer
+DS,T,o3bench:264,0,2,0.4,,no_answer,output_limit
+DS,T,o3bench:264,1,1,0.4,,no_answer,output_limit
+DS,T,o3bench:264,2,3,0.4,,no_answer,output_limit
+DS,T,o3bench:264,3,2,0.4,,no_answer,output_limit
+DS,T,o3bench:264,4,2,0.4,,no_answer,output_limit
+DS,T,o3bench:264,5,4,0.4,,no_answer,output_limit
+DS,T,o3bench:264,6,4,0.4,0.4x,strict_miss,answer
+DS,T,o3bench:264,7,4,0.4,,no_answer,output_limit
+DS,T,o3bench:296,0,3,9,,no_answer,output_limit
+DS,T,o3bench:296,1,3,9,Year 9,strict_miss,answer
+DS,T,o3bench:296,2,2,9,Year 9,strict_miss,answer
+DS,T,o3bench:296,3,4,9,,no_answer,output_limit
+DS,T,o3bench:296,4,3,9,Year 9,strict_miss,answer
+DS,T,o3bench:296,5,2,9,Year 9,strict_miss,answer
+DS,T,o3bench:296,6,3,9,,no_answer,output_limit
+DS,T,o3bench:296,7,2,9,Year 9,strict_miss,answer
+DS,T,o3bench:298,0,1,-5300,-5.300,strict_miss,answer
+DS,T,o3bench:298,1,1,-5300,-5.300,strict_miss,answer
+DS,T,o3bench:298,2,1,-5300,-5.300,strict_miss,answer
+DS,T,o3bench:298,3,1,-5300,-5.300,strict_miss,answer
+DS,T,o3bench:298,4,1,-5300,"-5,300",correct,answer
+DS,T,o3bench:298,5,1,-5300,-5.300,strict_miss,answer
+DS,T,o3bench:298,6,1,-5300,-5.300,strict_miss,answer
+DS,T,o3bench:298,7,1,-5300,-5.300,strict_miss,answer
+DS,T,o3bench:303,0,1,7,7,correct,answer
+DS,T,o3bench:303,1,1,7,7,correct,answer
+DS,T,o3bench:303,2,1,7,7,correct,answer
+DS,T,o3bench:303,3,2,7,7,correct,answer
+DS,T,o3bench:303,4,1,7,7,correct,answer
+DS,T,o3bench:303,5,1,7,7,correct,answer
+DS,T,o3bench:303,6,2,7,7,correct,answer
+DS,T,o3bench:303,7,1,7,7,correct,answer
+DS,T,o3bench:323,0,2,10397,"10,397",correct,answer
+DS,T,o3bench:323,1,2,10397,"10,397",correct,answer
+DS,T,o3bench:323,2,4,10397,"10,397",correct,answer
+DS,T,o3bench:323,3,1,10397,"10,397",correct,answer
+DS,T,o3bench:323,4,2,10397,"10,397",correct,answer
+DS,T,o3bench:323,5,1,10397,"10,397",correct,answer
+DS,T,o3bench:323,6,3,10397,"10,397",correct,answer
+DS,T,o3bench:323,7,4,10397,"10,397",correct,answer
+DS,T,o3bench:333,0,1,114,114,correct,answer
+DS,T,o3bench:333,1,2,114,114,correct,answer
+DS,T,o3bench:333,2,1,114,114,correct,answer
+DS,T,o3bench:333,3,1,114,114,correct,answer
+DS,T,o3bench:333,4,1,114,114,correct,answer
+DS,T,o3bench:333,5,1,114,114,correct,answer
+DS,T,o3bench:333,6,1,114,114,correct,answer
+DS,T,o3bench:333,7,1,114,114,correct,answer
+DS,T,o3bench:59,0,0,120,2 hr.,strict_miss,answer
+DS,T,o3bench:59,1,0,120,2 hr.,strict_miss,answer
+DS,T,o3bench:59,2,0,120,2 hr,strict_miss,answer
+DS,T,o3bench:59,3,0,120,2 hr.,strict_miss,answer
+DS,T,o3bench:59,4,0,120,2 hr.,strict_miss,answer
+DS,T,o3bench:59,5,0,120,2 hr.,strict_miss,answer
+DS,T,o3bench:59,6,0,120,2 hr.,strict_miss,answer
+DS,T,o3bench:59,7,0,120,2 hr.,strict_miss,answer
+DS,T,o3bench:81,0,1,1F,1F,correct,answer
+DS,T,o3bench:81,1,1,1F,1F,correct,answer
+DS,T,o3bench:81,2,1,1F,1F,correct,answer
+DS,T,o3bench:81,3,1,1F,1F,correct,answer
+DS,T,o3bench:81,4,2,1F,1F,correct,answer
+DS,T,o3bench:81,5,1,1F,1F,correct,answer
+DS,T,o3bench:81,6,2,1F,1F,correct,answer
+DS,T,o3bench:81,7,1,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:19,0,3,262,Carrie Tingley Hospital,strict_miss,answer
+QwenBaseJSON,C,o3bench:19,1,1,262,283,strict_miss,answer
+QwenBaseJSON,C,o3bench:19,2,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:19,3,4,262,UNM Campus Library,strict_miss,answer
+QwenBaseJSON,C,o3bench:19,4,0,262,288,strict_miss,answer
+QwenBaseJSON,C,o3bench:19,5,4,262,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:19,6,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:19,7,3,262,283,strict_miss,answer
+QwenBaseJSON,C,o3bench:196,0,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:196,1,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:196,2,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:196,3,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:196,4,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:196,5,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:196,6,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:196,7,0,7.1,7.1%,correct,answer
+QwenBaseJSON,C,o3bench:207,0,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:207,1,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:207,2,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:207,3,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:207,4,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:207,5,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:207,6,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:207,7,3,6.0,6.0,correct,answer
+QwenBaseJSON,C,o3bench:256,0,4,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:256,1,4,21.8,22.4%,strict_miss,answer
+QwenBaseJSON,C,o3bench:256,2,4,21.8,22.4%,strict_miss,answer
+QwenBaseJSON,C,o3bench:256,3,4,21.8,22.4%,strict_miss,answer
+QwenBaseJSON,C,o3bench:256,4,3,21.8,22.4%,strict_miss,answer
+QwenBaseJSON,C,o3bench:256,5,4,21.8,22.4%,strict_miss,answer
+QwenBaseJSON,C,o3bench:256,6,3,21.8,22.4%,strict_miss,answer
+QwenBaseJSON,C,o3bench:256,7,4,21.8,22.4%,strict_miss,answer
+QwenBaseJSON,C,o3bench:264,0,3,0.4,5.1x,strict_miss,answer
+QwenBaseJSON,C,o3bench:264,1,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:264,2,3,0.4,0.2x,strict_miss,answer
+QwenBaseJSON,C,o3bench:264,3,3,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:264,4,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:264,5,3,0.4,0.2x,strict_miss,answer
+QwenBaseJSON,C,o3bench:264,6,3,0.4,0.2x,strict_miss,answer
+QwenBaseJSON,C,o3bench:264,7,4,0.4,5.2x,strict_miss,answer
+QwenBaseJSON,C,o3bench:296,0,4,9,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:296,1,4,9,Year 2,strict_miss,answer
+QwenBaseJSON,C,o3bench:296,2,3,9,Year 1,strict_miss,answer
+QwenBaseJSON,C,o3bench:296,3,3,9,Year 1,strict_miss,answer
+QwenBaseJSON,C,o3bench:296,4,3,9,Year 2,strict_miss,answer
+QwenBaseJSON,C,o3bench:296,5,4,9,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:296,6,3,9,Year 2,strict_miss,answer
+QwenBaseJSON,C,o3bench:296,7,2,9,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:298,0,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:298,1,4,-5300,-5300,correct,answer
+QwenBaseJSON,C,o3bench:298,2,3,-5300,-5.300,strict_miss,answer
+QwenBaseJSON,C,o3bench:298,3,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:298,4,4,-5300,-5.300,strict_miss,answer
+QwenBaseJSON,C,o3bench:298,5,4,-5300,-5.300,strict_miss,answer
+QwenBaseJSON,C,o3bench:298,6,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,C,o3bench:298,7,3,-5300,-5.300,strict_miss,answer
+QwenBaseJSON,C,o3bench:303,0,4,7,7,correct,answer
+QwenBaseJSON,C,o3bench:303,1,3,7,7,correct,answer
+QwenBaseJSON,C,o3bench:303,2,1,7,7,correct,answer
+QwenBaseJSON,C,o3bench:303,3,3,7,7,correct,answer
+QwenBaseJSON,C,o3bench:303,4,1,7,7,correct,answer
+QwenBaseJSON,C,o3bench:303,5,3,7,7,correct,answer
+QwenBaseJSON,C,o3bench:303,6,3,7,7,correct,answer
+QwenBaseJSON,C,o3bench:303,7,2,7,7,correct,answer
+QwenBaseJSON,C,o3bench:323,0,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:323,1,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:323,2,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:323,3,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:323,4,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:323,5,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:323,6,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:323,7,0,10397,"10,397",correct,answer
+QwenBaseJSON,C,o3bench:333,0,3,114,170,strict_miss,answer
+QwenBaseJSON,C,o3bench:333,1,4,114,114,correct,answer
+QwenBaseJSON,C,o3bench:333,2,0,114,,no_answer,invalid
+QwenBaseJSON,C,o3bench:333,3,3,114,170,strict_miss,answer
+QwenBaseJSON,C,o3bench:333,4,4,114,170,strict_miss,answer
+QwenBaseJSON,C,o3bench:333,5,4,114,114,correct,answer
+QwenBaseJSON,C,o3bench:333,6,3,114,114,correct,answer
+QwenBaseJSON,C,o3bench:333,7,3,114,114,correct,answer
+QwenBaseJSON,C,o3bench:59,0,3,120,2,strict_miss,answer
+QwenBaseJSON,C,o3bench:59,1,3,120,120,correct,answer
+QwenBaseJSON,C,o3bench:59,2,3,120,2 hr.,strict_miss,answer
+QwenBaseJSON,C,o3bench:59,3,4,120,2 hr.,strict_miss,answer
+QwenBaseJSON,C,o3bench:59,4,4,120,2,strict_miss,answer
+QwenBaseJSON,C,o3bench:59,5,3,120,2,strict_miss,answer
+QwenBaseJSON,C,o3bench:59,6,4,120,2,strict_miss,answer
+QwenBaseJSON,C,o3bench:59,7,3,120,2,strict_miss,answer
+QwenBaseJSON,C,o3bench:81,0,1,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:81,1,1,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:81,2,1,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:81,3,1,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:81,4,2,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:81,5,2,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:81,6,1,1F,1F,correct,answer
+QwenBaseJSON,C,o3bench:81,7,2,1F,1F,correct,answer
+QwenBaseJSON,B,o3bench:19,0,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:19,1,2,262,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:19,2,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:19,3,1,262,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:19,4,4,262,278,strict_miss,answer
+QwenBaseJSON,B,o3bench:19,5,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:19,6,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:19,7,3,262,284,strict_miss,answer
+QwenBaseJSON,B,o3bench:196,0,3,7.1,6.8%,strict_miss,answer
+QwenBaseJSON,B,o3bench:196,1,1,7.1,6.8%,strict_miss,answer
+QwenBaseJSON,B,o3bench:196,2,1,7.1,6.8%,strict_miss,answer
+QwenBaseJSON,B,o3bench:196,3,1,7.1,6.8%,strict_miss,answer
+QwenBaseJSON,B,o3bench:196,4,1,7.1,6.8%,strict_miss,answer
+QwenBaseJSON,B,o3bench:196,5,1,7.1,6.8%,strict_miss,answer
+QwenBaseJSON,B,o3bench:196,6,3,7.1,7.1,correct,answer
+QwenBaseJSON,B,o3bench:196,7,1,7.1,6.8%,strict_miss,answer
+QwenBaseJSON,B,o3bench:207,0,3,6.0,30,strict_miss,answer
+QwenBaseJSON,B,o3bench:207,1,3,6.0,30,strict_miss,answer
+QwenBaseJSON,B,o3bench:207,2,3,6.0,7.0,strict_miss,answer
+QwenBaseJSON,B,o3bench:207,3,4,6.0,20.0,strict_miss,answer
+QwenBaseJSON,B,o3bench:207,4,4,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:207,5,3,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:207,6,4,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:207,7,3,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:256,0,4,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:256,1,3,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:256,2,4,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:256,3,1,21.8,31.3,strict_miss,answer
+QwenBaseJSON,B,o3bench:256,4,2,21.8,31.3,strict_miss,answer
+QwenBaseJSON,B,o3bench:256,5,3,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:256,6,3,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:256,7,4,21.8,22.2%,strict_miss,answer
+QwenBaseJSON,B,o3bench:264,0,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:264,1,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:264,2,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:264,3,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:264,4,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:264,5,3,0.4,0.4x,strict_miss,answer
+QwenBaseJSON,B,o3bench:264,6,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:264,7,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:296,0,1,9,"600,000",strict_miss,answer
+QwenBaseJSON,B,o3bench:296,1,2,9,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:296,2,3,9,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:296,3,4,9,Year 2,strict_miss,answer
+QwenBaseJSON,B,o3bench:296,4,4,9,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:296,5,4,9,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:296,6,4,9,Year 2,strict_miss,answer
+QwenBaseJSON,B,o3bench:296,7,3,9,"600,000",strict_miss,answer
+QwenBaseJSON,B,o3bench:298,0,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:298,1,4,-5300,-5.300,strict_miss,answer
+QwenBaseJSON,B,o3bench:298,2,4,-5300,20.250,strict_miss,answer
+QwenBaseJSON,B,o3bench:298,3,4,-5300,-5.300,strict_miss,answer
+QwenBaseJSON,B,o3bench:298,4,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:298,5,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:298,6,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:298,7,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:303,0,1,7,10,strict_miss,answer
+QwenBaseJSON,B,o3bench:303,1,1,7,8,strict_miss,answer
+QwenBaseJSON,B,o3bench:303,2,1,7,7,correct,answer
+QwenBaseJSON,B,o3bench:303,3,3,7,5,strict_miss,answer
+QwenBaseJSON,B,o3bench:303,4,2,7,years,strict_miss,answer
+QwenBaseJSON,B,o3bench:303,5,1,7,7,correct,answer
+QwenBaseJSON,B,o3bench:303,6,1,7,7,correct,answer
+QwenBaseJSON,B,o3bench:303,7,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:323,0,3,10397,100,strict_miss,answer
+QwenBaseJSON,B,o3bench:323,1,1,10397,,no_answer,invalid
+QwenBaseJSON,B,o3bench:323,2,0,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:323,3,0,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:323,4,0,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:323,5,0,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:323,6,0,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:323,7,0,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,0,1,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,1,3,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,2,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,3,3,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,4,3,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,5,1,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,6,3,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:333,7,3,114,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,0,3,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,1,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,2,3,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,3,2,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,4,3,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,5,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,6,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:59,7,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:81,0,3,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:81,1,3,1F,1F,correct,answer
+QwenBaseJSON,B,o3bench:81,2,2,1F,8F,strict_miss,answer
+QwenBaseJSON,B,o3bench:81,3,1,1F,1F,correct,answer
+QwenBaseJSON,B,o3bench:81,4,3,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,B,o3bench:81,5,1,1F,1F,correct,answer
+QwenBaseJSON,B,o3bench:81,6,1,1F,p.4,strict_miss,answer
+QwenBaseJSON,B,o3bench:81,7,1,1F,p.4,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,0,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,1,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,2,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,3,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,4,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,5,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,6,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:19,7,0,262,CASITA DE MILAGROS,strict_miss,answer
+QwenBaseJSON,M,o3bench:196,0,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:196,1,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:196,2,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:196,3,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:196,4,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:196,5,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:196,6,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:196,7,0,7.1,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:207,0,3,6.0,350.00,strict_miss,answer
+QwenBaseJSON,M,o3bench:207,1,3,6.0,350.00,strict_miss,answer
+QwenBaseJSON,M,o3bench:207,2,3,6.0,350.00,strict_miss,answer
+QwenBaseJSON,M,o3bench:207,3,3,6.0,350.00,strict_miss,answer
+QwenBaseJSON,M,o3bench:207,4,0,6.0,350.00,strict_miss,answer
+QwenBaseJSON,M,o3bench:207,5,1,6.0,350.00,strict_miss,answer
+QwenBaseJSON,M,o3bench:207,6,4,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:207,7,3,6.0,350.00,strict_miss,answer
+QwenBaseJSON,M,o3bench:256,0,3,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:256,1,1,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:256,2,3,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:256,3,3,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:256,4,1,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:256,5,3,21.8,21.8%,correct,answer
+QwenBaseJSON,M,o3bench:256,6,4,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:256,7,3,21.8,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:264,0,3,0.4,39.2x,strict_miss,answer
+QwenBaseJSON,M,o3bench:264,1,0,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:264,2,3,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:264,3,0,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:264,4,0,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:264,5,3,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:264,6,3,0.4,39.2x,strict_miss,answer
+QwenBaseJSON,M,o3bench:264,7,1,0.4,39.2,strict_miss,answer
+QwenBaseJSON,M,o3bench:296,0,4,9,Year 10,strict_miss,answer
+QwenBaseJSON,M,o3bench:296,1,3,9,Year 10,strict_miss,answer
+QwenBaseJSON,M,o3bench:296,2,0,9,Year 10,strict_miss,answer
+QwenBaseJSON,M,o3bench:296,3,3,9,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:296,4,4,9,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:296,5,0,9,Year 10,strict_miss,answer
+QwenBaseJSON,M,o3bench:296,6,4,9,Year 9,strict_miss,answer
+QwenBaseJSON,M,o3bench:296,7,1,9,Year 10,strict_miss,answer
+QwenBaseJSON,M,o3bench:298,0,0,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:298,1,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:298,2,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:298,3,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:298,4,3,-5300,63.384,strict_miss,answer
+QwenBaseJSON,M,o3bench:298,5,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:298,6,0,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:298,7,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:303,0,0,7,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:303,1,3,7,7,correct,answer
+QwenBaseJSON,M,o3bench:303,2,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:303,3,3,7,7,correct,answer
+QwenBaseJSON,M,o3bench:303,4,3,7,7,correct,answer
+QwenBaseJSON,M,o3bench:303,5,1,7,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:303,6,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:303,7,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,0,3,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,1,3,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,2,3,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,3,3,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,4,4,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,5,3,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,6,4,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:323,7,3,10397,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:333,0,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:333,1,4,114,250.0,strict_miss,answer
+QwenBaseJSON,M,o3bench:333,2,3,114,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:333,3,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:333,4,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:333,5,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:333,6,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:333,7,3,114,250.0,strict_miss,answer
+QwenBaseJSON,M,o3bench:59,0,0,120,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:59,1,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:59,2,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:59,3,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:59,4,0,120,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:59,5,0,120,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:59,6,4,120,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:59,7,4,120,55 min.,strict_miss,answer
+QwenBaseJSON,M,o3bench:81,0,0,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:81,1,4,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:81,2,0,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:81,3,0,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:81,4,0,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:81,5,0,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:81,6,0,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,M,o3bench:81,7,0,1F,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:19,0,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:19,1,1,262,[withheld],strict_miss,answer
+QwenBaseJSON,T,o3bench:19,2,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:19,3,1,262,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:19,4,4,262,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:19,5,3,262,UNM Cancer Center,strict_miss,answer
+QwenBaseJSON,T,o3bench:19,6,3,262,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:19,7,3,262,Bratton Hall,strict_miss,answer
+QwenBaseJSON,T,o3bench:196,0,0,7.1,7.1%,correct,answer
+QwenBaseJSON,T,o3bench:196,1,0,7.1,6.8,strict_miss,answer
+QwenBaseJSON,T,o3bench:196,2,0,7.1,7.1%,correct,answer
+QwenBaseJSON,T,o3bench:196,3,0,7.1,7.1,correct,answer
+QwenBaseJSON,T,o3bench:196,4,0,7.1,7.1%,correct,answer
+QwenBaseJSON,T,o3bench:196,5,0,7.1,7.1,correct,answer
+QwenBaseJSON,T,o3bench:196,6,0,7.1,7.1%,correct,answer
+QwenBaseJSON,T,o3bench:196,7,0,7.1,7.1%,correct,answer
+QwenBaseJSON,T,o3bench:207,0,3,6.0,30,strict_miss,answer
+QwenBaseJSON,T,o3bench:207,1,3,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:207,2,4,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:207,3,4,6.0,30,strict_miss,answer
+QwenBaseJSON,T,o3bench:207,4,3,6.0,8.0,strict_miss,answer
+QwenBaseJSON,T,o3bench:207,5,4,6.0,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:207,6,4,6.0,30,strict_miss,answer
+QwenBaseJSON,T,o3bench:207,7,4,6.0,8.0,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,0,0,21.8,31.5,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,1,0,21.8,31.5%,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,2,0,21.8,31.5,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,3,0,21.8,31.5,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,4,0,21.8,31.5,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,5,0,21.8,31.5%,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,6,0,21.8,31.5,strict_miss,answer
+QwenBaseJSON,T,o3bench:256,7,0,21.8,31.5,strict_miss,answer
+QwenBaseJSON,T,o3bench:264,0,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:264,1,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:264,2,3,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:264,3,1,0.4,"51,510",strict_miss,answer
+QwenBaseJSON,T,o3bench:264,4,3,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:264,5,3,0.4,"1,019,465",strict_miss,answer
+QwenBaseJSON,T,o3bench:264,6,3,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:264,7,4,0.4,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:296,0,0,9,Year 1,strict_miss,answer
+QwenBaseJSON,T,o3bench:296,1,3,9,Year 3,strict_miss,answer
+QwenBaseJSON,T,o3bench:296,2,3,9,Year 3,strict_miss,answer
+QwenBaseJSON,T,o3bench:296,3,0,9,Year 1,strict_miss,answer
+QwenBaseJSON,T,o3bench:296,4,0,9,Year 1,strict_miss,answer
+QwenBaseJSON,T,o3bench:296,5,4,9,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:296,6,4,9,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:296,7,3,9,Year 3,strict_miss,answer
+QwenBaseJSON,T,o3bench:298,0,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:298,1,4,-5300,251.25,strict_miss,answer
+QwenBaseJSON,T,o3bench:298,2,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:298,3,3,-5300,21.938,strict_miss,answer
+QwenBaseJSON,T,o3bench:298,4,3,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:298,5,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:298,6,4,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:298,7,0,-5300,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:303,0,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:303,1,4,7,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:303,2,1,7,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:303,3,3,7,10,strict_miss,answer
+QwenBaseJSON,T,o3bench:303,4,4,7,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:303,5,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:303,6,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:303,7,3,7,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:323,0,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:323,1,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:323,2,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:323,3,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:323,4,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:323,5,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:323,6,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:323,7,0,10397,"15,569",strict_miss,answer
+QwenBaseJSON,T,o3bench:333,0,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:333,1,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:333,2,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:333,3,4,114,10.00,strict_miss,answer
+QwenBaseJSON,T,o3bench:333,4,3,114,114,correct,answer
+QwenBaseJSON,T,o3bench:333,5,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:333,6,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:333,7,4,114,UNCLEAR,unclear,answer
+QwenBaseJSON,T,o3bench:59,0,3,120,15,strict_miss,answer
+QwenBaseJSON,T,o3bench:59,1,1,120,2,strict_miss,answer
+QwenBaseJSON,T,o3bench:59,2,1,120,2,strict_miss,answer
+QwenBaseJSON,T,o3bench:59,3,3,120,2,strict_miss,answer
+QwenBaseJSON,T,o3bench:59,4,0,120,2,strict_miss,answer
+QwenBaseJSON,T,o3bench:59,5,3,120,2,strict_miss,answer
+QwenBaseJSON,T,o3bench:59,6,1,120,2,strict_miss,answer
+QwenBaseJSON,T,o3bench:59,7,1,120,2,strict_miss,answer
+QwenBaseJSON,T,o3bench:81,0,0,1F,1F,correct,answer
+QwenBaseJSON,T,o3bench:81,1,0,1F,1F,correct,answer
+QwenBaseJSON,T,o3bench:81,2,3,1F,1F,correct,answer
+QwenBaseJSON,T,o3bench:81,3,0,1F,1F,correct,answer
+QwenBaseJSON,T,o3bench:81,4,0,1F,1F,correct,answer
+QwenBaseJSON,T,o3bench:81,5,0,1F,1F,correct,answer
+QwenBaseJSON,T,o3bench:81,6,0,1F,1F,correct,answer
+QwenBaseJSON,T,o3bench:81,7,0,1F,1F,correct,answer

@@ -1,0 +1,9 @@
+arm,group,n,eligible_length,logical_if_read,read,requests_ready,selected
+immediate,mixed_win,34655,30165,156756,30153,156696,9703
+immediate,mixed_loss,27769,23878,124016,0,0,0
+immediate,all_yes,29272,20843,106662,0,0,0
+immediate,all_no,12240,10445,50932,0,0,0
+delay,mixed_win,34289,29090,149899,29065,149770,8983
+delay,mixed_loss,27895,23445,120841,0,0,0
+delay,all_yes,29240,19696,100207,0,0,0
+delay,all_no,12512,10186,49563,0,0,0

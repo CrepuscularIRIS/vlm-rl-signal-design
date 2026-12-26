@@ -1,0 +1,20 @@
+B adjacent states reused 179 max disagreement 0.0
+B checked roc 64 summary rows 480
+score             box    cap  delta   full
+group                                     
+all             0.509  0.470  0.517  0.472
+k2              0.420  0.435  0.595  0.412
+k3_5            0.539  0.473  0.506  0.482
+k6_11           0.490  0.452  0.519  0.451
+never           0.465  0.516  0.585  0.516
+no_overlap_S    0.478  0.481  0.521  0.484
+o3bench         0.543  0.525  0.474  0.526
+single          0.428  0.466  0.581  0.452
+touched_before  0.566  0.455  0.480  0.458
+treebench       0.413  0.389  0.582  0.369
+vstar           0.611  0.487  0.477  0.504
+touch        0   1
+bench             
+o3bench    112  73
+treebench   65  63
+vstar       49  21

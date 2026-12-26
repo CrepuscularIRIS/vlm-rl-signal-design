@@ -1,5 +1,11 @@
 # VLM 多轮裁图 RL
 
+**[2026-12-25 · 视觉信用分配实验与 AUROC 总表](results/credit_auroc_20261225/README.md)**
+
+从低清首图干预到九榜 SFT，收录历史测试、Full 与 Latest 配对、自然续裁、同题时序与失败案例。四份总表可追溯到 124 个原始来源文件。
+
+[实验目录](results/credit_auroc_20261225/CATALOG.md) · [低清与 BBox 手算](results/credit_auroc_20261225/LOGP.zh.md) · [九榜 SFT](results/credit_auroc_20261225/method/sft_latest_auc_20261225/REPORT.zh.md) · [历史协议对照](results/credit_auroc_20261225/method/latest_auc_20261225/REPORT.zh.md) · [原始文档包](results/credit_auroc_20261225/DOCUMENTS.zip) · [复核](results/credit_auroc_20261225/verify.py)
+
 **[2026-12-25 · B5 新九榜｜五个 RL 检查点 × 旧回图与旧框四种条件](results/b5_history_rl_full9_20261225/REPORT.zh.md)**
 
 五个 Step 51 检查点，各四种条件、8,548 题。B51 Full 遮旧框的 Macro 最高（62.24%），Delay Latest 遮旧框的 Micro 最高（63.32%）。Delay 在四种条件下均裁最少。新九榜含 BLINK、MMStar、ChartQA，与旧版 8,296 题分开报告。

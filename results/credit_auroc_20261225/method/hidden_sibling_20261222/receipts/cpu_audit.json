@@ -1,0 +1,43 @@
+{
+  "verified_inputs": {
+    "PROJECT_ROOT/evidence/signed_gold_8_20261218_v1/resume51/train_trace/rank0.jsonl": "1f734d26060c7e810c8cb27533ed44e99a693a239ed1156788e57899e353f062",
+    "PROJECT_ROOT/evidence/signed_gold_8_20261218_v1/resume51/train_trace/rank1.jsonl": "26df48a66eb9c61a18a08b1ef9198c1ede2ea07ed1037c55e8f533a622d96157",
+    "PROJECT_ROOT/evidence/signed_gold_8_20261218_v1/resume51/train_trace/rank2.jsonl": "eaa3d6647686f1124186c9b171221e64cb08ca15a45be835fd6fda66dbb1cb8b",
+    "PROJECT_ROOT/evidence/signed_gold_8_20261218_v1/resume51/train_trace/rank3.jsonl": "1e35aecc9701e51401707b855d4807a46a04c152d4f3c9d7cf8fe98688764b34"
+  },
+  "historical_verification": [
+    "714 714 set()",
+    "tensor validation passed"
+  ],
+  "sampling": "Sampling params: {'max_tokens': 28672, 'detokenize': False, 'logit_bias': {151655: -100}, 'n': 8, 'temperature': 1.0, 'top_p': 1.0, 'top_k': -1, 'seed': 1, 'ignore_eos': False}.",
+  "fields": {
+    "tokenizer.json": {
+      "checkpoint": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "sft": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "same": true
+    },
+    "chat_template.jinja": {
+      "checkpoint": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "sft": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "same": true
+    },
+    "preprocessor_config.json": {
+      "checkpoint": "93585062a80db5e8ca038efc7726a3e6411d9db948472d81d63c6303993be8c5",
+      "sft": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "same": false
+    }
+  },
+  "counts": {
+    "9": 840,
+    "10": 920,
+    "11": 776,
+    "12": 704,
+    "13": 848,
+    "14": 784,
+    "15": 688,
+    "16": 736
+  },
+  "request_suffix": "Counter({(287, 29, 151645): 6296})",
+  "receipt_suffix": "Counter({(151644, 77091, 198): 6296})",
+  "marker_in_action": {}
+}

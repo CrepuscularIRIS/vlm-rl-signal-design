@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SFT · latest | AUROC</title>
+<style>
+body{background:#f4f5f2;color:#1d2d34;margin:3vw;font:15px/1.65 system-ui,sans-serif}h1{font-size:28px;letter-spacing:-.5px;margin:0}p{margin:5px 0 16px}button,input,select{border:1px solid #b2bfbb;background:white;color:#25434b;border-radius:5px;padding:.55em;font:inherit;max-width:100%}table{width:100%;text-align:left;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;background:white}td,th{white-space:nowrap;padding:7px 11px;border-bottom:1px solid #e4e8e5}th{background:#23464b;color:white;position:sticky;top:0}td:first-child{white-space:normal;min-width:160px}td:nth-child(6){font-weight:700;color:#086663}tr:hover{background:#e0eeea}#sheet{overflow:auto;max-height:65vh}#bar{display:flex;gap:7px;flex-wrap:wrap;align-items:center}button{cursor:pointer}a{color:teal}#count{margin:10px 0}small{color:#48616b}
+</style>
+<h1>SFT · latest　信用信号查表</h1>
+<p>按标签看分数。九榜 MACRO 对可估计的榜等权。区间为空表示未估计，AUROC 为空表示没有可比正负样本。<a href="PROTOCOL.zh.md">协议</a>　<a href="REPORT.zh.md">报告</a>　<a href="index.csv">全表</a></p>
+<div id="bar"><select id="panel"></select><select id="bench"></select><select id="target"></select><input type="search" placeholder="搜索分数或子集，例如 donation" id="query" size="33"><button id="reset">清空</button></div>
+<div id="count"></div>
+<div id="sheet"><table><thead><tr></tr></thead><tbody></tbody></table></div>
+<p><button id="prev">上一页</button> <button id="next">下一页</button>　<small>每页 100 条。原表行号含标题行。题内值只计同一题有正反例的情况。核空间 G 指输出头方向，其他表 G 通常指正确答案概率。</small></p>
+<script>
+const data=ROWS_HERE;
+const head=['面板','榜','子集','目标','分数','AUROC','95% 区间','样本','正例','图族','榜数','对数','题内','可比题','原表与行号'];
+const el=id=>document.getElementById(id),list=[['panel',0,'全部面板'],['bench',1,'全部榜'],['target',3,'全部标签']];
+let page=0,rows=[]; const fmt=v=>v===null||v===''?'—':(+v).toFixed(3);
+for(let t of head){let h=document.createElement('th');h.textContent=t;document.querySelector('thead tr').append(h)}
+for(let [key,i,title] of list){let s=el(key);s.add(new Option(title,''));for(let t of new Set(data.map(r=>r[i]))){if(t)s.add(new Option(t,t))}s.onchange=filter}
+function filter(){let q=el('query').value.toLowerCase().trim().split(/\s+/);rows=data.filter(r=>list.every(([key,i])=>!el(key).value||el(key).value===r[i])&&q.every(s=>!s||[r[2],r[3],r[4],r[15]].join(" ").toLowerCase().includes(s)));page=0;render()}
+function render(){el('count').textContent=rows.length+' 条　'+(page+1)+' / '+Math.max(1,Math.ceil(rows.length/100))+' 页';el('prev').disabled=!page;el('next').disabled=(page+1)*100>=rows.length;let body=document.querySelector('tbody');body.replaceChildren();for(let r of rows.slice(page*100,page*100+100)){let tr=body.insertRow();for(let v of [...r.slice(0,5),fmt(r[5]),r[6]===null?'—':fmt(r[6])+' – '+fmt(r[7]),...r.slice(8,13),fmt(r[13]),r[14]])tr.insertCell().textContent=v===''||v===null?'—':v;let a=document.createElement('a');a.href=r[15];a.textContent=r[15]+' · '+r[16];tr.insertCell().append(a)}el('sheet').scrollTop=0}
+el('prev').onclick=()=>{page--;render()};el('next').onclick=()=>{page++;render()};el('query').oninput=filter;el('reset').onclick=()=>{for(let [k] of list)el(k).value='';el('query').value='';filter()};el('bench').value='MACRO';el('panel').value='九榜 · 自主探索';el('target').value='rise';filter()
+</script>

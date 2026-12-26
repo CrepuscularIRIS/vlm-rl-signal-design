@@ -1,0 +1,179 @@
+{
+  "weight": 0.25,
+  "events": {
+    "pairs": 92361,
+    "negative_donor": 42497,
+    "positive_donor": 49847,
+    "large_pos_neg": 7280,
+    "large_neg_pos": 6542,
+    "K1_donors": 6573,
+    "large_pos_neg_flip_raw": 607,
+    "large_neg_pos_flip_raw": 798
+  },
+  "vs_K0": {
+    "K1_all": {
+      "turns": 188643,
+      "raw_change": 13146,
+      "raw_flip": 2260,
+      "sign_cross": 1814,
+      "pos_neg": 622,
+      "neg_pos": 1192,
+      "z_change_01": 17957
+    },
+    "K1_all_wrong": {
+      "turns": 29361,
+      "raw_change": 1180,
+      "raw_flip": 177,
+      "sign_cross": 166,
+      "pos_neg": 20,
+      "neg_pos": 146,
+      "z_change_01": 1560
+    },
+    "K1_G2": {
+      "turns": 148849,
+      "raw_change": 10958,
+      "raw_flip": 1920,
+      "sign_cross": 1562,
+      "pos_neg": 531,
+      "neg_pos": 1031,
+      "z_change_01": 15055
+    },
+    "fixed_all": {
+      "turns": 188643,
+      "raw_change": 125935,
+      "raw_flip": 9127,
+      "sign_cross": 7519,
+      "pos_neg": 3732,
+      "neg_pos": 3787,
+      "z_change_01": 78873
+    },
+    "fixed_all_wrong": {
+      "turns": 29361,
+      "raw_change": 22833,
+      "raw_flip": 1424,
+      "sign_cross": 1745,
+      "pos_neg": 850,
+      "neg_pos": 895,
+      "z_change_01": 14357
+    },
+    "fixed_G2": {
+      "turns": 148849,
+      "raw_change": 90602,
+      "raw_flip": 6838,
+      "sign_cross": 5403,
+      "pos_neg": 2612,
+      "neg_pos": 2791,
+      "z_change_01": 57835
+    },
+    "K1_mix_loss": {
+      "turns": 54864,
+      "raw_change": 3838,
+      "raw_flip": 655,
+      "sign_cross": 587,
+      "pos_neg": 212,
+      "neg_pos": 375,
+      "z_change_01": 5511
+    },
+    "K1_G4": {
+      "turns": 39794,
+      "raw_change": 2188,
+      "raw_flip": 340,
+      "sign_cross": 252,
+      "pos_neg": 91,
+      "neg_pos": 161,
+      "z_change_01": 2902
+    },
+    "fixed_mix_loss": {
+      "turns": 54864,
+      "raw_change": 39268,
+      "raw_flip": 3055,
+      "sign_cross": 2044,
+      "pos_neg": 939,
+      "neg_pos": 1105,
+      "z_change_01": 24845
+    },
+    "fixed_G4": {
+      "turns": 39794,
+      "raw_change": 35333,
+      "raw_flip": 2289,
+      "sign_cross": 2116,
+      "pos_neg": 1120,
+      "neg_pos": 996,
+      "z_change_01": 21038
+    },
+    "K1_mix_win": {
+      "turns": 63419,
+      "raw_change": 6230,
+      "raw_flip": 1120,
+      "sign_cross": 655,
+      "pos_neg": 317,
+      "neg_pos": 338,
+      "z_change_01": 8152
+    },
+    "fixed_mix_win": {
+      "turns": 63419,
+      "raw_change": 43820,
+      "raw_flip": 3441,
+      "sign_cross": 2482,
+      "pos_neg": 1370,
+      "neg_pos": 1112,
+      "z_change_01": 28107
+    },
+    "K1_all_correct": {
+      "turns": 40999,
+      "raw_change": 1898,
+      "raw_flip": 308,
+      "sign_cross": 406,
+      "pos_neg": 73,
+      "neg_pos": 333,
+      "z_change_01": 2734
+    },
+    "fixed_all_correct": {
+      "turns": 40999,
+      "raw_change": 20014,
+      "raw_flip": 1207,
+      "sign_cross": 1248,
+      "pos_neg": 573,
+      "neg_pos": 675,
+      "z_change_01": 11564
+    }
+  },
+  "adjacent_vs_K0": {
+    "downup_K1": {
+      "n": 6542,
+      "early_neg_pos": 0,
+      "early_pos_neg": 28,
+      "late_neg_pos": 6,
+      "late_pos_neg": 2,
+      "early_delta": -138.64324626792222,
+      "late_delta": 103.48500766088546
+    },
+    "downup_fixed": {
+      "n": 6542,
+      "early_neg_pos": 565,
+      "early_pos_neg": 8,
+      "late_neg_pos": 89,
+      "late_pos_neg": 210,
+      "early_delta": 1756.7806435178354,
+      "late_delta": -501.71888543078967
+    },
+    "updown_K1": {
+      "n": 7280,
+      "early_neg_pos": 15,
+      "early_pos_neg": 68,
+      "late_neg_pos": 0,
+      "late_pos_neg": 40,
+      "early_delta": -411.29773917689454,
+      "late_delta": -263.32257869961904
+    },
+    "updown_fixed": {
+      "n": 7280,
+      "early_neg_pos": 8,
+      "early_pos_neg": 620,
+      "late_neg_pos": 195,
+      "late_pos_neg": 80,
+      "early_delta": -2112.22191495118,
+      "late_delta": 497.1289186254435
+    }
+  }
+}

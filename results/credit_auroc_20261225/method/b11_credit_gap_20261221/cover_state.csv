@@ -1,0 +1,13 @@
+bench,cover_state,n,families,By,Ky,dy,dc
+o3bench,B_only,10,10,4,5,1,11
+o3bench,K_only,36,33,15,18,3,34
+o3bench,both,31,28,18,16,-2,27
+o3bench,neither,268,165,100,91,-9,324
+treebench,B_only,30,30,9,9,0,34
+treebench,K_only,44,44,16,20,4,55
+treebench,both,175,173,77,83,6,246
+treebench,neither,156,154,86,80,-6,182
+vstar,B_only,13,13,12,10,-2,18
+vstar,K_only,5,5,2,5,3,-6
+vstar,both,165,165,161,162,1,14
+vstar,neither,8,8,6,6,0,10

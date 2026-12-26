@@ -1,0 +1,37 @@
+S sum of unsigned field totals, shares {'cap': 0.9557, 'box': 0.0192, 'rest': 0.0251}
+medians {'cap': 0.19746, 'box': 0.01214, 'full': 0.09962}
+rank correlations          cap     box    full
+cap   1.0000 -0.0343  0.9875
+box  -0.0343  1.0000 -0.0070
+full  0.9875 -0.0070  1.0000
+rows median seconds {'sec_real': 0.4814, 'sec_blur': 0.4813, 'sec_pre': 0.4735, 'sec_post': 0.5502}
+finite metrics
+all 206 29 29 73 70 47 53
+never 115 8 8 29 28 19 26
+touched_before 91 25 25 44 42 28 27
+sign cap [[5, 2], [128, 71]]
+sign box [[62, 33], [71, 40]]
+sign full [[4, 2], [129, 71]]
+timing (ms), mean same-prefix Gold, mean low-res, mean pair, low-res to gold ratio
+all 206 531.618 547.267 1086.679 1.029
+2 59 397.797 412.735 817.048 1.038
+3-5 147 585.329 601.263 1194.899 1.027
+B sum of unsigned field totals, shares {'cap': 0.9301, 'box': 0.0414, 'rest': 0.0285}
+medians {'cap': 0.14556, 'box': 0.01208, 'full': 0.08088}
+rank correlations          cap     box    full
+cap   1.0000  0.0900  0.9851
+box   0.0900  1.0000  0.1402
+full  0.9851  0.1402  1.0000
+rows median seconds {'sec_real': 0.5927, 'sec_blur': 0.6002, 'sec_pre': 0.5929, 'sec_post': 0.7262}
+finite metrics
+all 383 165 153 157 144 61 154
+never 156 61 56 46 45 19 53
+touched_before 227 123 115 111 99 42 101
+sign cap [[10, 5], [216, 152]]
+sign box [[113, 65], [113, 92]]
+sign full [[10, 5], [216, 152]]
+timing (ms), mean same-prefix Gold, mean low-res, mean pair, low-res to gold ratio
+all 383 836.187 847.273 1689.87 1.013
+2 61 419.243 426.358 850.124 1.017
+3-5 201 635.041 645.355 1285.915 1.016
+6-11 121 1380.517 1394.887 2784.245 1.01

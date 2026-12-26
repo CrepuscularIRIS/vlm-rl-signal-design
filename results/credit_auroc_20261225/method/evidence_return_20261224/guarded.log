@@ -1,0 +1,7 @@
+(np.int64(0), np.int64(1)) 5 0 0 {'hit': 2, 'base': 2, 'end': 3, 'base_end': 3, 'proxy': 1, 'base_proxy': 1} 0 0
+(np.int64(1), np.int64(0)) 28 1 1 {'hit': 16, 'base': 16, 'end': 15, 'base_end': 15, 'proxy': 10, 'base_proxy': 10} 0 0
+(np.int64(1), np.int64(1)) 43 6 6 {'hit': 31, 'base': 27, 'end': 33, 'base_end': 31, 'proxy': 14, 'base_proxy': 11} 4 0
+           shift  earlier  later  first       mass
+arm                                               
+delay       1116       85   1031   1126  17.067542
+immediate   1178       90   1088   1249  17.906433

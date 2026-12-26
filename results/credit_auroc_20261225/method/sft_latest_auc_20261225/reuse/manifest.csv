@@ -1,0 +1,9 @@
+source,columns,value,rows,sha
+../latest_auc_20261225/S_auc.csv,tag,S,624,56b7a46a75f8b2611ccbdd02bd39f20fe526fe1b19e529635fdeb97030bd74cb
+../latest_auc_20261225/S_geo.csv,tag,S,532,a0a92964bfa6066d568db6003e9d444be888af4524e35d2bb675b06d95bd0ed0
+../latest_auc_20261225/k8_auc.csv,tag,SFT,580,aeadb8a636ce5127371f5c8b3b0520572fd1717587ee4d5cf46c964ee8687e51
+../latest_auc_20261225/k8_noise.csv,tag,SFT,30,b08cf25f94769e6de0222d11d8526e8ac670cdfece8d4d723b3fb4e1bda903f1
+../latest_auc_20261225/k8_counts.csv,model,SFT,2,dda0851ec80cb3fea97f84edcd436908e640e4eb8090c41b3e55c802d69f6eb6
+../latest_auc_20261225/metrics.csv,panel,SFT,63,cac72d6d5290dcea6e2a7fbba22c5f0a35ec05cd7895618bb3885955bdaac657
+../latest_auc_20261225/clarity_auc.csv,sample,clarity_SFT,1,9fff4ecc3bdbaab90421ac280d53c2e5c0021fe378a5245fb0c61093042253c8
+../latest_auc_20261225/records/results/SFT.jsonl,,,1216,5be014741a9d8e2c3595c7544afc373e5d71beafd7f52efb0d8f175e22f72819

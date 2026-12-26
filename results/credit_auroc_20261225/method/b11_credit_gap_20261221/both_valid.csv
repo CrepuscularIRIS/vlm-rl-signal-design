@@ -1,0 +1,4 @@
+bench,n,families,ref,direct,ref_only,nat_only
+o3bench,286,171,92,92.0,43,43
+treebench,401,391,190,178.0,45,33
+vstar,190,190,186,172.0,16,2

@@ -1,0 +1,4 @@
+bench,n,families,joint_error,none4,ref_only,nat_only
+o3bench,344,203,104,126,54,47
+treebench,405,395,123,142,45,33
+vstar,191,191,0,0,17,2
