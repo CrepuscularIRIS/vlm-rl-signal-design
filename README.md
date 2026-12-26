@@ -1,5 +1,9 @@
 # VLM 多轮裁图 RL
 
+**[2026-12-26 · 低清图对照与延迟信用分配](design/relative_delay_51_20261225/README.md)**
+
+一张低清对照图如何决定两次裁图的过程信用。含冻结参数、SFT 强度对齐、首步实际开销和两种 AUROC，附匿名数据与复核脚本。[训练前方案](design/relative_delay_51_20261225/PLAN.zh.md)
+
 **[2026-12-25 · 视觉信用分配实验与 AUROC 总表](results/credit_auroc_20261225/README.md)**
 
 从低清首图干预到九榜 SFT，收录历史测试、Full 与 Latest 配对、自然续裁、同题时序与失败案例。四份总表可追溯到 124 个原始来源文件。
