@@ -1,0 +1,22 @@
+{
+  "stage": "first rollout chunk only",
+  "trajectories": 512,
+  "histories": 29,
+  "max_abs_error": {
+    "G2": 0.07463512891911833,
+    "G4": 0.043665409088134766
+  },
+  "counts": {
+    "logical": 1597,
+    "requests": 1340,
+    "physical": 1340,
+    "skipped": 0,
+    "ld_requests": 108,
+    "ld_physical": 108,
+    "ld_fallback": 0,
+    "history_logical": 308,
+    "history_physical": 308,
+    "history_fallback": 0
+  },
+  "full_step_verified": false
+}
