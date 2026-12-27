@@ -1,6 +1,8 @@
 # VLM 多轮裁图 RL
 
-**[B5 分榜与子任务成绩 · Full 和 Latest](results/relative_delay_b5_20261227/subtasks/README.md)**　11 榜、12,296 题。含 MME-RealWorld Lite 感知与推理、场景和 39 个细类，附匿名逐题表和[离线筛选表](results/relative_delay_b5_20261227/subtasks/B5.html)。
+**[B5 Full 主榜 · 延迟信用与子任务小分](results/relative_delay_b5_20261227/subtasks/README.md)**　|　[Latest 附榜](results/relative_delay_b5_20261227/subtasks/LATEST.md)　|　[离线筛选表](results/relative_delay_b5_20261227/subtasks/B5.html)
+
+A51、B51、Fixed Delay、Positive Delay、Relative Delay。共 11 榜、12,296 题。按评测集展开小分，含 MME 感知与推理、39 个细类、MMStar 18 个二级任务和 MMMU Pro 30 个学科。
 
 **[2026-12-27 · Relative Delay 51 步 B5 同题评测](results/relative_delay_b5_20261227/README.md)**
 
