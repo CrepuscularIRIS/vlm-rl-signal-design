@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL
 
+**[B5 分榜与子任务成绩 · Full 和 Latest](results/relative_delay_b5_20261227/subtasks/README.md)**　11 榜、12,296 题。含 MME-RealWorld Lite 感知与推理、场景和 39 个细类，附匿名逐题表和[离线筛选表](results/relative_delay_b5_20261227/subtasks/B5.html)。
+
 **[2026-12-27 · Relative Delay 51 步 B5 同题评测](results/relative_delay_b5_20261227/README.md)**
 
 原九榜 8,296 题，Relative Delay 对 B51 的 Macro 为 58.20% 对 58.04%，净增 2 题。补测 ChartQA 净增 55 题、MMStar 净增 24 题。附六模型分榜成绩、均裁、满 5 和[逐题复算](results/relative_delay_b5_20261227/verify.py)。

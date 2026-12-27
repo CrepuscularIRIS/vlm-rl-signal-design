@@ -1,0 +1,831 @@
+benchmark,split,group,n,model,comparison,gain,loss,net,delta_pp
+combined11,micro,All,12296,A51,Latest_minus_Full,1064,1063,1,0.008133
+combined11,micro,All,12296,B51,Latest_minus_Full,888,970,-82,-0.666884
+combined11,micro,All,12296,Immediate,Latest_minus_Full,907,983,-76,-0.618087
+combined11,micro,All,12296,Delay,Latest_minus_Full,841,826,15,0.121991
+combined11,micro,All,12296,PositiveDelay,Latest_minus_Full,996,1036,-40,-0.325309
+original9,micro,All,8296,A51,Latest_minus_Full,786,786,0,0.0
+original9,micro,All,8296,B51,Latest_minus_Full,692,760,-68,-0.819672
+original9,micro,All,8296,Immediate,Latest_minus_Full,659,726,-67,-0.807618
+original9,micro,All,8296,Delay,Latest_minus_Full,648,659,-11,-0.132594
+original9,micro,All,8296,PositiveDelay,Latest_minus_Full,764,790,-26,-0.313404
+mme_lite,all,All,1919,A51,Latest_minus_Full,162,175,-13,-0.677436
+mme_lite,all,All,1919,B51,Latest_minus_Full,135,159,-24,-1.250651
+mme_lite,all,All,1919,Immediate,Latest_minus_Full,132,148,-16,-0.833768
+mme_lite,all,All,1919,Delay,Latest_minus_Full,147,134,13,0.677436
+mme_lite,all,All,1919,PositiveDelay,Latest_minus_Full,141,177,-36,-1.875977
+mme_lite,category,Perception,1169,A51,Latest_minus_Full,101,108,-7,-0.598802
+mme_lite,category,Perception,1169,B51,Latest_minus_Full,84,92,-8,-0.684346
+mme_lite,category,Perception,1169,Immediate,Latest_minus_Full,85,92,-7,-0.598802
+mme_lite,category,Perception,1169,Delay,Latest_minus_Full,96,82,14,1.197605
+mme_lite,category,Perception,1169,PositiveDelay,Latest_minus_Full,87,109,-22,-1.88195
+mme_lite,category,Reasoning,750,A51,Latest_minus_Full,61,67,-6,-0.8
+mme_lite,category,Reasoning,750,B51,Latest_minus_Full,51,67,-16,-2.133333
+mme_lite,category,Reasoning,750,Immediate,Latest_minus_Full,47,56,-9,-1.2
+mme_lite,category,Reasoning,750,Delay,Latest_minus_Full,51,52,-1,-0.133333
+mme_lite,category,Reasoning,750,PositiveDelay,Latest_minus_Full,54,68,-14,-1.866667
+mme_lite,topic,Perception / Autonomous_Driving,350,A51,Latest_minus_Full,34,41,-7,-2.0
+mme_lite,topic,Perception / Autonomous_Driving,350,B51,Latest_minus_Full,28,35,-7,-2.0
+mme_lite,topic,Perception / Autonomous_Driving,350,Immediate,Latest_minus_Full,27,45,-18,-5.142857
+mme_lite,topic,Perception / Autonomous_Driving,350,Delay,Latest_minus_Full,34,38,-4,-1.142857
+mme_lite,topic,Perception / Autonomous_Driving,350,PositiveDelay,Latest_minus_Full,41,34,7,2.0
+mme_lite,topic,Perception / Diagram and Table,100,A51,Latest_minus_Full,3,1,2,2.0
+mme_lite,topic,Perception / Diagram and Table,100,B51,Latest_minus_Full,1,3,-2,-2.0
+mme_lite,topic,Perception / Diagram and Table,100,Immediate,Latest_minus_Full,3,4,-1,-1.0
+mme_lite,topic,Perception / Diagram and Table,100,Delay,Latest_minus_Full,0,1,-1,-1.0
+mme_lite,topic,Perception / Diagram and Table,100,PositiveDelay,Latest_minus_Full,1,6,-5,-5.0
+mme_lite,topic,Perception / Monitoring,319,A51,Latest_minus_Full,43,43,0,0.0
+mme_lite,topic,Perception / Monitoring,319,B51,Latest_minus_Full,32,34,-2,-0.626959
+mme_lite,topic,Perception / Monitoring,319,Immediate,Latest_minus_Full,30,30,0,0.0
+mme_lite,topic,Perception / Monitoring,319,Delay,Latest_minus_Full,40,21,19,5.956113
+mme_lite,topic,Perception / Monitoring,319,PositiveDelay,Latest_minus_Full,27,43,-16,-5.015674
+mme_lite,topic,Perception / OCR with Complex Context,250,A51,Latest_minus_Full,2,7,-5,-2.0
+mme_lite,topic,Perception / OCR with Complex Context,250,B51,Latest_minus_Full,4,1,3,1.2
+mme_lite,topic,Perception / OCR with Complex Context,250,Immediate,Latest_minus_Full,6,2,4,1.6
+mme_lite,topic,Perception / OCR with Complex Context,250,Delay,Latest_minus_Full,4,2,2,0.8
+mme_lite,topic,Perception / OCR with Complex Context,250,PositiveDelay,Latest_minus_Full,2,2,0,0.0
+mme_lite,topic,Perception / Remote Sensing,150,A51,Latest_minus_Full,19,16,3,2.0
+mme_lite,topic,Perception / Remote Sensing,150,B51,Latest_minus_Full,19,19,0,0.0
+mme_lite,topic,Perception / Remote Sensing,150,Immediate,Latest_minus_Full,19,11,8,5.333333
+mme_lite,topic,Perception / Remote Sensing,150,Delay,Latest_minus_Full,18,20,-2,-1.333333
+mme_lite,topic,Perception / Remote Sensing,150,PositiveDelay,Latest_minus_Full,16,24,-8,-5.333333
+mme_lite,topic,Reasoning / Autonomous_Driving,400,A51,Latest_minus_Full,36,47,-11,-2.75
+mme_lite,topic,Reasoning / Autonomous_Driving,400,B51,Latest_minus_Full,31,44,-13,-3.25
+mme_lite,topic,Reasoning / Autonomous_Driving,400,Immediate,Latest_minus_Full,31,27,4,1.0
+mme_lite,topic,Reasoning / Autonomous_Driving,400,Delay,Latest_minus_Full,29,37,-8,-2.0
+mme_lite,topic,Reasoning / Autonomous_Driving,400,PositiveDelay,Latest_minus_Full,34,42,-8,-2.0
+mme_lite,topic,Reasoning / Diagram and Table,100,A51,Latest_minus_Full,5,9,-4,-4.0
+mme_lite,topic,Reasoning / Diagram and Table,100,B51,Latest_minus_Full,5,5,0,0.0
+mme_lite,topic,Reasoning / Diagram and Table,100,Immediate,Latest_minus_Full,3,9,-6,-6.0
+mme_lite,topic,Reasoning / Diagram and Table,100,Delay,Latest_minus_Full,3,2,1,1.0
+mme_lite,topic,Reasoning / Diagram and Table,100,PositiveDelay,Latest_minus_Full,4,12,-8,-8.0
+mme_lite,topic,Reasoning / Monitoring,150,A51,Latest_minus_Full,15,8,7,4.666667
+mme_lite,topic,Reasoning / Monitoring,150,B51,Latest_minus_Full,12,13,-1,-0.666667
+mme_lite,topic,Reasoning / Monitoring,150,Immediate,Latest_minus_Full,8,15,-7,-4.666667
+mme_lite,topic,Reasoning / Monitoring,150,Delay,Latest_minus_Full,12,10,2,1.333333
+mme_lite,topic,Reasoning / Monitoring,150,PositiveDelay,Latest_minus_Full,14,9,5,3.333333
+mme_lite,topic,Reasoning / OCR with Complex Context,100,A51,Latest_minus_Full,5,3,2,2.0
+mme_lite,topic,Reasoning / OCR with Complex Context,100,B51,Latest_minus_Full,3,5,-2,-2.0
+mme_lite,topic,Reasoning / OCR with Complex Context,100,Immediate,Latest_minus_Full,5,5,0,0.0
+mme_lite,topic,Reasoning / OCR with Complex Context,100,Delay,Latest_minus_Full,7,3,4,4.0
+mme_lite,topic,Reasoning / OCR with Complex Context,100,PositiveDelay,Latest_minus_Full,2,5,-3,-3.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multipedestrians,50,A51,Latest_minus_Full,4,9,-5,-10.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multipedestrians,50,B51,Latest_minus_Full,6,6,0,0.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multipedestrians,50,Immediate,Latest_minus_Full,5,6,-1,-2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multipedestrians,50,Delay,Latest_minus_Full,5,8,-3,-6.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multipedestrians,50,PositiveDelay,Latest_minus_Full,4,4,0,0.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multivehicles,50,A51,Latest_minus_Full,7,9,-2,-4.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multivehicles,50,B51,Latest_minus_Full,6,8,-2,-4.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multivehicles,50,Immediate,Latest_minus_Full,4,9,-5,-10.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multivehicles,50,Delay,Latest_minus_Full,4,3,1,2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_multivehicles,50,PositiveDelay,Latest_minus_Full,7,2,5,10.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_pedestrain,50,A51,Latest_minus_Full,3,2,1,2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_pedestrain,50,B51,Latest_minus_Full,4,5,-1,-2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_pedestrain,50,Immediate,Latest_minus_Full,5,6,-1,-2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_pedestrain,50,Delay,Latest_minus_Full,5,7,-2,-4.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_pedestrain,50,PositiveDelay,Latest_minus_Full,4,5,-1,-2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_vehicle,50,A51,Latest_minus_Full,3,3,0,0.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_vehicle,50,B51,Latest_minus_Full,2,0,2,4.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_vehicle,50,Immediate,Latest_minus_Full,2,1,1,2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_vehicle,50,Delay,Latest_minus_Full,2,1,1,2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_motion_vehicle,50,PositiveDelay,Latest_minus_Full,4,3,1,2.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_visual_trafficsignal,50,A51,Latest_minus_Full,3,3,0,0.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_visual_trafficsignal,50,B51,Latest_minus_Full,2,2,0,0.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_visual_trafficsignal,50,Immediate,Latest_minus_Full,2,4,-2,-4.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_visual_trafficsignal,50,Delay,Latest_minus_Full,9,2,7,14.0
+mme_lite,subtype,Perception / Autonomous_Driving / attribute_visual_trafficsignal,50,PositiveDelay,Latest_minus_Full,7,3,4,8.0
+mme_lite,subtype,Perception / Autonomous_Driving / object_count,50,A51,Latest_minus_Full,5,12,-7,-14.0
+mme_lite,subtype,Perception / Autonomous_Driving / object_count,50,B51,Latest_minus_Full,4,8,-4,-8.0
+mme_lite,subtype,Perception / Autonomous_Driving / object_count,50,Immediate,Latest_minus_Full,7,12,-5,-10.0
+mme_lite,subtype,Perception / Autonomous_Driving / object_count,50,Delay,Latest_minus_Full,4,9,-5,-10.0
+mme_lite,subtype,Perception / Autonomous_Driving / object_count,50,PositiveDelay,Latest_minus_Full,9,7,2,4.0
+mme_lite,subtype,Perception / Autonomous_Driving / objects_identify,50,A51,Latest_minus_Full,9,3,6,12.0
+mme_lite,subtype,Perception / Autonomous_Driving / objects_identify,50,B51,Latest_minus_Full,4,6,-2,-4.0
+mme_lite,subtype,Perception / Autonomous_Driving / objects_identify,50,Immediate,Latest_minus_Full,2,7,-5,-10.0
+mme_lite,subtype,Perception / Autonomous_Driving / objects_identify,50,Delay,Latest_minus_Full,5,8,-3,-6.0
+mme_lite,subtype,Perception / Autonomous_Driving / objects_identify,50,PositiveDelay,Latest_minus_Full,6,10,-4,-8.0
+mme_lite,subtype,Perception / Diagram and Table / diagram,50,A51,Latest_minus_Full,0,1,-1,-2.0
+mme_lite,subtype,Perception / Diagram and Table / diagram,50,B51,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Perception / Diagram and Table / diagram,50,Immediate,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Perception / Diagram and Table / diagram,50,Delay,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / Diagram and Table / diagram,50,PositiveDelay,Latest_minus_Full,1,0,1,2.0
+mme_lite,subtype,Perception / Diagram and Table / table,50,A51,Latest_minus_Full,3,0,3,6.0
+mme_lite,subtype,Perception / Diagram and Table / table,50,B51,Latest_minus_Full,0,2,-2,-4.0
+mme_lite,subtype,Perception / Diagram and Table / table,50,Immediate,Latest_minus_Full,2,3,-1,-2.0
+mme_lite,subtype,Perception / Diagram and Table / table,50,Delay,Latest_minus_Full,0,1,-1,-2.0
+mme_lite,subtype,Perception / Diagram and Table / table,50,PositiveDelay,Latest_minus_Full,0,6,-6,-12.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/color,50,A51,Latest_minus_Full,4,5,-1,-2.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/color,50,B51,Latest_minus_Full,7,5,2,4.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/color,50,Immediate,Latest_minus_Full,4,6,-2,-4.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/color,50,Delay,Latest_minus_Full,6,1,5,10.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/color,50,PositiveDelay,Latest_minus_Full,4,4,0,0.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/orientation,19,A51,Latest_minus_Full,4,4,0,0.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/orientation,19,B51,Latest_minus_Full,3,2,1,5.263158
+mme_lite,subtype,Perception / Monitoring / person/attribute/orientation,19,Immediate,Latest_minus_Full,2,3,-1,-5.263158
+mme_lite,subtype,Perception / Monitoring / person/attribute/orientation,19,Delay,Latest_minus_Full,2,2,0,0.0
+mme_lite,subtype,Perception / Monitoring / person/attribute/orientation,19,PositiveDelay,Latest_minus_Full,6,2,4,21.052632
+mme_lite,subtype,Perception / Monitoring / person/counting,50,A51,Latest_minus_Full,10,10,0,0.0
+mme_lite,subtype,Perception / Monitoring / person/counting,50,B51,Latest_minus_Full,5,6,-1,-2.0
+mme_lite,subtype,Perception / Monitoring / person/counting,50,Immediate,Latest_minus_Full,5,6,-1,-2.0
+mme_lite,subtype,Perception / Monitoring / person/counting,50,Delay,Latest_minus_Full,11,4,7,14.0
+mme_lite,subtype,Perception / Monitoring / person/counting,50,PositiveDelay,Latest_minus_Full,7,8,-1,-2.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/color,50,A51,Latest_minus_Full,5,4,1,2.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/color,50,B51,Latest_minus_Full,2,6,-4,-8.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/color,50,Immediate,Latest_minus_Full,5,3,2,4.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/color,50,Delay,Latest_minus_Full,2,2,0,0.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/color,50,PositiveDelay,Latest_minus_Full,1,8,-7,-14.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/orientation,50,A51,Latest_minus_Full,4,10,-6,-12.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/orientation,50,B51,Latest_minus_Full,5,4,1,2.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/orientation,50,Immediate,Latest_minus_Full,8,2,6,12.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/orientation,50,Delay,Latest_minus_Full,9,5,4,8.0
+mme_lite,subtype,Perception / Monitoring / vehicle/attribute/orientation,50,PositiveDelay,Latest_minus_Full,2,8,-6,-12.0
+mme_lite,subtype,Perception / Monitoring / vehicle/counting,50,A51,Latest_minus_Full,8,5,3,6.0
+mme_lite,subtype,Perception / Monitoring / vehicle/counting,50,B51,Latest_minus_Full,6,4,2,4.0
+mme_lite,subtype,Perception / Monitoring / vehicle/counting,50,Immediate,Latest_minus_Full,3,4,-1,-2.0
+mme_lite,subtype,Perception / Monitoring / vehicle/counting,50,Delay,Latest_minus_Full,5,3,2,4.0
+mme_lite,subtype,Perception / Monitoring / vehicle/counting,50,PositiveDelay,Latest_minus_Full,5,6,-1,-2.0
+mme_lite,subtype,Perception / Monitoring / vehicle/location,50,A51,Latest_minus_Full,8,5,3,6.0
+mme_lite,subtype,Perception / Monitoring / vehicle/location,50,B51,Latest_minus_Full,4,7,-3,-6.0
+mme_lite,subtype,Perception / Monitoring / vehicle/location,50,Immediate,Latest_minus_Full,3,6,-3,-6.0
+mme_lite,subtype,Perception / Monitoring / vehicle/location,50,Delay,Latest_minus_Full,5,4,1,2.0
+mme_lite,subtype,Perception / Monitoring / vehicle/location,50,PositiveDelay,Latest_minus_Full,2,7,-5,-10.0
+mme_lite,subtype,Perception / OCR with Complex Context / adver_and_product,50,A51,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / adver_and_product,50,B51,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / adver_and_product,50,Immediate,Latest_minus_Full,2,1,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / adver_and_product,50,Delay,Latest_minus_Full,1,0,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / adver_and_product,50,PositiveDelay,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / book_map_poster,50,A51,Latest_minus_Full,0,2,-2,-4.0
+mme_lite,subtype,Perception / OCR with Complex Context / book_map_poster,50,B51,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / book_map_poster,50,Immediate,Latest_minus_Full,1,0,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / book_map_poster,50,Delay,Latest_minus_Full,0,2,-2,-4.0
+mme_lite,subtype,Perception / OCR with Complex Context / book_map_poster,50,PositiveDelay,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / license,50,A51,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / license,50,B51,Latest_minus_Full,1,0,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / license,50,Immediate,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / license,50,Delay,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / license,50,PositiveDelay,Latest_minus_Full,0,1,-1,-2.0
+mme_lite,subtype,Perception / OCR with Complex Context / phone_and_address,50,A51,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / phone_and_address,50,B51,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Perception / OCR with Complex Context / phone_and_address,50,Immediate,Latest_minus_Full,1,0,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / phone_and_address,50,Delay,Latest_minus_Full,1,0,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / phone_and_address,50,PositiveDelay,Latest_minus_Full,2,1,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / text_recog,50,A51,Latest_minus_Full,0,3,-3,-6.0
+mme_lite,subtype,Perception / OCR with Complex Context / text_recog,50,B51,Latest_minus_Full,2,0,2,4.0
+mme_lite,subtype,Perception / OCR with Complex Context / text_recog,50,Immediate,Latest_minus_Full,2,1,1,2.0
+mme_lite,subtype,Perception / OCR with Complex Context / text_recog,50,Delay,Latest_minus_Full,2,0,2,4.0
+mme_lite,subtype,Perception / OCR with Complex Context / text_recog,50,PositiveDelay,Latest_minus_Full,0,0,0,0.0
+mme_lite,subtype,Perception / Remote Sensing / color,50,A51,Latest_minus_Full,5,4,1,2.0
+mme_lite,subtype,Perception / Remote Sensing / color,50,B51,Latest_minus_Full,4,4,0,0.0
+mme_lite,subtype,Perception / Remote Sensing / color,50,Immediate,Latest_minus_Full,6,2,4,8.0
+mme_lite,subtype,Perception / Remote Sensing / color,50,Delay,Latest_minus_Full,3,7,-4,-8.0
+mme_lite,subtype,Perception / Remote Sensing / color,50,PositiveDelay,Latest_minus_Full,9,6,3,6.0
+mme_lite,subtype,Perception / Remote Sensing / count,50,A51,Latest_minus_Full,9,8,1,2.0
+mme_lite,subtype,Perception / Remote Sensing / count,50,B51,Latest_minus_Full,11,12,-1,-2.0
+mme_lite,subtype,Perception / Remote Sensing / count,50,Immediate,Latest_minus_Full,8,7,1,2.0
+mme_lite,subtype,Perception / Remote Sensing / count,50,Delay,Latest_minus_Full,9,9,0,0.0
+mme_lite,subtype,Perception / Remote Sensing / count,50,PositiveDelay,Latest_minus_Full,2,14,-12,-24.0
+mme_lite,subtype,Perception / Remote Sensing / position,50,A51,Latest_minus_Full,5,4,1,2.0
+mme_lite,subtype,Perception / Remote Sensing / position,50,B51,Latest_minus_Full,4,3,1,2.0
+mme_lite,subtype,Perception / Remote Sensing / position,50,Immediate,Latest_minus_Full,5,2,3,6.0
+mme_lite,subtype,Perception / Remote Sensing / position,50,Delay,Latest_minus_Full,6,4,2,4.0
+mme_lite,subtype,Perception / Remote Sensing / position,50,PositiveDelay,Latest_minus_Full,5,4,1,2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / attention_trafficsignal,50,A51,Latest_minus_Full,5,3,2,4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / attention_trafficsignal,50,B51,Latest_minus_Full,3,2,1,2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / attention_trafficsignal,50,Immediate,Latest_minus_Full,1,2,-1,-2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / attention_trafficsignal,50,Delay,Latest_minus_Full,1,2,-1,-2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / attention_trafficsignal,50,PositiveDelay,Latest_minus_Full,4,3,1,2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_ego,50,A51,Latest_minus_Full,7,8,-1,-2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_ego,50,B51,Latest_minus_Full,3,4,-1,-2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_ego,50,Immediate,Latest_minus_Full,2,1,1,2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_ego,50,Delay,Latest_minus_Full,4,7,-3,-6.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_ego,50,PositiveDelay,Latest_minus_Full,6,4,2,4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_pedestrian,50,A51,Latest_minus_Full,2,5,-3,-6.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_pedestrian,50,B51,Latest_minus_Full,2,8,-6,-12.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_pedestrian,50,Immediate,Latest_minus_Full,6,7,-1,-2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_pedestrian,50,Delay,Latest_minus_Full,3,7,-4,-8.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_pedestrian,50,PositiveDelay,Latest_minus_Full,5,7,-2,-4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_vehicle,50,A51,Latest_minus_Full,6,6,0,0.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_vehicle,50,B51,Latest_minus_Full,5,5,0,0.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_vehicle,50,Immediate,Latest_minus_Full,4,2,2,4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_vehicle,50,Delay,Latest_minus_Full,2,5,-3,-6.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / prediction_intention_vehicle,50,PositiveDelay,Latest_minus_Full,2,7,-5,-10.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2pedestrain,50,A51,Latest_minus_Full,4,6,-2,-4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2pedestrain,50,B51,Latest_minus_Full,6,6,0,0.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2pedestrain,50,Immediate,Latest_minus_Full,6,6,0,0.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2pedestrain,50,Delay,Latest_minus_Full,5,4,1,2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2pedestrain,50,PositiveDelay,Latest_minus_Full,6,4,2,4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2trafficsignal,50,A51,Latest_minus_Full,1,4,-3,-6.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2trafficsignal,50,B51,Latest_minus_Full,4,4,0,0.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2trafficsignal,50,Immediate,Latest_minus_Full,7,0,7,14.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2trafficsignal,50,Delay,Latest_minus_Full,9,0,9,18.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2trafficsignal,50,PositiveDelay,Latest_minus_Full,1,6,-5,-10.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2vehicle,50,A51,Latest_minus_Full,6,4,2,4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2vehicle,50,B51,Latest_minus_Full,3,8,-5,-10.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2vehicle,50,Immediate,Latest_minus_Full,1,4,-3,-6.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2vehicle,50,Delay,Latest_minus_Full,3,4,-1,-2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_ego2vehicle,50,PositiveDelay,Latest_minus_Full,7,4,3,6.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_other2other,50,A51,Latest_minus_Full,5,11,-6,-12.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_other2other,50,B51,Latest_minus_Full,5,7,-2,-4.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_other2other,50,Immediate,Latest_minus_Full,4,5,-1,-2.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_other2other,50,Delay,Latest_minus_Full,2,8,-6,-12.0
+mme_lite,subtype,Reasoning / Autonomous_Driving / relation_interaction_other2other,50,PositiveDelay,Latest_minus_Full,3,7,-4,-8.0
+mme_lite,subtype,Reasoning / Diagram and Table / diagram,50,A51,Latest_minus_Full,2,5,-3,-6.0
+mme_lite,subtype,Reasoning / Diagram and Table / diagram,50,B51,Latest_minus_Full,4,3,1,2.0
+mme_lite,subtype,Reasoning / Diagram and Table / diagram,50,Immediate,Latest_minus_Full,2,4,-2,-4.0
+mme_lite,subtype,Reasoning / Diagram and Table / diagram,50,Delay,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Reasoning / Diagram and Table / diagram,50,PositiveDelay,Latest_minus_Full,2,4,-2,-4.0
+mme_lite,subtype,Reasoning / Diagram and Table / table,50,A51,Latest_minus_Full,3,4,-1,-2.0
+mme_lite,subtype,Reasoning / Diagram and Table / table,50,B51,Latest_minus_Full,1,2,-1,-2.0
+mme_lite,subtype,Reasoning / Diagram and Table / table,50,Immediate,Latest_minus_Full,1,5,-4,-8.0
+mme_lite,subtype,Reasoning / Diagram and Table / table,50,Delay,Latest_minus_Full,2,1,1,2.0
+mme_lite,subtype,Reasoning / Diagram and Table / table,50,PositiveDelay,Latest_minus_Full,2,8,-6,-12.0
+mme_lite,subtype,Reasoning / Monitoring / calculate,50,A51,Latest_minus_Full,6,6,0,0.0
+mme_lite,subtype,Reasoning / Monitoring / calculate,50,B51,Latest_minus_Full,6,9,-3,-6.0
+mme_lite,subtype,Reasoning / Monitoring / calculate,50,Immediate,Latest_minus_Full,3,7,-4,-8.0
+mme_lite,subtype,Reasoning / Monitoring / calculate,50,Delay,Latest_minus_Full,6,8,-2,-4.0
+mme_lite,subtype,Reasoning / Monitoring / calculate,50,PositiveDelay,Latest_minus_Full,9,3,6,12.0
+mme_lite,subtype,Reasoning / Monitoring / intention,50,A51,Latest_minus_Full,5,2,3,6.0
+mme_lite,subtype,Reasoning / Monitoring / intention,50,B51,Latest_minus_Full,4,2,2,4.0
+mme_lite,subtype,Reasoning / Monitoring / intention,50,Immediate,Latest_minus_Full,3,5,-2,-4.0
+mme_lite,subtype,Reasoning / Monitoring / intention,50,Delay,Latest_minus_Full,4,0,4,8.0
+mme_lite,subtype,Reasoning / Monitoring / intention,50,PositiveDelay,Latest_minus_Full,4,5,-1,-2.0
+mme_lite,subtype,Reasoning / Monitoring / property,50,A51,Latest_minus_Full,4,0,4,8.0
+mme_lite,subtype,Reasoning / Monitoring / property,50,B51,Latest_minus_Full,2,2,0,0.0
+mme_lite,subtype,Reasoning / Monitoring / property,50,Immediate,Latest_minus_Full,2,3,-1,-2.0
+mme_lite,subtype,Reasoning / Monitoring / property,50,Delay,Latest_minus_Full,2,2,0,0.0
+mme_lite,subtype,Reasoning / Monitoring / property,50,PositiveDelay,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / character identification,50,A51,Latest_minus_Full,4,2,2,4.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / character identification,50,B51,Latest_minus_Full,2,4,-2,-4.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / character identification,50,Immediate,Latest_minus_Full,0,4,-4,-8.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / character identification,50,Delay,Latest_minus_Full,3,3,0,0.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / character identification,50,PositiveDelay,Latest_minus_Full,0,3,-3,-6.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / scene understanding,50,A51,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / scene understanding,50,B51,Latest_minus_Full,1,1,0,0.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / scene understanding,50,Immediate,Latest_minus_Full,5,1,4,8.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / scene understanding,50,Delay,Latest_minus_Full,4,0,4,8.0
+mme_lite,subtype,Reasoning / OCR with Complex Context / scene understanding,50,PositiveDelay,Latest_minus_Full,2,2,0,0.0
+mme_lite,domain,Autonomous_Driving,750,A51,Latest_minus_Full,70,88,-18,-2.4
+mme_lite,domain,Autonomous_Driving,750,B51,Latest_minus_Full,59,79,-20,-2.666667
+mme_lite,domain,Autonomous_Driving,750,Immediate,Latest_minus_Full,58,72,-14,-1.866667
+mme_lite,domain,Autonomous_Driving,750,Delay,Latest_minus_Full,63,75,-12,-1.6
+mme_lite,domain,Autonomous_Driving,750,PositiveDelay,Latest_minus_Full,75,76,-1,-0.133333
+mme_lite,domain,Diagram and Table,200,A51,Latest_minus_Full,8,10,-2,-1.0
+mme_lite,domain,Diagram and Table,200,B51,Latest_minus_Full,6,8,-2,-1.0
+mme_lite,domain,Diagram and Table,200,Immediate,Latest_minus_Full,6,13,-7,-3.5
+mme_lite,domain,Diagram and Table,200,Delay,Latest_minus_Full,3,3,0,0.0
+mme_lite,domain,Diagram and Table,200,PositiveDelay,Latest_minus_Full,5,18,-13,-6.5
+mme_lite,domain,Monitoring,469,A51,Latest_minus_Full,58,51,7,1.492537
+mme_lite,domain,Monitoring,469,B51,Latest_minus_Full,44,47,-3,-0.639659
+mme_lite,domain,Monitoring,469,Immediate,Latest_minus_Full,38,45,-7,-1.492537
+mme_lite,domain,Monitoring,469,Delay,Latest_minus_Full,52,31,21,4.477612
+mme_lite,domain,Monitoring,469,PositiveDelay,Latest_minus_Full,41,52,-11,-2.345416
+mme_lite,domain,OCR with Complex Context,350,A51,Latest_minus_Full,7,10,-3,-0.857143
+mme_lite,domain,OCR with Complex Context,350,B51,Latest_minus_Full,7,6,1,0.285714
+mme_lite,domain,OCR with Complex Context,350,Immediate,Latest_minus_Full,11,7,4,1.142857
+mme_lite,domain,OCR with Complex Context,350,Delay,Latest_minus_Full,11,5,6,1.714286
+mme_lite,domain,OCR with Complex Context,350,PositiveDelay,Latest_minus_Full,4,7,-3,-0.857143
+mme_lite,domain,Remote Sensing,150,A51,Latest_minus_Full,19,16,3,2.0
+mme_lite,domain,Remote Sensing,150,B51,Latest_minus_Full,19,19,0,0.0
+mme_lite,domain,Remote Sensing,150,Immediate,Latest_minus_Full,19,11,8,5.333333
+mme_lite,domain,Remote Sensing,150,Delay,Latest_minus_Full,18,20,-2,-1.333333
+mme_lite,domain,Remote Sensing,150,PositiveDelay,Latest_minus_Full,16,24,-8,-5.333333
+treebench,all,All,405,A51,Latest_minus_Full,52,35,17,4.197531
+treebench,all,All,405,B51,Latest_minus_Full,28,41,-13,-3.209877
+treebench,all,All,405,Immediate,Latest_minus_Full,20,41,-21,-5.185185
+treebench,all,All,405,Delay,Latest_minus_Full,20,34,-14,-3.45679
+treebench,all,All,405,PositiveDelay,Latest_minus_Full,42,34,8,1.975309
+treebench,category,Perception,149,A51,Latest_minus_Full,16,12,4,2.684564
+treebench,category,Perception,149,B51,Latest_minus_Full,7,13,-6,-4.026846
+treebench,category,Perception,149,Immediate,Latest_minus_Full,2,15,-13,-8.724832
+treebench,category,Perception,149,Delay,Latest_minus_Full,5,7,-2,-1.342282
+treebench,category,Perception,149,PositiveDelay,Latest_minus_Full,13,10,3,2.013423
+treebench,category,Reasoning,256,A51,Latest_minus_Full,36,23,13,5.078125
+treebench,category,Reasoning,256,B51,Latest_minus_Full,21,28,-7,-2.734375
+treebench,category,Reasoning,256,Immediate,Latest_minus_Full,18,26,-8,-3.125
+treebench,category,Reasoning,256,Delay,Latest_minus_Full,15,27,-12,-4.6875
+treebench,category,Reasoning,256,PositiveDelay,Latest_minus_Full,29,24,5,1.953125
+treebench,topic,Perception / Attributes,29,A51,Latest_minus_Full,3,4,-1,-3.448276
+treebench,topic,Perception / Attributes,29,B51,Latest_minus_Full,0,2,-2,-6.896552
+treebench,topic,Perception / Attributes,29,Immediate,Latest_minus_Full,1,5,-4,-13.793103
+treebench,topic,Perception / Attributes,29,Delay,Latest_minus_Full,0,2,-2,-6.896552
+treebench,topic,Perception / Attributes,29,PositiveDelay,Latest_minus_Full,3,3,0,0.0
+treebench,topic,Perception / Material,13,A51,Latest_minus_Full,1,0,1,7.692308
+treebench,topic,Perception / Material,13,B51,Latest_minus_Full,1,1,0,0.0
+treebench,topic,Perception / Material,13,Immediate,Latest_minus_Full,0,1,-1,-7.692308
+treebench,topic,Perception / Material,13,Delay,Latest_minus_Full,0,1,-1,-7.692308
+treebench,topic,Perception / Material,13,PositiveDelay,Latest_minus_Full,0,2,-2,-15.384615
+treebench,topic,Perception / OCR,68,A51,Latest_minus_Full,9,4,5,7.352941
+treebench,topic,Perception / OCR,68,B51,Latest_minus_Full,3,6,-3,-4.411765
+treebench,topic,Perception / OCR,68,Immediate,Latest_minus_Full,0,6,-6,-8.823529
+treebench,topic,Perception / OCR,68,Delay,Latest_minus_Full,5,1,4,5.882353
+treebench,topic,Perception / OCR,68,PositiveDelay,Latest_minus_Full,9,4,5,7.352941
+treebench,topic,Perception / Object Retrieval,16,A51,Latest_minus_Full,1,2,-1,-6.25
+treebench,topic,Perception / Object Retrieval,16,B51,Latest_minus_Full,2,0,2,12.5
+treebench,topic,Perception / Object Retrieval,16,Immediate,Latest_minus_Full,1,1,0,0.0
+treebench,topic,Perception / Object Retrieval,16,Delay,Latest_minus_Full,0,2,-2,-12.5
+treebench,topic,Perception / Object Retrieval,16,PositiveDelay,Latest_minus_Full,0,1,-1,-6.25
+treebench,topic,Perception / Physical State,23,A51,Latest_minus_Full,2,2,0,0.0
+treebench,topic,Perception / Physical State,23,B51,Latest_minus_Full,1,4,-3,-13.043478
+treebench,topic,Perception / Physical State,23,Immediate,Latest_minus_Full,0,2,-2,-8.695652
+treebench,topic,Perception / Physical State,23,Delay,Latest_minus_Full,0,1,-1,-4.347826
+treebench,topic,Perception / Physical State,23,PositiveDelay,Latest_minus_Full,1,0,1,4.347826
+treebench,topic,Reasoning / Comparison,44,A51,Latest_minus_Full,9,2,7,15.909091
+treebench,topic,Reasoning / Comparison,44,B51,Latest_minus_Full,5,6,-1,-2.272727
+treebench,topic,Reasoning / Comparison,44,Immediate,Latest_minus_Full,6,12,-6,-13.636364
+treebench,topic,Reasoning / Comparison,44,Delay,Latest_minus_Full,4,5,-1,-2.272727
+treebench,topic,Reasoning / Comparison,44,PositiveDelay,Latest_minus_Full,6,8,-2,-4.545455
+treebench,topic,Reasoning / Contact and Occlusion,41,A51,Latest_minus_Full,6,4,2,4.878049
+treebench,topic,Reasoning / Contact and Occlusion,41,B51,Latest_minus_Full,5,4,1,2.439024
+treebench,topic,Reasoning / Contact and Occlusion,41,Immediate,Latest_minus_Full,5,2,3,7.317073
+treebench,topic,Reasoning / Contact and Occlusion,41,Delay,Latest_minus_Full,1,2,-1,-2.439024
+treebench,topic,Reasoning / Contact and Occlusion,41,PositiveDelay,Latest_minus_Full,8,5,3,7.317073
+treebench,topic,Reasoning / Ordering,57,A51,Latest_minus_Full,7,9,-2,-3.508772
+treebench,topic,Reasoning / Ordering,57,B51,Latest_minus_Full,7,11,-4,-7.017544
+treebench,topic,Reasoning / Ordering,57,Immediate,Latest_minus_Full,4,8,-4,-7.017544
+treebench,topic,Reasoning / Ordering,57,Delay,Latest_minus_Full,5,11,-6,-10.526316
+treebench,topic,Reasoning / Ordering,57,PositiveDelay,Latest_minus_Full,9,5,4,7.017544
+treebench,topic,Reasoning / Perspective Transform,85,A51,Latest_minus_Full,13,6,7,8.235294
+treebench,topic,Reasoning / Perspective Transform,85,B51,Latest_minus_Full,4,6,-2,-2.352941
+treebench,topic,Reasoning / Perspective Transform,85,Immediate,Latest_minus_Full,3,3,0,0.0
+treebench,topic,Reasoning / Perspective Transform,85,Delay,Latest_minus_Full,4,6,-2,-2.352941
+treebench,topic,Reasoning / Perspective Transform,85,PositiveDelay,Latest_minus_Full,6,5,1,1.176471
+treebench,topic,Reasoning / Spatial Containment,29,A51,Latest_minus_Full,1,2,-1,-3.448276
+treebench,topic,Reasoning / Spatial Containment,29,B51,Latest_minus_Full,0,1,-1,-3.448276
+treebench,topic,Reasoning / Spatial Containment,29,Immediate,Latest_minus_Full,0,1,-1,-3.448276
+treebench,topic,Reasoning / Spatial Containment,29,Delay,Latest_minus_Full,1,3,-2,-6.896552
+treebench,topic,Reasoning / Spatial Containment,29,PositiveDelay,Latest_minus_Full,0,1,-1,-3.448276
+mmstar,all,All,1500,A51,Latest_minus_Full,142,154,-12,-0.8
+mmstar,all,All,1500,B51,Latest_minus_Full,99,113,-14,-0.933333
+mmstar,all,All,1500,Immediate,Latest_minus_Full,126,125,1,0.066667
+mmstar,all,All,1500,Delay,Latest_minus_Full,129,111,18,1.2
+mmstar,all,All,1500,PositiveDelay,Latest_minus_Full,124,126,-2,-0.133333
+mmstar,category,coarse perception,250,A51,Latest_minus_Full,13,16,-3,-1.2
+mmstar,category,coarse perception,250,B51,Latest_minus_Full,8,14,-6,-2.4
+mmstar,category,coarse perception,250,Immediate,Latest_minus_Full,18,15,3,1.2
+mmstar,category,coarse perception,250,Delay,Latest_minus_Full,12,11,1,0.4
+mmstar,category,coarse perception,250,PositiveDelay,Latest_minus_Full,16,18,-2,-0.8
+mmstar,category,fine-grained perception,250,A51,Latest_minus_Full,28,27,1,0.4
+mmstar,category,fine-grained perception,250,B51,Latest_minus_Full,10,22,-12,-4.8
+mmstar,category,fine-grained perception,250,Immediate,Latest_minus_Full,20,12,8,3.2
+mmstar,category,fine-grained perception,250,Delay,Latest_minus_Full,19,15,4,1.6
+mmstar,category,fine-grained perception,250,PositiveDelay,Latest_minus_Full,20,22,-2,-0.8
+mmstar,category,instance reasoning,250,A51,Latest_minus_Full,22,21,1,0.4
+mmstar,category,instance reasoning,250,B51,Latest_minus_Full,11,13,-2,-0.8
+mmstar,category,instance reasoning,250,Immediate,Latest_minus_Full,19,19,0,0.0
+mmstar,category,instance reasoning,250,Delay,Latest_minus_Full,25,18,7,2.8
+mmstar,category,instance reasoning,250,PositiveDelay,Latest_minus_Full,20,13,7,2.8
+mmstar,category,logical reasoning,250,A51,Latest_minus_Full,19,33,-14,-5.6
+mmstar,category,logical reasoning,250,B51,Latest_minus_Full,22,15,7,2.8
+mmstar,category,logical reasoning,250,Immediate,Latest_minus_Full,24,21,3,1.2
+mmstar,category,logical reasoning,250,Delay,Latest_minus_Full,26,20,6,2.4
+mmstar,category,logical reasoning,250,PositiveDelay,Latest_minus_Full,25,24,1,0.4
+mmstar,category,math,250,A51,Latest_minus_Full,21,26,-5,-2.0
+mmstar,category,math,250,B51,Latest_minus_Full,22,22,0,0.0
+mmstar,category,math,250,Immediate,Latest_minus_Full,17,27,-10,-4.0
+mmstar,category,math,250,Delay,Latest_minus_Full,23,20,3,1.2
+mmstar,category,math,250,PositiveDelay,Latest_minus_Full,22,19,3,1.2
+mmstar,category,science & technology,250,A51,Latest_minus_Full,39,31,8,3.2
+mmstar,category,science & technology,250,B51,Latest_minus_Full,26,27,-1,-0.4
+mmstar,category,science & technology,250,Immediate,Latest_minus_Full,28,31,-3,-1.2
+mmstar,category,science & technology,250,Delay,Latest_minus_Full,24,27,-3,-1.2
+mmstar,category,science & technology,250,PositiveDelay,Latest_minus_Full,21,30,-9,-3.6
+mmstar,topic,coarse perception / image emotion,31,A51,Latest_minus_Full,1,2,-1,-3.225806
+mmstar,topic,coarse perception / image emotion,31,B51,Latest_minus_Full,0,1,-1,-3.225806
+mmstar,topic,coarse perception / image emotion,31,Immediate,Latest_minus_Full,1,2,-1,-3.225806
+mmstar,topic,coarse perception / image emotion,31,Delay,Latest_minus_Full,0,2,-2,-6.451613
+mmstar,topic,coarse perception / image emotion,31,PositiveDelay,Latest_minus_Full,2,2,0,0.0
+mmstar,topic,coarse perception / image scene and topic,141,A51,Latest_minus_Full,9,10,-1,-0.70922
+mmstar,topic,coarse perception / image scene and topic,141,B51,Latest_minus_Full,5,13,-8,-5.673759
+mmstar,topic,coarse perception / image scene and topic,141,Immediate,Latest_minus_Full,13,10,3,2.12766
+mmstar,topic,coarse perception / image scene and topic,141,Delay,Latest_minus_Full,11,7,4,2.836879
+mmstar,topic,coarse perception / image scene and topic,141,PositiveDelay,Latest_minus_Full,9,13,-4,-2.836879
+mmstar,topic,coarse perception / image style & quality,78,A51,Latest_minus_Full,3,4,-1,-1.282051
+mmstar,topic,coarse perception / image style & quality,78,B51,Latest_minus_Full,3,0,3,3.846154
+mmstar,topic,coarse perception / image style & quality,78,Immediate,Latest_minus_Full,4,3,1,1.282051
+mmstar,topic,coarse perception / image style & quality,78,Delay,Latest_minus_Full,1,2,-1,-1.282051
+mmstar,topic,coarse perception / image style & quality,78,PositiveDelay,Latest_minus_Full,5,3,2,2.564103
+mmstar,topic,fine-grained perception / localization,40,A51,Latest_minus_Full,4,5,-1,-2.5
+mmstar,topic,fine-grained perception / localization,40,B51,Latest_minus_Full,1,1,0,0.0
+mmstar,topic,fine-grained perception / localization,40,Immediate,Latest_minus_Full,2,1,1,2.5
+mmstar,topic,fine-grained perception / localization,40,Delay,Latest_minus_Full,2,1,1,2.5
+mmstar,topic,fine-grained perception / localization,40,PositiveDelay,Latest_minus_Full,3,4,-1,-2.5
+mmstar,topic,fine-grained perception / object counting,92,A51,Latest_minus_Full,14,11,3,3.26087
+mmstar,topic,fine-grained perception / object counting,92,B51,Latest_minus_Full,6,12,-6,-6.521739
+mmstar,topic,fine-grained perception / object counting,92,Immediate,Latest_minus_Full,9,4,5,5.434783
+mmstar,topic,fine-grained perception / object counting,92,Delay,Latest_minus_Full,12,7,5,5.434783
+mmstar,topic,fine-grained perception / object counting,92,PositiveDelay,Latest_minus_Full,9,13,-4,-4.347826
+mmstar,topic,fine-grained perception / recognition,118,A51,Latest_minus_Full,10,11,-1,-0.847458
+mmstar,topic,fine-grained perception / recognition,118,B51,Latest_minus_Full,3,9,-6,-5.084746
+mmstar,topic,fine-grained perception / recognition,118,Immediate,Latest_minus_Full,9,7,2,1.694915
+mmstar,topic,fine-grained perception / recognition,118,Delay,Latest_minus_Full,5,7,-2,-1.694915
+mmstar,topic,fine-grained perception / recognition,118,PositiveDelay,Latest_minus_Full,8,5,3,2.542373
+mmstar,topic,instance reasoning / cross-instance attribute reasoning,89,A51,Latest_minus_Full,9,12,-3,-3.370787
+mmstar,topic,instance reasoning / cross-instance attribute reasoning,89,B51,Latest_minus_Full,6,9,-3,-3.370787
+mmstar,topic,instance reasoning / cross-instance attribute reasoning,89,Immediate,Latest_minus_Full,7,11,-4,-4.494382
+mmstar,topic,instance reasoning / cross-instance attribute reasoning,89,Delay,Latest_minus_Full,13,14,-1,-1.123596
+mmstar,topic,instance reasoning / cross-instance attribute reasoning,89,PositiveDelay,Latest_minus_Full,12,3,9,10.11236
+mmstar,topic,instance reasoning / cross-instance relation reasoning,62,A51,Latest_minus_Full,4,5,-1,-1.612903
+mmstar,topic,instance reasoning / cross-instance relation reasoning,62,B51,Latest_minus_Full,4,4,0,0.0
+mmstar,topic,instance reasoning / cross-instance relation reasoning,62,Immediate,Latest_minus_Full,6,6,0,0.0
+mmstar,topic,instance reasoning / cross-instance relation reasoning,62,Delay,Latest_minus_Full,5,0,5,8.064516
+mmstar,topic,instance reasoning / cross-instance relation reasoning,62,PositiveDelay,Latest_minus_Full,4,7,-3,-4.83871
+mmstar,topic,instance reasoning / single-instance reasoning,99,A51,Latest_minus_Full,9,4,5,5.050505
+mmstar,topic,instance reasoning / single-instance reasoning,99,B51,Latest_minus_Full,1,0,1,1.010101
+mmstar,topic,instance reasoning / single-instance reasoning,99,Immediate,Latest_minus_Full,6,2,4,4.040404
+mmstar,topic,instance reasoning / single-instance reasoning,99,Delay,Latest_minus_Full,7,4,3,3.030303
+mmstar,topic,instance reasoning / single-instance reasoning,99,PositiveDelay,Latest_minus_Full,4,3,1,1.010101
+mmstar,topic,logical reasoning / code & sequence reasoning,39,A51,Latest_minus_Full,2,5,-3,-7.692308
+mmstar,topic,logical reasoning / code & sequence reasoning,39,B51,Latest_minus_Full,1,2,-1,-2.564103
+mmstar,topic,logical reasoning / code & sequence reasoning,39,Immediate,Latest_minus_Full,5,2,3,7.692308
+mmstar,topic,logical reasoning / code & sequence reasoning,39,Delay,Latest_minus_Full,6,4,2,5.128205
+mmstar,topic,logical reasoning / code & sequence reasoning,39,PositiveDelay,Latest_minus_Full,2,3,-1,-2.564103
+mmstar,topic,logical reasoning / common reasoning,101,A51,Latest_minus_Full,8,16,-8,-7.920792
+mmstar,topic,logical reasoning / common reasoning,101,B51,Latest_minus_Full,11,6,5,4.950495
+mmstar,topic,logical reasoning / common reasoning,101,Immediate,Latest_minus_Full,4,9,-5,-4.950495
+mmstar,topic,logical reasoning / common reasoning,101,Delay,Latest_minus_Full,11,8,3,2.970297
+mmstar,topic,logical reasoning / common reasoning,101,PositiveDelay,Latest_minus_Full,9,12,-3,-2.970297
+mmstar,topic,logical reasoning / diagram reasoning,110,A51,Latest_minus_Full,9,12,-3,-2.727273
+mmstar,topic,logical reasoning / diagram reasoning,110,B51,Latest_minus_Full,10,7,3,2.727273
+mmstar,topic,logical reasoning / diagram reasoning,110,Immediate,Latest_minus_Full,15,10,5,4.545455
+mmstar,topic,logical reasoning / diagram reasoning,110,Delay,Latest_minus_Full,9,8,1,0.909091
+mmstar,topic,logical reasoning / diagram reasoning,110,PositiveDelay,Latest_minus_Full,14,9,5,4.545455
+mmstar,topic,math / geometry,116,A51,Latest_minus_Full,8,12,-4,-3.448276
+mmstar,topic,math / geometry,116,B51,Latest_minus_Full,13,10,3,2.586207
+mmstar,topic,math / geometry,116,Immediate,Latest_minus_Full,9,11,-2,-1.724138
+mmstar,topic,math / geometry,116,Delay,Latest_minus_Full,8,14,-6,-5.172414
+mmstar,topic,math / geometry,116,PositiveDelay,Latest_minus_Full,14,8,6,5.172414
+mmstar,topic,math / numeric commonsense and calculation,48,A51,Latest_minus_Full,11,5,6,12.5
+mmstar,topic,math / numeric commonsense and calculation,48,B51,Latest_minus_Full,3,6,-3,-6.25
+mmstar,topic,math / numeric commonsense and calculation,48,Immediate,Latest_minus_Full,4,7,-3,-6.25
+mmstar,topic,math / numeric commonsense and calculation,48,Delay,Latest_minus_Full,8,2,6,12.5
+mmstar,topic,math / numeric commonsense and calculation,48,PositiveDelay,Latest_minus_Full,4,5,-1,-2.083333
+mmstar,topic,math / statistical reasoning,86,A51,Latest_minus_Full,2,9,-7,-8.139535
+mmstar,topic,math / statistical reasoning,86,B51,Latest_minus_Full,6,6,0,0.0
+mmstar,topic,math / statistical reasoning,86,Immediate,Latest_minus_Full,4,9,-5,-5.813953
+mmstar,topic,math / statistical reasoning,86,Delay,Latest_minus_Full,7,4,3,3.488372
+mmstar,topic,math / statistical reasoning,86,PositiveDelay,Latest_minus_Full,4,6,-2,-2.325581
+mmstar,topic,science & technology / biology & chemistry & physics,146,A51,Latest_minus_Full,22,16,6,4.109589
+mmstar,topic,science & technology / biology & chemistry & physics,146,B51,Latest_minus_Full,12,18,-6,-4.109589
+mmstar,topic,science & technology / biology & chemistry & physics,146,Immediate,Latest_minus_Full,17,17,0,0.0
+mmstar,topic,science & technology / biology & chemistry & physics,146,Delay,Latest_minus_Full,13,10,3,2.054795
+mmstar,topic,science & technology / biology & chemistry & physics,146,PositiveDelay,Latest_minus_Full,15,18,-3,-2.054795
+mmstar,topic,science & technology / electronics & energy & mechanical eng.,46,A51,Latest_minus_Full,6,11,-5,-10.869565
+mmstar,topic,science & technology / electronics & energy & mechanical eng.,46,B51,Latest_minus_Full,4,5,-1,-2.173913
+mmstar,topic,science & technology / electronics & energy & mechanical eng.,46,Immediate,Latest_minus_Full,8,7,1,2.173913
+mmstar,topic,science & technology / electronics & energy & mechanical eng.,46,Delay,Latest_minus_Full,1,11,-10,-21.73913
+mmstar,topic,science & technology / electronics & energy & mechanical eng.,46,PositiveDelay,Latest_minus_Full,1,7,-6,-13.043478
+mmstar,topic,science & technology / geography & earth science & agriculture,58,A51,Latest_minus_Full,11,4,7,12.068966
+mmstar,topic,science & technology / geography & earth science & agriculture,58,B51,Latest_minus_Full,10,4,6,10.344828
+mmstar,topic,science & technology / geography & earth science & agriculture,58,Immediate,Latest_minus_Full,3,7,-4,-6.896552
+mmstar,topic,science & technology / geography & earth science & agriculture,58,Delay,Latest_minus_Full,10,6,4,6.896552
+mmstar,topic,science & technology / geography & earth science & agriculture,58,PositiveDelay,Latest_minus_Full,5,5,0,0.0
+mmstar,reference,available,1495,A51,Latest_minus_Full,142,154,-12,-0.802676
+mmstar,reference,available,1495,B51,Latest_minus_Full,98,113,-15,-1.003344
+mmstar,reference,available,1495,Immediate,Latest_minus_Full,126,125,1,0.06689
+mmstar,reference,available,1495,Delay,Latest_minus_Full,129,111,18,1.204013
+mmstar,reference,available,1495,PositiveDelay,Latest_minus_Full,124,126,-2,-0.133779
+mmstar,reference,unavailable,5,A51,Latest_minus_Full,0,0,0,0.0
+mmstar,reference,unavailable,5,B51,Latest_minus_Full,1,0,1,20.0
+mmstar,reference,unavailable,5,Immediate,Latest_minus_Full,0,0,0,0.0
+mmstar,reference,unavailable,5,Delay,Latest_minus_Full,0,0,0,0.0
+mmstar,reference,unavailable,5,PositiveDelay,Latest_minus_Full,0,0,0,0.0
+chartqa,all,All,2500,A51,Latest_minus_Full,136,123,13,0.52
+chartqa,all,All,2500,B51,Latest_minus_Full,97,97,0,0.0
+chartqa,all,All,2500,Immediate,Latest_minus_Full,122,132,-10,-0.4
+chartqa,all,All,2500,Delay,Latest_minus_Full,64,56,8,0.32
+chartqa,all,All,2500,PositiveDelay,Latest_minus_Full,108,120,-12,-0.48
+chartqa,category,augmented_test,1250,A51,Latest_minus_Full,48,50,-2,-0.16
+chartqa,category,augmented_test,1250,B51,Latest_minus_Full,38,39,-1,-0.08
+chartqa,category,augmented_test,1250,Immediate,Latest_minus_Full,43,53,-10,-0.8
+chartqa,category,augmented_test,1250,Delay,Latest_minus_Full,12,20,-8,-0.64
+chartqa,category,augmented_test,1250,PositiveDelay,Latest_minus_Full,47,38,9,0.72
+chartqa,category,human_test,1250,A51,Latest_minus_Full,88,73,15,1.2
+chartqa,category,human_test,1250,B51,Latest_minus_Full,59,58,1,0.08
+chartqa,category,human_test,1250,Immediate,Latest_minus_Full,79,79,0,0.0
+chartqa,category,human_test,1250,Delay,Latest_minus_Full,52,36,16,1.28
+chartqa,category,human_test,1250,PositiveDelay,Latest_minus_Full,61,82,-21,-1.68
+vstar,all,All,191,A51,Latest_minus_Full,2,11,-9,-4.712042
+vstar,all,All,191,B51,Latest_minus_Full,13,5,8,4.188482
+vstar,all,All,191,Immediate,Latest_minus_Full,9,7,2,1.04712
+vstar,all,All,191,Delay,Latest_minus_Full,5,10,-5,-2.617801
+vstar,all,All,191,PositiveDelay,Latest_minus_Full,15,6,9,4.712042
+vstar,category,direct_attributes,115,A51,Latest_minus_Full,0,3,-3,-2.608696
+vstar,category,direct_attributes,115,B51,Latest_minus_Full,2,5,-3,-2.608696
+vstar,category,direct_attributes,115,Immediate,Latest_minus_Full,3,2,1,0.869565
+vstar,category,direct_attributes,115,Delay,Latest_minus_Full,4,4,0,0.0
+vstar,category,direct_attributes,115,PositiveDelay,Latest_minus_Full,4,1,3,2.608696
+vstar,category,relative_position,76,A51,Latest_minus_Full,2,8,-6,-7.894737
+vstar,category,relative_position,76,B51,Latest_minus_Full,11,0,11,14.473684
+vstar,category,relative_position,76,Immediate,Latest_minus_Full,6,5,1,1.315789
+vstar,category,relative_position,76,Delay,Latest_minus_Full,1,6,-5,-6.578947
+vstar,category,relative_position,76,PositiveDelay,Latest_minus_Full,11,5,6,7.894737
+o3bench,all,All,345,A51,Latest_minus_Full,46,64,-18,-5.217391
+o3bench,all,All,345,B51,Latest_minus_Full,43,48,-5,-1.449275
+o3bench,all,All,345,Immediate,Latest_minus_Full,48,51,-3,-0.869565
+o3bench,all,All,345,Delay,Latest_minus_Full,31,50,-19,-5.507246
+o3bench,all,All,345,PositiveDelay,Latest_minus_Full,48,47,1,0.289855
+o3bench,category,chart,163,A51,Latest_minus_Full,21,33,-12,-7.361963
+o3bench,category,chart,163,B51,Latest_minus_Full,26,25,1,0.613497
+o3bench,category,chart,163,Immediate,Latest_minus_Full,23,25,-2,-1.226994
+o3bench,category,chart,163,Delay,Latest_minus_Full,15,18,-3,-1.840491
+o3bench,category,chart,163,PositiveDelay,Latest_minus_Full,28,24,4,2.453988
+o3bench,category,map,182,A51,Latest_minus_Full,25,31,-6,-3.296703
+o3bench,category,map,182,B51,Latest_minus_Full,17,23,-6,-3.296703
+o3bench,category,map,182,Immediate,Latest_minus_Full,25,26,-1,-0.549451
+o3bench,category,map,182,Delay,Latest_minus_Full,16,32,-16,-8.791209
+o3bench,category,map,182,PositiveDelay,Latest_minus_Full,20,23,-3,-1.648352
+o3bench,target_count,1,30,A51,Latest_minus_Full,3,7,-4,-13.333333
+o3bench,target_count,1,30,B51,Latest_minus_Full,3,4,-1,-3.333333
+o3bench,target_count,1,30,Immediate,Latest_minus_Full,4,3,1,3.333333
+o3bench,target_count,1,30,Delay,Latest_minus_Full,2,2,0,0.0
+o3bench,target_count,1,30,PositiveDelay,Latest_minus_Full,4,4,0,0.0
+o3bench,target_count,2,184,A51,Latest_minus_Full,24,30,-6,-3.26087
+o3bench,target_count,2,184,B51,Latest_minus_Full,22,29,-7,-3.804348
+o3bench,target_count,2,184,Immediate,Latest_minus_Full,26,26,0,0.0
+o3bench,target_count,2,184,Delay,Latest_minus_Full,10,26,-16,-8.695652
+o3bench,target_count,2,184,PositiveDelay,Latest_minus_Full,22,26,-4,-2.173913
+o3bench,target_count,3+,131,A51,Latest_minus_Full,19,27,-8,-6.10687
+o3bench,target_count,3+,131,B51,Latest_minus_Full,18,15,3,2.290076
+o3bench,target_count,3+,131,Immediate,Latest_minus_Full,18,22,-4,-3.053435
+o3bench,target_count,3+,131,Delay,Latest_minus_Full,19,22,-3,-2.290076
+o3bench,target_count,3+,131,PositiveDelay,Latest_minus_Full,22,17,5,3.816794
+hrbench_4k,all,All,800,A51,Latest_minus_Full,33,38,-5,-0.625
+hrbench_4k,all,All,800,B51,Latest_minus_Full,32,30,2,0.25
+hrbench_4k,all,All,800,Immediate,Latest_minus_Full,34,36,-2,-0.25
+hrbench_4k,all,All,800,Delay,Latest_minus_Full,29,30,-1,-0.125
+hrbench_4k,all,All,800,PositiveDelay,Latest_minus_Full,32,48,-16,-2.0
+hrbench_4k,category,cross,400,A51,Latest_minus_Full,22,29,-7,-1.75
+hrbench_4k,category,cross,400,B51,Latest_minus_Full,22,23,-1,-0.25
+hrbench_4k,category,cross,400,Immediate,Latest_minus_Full,25,28,-3,-0.75
+hrbench_4k,category,cross,400,Delay,Latest_minus_Full,19,19,0,0.0
+hrbench_4k,category,cross,400,PositiveDelay,Latest_minus_Full,20,34,-14,-3.5
+hrbench_4k,category,single,400,A51,Latest_minus_Full,11,9,2,0.5
+hrbench_4k,category,single,400,B51,Latest_minus_Full,10,7,3,0.75
+hrbench_4k,category,single,400,Immediate,Latest_minus_Full,9,8,1,0.25
+hrbench_4k,category,single,400,Delay,Latest_minus_Full,10,11,-1,-0.25
+hrbench_4k,category,single,400,PositiveDelay,Latest_minus_Full,12,14,-2,-0.5
+hrbench_4k,cycle,0,200,A51,Latest_minus_Full,9,13,-4,-2.0
+hrbench_4k,cycle,0,200,B51,Latest_minus_Full,11,6,5,2.5
+hrbench_4k,cycle,0,200,Immediate,Latest_minus_Full,7,13,-6,-3.0
+hrbench_4k,cycle,0,200,Delay,Latest_minus_Full,5,7,-2,-1.0
+hrbench_4k,cycle,0,200,PositiveDelay,Latest_minus_Full,9,16,-7,-3.5
+hrbench_4k,cycle,1,200,A51,Latest_minus_Full,8,8,0,0.0
+hrbench_4k,cycle,1,200,B51,Latest_minus_Full,7,5,2,1.0
+hrbench_4k,cycle,1,200,Immediate,Latest_minus_Full,11,7,4,2.0
+hrbench_4k,cycle,1,200,Delay,Latest_minus_Full,9,8,1,0.5
+hrbench_4k,cycle,1,200,PositiveDelay,Latest_minus_Full,6,11,-5,-2.5
+hrbench_4k,cycle,2,200,A51,Latest_minus_Full,9,10,-1,-0.5
+hrbench_4k,cycle,2,200,B51,Latest_minus_Full,8,10,-2,-1.0
+hrbench_4k,cycle,2,200,Immediate,Latest_minus_Full,7,8,-1,-0.5
+hrbench_4k,cycle,2,200,Delay,Latest_minus_Full,7,5,2,1.0
+hrbench_4k,cycle,2,200,PositiveDelay,Latest_minus_Full,9,10,-1,-0.5
+hrbench_4k,cycle,3,200,A51,Latest_minus_Full,7,7,0,0.0
+hrbench_4k,cycle,3,200,B51,Latest_minus_Full,6,9,-3,-1.5
+hrbench_4k,cycle,3,200,Immediate,Latest_minus_Full,9,8,1,0.5
+hrbench_4k,cycle,3,200,Delay,Latest_minus_Full,8,10,-2,-1.0
+hrbench_4k,cycle,3,200,PositiveDelay,Latest_minus_Full,8,11,-3,-1.5
+hrbench_8k,all,All,800,A51,Latest_minus_Full,46,58,-12,-1.5
+hrbench_8k,all,All,800,B51,Latest_minus_Full,43,37,6,0.75
+hrbench_8k,all,All,800,Immediate,Latest_minus_Full,39,57,-18,-2.25
+hrbench_8k,all,All,800,Delay,Latest_minus_Full,36,32,4,0.5
+hrbench_8k,all,All,800,PositiveDelay,Latest_minus_Full,39,48,-9,-1.125
+hrbench_8k,category,cross,400,A51,Latest_minus_Full,26,38,-12,-3.0
+hrbench_8k,category,cross,400,B51,Latest_minus_Full,26,28,-2,-0.5
+hrbench_8k,category,cross,400,Immediate,Latest_minus_Full,30,39,-9,-2.25
+hrbench_8k,category,cross,400,Delay,Latest_minus_Full,21,24,-3,-0.75
+hrbench_8k,category,cross,400,PositiveDelay,Latest_minus_Full,28,33,-5,-1.25
+hrbench_8k,category,single,400,A51,Latest_minus_Full,20,20,0,0.0
+hrbench_8k,category,single,400,B51,Latest_minus_Full,17,9,8,2.0
+hrbench_8k,category,single,400,Immediate,Latest_minus_Full,9,18,-9,-2.25
+hrbench_8k,category,single,400,Delay,Latest_minus_Full,15,8,7,1.75
+hrbench_8k,category,single,400,PositiveDelay,Latest_minus_Full,11,15,-4,-1.0
+hrbench_8k,cycle,0,200,A51,Latest_minus_Full,9,16,-7,-3.5
+hrbench_8k,cycle,0,200,B51,Latest_minus_Full,12,6,6,3.0
+hrbench_8k,cycle,0,200,Immediate,Latest_minus_Full,4,13,-9,-4.5
+hrbench_8k,cycle,0,200,Delay,Latest_minus_Full,6,11,-5,-2.5
+hrbench_8k,cycle,0,200,PositiveDelay,Latest_minus_Full,11,10,1,0.5
+hrbench_8k,cycle,1,200,A51,Latest_minus_Full,13,15,-2,-1.0
+hrbench_8k,cycle,1,200,B51,Latest_minus_Full,12,9,3,1.5
+hrbench_8k,cycle,1,200,Immediate,Latest_minus_Full,12,11,1,0.5
+hrbench_8k,cycle,1,200,Delay,Latest_minus_Full,7,8,-1,-0.5
+hrbench_8k,cycle,1,200,PositiveDelay,Latest_minus_Full,7,11,-4,-2.0
+hrbench_8k,cycle,2,200,A51,Latest_minus_Full,15,12,3,1.5
+hrbench_8k,cycle,2,200,B51,Latest_minus_Full,12,13,-1,-0.5
+hrbench_8k,cycle,2,200,Immediate,Latest_minus_Full,11,13,-2,-1.0
+hrbench_8k,cycle,2,200,Delay,Latest_minus_Full,10,9,1,0.5
+hrbench_8k,cycle,2,200,PositiveDelay,Latest_minus_Full,14,13,1,0.5
+hrbench_8k,cycle,3,200,A51,Latest_minus_Full,9,15,-6,-3.0
+hrbench_8k,cycle,3,200,B51,Latest_minus_Full,7,9,-2,-1.0
+hrbench_8k,cycle,3,200,Immediate,Latest_minus_Full,12,20,-8,-4.0
+hrbench_8k,cycle,3,200,Delay,Latest_minus_Full,13,4,9,4.5
+hrbench_8k,cycle,3,200,PositiveDelay,Latest_minus_Full,7,14,-7,-3.5
+worldbench,all,All,2000,A51,Latest_minus_Full,264,253,11,0.55
+worldbench,all,All,2000,B51,Latest_minus_Full,228,267,-39,-1.95
+worldbench,all,All,2000,Immediate,Latest_minus_Full,218,244,-26,-1.3
+worldbench,all,All,2000,Delay,Latest_minus_Full,229,219,10,0.5
+worldbench,all,All,2000,PositiveDelay,Latest_minus_Full,270,268,2,0.1
+worldbench,category,Academics,228,A51,Latest_minus_Full,24,35,-11,-4.824561
+worldbench,category,Academics,228,B51,Latest_minus_Full,38,25,13,5.701754
+worldbench,category,Academics,228,Immediate,Latest_minus_Full,32,22,10,4.385965
+worldbench,category,Academics,228,Delay,Latest_minus_Full,22,19,3,1.315789
+worldbench,category,Academics,228,PositiveDelay,Latest_minus_Full,35,26,9,3.947368
+worldbench,category,Agents,166,A51,Latest_minus_Full,20,21,-1,-0.60241
+worldbench,category,Agents,166,B51,Latest_minus_Full,22,19,3,1.807229
+worldbench,category,Agents,166,Immediate,Latest_minus_Full,17,16,1,0.60241
+worldbench,category,Agents,166,Delay,Latest_minus_Full,17,22,-5,-3.012048
+worldbench,category,Agents,166,PositiveDelay,Latest_minus_Full,30,25,5,3.012048
+worldbench,category,Digital World,248,A51,Latest_minus_Full,30,26,4,1.612903
+worldbench,category,Digital World,248,B51,Latest_minus_Full,23,27,-4,-1.612903
+worldbench,category,Digital World,248,Immediate,Latest_minus_Full,23,29,-6,-2.419355
+worldbench,category,Digital World,248,Delay,Latest_minus_Full,27,19,8,3.225806
+worldbench,category,Digital World,248,PositiveDelay,Latest_minus_Full,28,32,-4,-1.612903
+worldbench,category,"Documents, Charts,& Tables",172,A51,Latest_minus_Full,33,23,10,5.813953
+worldbench,category,"Documents, Charts,& Tables",172,B51,Latest_minus_Full,21,22,-1,-0.581395
+worldbench,category,"Documents, Charts,& Tables",172,Immediate,Latest_minus_Full,19,24,-5,-2.906977
+worldbench,category,"Documents, Charts,& Tables",172,Delay,Latest_minus_Full,28,18,10,5.813953
+worldbench,category,"Documents, Charts,& Tables",172,PositiveDelay,Latest_minus_Full,20,25,-5,-2.906977
+worldbench,category,Living Things,245,A51,Latest_minus_Full,31,33,-2,-0.816327
+worldbench,category,Living Things,245,B51,Latest_minus_Full,22,42,-20,-8.163265
+worldbench,category,Living Things,245,Immediate,Latest_minus_Full,30,29,1,0.408163
+worldbench,category,Living Things,245,Delay,Latest_minus_Full,33,30,3,1.22449
+worldbench,category,Living Things,245,PositiveDelay,Latest_minus_Full,31,37,-6,-2.44898
+worldbench,category,Objects,506,A51,Latest_minus_Full,68,59,9,1.778656
+worldbench,category,Objects,506,B51,Latest_minus_Full,54,80,-26,-5.13834
+worldbench,category,Objects,506,Immediate,Latest_minus_Full,58,64,-6,-1.185771
+worldbench,category,Objects,506,Delay,Latest_minus_Full,51,64,-13,-2.56917
+worldbench,category,Objects,506,PositiveDelay,Latest_minus_Full,65,61,4,0.790514
+worldbench,category,Scenes,435,A51,Latest_minus_Full,58,56,2,0.45977
+worldbench,category,Scenes,435,B51,Latest_minus_Full,48,52,-4,-0.91954
+worldbench,category,Scenes,435,Immediate,Latest_minus_Full,39,60,-21,-4.827586
+worldbench,category,Scenes,435,Delay,Latest_minus_Full,51,47,4,0.91954
+worldbench,category,Scenes,435,PositiveDelay,Latest_minus_Full,61,62,-1,-0.229885
+mmmu_pro,all,All,1730,A51,Latest_minus_Full,170,145,25,1.445087
+mmmu_pro,all,All,1730,B51,Latest_minus_Full,161,161,0,0.0
+mmmu_pro,all,All,1730,Immediate,Latest_minus_Full,147,136,11,0.635838
+mmmu_pro,all,All,1730,Delay,Latest_minus_Full,139,141,-2,-0.115607
+mmmu_pro,all,All,1730,PositiveDelay,Latest_minus_Full,163,148,15,0.867052
+mmmu_pro,category,Accounting,58,A51,Latest_minus_Full,5,6,-1,-1.724138
+mmmu_pro,category,Accounting,58,B51,Latest_minus_Full,9,3,6,10.344828
+mmmu_pro,category,Accounting,58,Immediate,Latest_minus_Full,5,4,1,1.724138
+mmmu_pro,category,Accounting,58,Delay,Latest_minus_Full,4,1,3,5.172414
+mmmu_pro,category,Accounting,58,PositiveDelay,Latest_minus_Full,4,7,-3,-5.172414
+mmmu_pro,category,Agriculture,60,A51,Latest_minus_Full,5,4,1,1.666667
+mmmu_pro,category,Agriculture,60,B51,Latest_minus_Full,8,4,4,6.666667
+mmmu_pro,category,Agriculture,60,Immediate,Latest_minus_Full,4,6,-2,-3.333333
+mmmu_pro,category,Agriculture,60,Delay,Latest_minus_Full,5,4,1,1.666667
+mmmu_pro,category,Agriculture,60,PositiveDelay,Latest_minus_Full,7,4,3,5.0
+mmmu_pro,category,Architecture_and_Engineering,60,A51,Latest_minus_Full,5,6,-1,-1.666667
+mmmu_pro,category,Architecture_and_Engineering,60,B51,Latest_minus_Full,3,8,-5,-8.333333
+mmmu_pro,category,Architecture_and_Engineering,60,Immediate,Latest_minus_Full,6,6,0,0.0
+mmmu_pro,category,Architecture_and_Engineering,60,Delay,Latest_minus_Full,7,5,2,3.333333
+mmmu_pro,category,Architecture_and_Engineering,60,PositiveDelay,Latest_minus_Full,8,5,3,5.0
+mmmu_pro,category,Art,53,A51,Latest_minus_Full,4,5,-1,-1.886792
+mmmu_pro,category,Art,53,B51,Latest_minus_Full,4,1,3,5.660377
+mmmu_pro,category,Art,53,Immediate,Latest_minus_Full,3,1,2,3.773585
+mmmu_pro,category,Art,53,Delay,Latest_minus_Full,1,1,0,0.0
+mmmu_pro,category,Art,53,PositiveDelay,Latest_minus_Full,4,4,0,0.0
+mmmu_pro,category,Art_Theory,55,A51,Latest_minus_Full,7,5,2,3.636364
+mmmu_pro,category,Art_Theory,55,B51,Latest_minus_Full,3,2,1,1.818182
+mmmu_pro,category,Art_Theory,55,Immediate,Latest_minus_Full,3,0,3,5.454545
+mmmu_pro,category,Art_Theory,55,Delay,Latest_minus_Full,1,3,-2,-3.636364
+mmmu_pro,category,Art_Theory,55,PositiveDelay,Latest_minus_Full,5,7,-2,-3.636364
+mmmu_pro,category,Basic_Medical_Science,52,A51,Latest_minus_Full,5,1,4,7.692308
+mmmu_pro,category,Basic_Medical_Science,52,B51,Latest_minus_Full,4,3,1,1.923077
+mmmu_pro,category,Basic_Medical_Science,52,Immediate,Latest_minus_Full,8,5,3,5.769231
+mmmu_pro,category,Basic_Medical_Science,52,Delay,Latest_minus_Full,1,3,-2,-3.846154
+mmmu_pro,category,Basic_Medical_Science,52,PositiveDelay,Latest_minus_Full,4,5,-1,-1.923077
+mmmu_pro,category,Biology,59,A51,Latest_minus_Full,5,5,0,0.0
+mmmu_pro,category,Biology,59,B51,Latest_minus_Full,4,3,1,1.694915
+mmmu_pro,category,Biology,59,Immediate,Latest_minus_Full,4,2,2,3.389831
+mmmu_pro,category,Biology,59,Delay,Latest_minus_Full,5,5,0,0.0
+mmmu_pro,category,Biology,59,PositiveDelay,Latest_minus_Full,5,3,2,3.389831
+mmmu_pro,category,Chemistry,60,A51,Latest_minus_Full,4,2,2,3.333333
+mmmu_pro,category,Chemistry,60,B51,Latest_minus_Full,8,4,4,6.666667
+mmmu_pro,category,Chemistry,60,Immediate,Latest_minus_Full,8,2,6,10.0
+mmmu_pro,category,Chemistry,60,Delay,Latest_minus_Full,2,3,-1,-1.666667
+mmmu_pro,category,Chemistry,60,PositiveDelay,Latest_minus_Full,6,4,2,3.333333
+mmmu_pro,category,Clinical_Medicine,59,A51,Latest_minus_Full,7,11,-4,-6.779661
+mmmu_pro,category,Clinical_Medicine,59,B51,Latest_minus_Full,0,2,-2,-3.389831
+mmmu_pro,category,Clinical_Medicine,59,Immediate,Latest_minus_Full,5,3,2,3.389831
+mmmu_pro,category,Clinical_Medicine,59,Delay,Latest_minus_Full,3,5,-2,-3.389831
+mmmu_pro,category,Clinical_Medicine,59,PositiveDelay,Latest_minus_Full,10,3,7,11.864407
+mmmu_pro,category,Computer_Science,60,A51,Latest_minus_Full,6,3,3,5.0
+mmmu_pro,category,Computer_Science,60,B51,Latest_minus_Full,6,5,1,1.666667
+mmmu_pro,category,Computer_Science,60,Immediate,Latest_minus_Full,6,2,4,6.666667
+mmmu_pro,category,Computer_Science,60,Delay,Latest_minus_Full,6,8,-2,-3.333333
+mmmu_pro,category,Computer_Science,60,PositiveDelay,Latest_minus_Full,3,2,1,1.666667
+mmmu_pro,category,Design,60,A51,Latest_minus_Full,3,5,-2,-3.333333
+mmmu_pro,category,Design,60,B51,Latest_minus_Full,2,6,-4,-6.666667
+mmmu_pro,category,Design,60,Immediate,Latest_minus_Full,9,8,1,1.666667
+mmmu_pro,category,Design,60,Delay,Latest_minus_Full,8,3,5,8.333333
+mmmu_pro,category,Design,60,PositiveDelay,Latest_minus_Full,5,6,-1,-1.666667
+mmmu_pro,category,Diagnostics_and_Laboratory_Medicine,60,A51,Latest_minus_Full,5,3,2,3.333333
+mmmu_pro,category,Diagnostics_and_Laboratory_Medicine,60,B51,Latest_minus_Full,3,5,-2,-3.333333
+mmmu_pro,category,Diagnostics_and_Laboratory_Medicine,60,Immediate,Latest_minus_Full,3,4,-1,-1.666667
+mmmu_pro,category,Diagnostics_and_Laboratory_Medicine,60,Delay,Latest_minus_Full,3,4,-1,-1.666667
+mmmu_pro,category,Diagnostics_and_Laboratory_Medicine,60,PositiveDelay,Latest_minus_Full,4,7,-3,-5.0
+mmmu_pro,category,Economics,59,A51,Latest_minus_Full,4,5,-1,-1.694915
+mmmu_pro,category,Economics,59,B51,Latest_minus_Full,3,12,-9,-15.254237
+mmmu_pro,category,Economics,59,Immediate,Latest_minus_Full,5,6,-1,-1.694915
+mmmu_pro,category,Economics,59,Delay,Latest_minus_Full,5,6,-1,-1.694915
+mmmu_pro,category,Economics,59,PositiveDelay,Latest_minus_Full,8,5,3,5.084746
+mmmu_pro,category,Electronics,60,A51,Latest_minus_Full,9,9,0,0.0
+mmmu_pro,category,Electronics,60,B51,Latest_minus_Full,9,6,3,5.0
+mmmu_pro,category,Electronics,60,Immediate,Latest_minus_Full,6,7,-1,-1.666667
+mmmu_pro,category,Electronics,60,Delay,Latest_minus_Full,9,8,1,1.666667
+mmmu_pro,category,Electronics,60,PositiveDelay,Latest_minus_Full,6,6,0,0.0
+mmmu_pro,category,Energy_and_Power,58,A51,Latest_minus_Full,8,6,2,3.448276
+mmmu_pro,category,Energy_and_Power,58,B51,Latest_minus_Full,5,9,-4,-6.896552
+mmmu_pro,category,Energy_and_Power,58,Immediate,Latest_minus_Full,4,10,-6,-10.344828
+mmmu_pro,category,Energy_and_Power,58,Delay,Latest_minus_Full,8,5,3,5.172414
+mmmu_pro,category,Energy_and_Power,58,PositiveDelay,Latest_minus_Full,3,7,-4,-6.896552
+mmmu_pro,category,Finance,60,A51,Latest_minus_Full,11,7,4,6.666667
+mmmu_pro,category,Finance,60,B51,Latest_minus_Full,8,10,-2,-3.333333
+mmmu_pro,category,Finance,60,Immediate,Latest_minus_Full,4,5,-1,-1.666667
+mmmu_pro,category,Finance,60,Delay,Latest_minus_Full,7,6,1,1.666667
+mmmu_pro,category,Finance,60,PositiveDelay,Latest_minus_Full,10,6,4,6.666667
+mmmu_pro,category,Geography,52,A51,Latest_minus_Full,6,5,1,1.923077
+mmmu_pro,category,Geography,52,B51,Latest_minus_Full,7,5,2,3.846154
+mmmu_pro,category,Geography,52,Immediate,Latest_minus_Full,3,5,-2,-3.846154
+mmmu_pro,category,Geography,52,Delay,Latest_minus_Full,4,5,-1,-1.923077
+mmmu_pro,category,Geography,52,PositiveDelay,Latest_minus_Full,5,4,1,1.923077
+mmmu_pro,category,History,56,A51,Latest_minus_Full,5,2,3,5.357143
+mmmu_pro,category,History,56,B51,Latest_minus_Full,3,4,-1,-1.785714
+mmmu_pro,category,History,56,Immediate,Latest_minus_Full,2,5,-3,-5.357143
+mmmu_pro,category,History,56,Delay,Latest_minus_Full,5,4,1,1.785714
+mmmu_pro,category,History,56,PositiveDelay,Latest_minus_Full,3,7,-4,-7.142857
+mmmu_pro,category,Literature,52,A51,Latest_minus_Full,5,4,1,1.923077
+mmmu_pro,category,Literature,52,B51,Latest_minus_Full,2,5,-3,-5.769231
+mmmu_pro,category,Literature,52,Immediate,Latest_minus_Full,1,4,-3,-5.769231
+mmmu_pro,category,Literature,52,Delay,Latest_minus_Full,3,2,1,1.923077
+mmmu_pro,category,Literature,52,PositiveDelay,Latest_minus_Full,3,2,1,1.923077
+mmmu_pro,category,Manage,50,A51,Latest_minus_Full,7,2,5,10.0
+mmmu_pro,category,Manage,50,B51,Latest_minus_Full,4,8,-4,-8.0
+mmmu_pro,category,Manage,50,Immediate,Latest_minus_Full,4,5,-1,-2.0
+mmmu_pro,category,Manage,50,Delay,Latest_minus_Full,7,4,3,6.0
+mmmu_pro,category,Manage,50,PositiveDelay,Latest_minus_Full,5,10,-5,-10.0
+mmmu_pro,category,Marketing,59,A51,Latest_minus_Full,3,6,-3,-5.084746
+mmmu_pro,category,Marketing,59,B51,Latest_minus_Full,5,4,1,1.694915
+mmmu_pro,category,Marketing,59,Immediate,Latest_minus_Full,5,4,1,1.694915
+mmmu_pro,category,Marketing,59,Delay,Latest_minus_Full,4,4,0,0.0
+mmmu_pro,category,Marketing,59,PositiveDelay,Latest_minus_Full,7,3,4,6.779661
+mmmu_pro,category,Materials,60,A51,Latest_minus_Full,5,5,0,0.0
+mmmu_pro,category,Materials,60,B51,Latest_minus_Full,5,7,-2,-3.333333
+mmmu_pro,category,Materials,60,Immediate,Latest_minus_Full,4,5,-1,-1.666667
+mmmu_pro,category,Materials,60,Delay,Latest_minus_Full,8,6,2,3.333333
+mmmu_pro,category,Materials,60,PositiveDelay,Latest_minus_Full,2,5,-3,-5.0
+mmmu_pro,category,Math,60,A51,Latest_minus_Full,9,3,6,10.0
+mmmu_pro,category,Math,60,B51,Latest_minus_Full,15,6,9,15.0
+mmmu_pro,category,Math,60,Immediate,Latest_minus_Full,5,8,-3,-5.0
+mmmu_pro,category,Math,60,Delay,Latest_minus_Full,8,11,-3,-5.0
+mmmu_pro,category,Math,60,PositiveDelay,Latest_minus_Full,8,3,5,8.333333
+mmmu_pro,category,Mechanical_Engineering,59,A51,Latest_minus_Full,10,6,4,6.779661
+mmmu_pro,category,Mechanical_Engineering,59,B51,Latest_minus_Full,7,12,-5,-8.474576
+mmmu_pro,category,Mechanical_Engineering,59,Immediate,Latest_minus_Full,6,5,1,1.694915
+mmmu_pro,category,Mechanical_Engineering,59,Delay,Latest_minus_Full,5,10,-5,-8.474576
+mmmu_pro,category,Mechanical_Engineering,59,PositiveDelay,Latest_minus_Full,8,12,-4,-6.779661
+mmmu_pro,category,Music,60,A51,Latest_minus_Full,2,7,-5,-8.333333
+mmmu_pro,category,Music,60,B51,Latest_minus_Full,8,4,4,6.666667
+mmmu_pro,category,Music,60,Immediate,Latest_minus_Full,7,4,3,5.0
+mmmu_pro,category,Music,60,Delay,Latest_minus_Full,1,4,-3,-5.0
+mmmu_pro,category,Music,60,PositiveDelay,Latest_minus_Full,5,1,4,6.666667
+mmmu_pro,category,Pharmacy,57,A51,Latest_minus_Full,4,6,-2,-3.508772
+mmmu_pro,category,Pharmacy,57,B51,Latest_minus_Full,4,4,0,0.0
+mmmu_pro,category,Pharmacy,57,Immediate,Latest_minus_Full,5,5,0,0.0
+mmmu_pro,category,Pharmacy,57,Delay,Latest_minus_Full,2,7,-5,-8.77193
+mmmu_pro,category,Pharmacy,57,PositiveDelay,Latest_minus_Full,4,4,0,0.0
+mmmu_pro,category,Physics,60,A51,Latest_minus_Full,10,5,5,8.333333
+mmmu_pro,category,Physics,60,B51,Latest_minus_Full,8,6,2,3.333333
+mmmu_pro,category,Physics,60,Immediate,Latest_minus_Full,10,5,5,8.333333
+mmmu_pro,category,Physics,60,Delay,Latest_minus_Full,7,3,4,6.666667
+mmmu_pro,category,Physics,60,PositiveDelay,Latest_minus_Full,7,8,-1,-1.666667
+mmmu_pro,category,Psychology,60,A51,Latest_minus_Full,2,2,0,0.0
+mmmu_pro,category,Psychology,60,B51,Latest_minus_Full,4,4,0,0.0
+mmmu_pro,category,Psychology,60,Immediate,Latest_minus_Full,1,1,0,0.0
+mmmu_pro,category,Psychology,60,Delay,Latest_minus_Full,5,3,2,3.333333
+mmmu_pro,category,Psychology,60,PositiveDelay,Latest_minus_Full,9,3,6,10.0
+mmmu_pro,category,Public_Health,58,A51,Latest_minus_Full,4,6,-2,-3.448276
+mmmu_pro,category,Public_Health,58,B51,Latest_minus_Full,6,6,0,0.0
+mmmu_pro,category,Public_Health,58,Immediate,Latest_minus_Full,6,6,0,0.0
+mmmu_pro,category,Public_Health,58,Delay,Latest_minus_Full,2,5,-3,-5.172414
+mmmu_pro,category,Public_Health,58,PositiveDelay,Latest_minus_Full,1,4,-3,-5.172414
+mmmu_pro,category,Sociology,54,A51,Latest_minus_Full,5,3,2,3.703704
+mmmu_pro,category,Sociology,54,B51,Latest_minus_Full,4,3,1,1.851852
+mmmu_pro,category,Sociology,54,Immediate,Latest_minus_Full,5,3,2,3.703704
+mmmu_pro,category,Sociology,54,Delay,Latest_minus_Full,3,3,0,0.0
+mmmu_pro,category,Sociology,54,PositiveDelay,Latest_minus_Full,4,1,3,5.555556
+mmmu_pro,images,multiple,138,A51,Latest_minus_Full,9,2,7,5.072464
+mmmu_pro,images,multiple,138,B51,Latest_minus_Full,9,5,4,2.898551
+mmmu_pro,images,multiple,138,Immediate,Latest_minus_Full,7,7,0,0.0
+mmmu_pro,images,multiple,138,Delay,Latest_minus_Full,14,5,9,6.521739
+mmmu_pro,images,multiple,138,PositiveDelay,Latest_minus_Full,8,5,3,2.173913
+mmmu_pro,images,single,1592,A51,Latest_minus_Full,161,143,18,1.130653
+mmmu_pro,images,single,1592,B51,Latest_minus_Full,152,156,-4,-0.251256
+mmmu_pro,images,single,1592,Immediate,Latest_minus_Full,140,129,11,0.690955
+mmmu_pro,images,single,1592,Delay,Latest_minus_Full,125,136,-11,-0.690955
+mmmu_pro,images,single,1592,PositiveDelay,Latest_minus_Full,155,143,12,0.753769
+visualprobe_hard,all,All,106,A51,Latest_minus_Full,11,7,4,3.773585
+visualprobe_hard,all,All,106,B51,Latest_minus_Full,9,12,-3,-2.830189
+visualprobe_hard,all,All,106,Immediate,Latest_minus_Full,12,6,6,5.660377
+visualprobe_hard,all,All,106,Delay,Latest_minus_Full,12,9,3,2.830189
+visualprobe_hard,all,All,106,PositiveDelay,Latest_minus_Full,14,14,0,0.0

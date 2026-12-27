@@ -1,0 +1,10 @@
+{
+  "cases_sha256": "74bd67150b85278c5a920425bd47688851ecbfe882afadce15ebfc8208ac011f",
+  "original9_history_sha256": "7287a2c27de4ca3c1becc7ecc4afb54596191f338d9299b1ec35718cb22ad8eb",
+  "supplement_history_sha256": "9ed43220bbe3f45d0fdd8ab295b6d03101b60a1da7c09a652b539e9bfc098fbc",
+  "full_sha256": "4992b2ed19591f531943ea41cb1e72e9c7f3871511b2cc2d070e8459259b6231",
+  "labels_latest_sha256": "c69dadbbc7131897b9ba1445b2ccac232e079aa89cb872cfe70790be05adc6d2",
+  "reconciled_history_pairs": 13235,
+  "differences": 0,
+  "rows": 12296
+}

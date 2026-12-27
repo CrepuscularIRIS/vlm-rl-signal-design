@@ -1,5 +1,7 @@
 # Relative Delay 51 步 · B5 同题评测
 
+**[B5 分榜与子任务成绩 · Full 和 Latest](subtasks/README.md)**　11 榜、12,296 题。含 MME-RealWorld Lite 感知与推理、场景和 39 个细类，附匿名逐题表和[离线筛选表](subtasks/B5.html)。
+
 [训练方案](../../design/relative_delay_51_20261225/README.md) · [六模型成绩](scores.csv) · [配对差值](pairs.csv) · [匿名逐题表](paired.csv) · [验收记录](receipts.json) · [复算脚本](verify.py)
 
 **原九榜 8,296 题，Relative Delay 比 B51 多答对 2 题。** 九榜等权 Macro 提高 0.156 个百分点。补测的 ChartQA 净增 55 题，MMStar 净增 24 题。将两个补测榜加入后，11 榜共净增 81 题，其中 79 题来自补测。两个范围分别报告，11 榜汇总用于描述扩展覆盖面的表现。
