@@ -1,5 +1,9 @@
 # VLM 多轮裁图 RL
 
+**[2026-12-27 · Relative Delay 51 步 B5 同题评测](results/relative_delay_b5_20261227/README.md)**
+
+原九榜 8,296 题，Relative Delay 对 B51 的 Macro 为 58.20% 对 58.04%，净增 2 题。补测 ChartQA 净增 55 题、MMStar 净增 24 题。附六模型分榜成绩、均裁、满 5 和[逐题复算](results/relative_delay_b5_20261227/verify.py)。
+
 **[2026-12-26 · 低清图对照与延迟信用分配](design/relative_delay_51_20261225/README.md)**
 
 一张低清对照图如何决定两次裁图的过程信用。含冻结参数、SFT 强度对齐、首步实际开销和两种 AUROC，附匿名数据与复核脚本。[训练前方案](design/relative_delay_51_20261225/PLAN.zh.md)

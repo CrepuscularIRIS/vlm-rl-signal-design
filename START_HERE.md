@@ -1,5 +1,9 @@
 # 从这里开始
 
+**[2026-12-27 · Relative Delay 51 步 B5 同题评测](results/relative_delay_b5_20261227/README.md)**
+
+原九榜 8,296 题，Relative Delay 对 B51 的 Macro 为 58.20% 对 58.04%，净增 2 题。补测 ChartQA 净增 55 题、MMStar 净增 24 题。附六模型分榜成绩、均裁、满 5 和[逐题复算](results/relative_delay_b5_20261227/verify.py)。
+
 **[2026-12-25 · 视觉信用分配实验与 AUROC 总表](results/credit_auroc_20261225/README.md)**
 
 从低清首图干预到九榜 SFT，收录历史测试、Full 与 Latest 配对、自然续裁、同题时序与失败案例。四份总表可追溯到 124 个原始来源文件。

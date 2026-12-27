@@ -1,0 +1,156 @@
+{
+  "steps": 51,
+  "seed": 20261017,
+  "temperature": 0.7,
+  "top_p": 1,
+  "samples_per_question": 1,
+  "original9_runs": {
+    "RelativeDelay": "d6436998b59476a295c2dcdd3c7fa7e64ee98ba4f0a909a3e9f67ca125038b06",
+    "A51": "8d004e134476113c37abe68aee93b3ede6ee6f5a26db707af9f022cf59c61b7c",
+    "B51": "bf21dcbd003be4643053e1d1c420af4bb75cb0ad887fa8d204e5371b20de585b",
+    "Immediate": "1e30310bbb748831ca562916448b6e26b3392f9b071fd634fec4c77dfa11c0b6",
+    "Delay": "69698ecb12528d2002f9f28681c8dbab8ad0d541dc0ed4f7f0562f74ac555942",
+    "PositiveDelay": "abc0d29354560cec2ab2ec1656e56ead81ca87796d7a477db466b4ba1f2f7367"
+  },
+  "supplement_run": "51c75487a7468745e379ef8d4ba81e2bc65f2a9e3c6087f9d80d8f8516ecf902",
+  "included": {
+    "chartqa": 2500,
+    "mmstar": 1500
+  },
+  "paired_sha256": "4992b2ed19591f531943ea41cb1e72e9c7f3871511b2cc2d070e8459259b6231",
+  "bootstrap_seed": 20261225,
+  "replicates": 5000,
+  "B5": {
+    "macro": 0.5819626311300734,
+    "B51_macro": 0.5804014343540354,
+    "macro_delta_pp": 0.15611967760380513,
+    "delta_ci95_pp": [
+      -1.299183437251414,
+      1.5743644274571702
+    ],
+    "micro": 0.5429122468659595,
+    "B51_micro": 0.5426711668273867,
+    "micro_delta_ci95_pp": [
+      -0.9458406450730059,
+      0.9946116993868884
+    ],
+    "gain": 819,
+    "loss": 817,
+    "exceeds_B51": true,
+    "mean_crops": 2.9385245901639343,
+    "B51_mean_crops": 2.7261330761812923,
+    "by_benchmark": {
+      "hrbench_4k": {
+        "n": 800,
+        "correct": 652,
+        "B51": 644,
+        "delta_pp": 1.0,
+        "gain": 53,
+        "loss": 45,
+        "crops": 1.9825,
+        "B51_crops": 1.9125
+      },
+      "hrbench_8k": {
+        "n": 800,
+        "correct": 654,
+        "B51": 664,
+        "delta_pp": -1.25,
+        "gain": 48,
+        "loss": 58,
+        "crops": 2.055,
+        "B51_crops": 2.01125
+      },
+      "mme_lite": {
+        "n": 1919,
+        "correct": 1191,
+        "B51": 1196,
+        "delta_pp": -0.26055237102657636,
+        "gain": 172,
+        "loss": 177,
+        "crops": 2.9166232412714956,
+        "B51_crops": 2.5820739968733717
+      },
+      "mmmu_pro": {
+        "n": 1730,
+        "correct": 687,
+        "B51": 639,
+        "delta_pp": 2.7745664739884393,
+        "gain": 184,
+        "loss": 136,
+        "crops": 3.03757225433526,
+        "B51_crops": 2.8959537572254335
+      },
+      "o3bench": {
+        "n": 345,
+        "correct": 123,
+        "B51": 132,
+        "delta_pp": -2.608695652173913,
+        "gain": 46,
+        "loss": 55,
+        "crops": 3.591304347826087,
+        "B51_crops": 3.4347826086956523
+      },
+      "treebench": {
+        "n": 405,
+        "correct": 185,
+        "B51": 192,
+        "delta_pp": -1.728395061728395,
+        "gain": 32,
+        "loss": 39,
+        "crops": 3.197530864197531,
+        "B51_crops": 2.7679012345679013
+      },
+      "visualprobe_hard": {
+        "n": 106,
+        "correct": 46,
+        "B51": 44,
+        "delta_pp": 1.8867924528301887,
+        "gain": 12,
+        "loss": 10,
+        "crops": 3.943396226415094,
+        "B51_crops": 3.669811320754717
+      },
+      "vstar": {
+        "n": 191,
+        "correct": 181,
+        "B51": 175,
+        "delta_pp": 3.141361256544503,
+        "gain": 10,
+        "loss": 4,
+        "crops": 2.4345549738219896,
+        "B51_crops": 2.235602094240838
+      },
+      "worldbench": {
+        "n": 2000,
+        "correct": 785,
+        "B51": 816,
+        "delta_pp": -1.55,
+        "gain": 262,
+        "loss": 293,
+        "crops": 3.4395,
+        "B51_crops": 3.195
+      }
+    }
+  },
+  "B11_gate": {
+    "macro": 0.5891846413064192,
+    "B51_macro": 0.581923706260493,
+    "macro_delta_pp": 0.7260935045926266,
+    "delta_ci95_pp": [
+      -0.8500209711132619,
+      2.3263702392989636
+    ],
+    "micro": 0.5377290260366442,
+    "B51_micro": 0.5431533269045323,
+    "micro_delta_ci95_pp": [
+      -1.531323824371088,
+      0.4575019791587086
+    ],
+    "gain": 819,
+    "loss": 864,
+    "exceeds_B51": true,
+    "mean_crops": 3.645009643201543,
+    "B51_mean_crops": 3.0996865959498554
+  },
+  "control_plan_commit": "c92d800233da9fc9022b62a56ad32e43432fcfc5"
+}
