@@ -1,5 +1,7 @@
 # 4B 分榜与子任务增减
 
+**[4B 五榜 · 宽松分与交卷情况](RELAXED.md)** · [分任务得分](relaxed_scores.csv) · [同题改对与改错](relaxed_pairs.csv)
+
 [结论与限制](README.md) · [准确率和均裁](cross_scores.csv) · [逐项配对差](cross_deltas.csv) · [两个新榜的完整分数](SUBTASKS.md)
 
 每列差值为列头所示的前者减后者，单位为百分点。均由同题正确数计算。空线代表缺测。B5 沿用各榜历史评分；Latest2 分开列出内容分和严格分。不同协议不合并。文末的 B5 子任务分数保留重叠切面，不能相加。

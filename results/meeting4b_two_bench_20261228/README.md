@@ -1,5 +1,7 @@
 # 4B 延迟信用在不同榜单上的表现
 
+**[4B 五榜 · 宽松分与交卷情况](RELAXED.md)** · [分任务得分](relaxed_scores.csv) · [同题改对与改错](relaxed_pairs.csv)
+
 [六模型分数、七组差值与子任务](COMPARISONS.md) · [Aperture 和 DocGallery 全栏目](SUBTASKS.md) · [B5 全栏目](../relative_delay_b5_20261227/subtasks/README.md) · [B5 Latest](../relative_delay_b5_20261227/subtasks/LATEST.md)
 
 **Relative Delay 在 B5 Full 上有 6 榜提高、5 榜下降。** 相对 B51，原九榜 8,296 题只净增 2 题。补入 ChartQA 和 MMStar 后，11 榜 12,296 题共改对 1,152 题、改错 1,071 题，净增 81 题。这两个补测榜贡献了其中 79 题。各榜等权平均的变化从 +0.156 增至 +0.473 个百分点。

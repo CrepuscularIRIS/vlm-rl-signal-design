@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL
 
+**[4B 五榜 · 宽松分与交卷情况](results/meeting4b_two_bench_20261228/RELAXED.md)** · [分任务得分](results/meeting4b_two_bench_20261228/relaxed_scores.csv) · [同题改对与改错](results/meeting4b_two_bench_20261228/relaxed_pairs.csv)
+
 **[4B 跨榜对照 · 11 个 B5 榜与两个新榜](results/meeting4b_two_bench_20261228/README.md)** · [六模型逐榜增减](results/meeting4b_two_bench_20261228/COMPARISONS.md) · [Aperture 与 DocGallery 小分（阶段结果）](results/meeting4b_two_bench_20261228/SUBTASKS.md)
 
 **[8B 延迟信用分配 · Log P 连续回拨的推导与实现](design/history8b_20261227/README.md)** · [前 7 步实写剂量与离线 AUROC](design/history8b_20261227/EVIDENCE.zh.md)

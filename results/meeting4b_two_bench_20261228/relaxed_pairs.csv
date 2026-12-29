@@ -1,0 +1,353 @@
+bench,axis,task,n,base,target,score,net,pp,up,down,both_submitted,both_net,one_submitted_net
+aperture_zh,all,All,580,B51,RD51,strict,-21,-3.6207,11,32,553,-20,-1
+aperture_zh,all,All,580,B51,RD51,baseline,-21,-3.6207,11,32,553,-20,-1
+aperture_zh,all,All,580,B51,RD51,format_relaxed,-28,-4.8276,16,44,553,-27,-1
+aperture_zh,all,All,580,B51,RD51,reported,-21,-3.6207,36,57,553,-17,-4
+aperture_zh,group,multi,101,B51,RD51,strict,-4,-3.9604,0,4,101,-4,0
+aperture_zh,group,multi,101,B51,RD51,baseline,-4,-3.9604,0,4,101,-4,0
+aperture_zh,group,multi,101,B51,RD51,format_relaxed,-3,-2.9703,2,5,101,-3,0
+aperture_zh,group,multi,101,B51,RD51,reported,-3,-2.9703,8,11,101,-3,0
+aperture_zh,fine,multi_region,40,B51,RD51,strict,0,0.0,0,0,40,0,0
+aperture_zh,fine,multi_region,40,B51,RD51,baseline,0,0.0,0,0,40,0,0
+aperture_zh,fine,multi_region,40,B51,RD51,format_relaxed,0,0.0,1,1,40,0,0
+aperture_zh,fine,multi_region,40,B51,RD51,reported,1,2.5,3,2,40,1,0
+aperture_zh,all,All,580,I51,D51,strict,1,0.1724,24,23,559,2,-1
+aperture_zh,all,All,580,I51,D51,baseline,1,0.1724,24,23,559,2,-1
+aperture_zh,all,All,580,I51,D51,format_relaxed,1,0.1724,33,32,559,2,-1
+aperture_zh,all,All,580,I51,D51,reported,8,1.3793,53,45,559,13,-5
+aperture_zh,group,multi,101,I51,D51,strict,1,0.9901,6,5,101,1,0
+aperture_zh,group,multi,101,I51,D51,baseline,1,0.9901,6,5,101,1,0
+aperture_zh,group,multi,101,I51,D51,format_relaxed,-2,-1.9802,6,8,101,-2,0
+aperture_zh,group,multi,101,I51,D51,reported,-5,-4.9505,9,14,101,-5,0
+aperture_zh,fine,multi_region,40,I51,D51,strict,0,0.0,0,0,40,0,0
+aperture_zh,fine,multi_region,40,I51,D51,baseline,0,0.0,0,0,40,0,0
+aperture_zh,fine,multi_region,40,I51,D51,format_relaxed,-2,-5.0,0,2,40,-2,0
+aperture_zh,fine,multi_region,40,I51,D51,reported,-4,-10.0,1,5,40,-4,0
+aperture_zh,fine,multi_crop_dedup,25,B51,RD51,strict,-3,-12.0,0,3,25,-3,0
+aperture_zh,fine,multi_crop_dedup,25,B51,RD51,baseline,-3,-12.0,0,3,25,-3,0
+aperture_zh,fine,multi_crop_dedup,25,B51,RD51,format_relaxed,-2,-8.0,1,3,25,-2,0
+aperture_zh,fine,multi_crop_dedup,25,B51,RD51,reported,-2,-8.0,2,4,25,-2,0
+aperture_zh,fine,multi_crop_dedup,25,I51,D51,strict,0,0.0,4,4,25,0,0
+aperture_zh,fine,multi_crop_dedup,25,I51,D51,baseline,0,0.0,4,4,25,0,0
+aperture_zh,fine,multi_crop_dedup,25,I51,D51,format_relaxed,-1,-4.0,4,5,25,-1,0
+aperture_zh,fine,multi_crop_dedup,25,I51,D51,reported,-2,-8.0,4,6,25,-2,0
+aperture_zh,group,necessary,243,B51,RD51,strict,-16,-6.5844,7,23,238,-15,-1
+aperture_zh,group,necessary,243,B51,RD51,baseline,-16,-6.5844,7,23,238,-15,-1
+aperture_zh,group,necessary,243,B51,RD51,format_relaxed,-17,-6.9959,7,24,238,-16,-1
+aperture_zh,group,necessary,243,B51,RD51,reported,-16,-6.5844,8,24,238,-14,-2
+aperture_zh,fine,necessary_ocr,125,B51,RD51,strict,-8,-6.4,5,13,123,-8,0
+aperture_zh,fine,necessary_ocr,125,B51,RD51,baseline,-8,-6.4,5,13,123,-8,0
+aperture_zh,fine,necessary_ocr,125,B51,RD51,format_relaxed,-8,-6.4,5,13,123,-8,0
+aperture_zh,fine,necessary_ocr,125,B51,RD51,reported,-9,-7.2,4,13,123,-8,-1
+aperture_zh,group,necessary,243,I51,D51,strict,1,0.4115,12,11,241,2,-1
+aperture_zh,group,necessary,243,I51,D51,baseline,1,0.4115,12,11,241,2,-1
+aperture_zh,group,necessary,243,I51,D51,format_relaxed,0,0.0,12,12,241,1,-1
+aperture_zh,group,necessary,243,I51,D51,reported,6,2.4691,16,10,241,7,-1
+aperture_zh,fine,necessary_ocr,125,I51,D51,strict,4,3.2,8,4,124,4,0
+aperture_zh,fine,necessary_ocr,125,I51,D51,baseline,4,3.2,8,4,124,4,0
+aperture_zh,fine,necessary_ocr,125,I51,D51,format_relaxed,4,3.2,8,4,124,4,0
+aperture_zh,fine,necessary_ocr,125,I51,D51,reported,3,2.4,7,4,124,3,0
+aperture_zh,group,stop,74,B51,RD51,strict,0,0.0,0,0,52,0,0
+aperture_zh,group,stop,74,B51,RD51,baseline,0,0.0,0,0,52,0,0
+aperture_zh,group,stop,74,B51,RD51,format_relaxed,0,0.0,0,0,52,0,0
+aperture_zh,group,stop,74,B51,RD51,reported,3,4.0541,8,5,52,5,-2
+aperture_zh,fine,tool_futile,74,B51,RD51,strict,0,0.0,0,0,52,0,0
+aperture_zh,fine,tool_futile,74,B51,RD51,baseline,0,0.0,0,0,52,0,0
+aperture_zh,fine,tool_futile,74,B51,RD51,format_relaxed,0,0.0,0,0,52,0,0
+aperture_zh,fine,tool_futile,74,B51,RD51,reported,3,4.0541,8,5,52,5,-2
+aperture_zh,group,stop,74,I51,D51,strict,0,0.0,0,0,56,0,0
+aperture_zh,group,stop,74,I51,D51,baseline,0,0.0,0,0,56,0,0
+aperture_zh,group,stop,74,I51,D51,format_relaxed,0,0.0,0,0,56,0,0
+aperture_zh,group,stop,74,I51,D51,reported,-3,-4.0541,5,8,56,1,-4
+aperture_zh,fine,tool_futile,74,I51,D51,strict,0,0.0,0,0,56,0,0
+aperture_zh,fine,tool_futile,74,I51,D51,baseline,0,0.0,0,0,56,0,0
+aperture_zh,fine,tool_futile,74,I51,D51,format_relaxed,0,0.0,0,0,56,0,0
+aperture_zh,fine,tool_futile,74,I51,D51,reported,-3,-4.0541,5,8,56,1,-4
+aperture_zh,group,direct,162,B51,RD51,strict,-1,-0.6173,4,5,162,-1,0
+aperture_zh,group,direct,162,B51,RD51,baseline,-1,-0.6173,4,5,162,-1,0
+aperture_zh,group,direct,162,B51,RD51,format_relaxed,-8,-4.9383,7,15,162,-8,0
+aperture_zh,group,direct,162,B51,RD51,reported,-5,-3.0864,12,17,162,-5,0
+aperture_zh,fine,direct_only,162,B51,RD51,strict,-1,-0.6173,4,5,162,-1,0
+aperture_zh,fine,direct_only,162,B51,RD51,baseline,-1,-0.6173,4,5,162,-1,0
+aperture_zh,fine,direct_only,162,B51,RD51,format_relaxed,-8,-4.9383,7,15,162,-8,0
+aperture_zh,fine,direct_only,162,B51,RD51,reported,-5,-3.0864,12,17,162,-5,0
+aperture_zh,group,direct,162,I51,D51,strict,-1,-0.6173,6,7,161,-1,0
+aperture_zh,group,direct,162,I51,D51,baseline,-1,-0.6173,6,7,161,-1,0
+aperture_zh,group,direct,162,I51,D51,format_relaxed,3,1.8519,15,12,161,3,0
+aperture_zh,group,direct,162,I51,D51,reported,10,6.1728,23,13,161,10,0
+aperture_zh,fine,direct_only,162,I51,D51,strict,-1,-0.6173,6,7,161,-1,0
+aperture_zh,fine,direct_only,162,I51,D51,baseline,-1,-0.6173,6,7,161,-1,0
+aperture_zh,fine,direct_only,162,I51,D51,format_relaxed,3,1.8519,15,12,161,3,0
+aperture_zh,fine,direct_only,162,I51,D51,reported,10,6.1728,23,13,161,10,0
+aperture_zh,fine,global_local,28,B51,RD51,strict,-4,-14.2857,0,4,27,-3,-1
+aperture_zh,fine,global_local,28,B51,RD51,baseline,-4,-14.2857,0,4,27,-3,-1
+aperture_zh,fine,global_local,28,B51,RD51,format_relaxed,-5,-17.8571,0,5,27,-4,-1
+aperture_zh,fine,global_local,28,B51,RD51,reported,-3,-10.7143,2,5,27,-2,-1
+aperture_zh,fine,global_local,28,I51,D51,strict,-3,-10.7143,1,4,28,-3,0
+aperture_zh,fine,global_local,28,I51,D51,baseline,-3,-10.7143,1,4,28,-3,0
+aperture_zh,fine,global_local,28,I51,D51,format_relaxed,-3,-10.7143,1,4,28,-3,0
+aperture_zh,fine,global_local,28,I51,D51,reported,1,3.5714,2,1,28,1,0
+aperture_zh,fine,budgeted_planning,36,B51,RD51,strict,-1,-2.7778,0,1,36,-1,0
+aperture_zh,fine,budgeted_planning,36,B51,RD51,baseline,-1,-2.7778,0,1,36,-1,0
+aperture_zh,fine,budgeted_planning,36,B51,RD51,format_relaxed,-1,-2.7778,0,1,36,-1,0
+aperture_zh,fine,budgeted_planning,36,B51,RD51,reported,-2,-5.5556,3,5,36,-2,0
+aperture_zh,fine,budgeted_planning,36,I51,D51,strict,1,2.7778,2,1,36,1,0
+aperture_zh,fine,budgeted_planning,36,I51,D51,baseline,1,2.7778,2,1,36,1,0
+aperture_zh,fine,budgeted_planning,36,I51,D51,format_relaxed,1,2.7778,2,1,36,1,0
+aperture_zh,fine,budgeted_planning,36,I51,D51,reported,1,2.7778,4,3,36,1,0
+aperture_zh,fine,crop_stop,63,B51,RD51,strict,-3,-4.7619,1,4,61,-3,0
+aperture_zh,fine,crop_stop,63,B51,RD51,baseline,-3,-4.7619,1,4,61,-3,0
+aperture_zh,fine,crop_stop,63,B51,RD51,format_relaxed,-3,-4.7619,1,4,61,-3,0
+aperture_zh,fine,crop_stop,63,B51,RD51,reported,-3,-4.7619,1,4,61,-3,0
+aperture_zh,fine,crop_stop,63,I51,D51,strict,0,0.0,2,2,62,1,-1
+aperture_zh,fine,crop_stop,63,I51,D51,baseline,0,0.0,2,2,62,1,-1
+aperture_zh,fine,crop_stop,63,I51,D51,format_relaxed,-1,-1.5873,2,3,62,0,-1
+aperture_zh,fine,crop_stop,63,I51,D51,reported,2,3.1746,5,3,62,3,-1
+aperture_zh,fine,necessary_resize,8,B51,RD51,strict,0,0.0,0,0,8,0,0
+aperture_zh,fine,necessary_resize,8,B51,RD51,baseline,0,0.0,0,0,8,0,0
+aperture_zh,fine,necessary_resize,8,B51,RD51,format_relaxed,0,0.0,0,0,8,0,0
+aperture_zh,fine,necessary_resize,8,B51,RD51,reported,0,0.0,0,0,8,0,0
+aperture_zh,fine,necessary_resize,8,I51,D51,strict,0,0.0,0,0,8,0,0
+aperture_zh,fine,necessary_resize,8,I51,D51,baseline,0,0.0,0,0,8,0,0
+aperture_zh,fine,necessary_resize,8,I51,D51,format_relaxed,0,0.0,0,0,8,0,0
+aperture_zh,fine,necessary_resize,8,I51,D51,reported,-1,-12.5,0,1,8,-1,0
+aperture_zh,fine,necessary_sr,18,B51,RD51,strict,-1,-5.5556,1,2,18,-1,0
+aperture_zh,fine,necessary_sr,18,B51,RD51,baseline,-1,-5.5556,1,2,18,-1,0
+aperture_zh,fine,necessary_sr,18,B51,RD51,format_relaxed,-1,-5.5556,1,2,18,-1,0
+aperture_zh,fine,necessary_sr,18,B51,RD51,reported,-1,-5.5556,1,2,18,-1,0
+aperture_zh,fine,necessary_sr,18,I51,D51,strict,1,5.5556,1,0,18,1,0
+aperture_zh,fine,necessary_sr,18,I51,D51,baseline,1,5.5556,1,0,18,1,0
+aperture_zh,fine,necessary_sr,18,I51,D51,format_relaxed,1,5.5556,1,0,18,1,0
+aperture_zh,fine,necessary_sr,18,I51,D51,reported,2,11.1111,2,0,18,2,0
+aperture_zh,fine,sr_harmful,1,B51,RD51,strict,0,0.0,0,0,1,0,0
+aperture_zh,fine,sr_harmful,1,B51,RD51,baseline,0,0.0,0,0,1,0,0
+aperture_zh,fine,sr_harmful,1,B51,RD51,format_relaxed,0,0.0,0,0,1,0,0
+aperture_zh,fine,sr_harmful,1,B51,RD51,reported,0,0.0,0,0,1,0,0
+aperture_zh,fine,sr_harmful,1,I51,D51,strict,-1,-100.0,0,1,1,-1,0
+aperture_zh,fine,sr_harmful,1,I51,D51,baseline,-1,-100.0,0,1,1,-1,0
+aperture_zh,fine,sr_harmful,1,I51,D51,format_relaxed,-1,-100.0,0,1,1,-1,0
+aperture_zh,fine,sr_harmful,1,I51,D51,reported,-1,-100.0,0,1,1,-1,0
+chartqa,all,All,2500,B51,RD51,strict,42,1.68,145,103,2497,41,1
+chartqa,all,All,2500,B51,RD51,baseline,55,2.2,175,120,2497,54,1
+chartqa,all,All,2500,B51,RD51,format_relaxed,55,2.2,175,120,2497,54,1
+chartqa,all,All,2500,B51,RD51,reported,55,2.2,175,120,2497,54,1
+chartqa,group,human_test,1250,B51,RD51,strict,20,1.6,93,73,1250,20,0
+chartqa,group,human_test,1250,B51,RD51,baseline,20,1.6,101,81,1250,20,0
+chartqa,group,human_test,1250,B51,RD51,format_relaxed,20,1.6,101,81,1250,20,0
+chartqa,group,human_test,1250,B51,RD51,reported,20,1.6,101,81,1250,20,0
+chartqa,all,All,2500,I51,D51,strict,-15,-0.6,144,159,2493,-15,0
+chartqa,all,All,2500,I51,D51,baseline,22,0.88,182,160,2493,22,0
+chartqa,all,All,2500,I51,D51,format_relaxed,22,0.88,182,160,2493,22,0
+chartqa,all,All,2500,I51,D51,reported,22,0.88,182,160,2493,22,0
+chartqa,group,human_test,1250,I51,D51,strict,-9,-0.72,94,103,1247,-9,0
+chartqa,group,human_test,1250,I51,D51,baseline,4,0.32,110,106,1247,4,0
+chartqa,group,human_test,1250,I51,D51,format_relaxed,4,0.32,110,106,1247,4,0
+chartqa,group,human_test,1250,I51,D51,reported,4,0.32,110,106,1247,4,0
+chartqa,group,augmented_test,1250,B51,RD51,strict,22,1.76,52,30,1247,21,1
+chartqa,group,augmented_test,1250,B51,RD51,baseline,35,2.8,74,39,1247,34,1
+chartqa,group,augmented_test,1250,B51,RD51,format_relaxed,35,2.8,74,39,1247,34,1
+chartqa,group,augmented_test,1250,B51,RD51,reported,35,2.8,74,39,1247,34,1
+chartqa,group,augmented_test,1250,I51,D51,strict,-6,-0.48,50,56,1246,-6,0
+chartqa,group,augmented_test,1250,I51,D51,baseline,18,1.44,72,54,1246,18,0
+chartqa,group,augmented_test,1250,I51,D51,format_relaxed,18,1.44,72,54,1246,18,0
+chartqa,group,augmented_test,1250,I51,D51,reported,18,1.44,72,54,1246,18,0
+docgallery_tool93,all,All,93,B51,RD51,strict,0,0.0,1,1,51,0,0
+docgallery_tool93,all,All,93,B51,RD51,baseline,0,0.0,1,1,51,0,0
+docgallery_tool93,all,All,93,B51,RD51,format_relaxed,1,1.0753,2,1,51,1,0
+docgallery_tool93,all,All,93,B51,RD51,reported,1,1.0753,2,1,51,1,0
+docgallery_tool93,group,many_fields,59,B51,RD51,strict,0,0.0,1,1,28,0,0
+docgallery_tool93,group,many_fields,59,B51,RD51,baseline,0,0.0,1,1,28,0,0
+docgallery_tool93,group,many_fields,59,B51,RD51,format_relaxed,1,1.6949,2,1,28,1,0
+docgallery_tool93,group,many_fields,59,B51,RD51,reported,1,1.6949,2,1,28,1,0
+docgallery_tool93,fine,zh-CN,49,B51,RD51,strict,-1,-2.0408,0,1,27,-1,0
+docgallery_tool93,fine,zh-CN,49,B51,RD51,baseline,-1,-2.0408,0,1,27,-1,0
+docgallery_tool93,fine,zh-CN,49,B51,RD51,format_relaxed,0,0.0,1,1,27,0,0
+docgallery_tool93,fine,zh-CN,49,B51,RD51,reported,0,0.0,1,1,27,0,0
+docgallery_tool93,all,All,93,I51,D51,strict,1,1.0753,1,0,27,1,0
+docgallery_tool93,all,All,93,I51,D51,baseline,1,1.0753,1,0,27,1,0
+docgallery_tool93,all,All,93,I51,D51,format_relaxed,1,1.0753,1,0,27,1,0
+docgallery_tool93,all,All,93,I51,D51,reported,1,1.0753,1,0,27,1,0
+docgallery_tool93,group,many_fields,59,I51,D51,strict,1,1.6949,1,0,13,1,0
+docgallery_tool93,group,many_fields,59,I51,D51,baseline,1,1.6949,1,0,13,1,0
+docgallery_tool93,group,many_fields,59,I51,D51,format_relaxed,1,1.6949,1,0,13,1,0
+docgallery_tool93,group,many_fields,59,I51,D51,reported,1,1.6949,1,0,13,1,0
+docgallery_tool93,fine,zh-CN,49,I51,D51,strict,0,0.0,0,0,15,0,0
+docgallery_tool93,fine,zh-CN,49,I51,D51,baseline,0,0.0,0,0,15,0,0
+docgallery_tool93,fine,zh-CN,49,I51,D51,format_relaxed,0,0.0,0,0,15,0,0
+docgallery_tool93,fine,zh-CN,49,I51,D51,reported,0,0.0,0,0,15,0,0
+docgallery_tool93,fine,zh-Hant,2,B51,RD51,strict,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-Hant,2,B51,RD51,baseline,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-Hant,2,B51,RD51,format_relaxed,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-Hant,2,B51,RD51,reported,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-Hant,2,I51,D51,strict,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-Hant,2,I51,D51,baseline,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-Hant,2,I51,D51,format_relaxed,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-Hant,2,I51,D51,reported,0,0.0,0,0,1,0,0
+docgallery_tool93,group,one_field,34,B51,RD51,strict,0,0.0,0,0,23,0,0
+docgallery_tool93,group,one_field,34,B51,RD51,baseline,0,0.0,0,0,23,0,0
+docgallery_tool93,group,one_field,34,B51,RD51,format_relaxed,0,0.0,0,0,23,0,0
+docgallery_tool93,group,one_field,34,B51,RD51,reported,0,0.0,0,0,23,0,0
+docgallery_tool93,group,one_field,34,I51,D51,strict,0,0.0,0,0,14,0,0
+docgallery_tool93,group,one_field,34,I51,D51,baseline,0,0.0,0,0,14,0,0
+docgallery_tool93,group,one_field,34,I51,D51,format_relaxed,0,0.0,0,0,14,0,0
+docgallery_tool93,group,one_field,34,I51,D51,reported,0,0.0,0,0,14,0,0
+docgallery_tool93,fine,zh-Hans,23,B51,RD51,strict,1,4.3478,1,0,10,1,0
+docgallery_tool93,fine,zh-Hans,23,B51,RD51,baseline,1,4.3478,1,0,10,1,0
+docgallery_tool93,fine,zh-Hans,23,B51,RD51,format_relaxed,1,4.3478,1,0,10,1,0
+docgallery_tool93,fine,zh-Hans,23,B51,RD51,reported,1,4.3478,1,0,10,1,0
+docgallery_tool93,fine,zh-Hans,23,I51,D51,strict,1,4.3478,1,0,6,1,0
+docgallery_tool93,fine,zh-Hans,23,I51,D51,baseline,1,4.3478,1,0,6,1,0
+docgallery_tool93,fine,zh-Hans,23,I51,D51,format_relaxed,1,4.3478,1,0,6,1,0
+docgallery_tool93,fine,zh-Hans,23,I51,D51,reported,1,4.3478,1,0,6,1,0
+docgallery_tool93,fine,zh,7,B51,RD51,strict,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,zh,7,B51,RD51,baseline,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,zh,7,B51,RD51,format_relaxed,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,zh,7,B51,RD51,reported,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,zh,7,I51,D51,strict,0,0.0,0,0,4,0,0
+docgallery_tool93,fine,zh,7,I51,D51,baseline,0,0.0,0,0,4,0,0
+docgallery_tool93,fine,zh,7,I51,D51,format_relaxed,0,0.0,0,0,4,0,0
+docgallery_tool93,fine,zh,7,I51,D51,reported,0,0.0,0,0,4,0,0
+docgallery_tool93,fine,en,10,B51,RD51,strict,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,en,10,B51,RD51,baseline,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,en,10,B51,RD51,format_relaxed,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,en,10,B51,RD51,reported,0,0.0,0,0,6,0,0
+docgallery_tool93,fine,en,10,I51,D51,strict,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,en,10,I51,D51,baseline,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,en,10,I51,D51,format_relaxed,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,en,10,I51,D51,reported,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-en,2,B51,RD51,strict,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-en,2,B51,RD51,baseline,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-en,2,B51,RD51,format_relaxed,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-en,2,B51,RD51,reported,0,0.0,0,0,1,0,0
+docgallery_tool93,fine,zh-en,2,I51,D51,strict,0,0.0,0,0,0,0,0
+docgallery_tool93,fine,zh-en,2,I51,D51,baseline,0,0.0,0,0,0,0,0
+docgallery_tool93,fine,zh-en,2,I51,D51,format_relaxed,0,0.0,0,0,0,0,0
+docgallery_tool93,fine,zh-en,2,I51,D51,reported,0,0.0,0,0,0,0,0
+o3bench,all,All,345,B51,RD51,strict,-9,-2.6087,46,55,321,-5,-4
+o3bench,all,All,345,B51,RD51,baseline,-9,-2.6087,46,55,321,-5,-4
+o3bench,all,All,345,B51,RD51,format_relaxed,-9,-2.6087,46,55,321,-5,-4
+o3bench,all,All,345,B51,RD51,reported,-9,-2.6087,46,55,321,-5,-4
+o3bench,group,map,182,B51,RD51,strict,4,2.1978,26,22,180,5,-1
+o3bench,group,map,182,B51,RD51,baseline,4,2.1978,26,22,180,5,-1
+o3bench,group,map,182,B51,RD51,format_relaxed,4,2.1978,26,22,180,5,-1
+o3bench,group,map,182,B51,RD51,reported,4,2.1978,26,22,180,5,-1
+o3bench,all,All,345,I51,D51,strict,-3,-0.8696,55,58,319,-5,2
+o3bench,all,All,345,I51,D51,baseline,-3,-0.8696,55,58,319,-5,2
+o3bench,all,All,345,I51,D51,format_relaxed,-3,-0.8696,55,58,319,-5,2
+o3bench,all,All,345,I51,D51,reported,-3,-0.8696,55,58,319,-5,2
+o3bench,group,map,182,I51,D51,strict,9,4.9451,31,22,179,7,2
+o3bench,group,map,182,I51,D51,baseline,9,4.9451,31,22,179,7,2
+o3bench,group,map,182,I51,D51,format_relaxed,9,4.9451,31,22,179,7,2
+o3bench,group,map,182,I51,D51,reported,9,4.9451,31,22,179,7,2
+o3bench,group,chart,163,B51,RD51,strict,-13,-7.9755,20,33,141,-10,-3
+o3bench,group,chart,163,B51,RD51,baseline,-13,-7.9755,20,33,141,-10,-3
+o3bench,group,chart,163,B51,RD51,format_relaxed,-13,-7.9755,20,33,141,-10,-3
+o3bench,group,chart,163,B51,RD51,reported,-13,-7.9755,20,33,141,-10,-3
+o3bench,group,chart,163,I51,D51,strict,-12,-7.362,24,36,140,-12,0
+o3bench,group,chart,163,I51,D51,baseline,-12,-7.362,24,36,140,-12,0
+o3bench,group,chart,163,I51,D51,format_relaxed,-12,-7.362,24,36,140,-12,0
+o3bench,group,chart,163,I51,D51,reported,-12,-7.362,24,36,140,-12,0
+treebench,all,All,405,B51,RD51,strict,-7,-1.7284,32,39,405,-7,0
+treebench,all,All,405,B51,RD51,baseline,-7,-1.7284,32,39,405,-7,0
+treebench,all,All,405,B51,RD51,format_relaxed,-7,-1.7284,32,39,405,-7,0
+treebench,all,All,405,B51,RD51,reported,-7,-1.7284,32,39,405,-7,0
+treebench,group,Reasoning,256,B51,RD51,strict,-1,-0.3906,26,27,256,-1,0
+treebench,group,Reasoning,256,B51,RD51,baseline,-1,-0.3906,26,27,256,-1,0
+treebench,group,Reasoning,256,B51,RD51,format_relaxed,-1,-0.3906,26,27,256,-1,0
+treebench,group,Reasoning,256,B51,RD51,reported,-1,-0.3906,26,27,256,-1,0
+treebench,fine,Perspective Transform,85,B51,RD51,strict,2,2.3529,9,7,85,2,0
+treebench,fine,Perspective Transform,85,B51,RD51,baseline,2,2.3529,9,7,85,2,0
+treebench,fine,Perspective Transform,85,B51,RD51,format_relaxed,2,2.3529,9,7,85,2,0
+treebench,fine,Perspective Transform,85,B51,RD51,reported,2,2.3529,9,7,85,2,0
+treebench,all,All,405,I51,D51,strict,5,1.2346,45,40,403,4,1
+treebench,all,All,405,I51,D51,baseline,5,1.2346,45,40,403,4,1
+treebench,all,All,405,I51,D51,format_relaxed,5,1.2346,45,40,403,4,1
+treebench,all,All,405,I51,D51,reported,5,1.2346,45,40,403,4,1
+treebench,group,Reasoning,256,I51,D51,strict,11,4.2969,37,26,256,11,0
+treebench,group,Reasoning,256,I51,D51,baseline,11,4.2969,37,26,256,11,0
+treebench,group,Reasoning,256,I51,D51,format_relaxed,11,4.2969,37,26,256,11,0
+treebench,group,Reasoning,256,I51,D51,reported,11,4.2969,37,26,256,11,0
+treebench,fine,Perspective Transform,85,I51,D51,strict,6,7.0588,10,4,85,6,0
+treebench,fine,Perspective Transform,85,I51,D51,baseline,6,7.0588,10,4,85,6,0
+treebench,fine,Perspective Transform,85,I51,D51,format_relaxed,6,7.0588,10,4,85,6,0
+treebench,fine,Perspective Transform,85,I51,D51,reported,6,7.0588,10,4,85,6,0
+treebench,fine,Ordering,57,B51,RD51,strict,-1,-1.7544,6,7,57,-1,0
+treebench,fine,Ordering,57,B51,RD51,baseline,-1,-1.7544,6,7,57,-1,0
+treebench,fine,Ordering,57,B51,RD51,format_relaxed,-1,-1.7544,6,7,57,-1,0
+treebench,fine,Ordering,57,B51,RD51,reported,-1,-1.7544,6,7,57,-1,0
+treebench,fine,Ordering,57,I51,D51,strict,0,0.0,10,10,57,0,0
+treebench,fine,Ordering,57,I51,D51,baseline,0,0.0,10,10,57,0,0
+treebench,fine,Ordering,57,I51,D51,format_relaxed,0,0.0,10,10,57,0,0
+treebench,fine,Ordering,57,I51,D51,reported,0,0.0,10,10,57,0,0
+treebench,group,Perception,149,B51,RD51,strict,-6,-4.0268,6,12,149,-6,0
+treebench,group,Perception,149,B51,RD51,baseline,-6,-4.0268,6,12,149,-6,0
+treebench,group,Perception,149,B51,RD51,format_relaxed,-6,-4.0268,6,12,149,-6,0
+treebench,group,Perception,149,B51,RD51,reported,-6,-4.0268,6,12,149,-6,0
+treebench,fine,OCR,68,B51,RD51,strict,-2,-2.9412,3,5,68,-2,0
+treebench,fine,OCR,68,B51,RD51,baseline,-2,-2.9412,3,5,68,-2,0
+treebench,fine,OCR,68,B51,RD51,format_relaxed,-2,-2.9412,3,5,68,-2,0
+treebench,fine,OCR,68,B51,RD51,reported,-2,-2.9412,3,5,68,-2,0
+treebench,group,Perception,149,I51,D51,strict,-6,-4.0268,8,14,147,-7,1
+treebench,group,Perception,149,I51,D51,baseline,-6,-4.0268,8,14,147,-7,1
+treebench,group,Perception,149,I51,D51,format_relaxed,-6,-4.0268,8,14,147,-7,1
+treebench,group,Perception,149,I51,D51,reported,-6,-4.0268,8,14,147,-7,1
+treebench,fine,OCR,68,I51,D51,strict,-5,-7.3529,2,7,68,-5,0
+treebench,fine,OCR,68,I51,D51,baseline,-5,-7.3529,2,7,68,-5,0
+treebench,fine,OCR,68,I51,D51,format_relaxed,-5,-7.3529,2,7,68,-5,0
+treebench,fine,OCR,68,I51,D51,reported,-5,-7.3529,2,7,68,-5,0
+treebench,fine,Contact and Occlusion,41,B51,RD51,strict,1,2.439,4,3,41,1,0
+treebench,fine,Contact and Occlusion,41,B51,RD51,baseline,1,2.439,4,3,41,1,0
+treebench,fine,Contact and Occlusion,41,B51,RD51,format_relaxed,1,2.439,4,3,41,1,0
+treebench,fine,Contact and Occlusion,41,B51,RD51,reported,1,2.439,4,3,41,1,0
+treebench,fine,Contact and Occlusion,41,I51,D51,strict,3,7.3171,5,2,41,3,0
+treebench,fine,Contact and Occlusion,41,I51,D51,baseline,3,7.3171,5,2,41,3,0
+treebench,fine,Contact and Occlusion,41,I51,D51,format_relaxed,3,7.3171,5,2,41,3,0
+treebench,fine,Contact and Occlusion,41,I51,D51,reported,3,7.3171,5,2,41,3,0
+treebench,fine,Spatial Containment,29,B51,RD51,strict,1,3.4483,3,2,29,1,0
+treebench,fine,Spatial Containment,29,B51,RD51,baseline,1,3.4483,3,2,29,1,0
+treebench,fine,Spatial Containment,29,B51,RD51,format_relaxed,1,3.4483,3,2,29,1,0
+treebench,fine,Spatial Containment,29,B51,RD51,reported,1,3.4483,3,2,29,1,0
+treebench,fine,Spatial Containment,29,I51,D51,strict,3,10.3448,4,1,29,3,0
+treebench,fine,Spatial Containment,29,I51,D51,baseline,3,10.3448,4,1,29,3,0
+treebench,fine,Spatial Containment,29,I51,D51,format_relaxed,3,10.3448,4,1,29,3,0
+treebench,fine,Spatial Containment,29,I51,D51,reported,3,10.3448,4,1,29,3,0
+treebench,fine,Attributes,29,B51,RD51,strict,-1,-3.4483,1,2,29,-1,0
+treebench,fine,Attributes,29,B51,RD51,baseline,-1,-3.4483,1,2,29,-1,0
+treebench,fine,Attributes,29,B51,RD51,format_relaxed,-1,-3.4483,1,2,29,-1,0
+treebench,fine,Attributes,29,B51,RD51,reported,-1,-3.4483,1,2,29,-1,0
+treebench,fine,Attributes,29,I51,D51,strict,-2,-6.8966,1,3,28,-2,0
+treebench,fine,Attributes,29,I51,D51,baseline,-2,-6.8966,1,3,28,-2,0
+treebench,fine,Attributes,29,I51,D51,format_relaxed,-2,-6.8966,1,3,28,-2,0
+treebench,fine,Attributes,29,I51,D51,reported,-2,-6.8966,1,3,28,-2,0
+treebench,fine,Material,13,B51,RD51,strict,0,0.0,1,1,13,0,0
+treebench,fine,Material,13,B51,RD51,baseline,0,0.0,1,1,13,0,0
+treebench,fine,Material,13,B51,RD51,format_relaxed,0,0.0,1,1,13,0,0
+treebench,fine,Material,13,B51,RD51,reported,0,0.0,1,1,13,0,0
+treebench,fine,Material,13,I51,D51,strict,0,0.0,1,1,13,0,0
+treebench,fine,Material,13,I51,D51,baseline,0,0.0,1,1,13,0,0
+treebench,fine,Material,13,I51,D51,format_relaxed,0,0.0,1,1,13,0,0
+treebench,fine,Material,13,I51,D51,reported,0,0.0,1,1,13,0,0
+treebench,fine,Physical State,23,B51,RD51,strict,-2,-8.6957,1,3,23,-2,0
+treebench,fine,Physical State,23,B51,RD51,baseline,-2,-8.6957,1,3,23,-2,0
+treebench,fine,Physical State,23,B51,RD51,format_relaxed,-2,-8.6957,1,3,23,-2,0
+treebench,fine,Physical State,23,B51,RD51,reported,-2,-8.6957,1,3,23,-2,0
+treebench,fine,Physical State,23,I51,D51,strict,0,0.0,2,2,22,-1,1
+treebench,fine,Physical State,23,I51,D51,baseline,0,0.0,2,2,22,-1,1
+treebench,fine,Physical State,23,I51,D51,format_relaxed,0,0.0,2,2,22,-1,1
+treebench,fine,Physical State,23,I51,D51,reported,0,0.0,2,2,22,-1,1
+treebench,fine,Comparison,44,B51,RD51,strict,-4,-9.0909,4,8,44,-4,0
+treebench,fine,Comparison,44,B51,RD51,baseline,-4,-9.0909,4,8,44,-4,0
+treebench,fine,Comparison,44,B51,RD51,format_relaxed,-4,-9.0909,4,8,44,-4,0
+treebench,fine,Comparison,44,B51,RD51,reported,-4,-9.0909,4,8,44,-4,0
+treebench,fine,Comparison,44,I51,D51,strict,-1,-2.2727,8,9,44,-1,0
+treebench,fine,Comparison,44,I51,D51,baseline,-1,-2.2727,8,9,44,-1,0
+treebench,fine,Comparison,44,I51,D51,format_relaxed,-1,-2.2727,8,9,44,-1,0
+treebench,fine,Comparison,44,I51,D51,reported,-1,-2.2727,8,9,44,-1,0
+treebench,fine,Object Retrieval,16,B51,RD51,strict,-1,-6.25,0,1,16,-1,0
+treebench,fine,Object Retrieval,16,B51,RD51,baseline,-1,-6.25,0,1,16,-1,0
+treebench,fine,Object Retrieval,16,B51,RD51,format_relaxed,-1,-6.25,0,1,16,-1,0
+treebench,fine,Object Retrieval,16,B51,RD51,reported,-1,-6.25,0,1,16,-1,0
+treebench,fine,Object Retrieval,16,I51,D51,strict,1,6.25,2,1,16,1,0
+treebench,fine,Object Retrieval,16,I51,D51,baseline,1,6.25,2,1,16,1,0
+treebench,fine,Object Retrieval,16,I51,D51,format_relaxed,1,6.25,2,1,16,1,0
+treebench,fine,Object Retrieval,16,I51,D51,reported,1,6.25,2,1,16,1,0

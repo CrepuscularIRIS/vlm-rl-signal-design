@@ -1,5 +1,7 @@
 # 4B 新增两榜逐项跑分
 
+**[4B 五榜 · 宽松分与交卷情况](RELAXED.md)** · [分任务得分](relaxed_scores.csv) · [同题改对与改错](relaxed_pairs.csv)
+
 [主报告](README.md) · [完整统计](scores.csv) · [同题差异和区间](pairs.csv) · [终止原因](termination.csv)
 
 同一行有分数的模型使用相同题目。DocGallery 的 A51、PD51 尚未完成，用空线标注。分数列为正确数 / 题数（百分比）。每种分组分别统计，跨分组有重复题。单题和小样本只作描述。标注的推理跳数与实际裁图次数分开统计。
