@@ -1,6 +1,6 @@
 # 4B 延迟信用在不同榜单上的表现
 
-**[4B 五榜 · 宽松分与交卷情况](RELAXED.md)** · [分任务得分](relaxed_scores.csv) · [同题改对与改错](relaxed_pairs.csv)
+**[4B 五榜总表 · 严格分、宽松分、裁图与交卷](SCORECARD.md)** · [子任务 CSV](scorecard.csv) · [裁图分布](crop_histogram.csv) · [答案复核](RELAXED.md)
 
 [六模型分数、七组差值与子任务](COMPARISONS.md) · [Aperture 和 DocGallery 全栏目](SUBTASKS.md) · [B5 全栏目](../relative_delay_b5_20261227/subtasks/README.md) · [B5 Latest](../relative_delay_b5_20261227/subtasks/LATEST.md)
 
@@ -56,7 +56,7 @@ MMMU Pro 净增 48 题，按原图族配对重抽的 95% 区间为 +0.70 至 +4.
 |B51|34.31|61.38|3.37|1|1|22.89|
 |I51|32.93|59.14|4.49|0|0|39.19|
 |D51|33.10|60.52|4.48|1|1|30.56|
-|PD51|30.69|58.62|8.00|—|—|—|
+|PD51|30.69|58.62|7.99|—|—|—|
 |RD51|30.69|57.76|6.12|1|2|21.03|
 
 ### Aperture 中文的任务依赖深度
