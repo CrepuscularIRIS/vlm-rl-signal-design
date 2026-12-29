@@ -1,5 +1,7 @@
 # 4B 延迟信用在不同榜单上的表现
 
+**[4B 两榜轨迹复核 · 错在哪里](trajectory/README.md)** · [图例与逐题回放](trajectory/CASES.md) · [24 题错例表](trajectory/necessary_24.csv)
+
 **[4B 五榜总表 · 严格分、宽松分、裁图与交卷](SCORECARD.md)** · [子任务 CSV](scorecard.csv) · [裁图分布](crop_histogram.csv) · [答案复核](RELAXED.md)
 
 [六模型分数、七组差值与子任务](COMPARISONS.md) · [Aperture 和 DocGallery 全栏目](SUBTASKS.md) · [B5 全栏目](../relative_delay_b5_20261227/subtasks/README.md) · [B5 Latest](../relative_delay_b5_20261227/subtasks/LATEST.md)
