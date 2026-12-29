@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL
 
+**[8B Latest2 六榜阶段成绩 · 严格分、交卷、裁图与同题配对](results/latest2_8b_20261229/README.md)** · [子任务](results/latest2_8b_20261229/scores.csv)
+
 **[4B 两榜轨迹复核 · 错在哪里](results/meeting4b_two_bench_20261228/trajectory/README.md)** · [图例与逐题回放](results/meeting4b_two_bench_20261228/trajectory/CASES.md) · [24 题错例表](results/meeting4b_two_bench_20261228/trajectory/necessary_24.csv)
 
 **[4B 五榜总表 · 严格分、宽松分、裁图与交卷](results/meeting4b_two_bench_20261228/SCORECARD.md)** · [子任务 CSV](results/meeting4b_two_bench_20261228/scorecard.csv) · [裁图分布](results/meeting4b_two_bench_20261228/crop_histogram.csv) · [答案复核](results/meeting4b_two_bench_20261228/RELAXED.md)
