@@ -1,0 +1,22 @@
+{
+  "seed": 20261017,
+  "sampling": {
+    "n": 1,
+    "min_p": 0.0,
+    "frequency_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 1.5
+  },
+  "rid": "7a8c69b9981d9b442a9ea5b8b0ab7b155e123e372f3c0558c98d2559b9673c56",
+  "plan": "d3759885f94eacf5a98ae4d0c60305d3e9c84435d473a7dcbe1ec374f6259dd4",
+  "labels": "08fcba85248c1268f561a6c3366ee2c3b18442b353d0fcd25482608bee0cba80",
+  "blind": "977a1bef614077e3b86b325b132b86e0906c2c5dbc88046b03750e9a69d259ff",
+  "rows": 3852,
+  "verified_cells": 10,
+  "new_review_labels": 383,
+  "accepted": 79,
+  "sha256": "3302a376ba252deee48793c38b1ffa86ea03716950ba2fed028efda4278f7ada"
+}
