@@ -1,4 +1,4 @@
-"""One causal prefill per unique crop trajectory. The cache never crosses a trajectory."""
+"""G2 uses a descending cache. G4 prefills each real answer and reuses its KV for Mask."""
 
 import math
 import torch
@@ -68,11 +68,18 @@ def replay(
     pos = positions_for_sequence(proc, ids, grid, 3).unsqueeze(1).to(device)
     features = {k: v.to(device) for k, v in features.items()}
     x = torch.tensor([ids], device=device)
-    kv = model.model(
-        input_ids=x, position_ids=axes(pos), **features, use_cache=True
-    ).past_key_values
-    stats["prefills"] += 1
-    stats["prefill_tokens"] += len(ids)
+    short_answer = probes[0][2] is None
+    assert all((p[2] is None) == short_answer for p in probes)
+    kv = None
+    if not short_answer:
+        kv = model.model(
+            input_ids=x, position_ids=axes(pos), **features, use_cache=True
+        ).past_key_values
+        stats["prefills"] += 1
+        stats["prefill_tokens"] += len(ids)
+    else:
+        assert set(features) == {"image_grid_thw", "pixel_values"}
+        assert len(features["pixel_values"]) == sum(math.prod(row) for row in grid)
     pending = []
 
     def branch(lo, tokens, ps, body, label):
@@ -99,7 +106,45 @@ def replay(
             pos[..., n - 1 : n]
             + torch.arange(1, len(tail) + 1, device=device)[None, None, :]
         )
-        real = branch(n, t, ex, body, label)
+        if short_answer:
+            # Match the independent HF teacher-forced reference for EVERY G4
+            # boundary. Logits stop before the last label. No past answer or
+            # later crop is visible when predicting any reference token.
+            full_ids = ids[:n] + tail + body[-1:]
+            prefix_grid = grid[: j + 1]
+            patches = sum(math.prod(row) for row in prefix_grid)
+            pp = (
+                positions_for_sequence(proc, full_ids, prefix_grid, 3)
+                .unsqueeze(1)
+                .to(device)
+            )
+            full = torch.tensor([full_ids], device=device)
+            idx = torch.arange(
+                len(full_ids) - len(body) - 1, len(full_ids) - 1, device=device
+            )
+            result = model(
+                input_ids=full,
+                attention_mask=torch.ones_like(full),
+                position_ids=pp,
+                use_cache=bool(j),
+                logits_to_keep=idx,
+                image_grid_thw=features["image_grid_thw"][: j + 1],
+                pixel_values=features["pixel_values"][:patches],
+            )
+            logits = result.logits[0].float()
+            assert logits.size(0) == len(body)
+            real = (
+                logits.log_softmax(-1)
+                .gather(1, torch.tensor(body, device=device)[:, None])
+                .mean()
+            )
+            kv = result.past_key_values
+            del result, logits
+            stats["prefills"] += 1
+            stats["g4_full_real"] += 1
+            stats["prefill_tokens"] += len(full_ids)
+        else:
+            real = branch(n, t, ex, body, label)
         pending.append(("real", i, real))
         stats["real_reads"] += 1
         if j:
@@ -140,6 +185,8 @@ def replay(
                     use_cache=False,
                 ).last_hidden_state
                 pending.append(("dense", i, answer_logp(model.lm_head, h, body, label)))
+        if short_answer:
+            kv = None
     # Only one device synchronization for all real + masked answer scores.
     values = torch.stack([v.double() for _, _, v in pending]).tolist()
     result = {

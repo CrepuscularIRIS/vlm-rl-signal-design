@@ -107,3 +107,11 @@ print(
     )
 )
 assert len(err) == 10 and max(err.values()) < 1e-5
+
+assert stats["g4_full_real"] == 3 and stats["prefills"] == 4
+again = Counter()
+shared = replay(
+    model, proc, ids, cuts, views, grid, qs, cache, again, initial=result["real"][0]
+)
+assert shared == result and again["g4_full_real"] == 2 and again["mask_reads"] == 2
+print("G4 group reuse and multi-cut replay passed", again)
