@@ -1,0 +1,43 @@
+{
+  "variant": "evidence_trace",
+  "tag": "evidence_trace8b_20261231_v1",
+  "authorized_steps": [
+    51
+  ],
+  "approved_single_arm_exception": true,
+  "gpu": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "planned_steps": [
+    51
+  ],
+  "planned_gpu": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "B0": false,
+  "alpha": 0,
+  "overturn": true,
+  "truncated": true,
+  "exclude_group_stats": true,
+  "kappa": 0.1,
+  "tau_v": 0.07,
+  "horizon": 3,
+  "discount": 0.8,
+  "seed": 42,
+  "rollout_seed": 1,
+  "fields": [
+    "caption",
+    "box",
+    "source"
+  ],
+  "initialization": "@DATA_ROOT@/myproject/evidence/Qwen3-VL-8B-SFT-GRPO-B5-20261123/sft_hf",
+  "formal_4_4": "not_passed_no_new_test",
+  "scope": "Publish the complete plan and code to GitHub before training. One 8B SFT620 arm, B0 OFF, engineering checks at 8/16, stop after 51. No additional evaluation or automatic retry.",
+  "approved_date": "2026-12-31"
+}

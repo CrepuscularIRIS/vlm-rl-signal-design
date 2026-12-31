@@ -1,0 +1,209 @@
+{
+  "total": {
+    "rows": 103936,
+    "over": 261,
+    "over_masked": 261,
+    "trunc": 102,
+    "kept": 103573,
+    "other_invalid": 655,
+    "steps": 51
+  },
+  "completion": {
+    "completed_at": "2026-11-25T17:43:21.574781+00:00",
+    "last_step": 51,
+    "outcome": "completed",
+    "retained": [
+      50,
+      51
+    ]
+  },
+  "config": [
+    "CAPTION_LOGITS_RESPONSE_ONLY=\"1\",CAPTION_LOGITS_CHECK=\"0\",CAPTION_MASK_TRUNCATED=\"1\",",
+    "CAPTION_MASK_OVERTURN=\"1\",CAPTION_EXCLUDE_GROUP_STATS=\"1\","
+  ],
+  "runtime": {
+    "easyr1_caption.py": {
+      "hash": "2eb7b2a009b17e3e84167db79d29bf7138e967ed5ffea6b40903e473ebea1c6c",
+      "lines": {
+        "389": "state[\"segments\"].append((sampled, True))",
+        "415": "if round_index == CENV.MAX_CROPS and parsed.get(\"kind\") == \"grounding\":",
+        "416": "state[\"last_round_grounding\"] = True",
+        "446": "state[\"segments\"].append((receipt_ids, False))",
+        "472": "mask_truncated = os.getenv(\"CAPTION_MASK_TRUNCATED\") == \"1\"",
+        "473": "mask_overturn = os.getenv(\"CAPTION_MASK_OVERTURN\", \"1\") == \"1\"",
+        "482": "mask = [0] * len(mask)  # 11-09 (Mini-o3 sec 3.3): budget ran out before an answer -> no policy update"
+      }
+    },
+    "caption_contracts.py": {
+      "hash": "db63ba61eb20cbd9c483951294576733c2309ad2360e3f575a6aa78daac6d055",
+      "lines": {
+        "122": "mask.extend([int(is_assistant)] * len(tokens))"
+      }
+    },
+    "update_ledger.py": {
+      "hash": "4d97cf249f4c4a3851e886f964ec2d5bc9c5bbc2a6efcf34aae9899d881ee31b",
+      "lines": {
+        "47": "if os.getenv(\"CAPTION_EXCLUDE_GROUP_STATS\") == \"1\" and any(excluded):",
+        "53": "keep = [i for i, (uid, skip) in enumerate(zip(uids, excluded)) if not skip and counts[uid] > 1]"
+      }
+    }
+  },
+  "segments": [
+    {
+      "start": 1,
+      "end": 6,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123/grpo_train",
+      "hash": "c0813824d8fc9b89a80e9ed3620de0ca47b6b2a87a780d9bdb893fb5d25bb8c9",
+      "rows": 12288,
+      "over": 16,
+      "over_masked": 16,
+      "trunc": 0,
+      "kept": 12272,
+      "other_invalid": 139,
+      "steps": 6
+    },
+    {
+      "start": 7,
+      "end": 8,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-resume6-bounded8-owner-2341-fitcfg-retry/segment_07_08",
+      "hash": "c3d66bc63fffc3cc3dc2d10188961c07197556da6bce9c4d63f04bc511ba3153",
+      "rows": 4096,
+      "over": 7,
+      "over_masked": 7,
+      "trunc": 1,
+      "kept": 4088,
+      "other_invalid": 34,
+      "steps": 2
+    },
+    {
+      "start": 9,
+      "end": 10,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-resume8-bounded10-prep-only/segment_09_10",
+      "hash": "9e2120c7421a77c9b89b726394ec7a9d33bf2fce4406a18c3a2a9a91d562f6f9",
+      "rows": 4096,
+      "over": 9,
+      "over_masked": 9,
+      "trunc": 1,
+      "kept": 4086,
+      "other_invalid": 46,
+      "steps": 2
+    },
+    {
+      "start": 11,
+      "end": 12,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-resume10-bounded12-owner-0426-gate-retry/segment_11_12",
+      "hash": "d6d9c906358462c5a73ce88971c0595a83b6b630f585644871466586b6370a75",
+      "rows": 4096,
+      "over": 10,
+      "over_masked": 10,
+      "trunc": 0,
+      "kept": 4086,
+      "other_invalid": 25,
+      "steps": 2
+    },
+    {
+      "start": 13,
+      "end": 14,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-resume12-bounded14-no-transfer-prep-only/segment_13_14",
+      "hash": "56d5483b1665a00f710c15c80c0c3f1a6ee4599da9d0c8b64c0dcd61b04d76df",
+      "rows": 4096,
+      "over": 6,
+      "over_masked": 6,
+      "trunc": 1,
+      "kept": 4089,
+      "other_invalid": 29,
+      "steps": 2
+    },
+    {
+      "start": 15,
+      "end": 16,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-resume14-bounded16-prep-only/segment_15_16",
+      "hash": "5af1276e5ad07eb3ffd27bf100619400c6ae7ee58f78f8fd6135619c1c478d64",
+      "rows": 4096,
+      "over": 11,
+      "over_masked": 11,
+      "trunc": 1,
+      "kept": 4084,
+      "other_invalid": 38,
+      "steps": 2
+    },
+    {
+      "start": 17,
+      "end": 18,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-resume16-bounded18-cap3-prep-only/segment_17_18",
+      "hash": "12e1062d2fc16fc798acb4eb465038b88b86af61ce3848c58f48d6f7053e84b3",
+      "rows": 4096,
+      "over": 10,
+      "over_masked": 10,
+      "trunc": 2,
+      "kept": 4084,
+      "other_invalid": 26,
+      "steps": 2
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-train-keep-two/continuous_19_51_retry2",
+      "hash": "2223c714e9d5afacd34e97fe9265e6445aef60629796bad4c942389a02c5b505",
+      "rows": 4096,
+      "over": 13,
+      "over_masked": 13,
+      "trunc": 4,
+      "kept": 4079,
+      "other_invalid": 29,
+      "steps": 2
+    },
+    {
+      "start": 21,
+      "end": 42,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-train-keep-two/continuous_21_51_retry3",
+      "hash": "c69a250a3aad2d5b8cd0452cc39a27a248217cf1efbec2929128491ba4647315",
+      "rows": 45056,
+      "over": 147,
+      "over_masked": 147,
+      "trunc": 41,
+      "kept": 44868,
+      "other_invalid": 214,
+      "steps": 22
+    },
+    {
+      "start": 43,
+      "end": 44,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-train-keep-two/continuous_43_51_retry4",
+      "hash": "ed1e5140b8adfe2fad1d08a8b82827757b84f13b0aa2f3b418bb6ee183726d59",
+      "rows": 4096,
+      "over": 9,
+      "over_masked": 9,
+      "trunc": 11,
+      "kept": 4076,
+      "other_invalid": 16,
+      "steps": 2
+    },
+    {
+      "start": 45,
+      "end": 46,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-train-keep-two/continuous_45_51_retry5",
+      "hash": "ff4b6dfef28b3fbba555cbf90417f34915f6345130891b14a617e6b955a779c5",
+      "rows": 4096,
+      "over": 10,
+      "over_masked": 10,
+      "trunc": 15,
+      "kept": 4071,
+      "other_invalid": 20,
+      "steps": 2
+    },
+    {
+      "start": 47,
+      "end": 51,
+      "source": "Qwen3-VL-8B-step620-standard-GRPO-B5-20261123-train-keep-two/continuous_47_51_retry7_parking",
+      "hash": "7a4e10bd291de450838e7d6338256eec534786891e2ac7957220bb3253cdddbe",
+      "rows": 9728,
+      "over": 13,
+      "over_masked": 13,
+      "trunc": 25,
+      "kept": 9690,
+      "other_invalid": 39,
+      "steps": 5
+    }
+  ]
+}

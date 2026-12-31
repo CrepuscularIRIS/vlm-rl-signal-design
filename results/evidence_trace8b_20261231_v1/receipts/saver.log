@@ -1,0 +1,4 @@
+INFO 12-31 15:32:15 [__init__.py:216] Automatically detected platform cuda.
+[caption] grpo_v52m lazy_mm=False patches=seq_outer_weight,filter_empty_chunk
+[caption patch] installed from @DATA_ROOT@/myproject/evidence/evidence_trace8b_20261231_v1/runtime/formal_v1/code_grpo/easyr1_caption.py | proto = caption_v51
+{"hook": true, "cpu_roundtrip": true, "mem_receipt": true}

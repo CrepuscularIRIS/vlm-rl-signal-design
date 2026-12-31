@@ -1,0 +1,18 @@
+{
+  "paths": 408,
+  "naive_prefix_tokens": 16602924,
+  "reused_prefix_tokens": 2365791,
+  "prefill_token_saving": 0.8575075691486632,
+  "mean_core_s": 0.6693694278342175,
+  "mean_prefill_s": 0.46617978770176277,
+  "mean_mask_s_per_path": 0.10254262194183528,
+  "mean_separate_prepare_s": 0.23578139763398498,
+  "old_eligible": 52403,
+  "old_measured_h": 31.504909161054012,
+  "old_except_reader_h": 27.888360348099635,
+  "hypothetical_4gpu_perfect_balance_h": {
+    "1027.510_paths_per_step": 30.324260773571616,
+    "1404.541_paths_per_step": 31.218081278486498,
+    "2037.961_paths_per_step": 32.71972012944528
+  }
+}
