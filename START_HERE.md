@@ -1,5 +1,7 @@
 # 从这里开始
 
+**[RD8B+B0 · Latest2 六榜完整成绩](results/rd8b_b0_latest2_20261231/README.md)** · [裁图与提交](results/rd8b_b0_latest2_20261231/scores.csv) · [同题变化](results/rd8b_b0_latest2_20261231/paired.csv)
+
 **[8B Latest2 六榜阶段成绩 · 严格分、交卷、裁图与同题配对](results/latest2_8b_20261229/README.md)** · [子任务](results/latest2_8b_20261229/scores.csv)
 
 **[4B 两榜轨迹复核 · 错在哪里](results/meeting4b_two_bench_20261228/trajectory/README.md)** · [图例与逐题回放](results/meeting4b_two_bench_20261228/trajectory/CASES.md) · [24 题错例表](results/meeting4b_two_bench_20261228/trajectory/necessary_24.csv)
