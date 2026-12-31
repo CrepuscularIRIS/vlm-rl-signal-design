@@ -1,5 +1,9 @@
 # 可复算范围
 
+**[一次额外前向估计证据互补 · MedPACT 双路径提案](results/immediate_delay_20261230/FOUR_STATE.zh.md)** · [公式实现](results/immediate_delay_20261230/four_state.py) · [算术检验](results/immediate_delay_20261230/test_four_state.py)
+
+在 `results/immediate_delay_20261230/` 运行 `python3 -m unittest -v test_four_state.py`，核对概率与 TRACE 两种尺度。尚无四状态模型测量。
+
 **[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](results/immediate_delay_20261230/README.md)** · [复算脚本](results/immediate_delay_20261230/verify.py) · [延迟读分](results/immediate_delay_20261230/delay.csv)
 
 进入 `results/immediate_delay_20261230/`，运行 `python3 verify.py`。只需 NumPy，可复算 579 条即时读分和 182 窗的延迟代理 AUROC、配对区间。

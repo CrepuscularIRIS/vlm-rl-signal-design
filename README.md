@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL
 
+**[一次额外前向估计证据互补 · MedPACT 双路径提案](results/immediate_delay_20261230/FOUR_STATE.zh.md)** · [公式实现](results/immediate_delay_20261230/four_state.py) · [算术检验](results/immediate_delay_20261230/test_four_state.py)
+
 **[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](results/immediate_delay_20261230/README.md)** · [复算脚本](results/immediate_delay_20261230/verify.py) · [延迟读分](results/immediate_delay_20261230/delay.csv)
 
 **[RD8B+B0 · Latest2 六榜完整成绩](results/rd8b_b0_latest2_20261231/README.md)** · [裁图与提交](results/rd8b_b0_latest2_20261231/scores.csv) · [同题变化](results/rd8b_b0_latest2_20261231/paired.csv)
