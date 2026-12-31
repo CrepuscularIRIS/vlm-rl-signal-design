@@ -1,5 +1,9 @@
 # 可复算范围
 
+**[8B 延迟信用方案 · Fast Mask 定总额，标准化 TRACE 定回拨比例](results/trace_share_20261230/README.md)** · [4B 离线复算](results/trace_share_20261230/EVIDENCE.zh.md) · [脚本](results/trace_share_20261230/inspect_share.py)
+
+建议先关闭 B0，保留等量 Immediate 对照。4B 的 182 个窗口只用于离线诊断，新 8B 方案尚未训练。
+
 **[一次额外前向估计证据互补 · MedPACT 双路径提案](results/immediate_delay_20261230/FOUR_STATE.zh.md)** · [公式实现](results/immediate_delay_20261230/four_state.py) · [算术检验](results/immediate_delay_20261230/test_four_state.py)
 
 在 `results/immediate_delay_20261230/` 运行 `python3 -m unittest -v test_four_state.py`，核对概率与 TRACE 两种尺度。尚无四状态模型测量。
