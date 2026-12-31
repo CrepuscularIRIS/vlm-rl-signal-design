@@ -1,5 +1,9 @@
 # 可复算范围
 
+**[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](results/immediate_delay_20261230/README.md)** · [复算脚本](results/immediate_delay_20261230/verify.py) · [延迟读分](results/immediate_delay_20261230/delay.csv)
+
+进入 `results/immediate_delay_20261230/`，运行 `python3 verify.py`。只需 NumPy，可复算 579 条即时读分和 182 窗的延迟代理 AUROC、配对区间。
+
 **[2026-12-25 · 视觉信用分配实验与 AUROC 总表](results/credit_auroc_20261225/README.md)**
 
 在 results/credit_auroc_20261225 中执行 `python verify.py`。核验 300 份文档、四张总表、225,486 个 CSV 分数字段、516 处 JSON 引用、七组低清通过率和 I51/D51 回拨参数。

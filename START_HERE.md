@@ -1,5 +1,7 @@
 # 从这里开始
 
+**[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](results/immediate_delay_20261230/README.md)** · [复算脚本](results/immediate_delay_20261230/verify.py) · [延迟读分](results/immediate_delay_20261230/delay.csv)
+
 **[RD8B+B0 · Latest2 六榜完整成绩](results/rd8b_b0_latest2_20261231/README.md)** · [裁图与提交](results/rd8b_b0_latest2_20261231/scores.csv) · [同题变化](results/rd8b_b0_latest2_20261231/paired.csv)
 
 **[8B Latest2 六榜阶段成绩 · 严格分、交卷、裁图与同题配对](results/latest2_8b_20261229/README.md)** · [子任务](results/latest2_8b_20261229/scores.csv)
