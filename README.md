@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL
 
+**[Evidence-TRACE｜从逐刀取证到延迟信用分配](design/evidence_trace8b_20261231_v1/METHOD.zh.md)** · Fast Mask 双对照、时间回波、动作优势写入与 K=1–5 离线分析
+
 **[8B 每刀证据与三刀时间回波 · 完整方案](results/evidence_trace8b_20261231_v1/PLAN.zh.md)** · [训练代码与复核](results/evidence_trace8b_20261231_v1/README.md) · [剂量回放](results/evidence_trace8b_20261231_v1/README.zh.md)
 
 8B SFT620 单臂，B0 关闭，双 Mask 开启，计划 51 步。使用真实请求和概率尺度，保留自然 rollout。此处发布训练前快照。
