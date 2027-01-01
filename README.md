@@ -1,5 +1,7 @@
 # VLM 多轮裁图 RL
 
+**[8B Evidence-TRACE 与标准 GRPO｜B11 十二榜完整成绩](results/evidence_trace8b_b11_20270102/README.md)** · Full 与 Latest2 的准确率、裁图成本、提交率及同题配对
+
 **[Evidence-TRACE｜从逐刀取证到延迟信用分配](design/evidence_trace8b_20261231_v1/METHOD.zh.md)** · Fast Mask 双对照、时间回波、动作优势写入与 K=1–5 离线分析
 
 **[8B 每刀证据与三刀时间回波 · 完整方案](results/evidence_trace8b_20261231_v1/PLAN.zh.md)** · [训练代码与复核](results/evidence_trace8b_20261231_v1/README.md) · [剂量回放](results/evidence_trace8b_20261231_v1/README.zh.md)
